@@ -1,0 +1,9 @@
+{
+  "lean_kernel_faults_count": 17,
+  "cleanroom_recomputed_count": 17,
+  "exact_matches": 17,
+  "agreement_pct": 100.0,
+  "only_in_lean": [],
+  "only_in_cleanroom": [],
+  "gate_passed": true
+}

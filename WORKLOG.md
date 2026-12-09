@@ -34,3 +34,8 @@
 - Confirmed **50 faults** (15 Semantic, 14 Reference, 9 Temporal, 7 Designation, 5 Textual; 16 Substantive/Loophole, 22 Structural, 12 Slip) with 100% verbatim quote verification and full root-cause/origin/patch attribution in `dist/grokbot_bundle/faults_catalog.json` and `.csv`.
 - Falsified and archived **14 Pass 1 candidates** in `dist/grokbot_bundle/rejected_candidates_audit.json`.
 - Built the **1st–106th Amendment Hygiene Scorecard** in `dist/grokbot_bundle/amendment_hygiene_scorecard.json` (identifying the 7th Amendment Act, 1956 as introducing 12 downstream breakage/omission defects, and the 99th, 42nd, 44th, 52nd, 97th, and 106th Amendments as major hygiene culprits).
+
+## Phase 5 — 12-Module Mechanical Test Suite & 200+ Mutant Gate (2026-12-09)
+- Implemented `IndConst/Core/MutationHelpers.lean` and `tests/mutation_harness.py` executing **304 live Lean 4 kernel runs** (240 mutants across all 4 mutation classes + 32 unmutated controls + 32 neutral edits) in 20.31s across 16 cores: **100.0% mutant rejection (240/240), 100.0% control pass (32/32), 100.0% neutral-edit pass (32/32)**.
+- Implemented `tests/recheck_faults.py` independent clean-room fault recomputation: **100.0% agreement (17/17)** with `IndConst/Proofs/ProvedFaults.lean`.
+- Implemented `pipeline/run_mechanical_suite.py` running all **12 mechanical modules** (structure re-derivation, quote fidelity, broken refs & clustering, missing authority, NetworkX cycles/SCCs/chains, orphan analysis, duty holders, duty-vs-prohibition clashes, passed deadlines, defunct bodies) and exporting `dist/grokbot_bundle/mechanical_tests.json`.

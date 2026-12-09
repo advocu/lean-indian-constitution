@@ -1,0 +1,3058 @@
+{
+  "summary": {
+    "total_runs": 304,
+    "total_wall_seconds": 20.31,
+    "mutants_total": 240,
+    "mutants_rejected": 240,
+    "mutant_rejection_rate_pct": 100.0,
+    "controls_total": 32,
+    "controls_passed": 32,
+    "control_pass_rate_pct": 100.0,
+    "neutral_edits_total": 32,
+    "neutral_edits_passed": 32,
+    "neutral_pass_rate_pct": 100.0,
+    "gate_passed": true
+  },
+  "runs": [
+    {
+      "run_id": "MUT-PATH-001",
+      "module": "art/1/cl/2",
+      "class": "mutated_cited_path",
+      "change": "sch/1 -> art/9990",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.962
+    },
+    {
+      "run_id": "MUT-PATH-002",
+      "module": "art/4/cl/1",
+      "class": "mutated_cited_path",
+      "change": "sch/4 -> sch/99/entry/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.978
+    },
+    {
+      "run_id": "MUT-PATH-003",
+      "module": "art/9",
+      "class": "mutated_cited_path",
+      "change": "art/6 -> art/9992",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.888
+    },
+    {
+      "run_id": "MUT-PATH-004",
+      "module": "art/15/cl/5",
+      "class": "mutated_cited_path",
+      "change": "art/30/cl/1 -> sch/99/entry/3",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.459
+    },
+    {
+      "run_id": "MUT-PATH-005",
+      "module": "art/15/cl/6",
+      "class": "mutated_cited_path",
+      "change": "art/19 -> art/9994",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.945
+    },
+    {
+      "run_id": "MUT-PATH-006",
+      "module": "art/19/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/19/cl/1/scl/a -> sch/99/entry/5",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.206
+    },
+    {
+      "run_id": "MUT-PATH-007",
+      "module": "art/25/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/25/cl/2 -> art/9996",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.953
+    },
+    {
+      "run_id": "MUT-PATH-008",
+      "module": "art/31B",
+      "class": "mutated_cited_path",
+      "change": "sch/9 -> sch/99/entry/7",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.01
+    },
+    {
+      "run_id": "MUT-PATH-009",
+      "module": "art/35",
+      "class": "mutated_cited_path",
+      "change": "art/32/cl/3 -> art/9998",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.128
+    },
+    {
+      "run_id": "MUT-PATH-010",
+      "module": "art/54",
+      "class": "mutated_cited_path",
+      "change": "art/55 -> sch/99/entry/9",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.133
+    },
+    {
+      "run_id": "MUT-PATH-011",
+      "module": "art/65/cl/3",
+      "class": "mutated_cited_path",
+      "change": "sch/2 -> art/99910",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.168
+    },
+    {
+      "run_id": "MUT-PATH-012",
+      "module": "art/75/cl/1B",
+      "class": "mutated_cited_path",
+      "change": "sch/10 -> sch/99/entry/11",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.206
+    },
+    {
+      "run_id": "MUT-PATH-013",
+      "module": "art/80/cl/3",
+      "class": "mutated_cited_path",
+      "change": "art/80/cl/1 -> art/99912",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.881
+    },
+    {
+      "run_id": "MUT-PATH-014",
+      "module": "art/84",
+      "class": "mutated_cited_path",
+      "change": "sch/3 -> sch/99/entry/13",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.234
+    },
+    {
+      "run_id": "MUT-PATH-015",
+      "module": "art/97",
+      "class": "mutated_cited_path",
+      "change": "sch/2 -> art/99914",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.073
+    },
+    {
+      "run_id": "MUT-PATH-016",
+      "module": "art/103/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/102 -> sch/99/entry/15",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.177
+    },
+    {
+      "run_id": "MUT-PATH-017",
+      "module": "art/108/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/108/cl/1 -> art/99916",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.031
+    },
+    {
+      "run_id": "MUT-PATH-018",
+      "module": "art/115/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/114 -> sch/99/entry/17",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.156
+    },
+    {
+      "run_id": "MUT-PATH-019",
+      "module": "art/116/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/114 -> art/99918",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.925
+    },
+    {
+      "run_id": "MUT-PATH-020",
+      "module": "art/119",
+      "class": "mutated_cited_path",
+      "change": "art/118 -> sch/99/entry/19",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.174
+    },
+    {
+      "run_id": "MUT-PATH-021",
+      "module": "art/125/cl/1",
+      "class": "mutated_cited_path",
+      "change": "sch/2 -> art/99920",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.91
+    },
+    {
+      "run_id": "MUT-PATH-022",
+      "module": "art/134/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/134A -> sch/99/entry/21",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.113
+    },
+    {
+      "run_id": "MUT-PATH-023",
+      "module": "art/134A",
+      "class": "mutated_cited_path",
+      "change": "art/133 -> art/99922",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.839
+    },
+    {
+      "run_id": "MUT-PATH-024",
+      "module": "art/139",
+      "class": "mutated_cited_path",
+      "change": "art/32 -> sch/99/entry/23",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.019
+    },
+    {
+      "run_id": "MUT-PATH-025",
+      "module": "art/145/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/317 -> art/99924",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.046
+    },
+    {
+      "run_id": "MUT-PATH-026",
+      "module": "art/148/cl/2",
+      "class": "mutated_cited_path",
+      "change": "sch/3 -> sch/99/entry/25",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.063
+    },
+    {
+      "run_id": "MUT-PATH-027",
+      "module": "art/164/cl/3",
+      "class": "mutated_cited_path",
+      "change": "sch/3 -> art/99926",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.126
+    },
+    {
+      "run_id": "MUT-PATH-028",
+      "module": "art/171/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/171/cl/3 -> sch/99/entry/27",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.135
+    },
+    {
+      "run_id": "MUT-PATH-029",
+      "module": "art/181/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/180 -> art/99928",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.829
+    },
+    {
+      "run_id": "MUT-PATH-030",
+      "module": "art/188",
+      "class": "mutated_cited_path",
+      "change": "sch/3 -> sch/99/entry/29",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.178
+    },
+    {
+      "run_id": "MUT-PATH-031",
+      "module": "art/192/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/191 -> art/99930",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.874
+    },
+    {
+      "run_id": "MUT-PATH-032",
+      "module": "art/199/cl/4",
+      "class": "mutated_cited_path",
+      "change": "art/200 -> sch/99/entry/31",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.997
+    },
+    {
+      "run_id": "MUT-PATH-033",
+      "module": "art/205/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/203 -> art/99932",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.025
+    },
+    {
+      "run_id": "MUT-PATH-034",
+      "module": "art/207/cl/1",
+      "class": "mutated_cited_path",
+      "change": "art/199/cl/1 -> sch/99/entry/33",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.51
+    },
+    {
+      "run_id": "MUT-PATH-035",
+      "module": "art/210/cl/1",
+      "class": "mutated_cited_path",
+      "change": "part/XVII -> art/99934",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.973
+    },
+    {
+      "run_id": "MUT-PATH-036",
+      "module": "art/221/cl/1",
+      "class": "mutated_cited_path",
+      "change": "sch/2 -> sch/99/entry/35",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.137
+    },
+    {
+      "run_id": "MUT-PATH-037",
+      "module": "art/226/cl/4",
+      "class": "mutated_cited_path",
+      "change": "art/32 -> art/99936",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.905
+    },
+    {
+      "run_id": "MUT-PATH-038",
+      "module": "art/233A",
+      "class": "mutated_cited_path",
+      "change": "art/233 -> sch/99/entry/37",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.128
+    },
+    {
+      "run_id": "MUT-PATH-039",
+      "module": "art/239AA/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/326 -> art/99938",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.935
+    },
+    {
+      "run_id": "MUT-PATH-040",
+      "module": "art/239AB",
+      "class": "mutated_cited_path",
+      "change": "art/239AA -> sch/99/entry/39",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.001
+    },
+    {
+      "run_id": "MUT-PATH-041",
+      "module": "art/239B/cl/3",
+      "class": "mutated_cited_path",
+      "change": "art/239A -> art/99940",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.914
+    },
+    {
+      "run_id": "MUT-PATH-042",
+      "module": "art/243B/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/243B/cl/1 -> sch/99/entry/41",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.159
+    },
+    {
+      "run_id": "MUT-PATH-043",
+      "module": "art/243F/cl/2",
+      "class": "mutated_cited_path",
+      "change": "art/243F/cl/1 -> art/99942",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.059
+    },
+    {
+      "run_id": "MUT-PATH-044",
+      "module": "art/243M/cl/4",
+      "class": "mutated_cited_path",
+      "change": "art/368 -> sch/99/entry/43",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.09
+    },
+    {
+      "run_id": "MUT-PATH-045",
+      "module": "art/243P",
+      "class": "mutated_cited_path",
+      "change": "art/243B -> art/99944",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.891
+    },
+    {
+      "run_id": "MUT-PATH-046",
+      "module": "R-0001",
+      "class": "mutated_cited_path",
+      "change": "TypedRule preamble -> art/980/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.113
+    },
+    {
+      "run_id": "MUT-PATH-047",
+      "module": "R-0042",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/19/cl/2 -> art/981/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.011
+    },
+    {
+      "run_id": "MUT-PATH-048",
+      "module": "R-0083",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/34 -> art/982/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.82
+    },
+    {
+      "run_id": "MUT-PATH-049",
+      "module": "R-0124",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/60 -> art/983/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.955
+    },
+    {
+      "run_id": "MUT-PATH-050",
+      "module": "R-0165",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/76/cl/2 -> art/984/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.889
+    },
+    {
+      "run_id": "MUT-PATH-051",
+      "module": "R-0206",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/97 -> art/985/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.917
+    },
+    {
+      "run_id": "MUT-PATH-052",
+      "module": "R-0247",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/110/cl/4 -> art/986/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.951
+    },
+    {
+      "run_id": "MUT-PATH-053",
+      "module": "R-0288",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/124C -> art/987/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.08
+    },
+    {
+      "run_id": "MUT-PATH-054",
+      "module": "R-0329",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/146/cl/3 -> art/988/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.019
+    },
+    {
+      "run_id": "MUT-PATH-055",
+      "module": "R-0370",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/165/cl/2 -> art/989/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.868
+    },
+    {
+      "run_id": "MUT-PATH-056",
+      "module": "R-0411",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/186 -> art/9810/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.922
+    },
+    {
+      "run_id": "MUT-PATH-057",
+      "module": "R-0452",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/201 -> art/9811/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.911
+    },
+    {
+      "run_id": "MUT-PATH-058",
+      "module": "R-0493",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/222/cl/2 -> art/9812/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.912
+    },
+    {
+      "run_id": "MUT-PATH-059",
+      "module": "R-0534",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/239AA/cl/8 -> art/9813/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.888
+    },
+    {
+      "run_id": "MUT-PATH-060",
+      "module": "R-0575",
+      "class": "mutated_cited_path",
+      "change": "TypedRule art/243K/cl/3 -> art/9814/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.914
+    },
+    {
+      "run_id": "MUT-STAT-001",
+      "module": "sch/1",
+      "class": "flipped_provision_status",
+      "change": "sch/1: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.044
+    },
+    {
+      "run_id": "MUT-STAT-002",
+      "module": "art/6",
+      "class": "flipped_provision_status",
+      "change": "art/6: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.049
+    },
+    {
+      "run_id": "MUT-STAT-003",
+      "module": "art/19",
+      "class": "flipped_provision_status",
+      "change": "art/19: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.934
+    },
+    {
+      "run_id": "MUT-STAT-004",
+      "module": "art/16/cl/4A",
+      "class": "flipped_provision_status",
+      "change": "art/16/cl/4A: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.099
+    },
+    {
+      "run_id": "MUT-STAT-005",
+      "module": "art/30/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/30/cl/1: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.762
+    },
+    {
+      "run_id": "MUT-STAT-006",
+      "module": "art/16/cl/3",
+      "class": "flipped_provision_status",
+      "change": "art/16/cl/3: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.96
+    },
+    {
+      "run_id": "MUT-STAT-007",
+      "module": "sch/2",
+      "class": "flipped_provision_status",
+      "change": "sch/2: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.055
+    },
+    {
+      "run_id": "MUT-STAT-008",
+      "module": "sch/10",
+      "class": "flipped_provision_status",
+      "change": "sch/10: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.065
+    },
+    {
+      "run_id": "MUT-STAT-009",
+      "module": "art/81/cl/2/scl/a",
+      "class": "flipped_provision_status",
+      "change": "art/81/cl/2/scl/a: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.725
+    },
+    {
+      "run_id": "MUT-STAT-010",
+      "module": "art/98/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/98/cl/2: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.042
+    },
+    {
+      "run_id": "MUT-STAT-011",
+      "module": "art/109",
+      "class": "flipped_provision_status",
+      "change": "art/109: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.99
+    },
+    {
+      "run_id": "MUT-STAT-012",
+      "module": "art/113",
+      "class": "flipped_provision_status",
+      "change": "art/113: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.268
+    },
+    {
+      "run_id": "MUT-STAT-013",
+      "module": "art/118/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/118/cl/1: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.921
+    },
+    {
+      "run_id": "MUT-STAT-014",
+      "module": "art/134A",
+      "class": "flipped_provision_status",
+      "change": "art/134A: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.937
+    },
+    {
+      "run_id": "MUT-STAT-015",
+      "module": "art/133",
+      "class": "flipped_provision_status",
+      "change": "art/133: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.996
+    },
+    {
+      "run_id": "MUT-STAT-016",
+      "module": "art/317/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/317/cl/1: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.033
+    },
+    {
+      "run_id": "MUT-STAT-017",
+      "module": "sch/2",
+      "class": "flipped_provision_status",
+      "change": "sch/2: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.151
+    },
+    {
+      "run_id": "MUT-STAT-018",
+      "module": "art/333",
+      "class": "flipped_provision_status",
+      "change": "art/333: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.109
+    },
+    {
+      "run_id": "MUT-STAT-019",
+      "module": "art/184/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/184/cl/2: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.981
+    },
+    {
+      "run_id": "MUT-STAT-020",
+      "module": "art/191/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/191/cl/1: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.854
+    },
+    {
+      "run_id": "MUT-STAT-021",
+      "module": "art/205",
+      "class": "flipped_provision_status",
+      "change": "art/205: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.887
+    },
+    {
+      "run_id": "MUT-STAT-022",
+      "module": "art/199/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/199/cl/1: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.092
+    },
+    {
+      "run_id": "MUT-STAT-023",
+      "module": "art/124",
+      "class": "flipped_provision_status",
+      "change": "art/124: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.369
+    },
+    {
+      "run_id": "MUT-STAT-024",
+      "module": "art/227/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/227/cl/2: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.157
+    },
+    {
+      "run_id": "MUT-STAT-025",
+      "module": "art/239",
+      "class": "flipped_provision_status",
+      "change": "art/239: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.94
+    },
+    {
+      "run_id": "MUT-STAT-026",
+      "module": "art/239A/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/239A/cl/1: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.131
+    },
+    {
+      "run_id": "MUT-STAT-027",
+      "module": "art/243B",
+      "class": "flipped_provision_status",
+      "change": "art/243B: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.255
+    },
+    {
+      "run_id": "MUT-STAT-028",
+      "module": "art/239",
+      "class": "flipped_provision_status",
+      "change": "art/239: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.915
+    },
+    {
+      "run_id": "MUT-STAT-029",
+      "module": "art/243B",
+      "class": "flipped_provision_status",
+      "change": "art/243B: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.36
+    },
+    {
+      "run_id": "MUT-STAT-030",
+      "module": "sch/12",
+      "class": "flipped_provision_status",
+      "change": "sch/12: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.264
+    },
+    {
+      "run_id": "MUT-STAT-031",
+      "module": "art/243ZJ/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/243ZJ/cl/1: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.463
+    },
+    {
+      "run_id": "MUT-STAT-032",
+      "module": "sch/6/para/20",
+      "class": "flipped_provision_status",
+      "change": "sch/6/para/20: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.218
+    },
+    {
+      "run_id": "MUT-STAT-033",
+      "module": "art/254",
+      "class": "flipped_provision_status",
+      "change": "art/254: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.233
+    },
+    {
+      "run_id": "MUT-STAT-034",
+      "module": "art/249",
+      "class": "flipped_provision_status",
+      "change": "art/249: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.083
+    },
+    {
+      "run_id": "MUT-STAT-035",
+      "module": "art/205",
+      "class": "flipped_provision_status",
+      "change": "art/205: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.095
+    },
+    {
+      "run_id": "MUT-STAT-036",
+      "module": "art/269A",
+      "class": "flipped_provision_status",
+      "change": "art/269A: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.957
+    },
+    {
+      "run_id": "MUT-STAT-037",
+      "module": "art/270/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/270/cl/2: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.059
+    },
+    {
+      "run_id": "MUT-STAT-038",
+      "module": "art/275/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/275/cl/1: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.36
+    },
+    {
+      "run_id": "MUT-STAT-039",
+      "module": "art/293/cl/3",
+      "class": "flipped_provision_status",
+      "change": "art/293/cl/3: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.007
+    },
+    {
+      "run_id": "MUT-STAT-040",
+      "module": "art/301",
+      "class": "flipped_provision_status",
+      "change": "art/301: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.852
+    },
+    {
+      "run_id": "MUT-STAT-041",
+      "module": "art/312/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/312/cl/1: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.155
+    },
+    {
+      "run_id": "MUT-STAT-042",
+      "module": "art/317/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/317/cl/1: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.07
+    },
+    {
+      "run_id": "MUT-STAT-043",
+      "module": "art/323B/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/323B/cl/2: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.925
+    },
+    {
+      "run_id": "MUT-STAT-044",
+      "module": "art/330/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/330/cl/1: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.169
+    },
+    {
+      "run_id": "MUT-STAT-045",
+      "module": "art/332/cl/3",
+      "class": "flipped_provision_status",
+      "change": "art/332/cl/3: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.858
+    },
+    {
+      "run_id": "MUT-STAT-046",
+      "module": "art/338A/cl/5",
+      "class": "flipped_provision_status",
+      "change": "art/338A/cl/5: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.303
+    },
+    {
+      "run_id": "MUT-STAT-047",
+      "module": "art/344/cl/2",
+      "class": "flipped_provision_status",
+      "change": "art/344/cl/2: inForce -> notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.505
+    },
+    {
+      "run_id": "MUT-STAT-048",
+      "module": "art/344/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/344/cl/1: inForce -> judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.137
+    },
+    {
+      "run_id": "MUT-STAT-049",
+      "module": "art/352/cl/1",
+      "class": "flipped_provision_status",
+      "change": "art/352/cl/1: inForce -> omitted",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.216
+    },
+    {
+      "run_id": "MUT-STAT-050",
+      "module": "art/357/cl/1/scl/a",
+      "class": "flipped_provision_status",
+      "change": "art/357/cl/1/scl/a: inForce -> repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.44
+    },
+    {
+      "run_id": "MUT-STAT-051",
+      "module": "F-0002",
+      "class": "flipped_provision_status",
+      "change": "art/22/cl/4: notYetCommenced -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.17
+    },
+    {
+      "run_id": "MUT-STAT-052",
+      "module": "F-0003",
+      "class": "flipped_provision_status",
+      "change": "art/124A: judiciallyStruckDown -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.353
+    },
+    {
+      "run_id": "MUT-STAT-053",
+      "module": "F-0004",
+      "class": "flipped_provision_status",
+      "change": "art/124A: judiciallyStruckDown -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.677
+    },
+    {
+      "run_id": "MUT-STAT-054",
+      "module": "F-0005",
+      "class": "flipped_provision_status",
+      "change": "art/124A: judiciallyStruckDown -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.315
+    },
+    {
+      "run_id": "MUT-STAT-055",
+      "module": "F-0007",
+      "class": "flipped_provision_status",
+      "change": "art/314: omitted -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.456
+    },
+    {
+      "run_id": "MUT-STAT-056",
+      "module": "F-0008",
+      "class": "flipped_provision_status",
+      "change": "art/314: omitted -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.097
+    },
+    {
+      "run_id": "MUT-STAT-057",
+      "module": "F-0009",
+      "class": "flipped_provision_status",
+      "change": "art/329A: omitted -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.012
+    },
+    {
+      "run_id": "MUT-STAT-058",
+      "module": "F-0010",
+      "class": "flipped_provision_status",
+      "change": "art/238: repealed -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.685
+    },
+    {
+      "run_id": "MUT-STAT-059",
+      "module": "F-0012",
+      "class": "flipped_provision_status",
+      "change": "art/382: omitted -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.492
+    },
+    {
+      "run_id": "MUT-STAT-060",
+      "module": "F-0013",
+      "class": "flipped_provision_status",
+      "change": "art/391: omitted -> inForce",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.976
+    },
+    {
+      "run_id": "MUT-DROP-001",
+      "module": "art/15/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/29/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.853
+    },
+    {
+      "run_id": "MUT-DROP-002",
+      "module": "art/15/cl/5",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/30/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.948
+    },
+    {
+      "run_id": "MUT-DROP-003",
+      "module": "art/15/cl/6",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/29/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.156
+    },
+    {
+      "run_id": "MUT-DROP-004",
+      "module": "art/16/cl/4B",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/16/cl/4A",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.003
+    },
+    {
+      "run_id": "MUT-DROP-005",
+      "module": "art/19/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/19/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.037
+    },
+    {
+      "run_id": "MUT-DROP-006",
+      "module": "art/22/cl/6",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/22/cl/5",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.892
+    },
+    {
+      "run_id": "MUT-DROP-007",
+      "module": "art/25/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/25/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.22
+    },
+    {
+      "run_id": "MUT-DROP-008",
+      "module": "art/32/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/32/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.282
+    },
+    {
+      "run_id": "MUT-DROP-009",
+      "module": "art/56/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/56/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.08
+    },
+    {
+      "run_id": "MUT-DROP-010",
+      "module": "art/72/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/72/cl/1/scl/c",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.961
+    },
+    {
+      "run_id": "MUT-DROP-011",
+      "module": "art/75/cl/1B",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision sch/10/para/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.219
+    },
+    {
+      "run_id": "MUT-DROP-012",
+      "module": "art/80/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/80/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.945
+    },
+    {
+      "run_id": "MUT-DROP-013",
+      "module": "art/81/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/81/cl/2/scl/a",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.191
+    },
+    {
+      "run_id": "MUT-DROP-014",
+      "module": "art/92/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/91/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.902
+    },
+    {
+      "run_id": "MUT-DROP-015",
+      "module": "art/101/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/102/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.077
+    },
+    {
+      "run_id": "MUT-DROP-016",
+      "module": "art/108/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/108/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.312
+    },
+    {
+      "run_id": "MUT-DROP-017",
+      "module": "art/118/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/118/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.008
+    },
+    {
+      "run_id": "MUT-DROP-018",
+      "module": "art/119",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/118/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.11
+    },
+    {
+      "run_id": "MUT-DROP-019",
+      "module": "art/133/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/133/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.212
+    },
+    {
+      "run_id": "MUT-DROP-020",
+      "module": "art/134A",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/132/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.937
+    },
+    {
+      "run_id": "MUT-DROP-021",
+      "module": "art/136/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/136/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.169
+    },
+    {
+      "run_id": "MUT-DROP-022",
+      "module": "art/145/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/134/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.105
+    },
+    {
+      "run_id": "MUT-DROP-023",
+      "module": "art/164/cl/1B",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/164/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.98
+    },
+    {
+      "run_id": "MUT-DROP-024",
+      "module": "art/170/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/170/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.163
+    },
+    {
+      "run_id": "MUT-DROP-025",
+      "module": "art/171/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/171/cl/3",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.156
+    },
+    {
+      "run_id": "MUT-DROP-026",
+      "module": "art/181/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/180/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.988
+    },
+    {
+      "run_id": "MUT-DROP-027",
+      "module": "art/190/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/191/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.105
+    },
+    {
+      "run_id": "MUT-DROP-028",
+      "module": "art/207/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/199/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.017
+    },
+    {
+      "run_id": "MUT-DROP-029",
+      "module": "art/209",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/208/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.921
+    },
+    {
+      "run_id": "MUT-DROP-030",
+      "module": "art/226/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/226/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.05
+    },
+    {
+      "run_id": "MUT-DROP-031",
+      "module": "art/227/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/227/cl/3",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.238
+    },
+    {
+      "run_id": "MUT-DROP-032",
+      "module": "art/239B/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/239A/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.261
+    },
+    {
+      "run_id": "MUT-DROP-033",
+      "module": "art/240/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/239A/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.072
+    },
+    {
+      "run_id": "MUT-DROP-034",
+      "module": "art/243D/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243D/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.433
+    },
+    {
+      "run_id": "MUT-DROP-035",
+      "module": "art/243E/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243E/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.32
+    },
+    {
+      "run_id": "MUT-DROP-036",
+      "module": "art/243K/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243K/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.194
+    },
+    {
+      "run_id": "MUT-DROP-037",
+      "module": "art/243M/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243M/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.468
+    },
+    {
+      "run_id": "MUT-DROP-038",
+      "module": "art/243R/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243S/cl/5",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.146
+    },
+    {
+      "run_id": "MUT-DROP-039",
+      "module": "art/243U/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243U/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.49
+    },
+    {
+      "run_id": "MUT-DROP-040",
+      "module": "art/243V/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243V/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.222
+    },
+    {
+      "run_id": "MUT-DROP-041",
+      "module": "art/243ZC/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243ZC/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.223
+    },
+    {
+      "run_id": "MUT-DROP-042",
+      "module": "art/243ZL/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/243ZL/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.517
+    },
+    {
+      "run_id": "MUT-DROP-043",
+      "module": "art/244A/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision sch/6/para/20",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.066
+    },
+    {
+      "run_id": "MUT-DROP-044",
+      "module": "art/244A/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/244A/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.369
+    },
+    {
+      "run_id": "MUT-DROP-045",
+      "module": "art/246A/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/246A/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.437
+    },
+    {
+      "run_id": "MUT-DROP-046",
+      "module": "art/249/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/249/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.278
+    },
+    {
+      "run_id": "MUT-DROP-047",
+      "module": "art/257/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/257/cl/3",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.144
+    },
+    {
+      "run_id": "MUT-DROP-048",
+      "module": "art/269/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/269/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.0
+    },
+    {
+      "run_id": "MUT-DROP-049",
+      "module": "art/269A/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/269A/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.937
+    },
+    {
+      "run_id": "MUT-DROP-050",
+      "module": "art/270/cl/1A",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/270/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.996
+    },
+    {
+      "run_id": "MUT-DROP-051",
+      "module": "art/270/cl/1B",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/269A/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.967
+    },
+    {
+      "run_id": "MUT-DROP-052",
+      "module": "art/275/cl/1",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision sch/6/para/20",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.072
+    },
+    {
+      "run_id": "MUT-DROP-053",
+      "module": "art/279A/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/279A/cl/2/scl/c",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.189
+    },
+    {
+      "run_id": "MUT-DROP-054",
+      "module": "art/286/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/286/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.969
+    },
+    {
+      "run_id": "MUT-DROP-055",
+      "module": "art/289/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/289/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.008
+    },
+    {
+      "run_id": "MUT-DROP-056",
+      "module": "art/303/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/303/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.875
+    },
+    {
+      "run_id": "MUT-DROP-057",
+      "module": "art/312/cl/3",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/312/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.148
+    },
+    {
+      "run_id": "MUT-DROP-058",
+      "module": "art/316/cl/1A",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/316/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.159
+    },
+    {
+      "run_id": "MUT-DROP-059",
+      "module": "art/317/cl/2",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/317/cl/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.122
+    },
+    {
+      "run_id": "MUT-DROP-060",
+      "module": "art/320/cl/4",
+      "class": "dropped_cited_subdivision",
+      "change": "Dropped cited subdivision art/16/cl/4",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.93
+    },
+    {
+      "run_id": "MUT-EVID-001",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget pointing to existing art/21",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.024
+    },
+    {
+      "run_id": "MUT-EVID-002",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget with missing source",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.865
+    },
+    {
+      "run_id": "MUT-EVID-003",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget pointing to inForce art/21",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.047
+    },
+    {
+      "run_id": "MUT-EVID-004",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs repealed",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.481
+    },
+    {
+      "run_id": "MUT-EVID-005",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status repealed vs judiciallyStruckDown",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.21
+    },
+    {
+      "run_id": "MUT-EVID-006",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs notYetCommenced",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.988
+    },
+    {
+      "run_id": "MUT-EVID-007",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv pointing to existing child",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.097
+    },
+    {
+      "run_id": "MUT-EVID-008",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv with missing parent",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.357
+    },
+    {
+      "run_id": "MUT-EVID-009",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with identical IDs id1==id2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.987
+    },
+    {
+      "run_id": "MUT-EVID-010",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with missing id2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.347
+    },
+    {
+      "run_id": "MUT-EVID-011",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig pointing to existing art/1/cl/2",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.863
+    },
+    {
+      "run_id": "MUT-EVID-012",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig with missing parent",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.878
+    },
+    {
+      "run_id": "MUT-EVID-013",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch where citedLevel == actualLevel",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.043
+    },
+    {
+      "run_id": "MUT-EVID-014",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch with wrong actualLevel",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.22
+    },
+    {
+      "run_id": "MUT-EVID-015",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on active art/1",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.472
+    },
+    {
+      "run_id": "MUT-EVID-016",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on missing sch/99",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.925
+    },
+    {
+      "run_id": "MUT-EVID-017",
+      "module": "ProvedFaults/structuralSyntax",
+      "class": "altered_fault_evidence",
+      "change": "structuralSyntax on missing source",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.837
+    },
+    {
+      "run_id": "MUT-EVID-018",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget pointing to existing art/21 [variant 17]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.049
+    },
+    {
+      "run_id": "MUT-EVID-019",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget with missing source [variant 18]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.894
+    },
+    {
+      "run_id": "MUT-EVID-020",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget pointing to inForce art/21 [variant 19]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.046
+    },
+    {
+      "run_id": "MUT-EVID-021",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs repealed [variant 20]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.728
+    },
+    {
+      "run_id": "MUT-EVID-022",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status repealed vs judiciallyStruckDown [variant 21]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.352
+    },
+    {
+      "run_id": "MUT-EVID-023",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 22]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.949
+    },
+    {
+      "run_id": "MUT-EVID-024",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv pointing to existing child [variant 23]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.084
+    },
+    {
+      "run_id": "MUT-EVID-025",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv with missing parent [variant 24]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.204
+    },
+    {
+      "run_id": "MUT-EVID-026",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with identical IDs id1==id2 [variant 25]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.862
+    },
+    {
+      "run_id": "MUT-EVID-027",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with missing id2 [variant 26]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.464
+    },
+    {
+      "run_id": "MUT-EVID-028",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig pointing to existing art/1/cl/2 [variant 27]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.921
+    },
+    {
+      "run_id": "MUT-EVID-029",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig with missing parent [variant 28]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.848
+    },
+    {
+      "run_id": "MUT-EVID-030",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch where citedLevel == actualLevel [variant 29]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.042
+    },
+    {
+      "run_id": "MUT-EVID-031",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch with wrong actualLevel [variant 30]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.182
+    },
+    {
+      "run_id": "MUT-EVID-032",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on active art/1 [variant 31]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.451
+    },
+    {
+      "run_id": "MUT-EVID-033",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on missing sch/99 [variant 32]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.903
+    },
+    {
+      "run_id": "MUT-EVID-034",
+      "module": "ProvedFaults/structuralSyntax",
+      "class": "altered_fault_evidence",
+      "change": "structuralSyntax on missing source [variant 33]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.892
+    },
+    {
+      "run_id": "MUT-EVID-035",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget pointing to existing art/21 [variant 34]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.205
+    },
+    {
+      "run_id": "MUT-EVID-036",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget with missing source [variant 35]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.893
+    },
+    {
+      "run_id": "MUT-EVID-037",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget pointing to inForce art/21 [variant 36]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.067
+    },
+    {
+      "run_id": "MUT-EVID-038",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs repealed [variant 37]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.454
+    },
+    {
+      "run_id": "MUT-EVID-039",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status repealed vs judiciallyStruckDown [variant 38]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.213
+    },
+    {
+      "run_id": "MUT-EVID-040",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 39]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.884
+    },
+    {
+      "run_id": "MUT-EVID-041",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv pointing to existing child [variant 40]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.013
+    },
+    {
+      "run_id": "MUT-EVID-042",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv with missing parent [variant 41]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.364
+    },
+    {
+      "run_id": "MUT-EVID-043",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with identical IDs id1==id2 [variant 42]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.859
+    },
+    {
+      "run_id": "MUT-EVID-044",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with missing id2 [variant 43]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.558
+    },
+    {
+      "run_id": "MUT-EVID-045",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig pointing to existing art/1/cl/2 [variant 44]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.02
+    },
+    {
+      "run_id": "MUT-EVID-046",
+      "module": "ProvedFaults/gapDesig",
+      "class": "altered_fault_evidence",
+      "change": "gapDesig with missing parent [variant 45]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.811
+    },
+    {
+      "run_id": "MUT-EVID-047",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch where citedLevel == actualLevel [variant 46]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.133
+    },
+    {
+      "run_id": "MUT-EVID-048",
+      "module": "ProvedFaults/levelMismatch",
+      "class": "altered_fault_evidence",
+      "change": "levelMismatch with wrong actualLevel [variant 47]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.294
+    },
+    {
+      "run_id": "MUT-EVID-049",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on active art/1 [variant 48]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.482
+    },
+    {
+      "run_id": "MUT-EVID-050",
+      "module": "ProvedFaults/brokenEnablingAuthority",
+      "class": "altered_fault_evidence",
+      "change": "brokenEnablingAuthority on missing sch/99 [variant 49]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.908
+    },
+    {
+      "run_id": "MUT-EVID-051",
+      "module": "ProvedFaults/structuralSyntax",
+      "class": "altered_fault_evidence",
+      "change": "structuralSyntax on missing source [variant 50]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.795
+    },
+    {
+      "run_id": "MUT-EVID-052",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget pointing to existing art/21 [variant 51]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.087
+    },
+    {
+      "run_id": "MUT-EVID-053",
+      "module": "ProvedFaults/danglingTarget",
+      "class": "altered_fault_evidence",
+      "change": "danglingTarget with missing source [variant 52]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.794
+    },
+    {
+      "run_id": "MUT-EVID-054",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget pointing to inForce art/21 [variant 53]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.06
+    },
+    {
+      "run_id": "MUT-EVID-055",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs repealed [variant 54]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.518
+    },
+    {
+      "run_id": "MUT-EVID-056",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status repealed vs judiciallyStruckDown [variant 55]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.404
+    },
+    {
+      "run_id": "MUT-EVID-057",
+      "module": "ProvedFaults/inactiveTarget",
+      "class": "altered_fault_evidence",
+      "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 56]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.829
+    },
+    {
+      "run_id": "MUT-EVID-058",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv pointing to existing child [variant 57]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.202
+    },
+    {
+      "run_id": "MUT-EVID-059",
+      "module": "ProvedFaults/missingSubdiv",
+      "class": "altered_fault_evidence",
+      "change": "missingSubdiv with missing parent [variant 58]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 1.38
+    },
+    {
+      "run_id": "MUT-EVID-060",
+      "module": "ProvedFaults/duplicateDesig",
+      "class": "altered_fault_evidence",
+      "change": "duplicateDesig with identical IDs id1==id2 [variant 59]",
+      "expected": "reject",
+      "result": "reject",
+      "ok": true,
+      "seconds": 0.908
+    },
+    {
+      "run_id": "CTRL-001",
+      "module": "IndConst.Parts.Preamble",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Preamble.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.288
+    },
+    {
+      "run_id": "CTRL-002",
+      "module": "IndConst.Parts.Part01",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part01.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.263
+    },
+    {
+      "run_id": "CTRL-003",
+      "module": "IndConst.Parts.Part02",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part02.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.282
+    },
+    {
+      "run_id": "CTRL-004",
+      "module": "IndConst.Parts.Part03",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part03.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.272
+    },
+    {
+      "run_id": "CTRL-005",
+      "module": "IndConst.Parts.Part04",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part04.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.279
+    },
+    {
+      "run_id": "CTRL-006",
+      "module": "IndConst.Parts.Part05",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part05.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.267
+    },
+    {
+      "run_id": "CTRL-007",
+      "module": "IndConst.Parts.Part06",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part06.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.253
+    },
+    {
+      "run_id": "CTRL-008",
+      "module": "IndConst.Parts.Part08",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part08.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.292
+    },
+    {
+      "run_id": "CTRL-009",
+      "module": "IndConst.Parts.Part09",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part09.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.327
+    },
+    {
+      "run_id": "CTRL-010",
+      "module": "IndConst.Parts.Part09A",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part09A.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.256
+    },
+    {
+      "run_id": "CTRL-011",
+      "module": "IndConst.Parts.Part11",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part11.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.269
+    },
+    {
+      "run_id": "CTRL-012",
+      "module": "IndConst.Parts.Part12",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part12.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.258
+    },
+    {
+      "run_id": "CTRL-013",
+      "module": "IndConst.Parts.Part14",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part14.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.292
+    },
+    {
+      "run_id": "CTRL-014",
+      "module": "IndConst.Parts.Part15",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part15.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.276
+    },
+    {
+      "run_id": "CTRL-015",
+      "module": "IndConst.Parts.Part16",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part16.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.31
+    },
+    {
+      "run_id": "CTRL-016",
+      "module": "IndConst.Parts.Part18",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part18.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.282
+    },
+    {
+      "run_id": "CTRL-017",
+      "module": "IndConst.Parts.Part20",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part20.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.288
+    },
+    {
+      "run_id": "CTRL-018",
+      "module": "IndConst.Parts.Part21",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part21.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.278
+    },
+    {
+      "run_id": "CTRL-019",
+      "module": "IndConst.Parts.Part22",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Parts.Part22.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.289
+    },
+    {
+      "run_id": "CTRL-020",
+      "module": "IndConst.Schedules.Sch01",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch01.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.329
+    },
+    {
+      "run_id": "CTRL-021",
+      "module": "IndConst.Schedules.Sch02",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch02.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.315
+    },
+    {
+      "run_id": "CTRL-022",
+      "module": "IndConst.Schedules.Sch04",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch04.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.275
+    },
+    {
+      "run_id": "CTRL-023",
+      "module": "IndConst.Schedules.Sch06",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch06.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.289
+    },
+    {
+      "run_id": "CTRL-024",
+      "module": "IndConst.Schedules.Sch07",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch07.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.296
+    },
+    {
+      "run_id": "CTRL-025",
+      "module": "IndConst.Schedules.Sch10",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch10.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.281
+    },
+    {
+      "run_id": "CTRL-026",
+      "module": "IndConst.Schedules.Sch11",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch11.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.296
+    },
+    {
+      "run_id": "CTRL-027",
+      "module": "IndConst.Schedules.Sch12",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Schedules.Sch12.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.28
+    },
+    {
+      "run_id": "CTRL-028",
+      "module": "IndConst.Appendices",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Appendices.validRefs_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.264
+    },
+    {
+      "run_id": "CTRL-029",
+      "module": "IndConst.Proofs.ProvedFaults",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Proofs.provedFaults_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.324
+    },
+    {
+      "run_id": "CTRL-030",
+      "module": "IndConst.Rules.RulesBatch01",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Rules.RulesBatch01.rules_valid_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.365
+    },
+    {
+      "run_id": "CTRL-031",
+      "module": "IndConst.Rules.RulesBatch18",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Rules.RulesBatch18.rules_valid_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.276
+    },
+    {
+      "run_id": "CTRL-032",
+      "module": "IndConst.Rules.RulesBatch36",
+      "class": "unmutated_control",
+      "change": "Verify IndConst.Rules.RulesBatch36.rules_valid_hold",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.3
+    },
+    {
+      "run_id": "NEUT-001",
+      "module": "art/1/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/1/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.614
+    },
+    {
+      "run_id": "NEUT-002",
+      "module": "art/15/cl/4",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/15/cl/4",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.231
+    },
+    {
+      "run_id": "NEUT-003",
+      "module": "art/19/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/19/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.366
+    },
+    {
+      "run_id": "NEUT-004",
+      "module": "art/22/cl/7/scl/c",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/22/cl/7/scl/c",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.502
+    },
+    {
+      "run_id": "NEUT-005",
+      "module": "art/31A/cl/1/proviso/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/31A/cl/1/proviso/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.566
+    },
+    {
+      "run_id": "NEUT-006",
+      "module": "art/55/cl/2/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/55/cl/2/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.424
+    },
+    {
+      "run_id": "NEUT-007",
+      "module": "art/59/cl/3",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/59/cl/3",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.221
+    },
+    {
+      "run_id": "NEUT-008",
+      "module": "art/66/cl/4",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/66/cl/4",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.258
+    },
+    {
+      "run_id": "NEUT-009",
+      "module": "art/75/cl/1A",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/75/cl/1A",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.476
+    },
+    {
+      "run_id": "NEUT-010",
+      "module": "art/81/cl/2/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/81/cl/2/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.606
+    },
+    {
+      "run_id": "NEUT-011",
+      "module": "art/92/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/92/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.398
+    },
+    {
+      "run_id": "NEUT-012",
+      "module": "art/101/cl/4/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/101/cl/4/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.594
+    },
+    {
+      "run_id": "NEUT-013",
+      "module": "art/108/cl/1/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/108/cl/1/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.77
+    },
+    {
+      "run_id": "NEUT-014",
+      "module": "art/110/cl/1/scl/e",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/110/cl/1/scl/e",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.757
+    },
+    {
+      "run_id": "NEUT-015",
+      "module": "art/112/cl/3/scl/e",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/112/cl/3/scl/e",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.686
+    },
+    {
+      "run_id": "NEUT-016",
+      "module": "art/117/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/117/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.065
+    },
+    {
+      "run_id": "NEUT-017",
+      "module": "art/124/cl/2/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/124/cl/2/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.844
+    },
+    {
+      "run_id": "NEUT-018",
+      "module": "art/132/cl/3/expl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/132/cl/3/expl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.285
+    },
+    {
+      "run_id": "NEUT-019",
+      "module": "art/145/cl/1/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/145/cl/1/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.732
+    },
+    {
+      "run_id": "NEUT-020",
+      "module": "art/146/cl/2/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/146/cl/2/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.323
+    },
+    {
+      "run_id": "NEUT-021",
+      "module": "art/158/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/158/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.561
+    },
+    {
+      "run_id": "NEUT-022",
+      "module": "art/166/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/166/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.725
+    },
+    {
+      "run_id": "NEUT-023",
+      "module": "art/171/cl/1/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/171/cl/1/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.716
+    },
+    {
+      "run_id": "NEUT-024",
+      "module": "art/180/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/180/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.461
+    },
+    {
+      "run_id": "NEUT-025",
+      "module": "art/190/cl/4",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/190/cl/4",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.686
+    },
+    {
+      "run_id": "NEUT-026",
+      "module": "art/197/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/197/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.708
+    },
+    {
+      "run_id": "NEUT-027",
+      "module": "art/199/cl/1/scl/f",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/199/cl/1/scl/f",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.363
+    },
+    {
+      "run_id": "NEUT-028",
+      "module": "art/204/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/204/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.534
+    },
+    {
+      "run_id": "NEUT-029",
+      "module": "art/210/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/210/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.596
+    },
+    {
+      "run_id": "NEUT-030",
+      "module": "art/217/cl/1/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/217/cl/1/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.445
+    },
+    {
+      "run_id": "NEUT-031",
+      "module": "art/226/cl/3/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/226/cl/3/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.861
+    },
+    {
+      "run_id": "NEUT-032",
+      "module": "art/231/cl/2/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/231/cl/2/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.405
+    }
+  ]
+}

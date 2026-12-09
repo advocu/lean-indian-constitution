@@ -1,7 +1,7 @@
 {
   "project": "lean-indian-constitution",
-  "phase": 4,
-  "phase_name": "Exhaustive Five-Class Error Sweep, Adversarial Pass 2 & Origin Attribution",
+  "phase": 5,
+  "phase_name": "12-Module Mechanical Test Suite & 200+ Mutant Gate",
   "status": "completed",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "gates_passed": [
@@ -9,7 +9,8 @@
     "phase_1_corpus_reconciliation",
     "phase_2_lean_structural_and_ref_proofs",
     "phase_3_typed_rules_and_quote_fidelity",
-    "phase_4_five_class_audit_and_pass2"
+    "phase_4_five_class_audit_and_pass2",
+    "phase_5_12_module_suite_and_mutants"
   ],
   "corpus_counts": {
     "parts": 26,
@@ -31,7 +32,10 @@
     "quote_fidelity_pct": 100.0,
     "confirmed_faults_total": 50,
     "pass2_rejected_candidates": 14,
-    "amendments_scored": 106
+    "amendments_scored": 106,
+    "mutants_total": 240,
+    "mutant_rejection_rate_pct": 100.0,
+    "cleanroom_fault_agreement_pct": 100.0
   },
-  "last_updated": "2026-12-09T19:30:00+05:30"
+  "last_updated": "2026-12-09T19:45:00+05:30"
 }
