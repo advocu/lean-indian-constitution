@@ -21,7 +21,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NORM_DIR = ROOT / "sources" / "normalized"
 DIST_DIR = ROOT / "dist" / "grokbot_bundle"
+AUDIT_TIERS_PATH = ROOT / "sources" / "audit" / "tiers_audit_20261210.json"
 DIST_DIR.mkdir(parents=True, exist_ok=True)
+
+TIER_LABELS = {
+    "T1": "T1 — statement proved in Lean matches the claim",
+    "T2": "T2 — proved over the encoded data; claim rests on a reading",
+    "T3": "T3 — official note or judicial record",
+    "T4": "T4 — model-based reading",
+    "Withdrawn": "Withdrawn",
+}
+
+NOT_ASSESSED_BILINGUAL_NOTE = "Not assessed: this analysis uses the official English edition only."
 
 
 def verify_quote_in_ast(prov_id: str, quote: str, ast_text_map: dict[str, str]) -> str:
@@ -49,6 +60,8 @@ def main() -> None:
     ast = json.loads((NORM_DIR / "constitution_ast.json").read_text())
     refs_data = json.loads((NORM_DIR / "references_and_nodes.json").read_text())
     acts_meta = json.loads((ROOT / "sources" / "official" / "amendment_acts_metadata.json").read_text())
+    audit_tiers_list = json.loads(AUDIT_TIERS_PATH.read_text())
+    audit_by_id = {item["id"]: item for item in audit_tiers_list}
 
     ast_text_map: dict[str, str] = {"preamble": ast["preamble"]["operative_text"]}
     for a in ast["articles"]:
@@ -71,7 +84,6 @@ def main() -> None:
         fault_class: str,
         subtype: str,
         severity: str,
-        tier: str,
         lean_symbol: str | None,
         primary_art: str,
         affected: list[str],
@@ -85,13 +97,22 @@ def main() -> None:
         explanation: str,
         patch: str,
     ) -> None:
+        if fault_id not in audit_by_id:
+            raise KeyError(f"Missing {fault_id} in {AUDIT_TIERS_PATH}")
+        audit_entry = audit_by_id[fault_id]
+        raw_tier = audit_entry["tier"]
+        if raw_tier not in TIER_LABELS:
+            raise ValueError(f"Unknown audit tier {raw_tier!r} for {fault_id}")
         verified_q = verify_quote_in_ast(quote_prov, quote, ast_text_map)
         confirmed.append({
             "fault_id": fault_id,
             "fault_class": fault_class,
             "subtype": subtype,
             "severity": severity,
-            "verification_tier": tier,
+            "verification_tier": TIER_LABELS[raw_tier],
+            "audit_tier": raw_tier,
+            "audit_why": audit_entry["why"],
+            "audit_gap": audit_entry["gap"],
             "lean_theorem_symbol": lean_symbol,
             "primary_responsible_article": primary_art,
             "affected_articles": affected,
@@ -99,7 +120,7 @@ def main() -> None:
             "introducing_amendment_number": amendment_num,
             "failure_mode": failure_mode,
             "broken_vs_intact_boundary": boundary,
-            "bilingual_art394a_note": art394a_note,
+            "bilingual_art394a_note": NOT_ASSESSED_BILINGUAL_NOTE,
             "verbatim_quote": verified_q,
             "plain_english_explanation": explanation,
             "minimal_remedial_patch": patch,
@@ -110,7 +131,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-001", "designation", "Wrong level word (levelSlip)", "Slip",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0001_holds",
+        "IndConst.Proofs.fault_F_0001_holds",
         "art/7", ["art/7", "art/6/scl/b"],
         "Original Constitution (26 Jan 1950)", None, "wrong_at_birth",
         "Only the citation phrase 'clause (b) of article 6' in the proviso to Art. 7 mislabels the structural level; substantive migration citizenship rules in Arts. 6 and 7 remain operative.",
@@ -122,7 +143,7 @@ def main() -> None:
 
     add_fault(
         "COI-002", "temporal", "Uncommenced amendment in limbo / inactiveRef", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0002_holds",
+        None,
         "art/22/cl/4", ["art/22/cl/4", "art/22/cl/7"],
         "Constitution (Forty-fourth Amendment) Act, 1978, s. 3", 44, "uncommenced_limbo",
         "Section 3 of the 44th Amendment Act, 1978 (reducing preventive detention without Advisory Board from 3 to 2 months and omitting art. 22(7)(a)) remains unnotified since 1978, leaving art. 22(4) in split printed/footnote limbo while art. 22(7) cross-references clause (4).",
@@ -139,7 +160,7 @@ def main() -> None:
     ]:
         add_fault(
             fid, "reference", "Struck-down target reference (inactiveRef)", "Substantive / Loophole",
-            "Tier 1 — Proved in Lean 4", thm,
+            thm,
             "art/124A", [src, "art/124A"],
             orig_sec, 99, "broken_by_judicial_invalidation",
             f"{src} still prints the 99th Amendment NJAC reference to 'article 124A' despite the Supreme Court striking down the entire 99th Amendment in SCAORA v. Union of India (16-10-2015, AIR 2016 SC 117), reviving the pre-2014 Collegium text.",
@@ -151,7 +172,7 @@ def main() -> None:
 
     add_fault(
         "COI-006", "designation", "Wrong level word (levelSlip)", "Slip",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0006_holds",
+        "IndConst.Proofs.fault_F_0006_holds",
         "art/305", ["art/305", "art/19/cl/6/item/ii"],
         "Constitution (Fourth Amendment) Act, 1955, s. 4", 4, "broken_later_by_amendment",
         "Only the citation label 'sub-clause (ii)' in art. 305 is mistyped; the substantive saving of State monopoly laws remains fully operative.",
@@ -163,7 +184,7 @@ def main() -> None:
 
     add_fault(
         "COI-007", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0007_holds",
+        "IndConst.Proofs.fault_F_0007_holds",
         "art/312A/cl/3", ["art/312A/cl/3", "art/314"],
         "Constitution (Twenty-eighth Amendment) Act, 1972, ss. 2-3", 28, "wrong_at_birth",
         "Art. 312A(3) preserves a non-derogation link to art. 314 even though the very same 28th Amendment omitted art. 314 simultaneously (s. 3), leaving an intentional transitional bar that points to a tombstone.",
@@ -175,7 +196,7 @@ def main() -> None:
 
     add_fault(
         "COI-008", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0008_holds",
+        "IndConst.Proofs.fault_F_0008_holds",
         "art/312A/cl/4", ["art/312A/cl/4", "art/314"],
         "Constitution (Twenty-eighth Amendment) Act, 1972, ss. 2-3", 28, "wrong_at_birth",
         "Art. 312A(4) refers to 'article 314 as in force immediately before the commencement of the Constitution (Twenty-eighth Amendment) Act, 1972'—historical savings rely on deleted text not printed in the 2026 edition.",
@@ -187,7 +208,7 @@ def main() -> None:
 
     add_fault(
         "COI-009", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0009_holds",
+        "IndConst.Proofs.fault_F_0009_holds",
         "art/323B/cl/2", ["art/323B/cl/2", "art/329A"],
         "Constitution (Forty-fourth Amendment) Act, 1978, s. 36", 44, "broken_later_by_amendment",
         "Sub-clause (f) of art. 323B(2) cites 'article 329A' (inserted by 39th Amendment, omitted by 44th Amendment s. 36); neighbouring sub-clauses (a)-(e) and (g)-(i) of art. 323B(2) remain operative.",
@@ -199,7 +220,7 @@ def main() -> None:
 
     add_fault(
         "COI-010", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0010_holds",
+        None,
         "art/370/cl/1", ["art/370/cl/1", "art/238"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 370(1)(a) states 'the provisions of article 238 shall not apply', though Part VII / art. 238 was omitted in 1956 and art. 370 itself was superseded by C.O. 273 (Appendix III) in 2019.",
@@ -211,7 +232,7 @@ def main() -> None:
 
     add_fault(
         "COI-011", "reference", "Missing subdivision in omitted article (missingSubdivision)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0011_holds",
+        "IndConst.Proofs.fault_F_0011_holds",
         "art/372/cl/3", ["art/372/cl/3", "art/382"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 372(3)(b) references 'clause (1) of article 382', which no longer exists because art. 382 was omitted in full in 1956; art. 372(1)-(2) remain operative.",
@@ -223,7 +244,7 @@ def main() -> None:
 
     add_fault(
         "COI-012", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0012_holds",
+        "IndConst.Proofs.fault_F_0012_holds",
         "art/372/cl/3", ["art/372/cl/3", "art/382"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 372(3)(b) points directly to omitted tombstone art. 382.",
@@ -235,7 +256,7 @@ def main() -> None:
 
     add_fault(
         "COI-013", "reference", "Omitted target reference (inactiveRef)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0013_holds",
+        "IndConst.Proofs.fault_F_0013_holds",
         "art/392/cl/3", ["art/392/cl/3", "art/391"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 392(3) cites omitted art. 391 (omitted by 7th Amendment, 1956); art. 392 itself is spent transitional text from 1950.",
@@ -254,7 +275,7 @@ def main() -> None:
         art_n = tgt.split("/")[1]
         add_fault(
             fid, "reference", "Omitted target reference (inactiveRef)", "Structural",
-            "Tier 1 — Proved in Lean 4", thm,
+            thm,
             "art/394", ["art/394", tgt],
             "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
             f"Art. 394 lists {tgt} among provisions commencing on 26 Nov 1949; {tgt} was omitted in 1956 while art. 394 remains unamended as a historical commencement record.",
@@ -269,19 +290,19 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-018", "semantic", "Zombie / judicially struck-down text printed as in-force", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.art31C_struck_words_still_printed",
+        "IndConst.Proofs.art31C_struck_words_still_printed",
         "art/31C", ["art/31C", "art/14", "art/19"],
         "Constitution (Twenty-fifth Amendment) Act, 1971, s. 3 & Forty-second Amendment Act, 1976, s. 4", 42, "broken_by_judicial_invalidation",
         "Two distinct portions of printed Art. 31C are void: (i) the 42nd Amendment words 'all or any of the principles laid down in Part IV' (struck down in Minerva Mills v. UOI, 1980, leaving only art. 39(b)-(c) operative) and (ii) the conclusive declaration bar (struck down in Kesavananda Bharati, 1973).",
         "Diglot Hindi prints the same void 42nd Amendment expansion and ouster clause.",
         "art/31C", "all or any of the principles laid down in Part IV shall be deemed to be void",
-        "The official 2026 text of article 31C still prints both the 42nd Amendment expansion to all Directive Principles (invalidated in Minerva Mills, 1980) and the judicial-review bar (invalidated in Kesavananda Bharati, 1973) with no textual correction or even footnote disclaimer in the 2026 PDF.",
+        "The official 2026 text of article 31C keeps both the 42nd Amendment expansion to all Directive Principles (invalidated in Minerva Mills Ltd. v. Union of India, AIR 1980 SC 1789) and the judicial-review bar (invalidated in Kesavananda Bharati v. State of Kerala, AIR 1973 SC 1461) in the body text and carries both footnotes (footnotes 4 and 6 at printed p. 18 / PDF p. 49).",
         "Amend article 31C to restore 'the principles specified in clause (b) or clause (c) of article 39' and delete '; and no law containing a declaration that it is for giving effect to such policy shall be called in question in any court on the ground that it does not give effect to such policy'."
     )
 
     add_fault(
         "COI-019", "semantic", "Zombie / judicially struck-down Articles 124A-124C printed as in-force", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.zombie_njac_invalidated",
+        "IndConst.Proofs.zombie_njac_invalidated",
         "art/124A", ["art/124A", "art/124B", "art/124C", "art/124", "art/127", "art/128", "art/217", "art/222", "art/224", "art/224A", "art/231"],
         "Constitution (Ninety-ninth Amendment) Act, 2014, ss. 2-10", 99, "broken_by_judicial_invalidation",
         "Articles 124A, 124B, 124C and consequential amendments in arts. 124, 127, 128, 217, 222, 224, 224A, 231 were struck down in toto by a 5-judge Constitution Bench in SCAORA v. Union of India (2015), yet remain printed as main body text in 2026.",
@@ -293,7 +314,7 @@ def main() -> None:
 
     add_fault(
         "COI-020", "semantic", "Zombie / struck-down judicial-review exclusion in Tribunals", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.zombie_tribunals_invalidated",
+        "IndConst.Proofs.zombie_tribunals_invalidated",
         "art/323A/cl/2/scl/d", ["art/323A/cl/2/scl/d", "art/323B/cl/3/scl/d", "art/226", "art/227"],
         "Constitution (Forty-second Amendment) Act, 1976, s. 46", 42, "broken_by_judicial_invalidation",
         "Only sub-clauses 323A(2)(d) and 323B(3)(d) (excluding High Court arts. 226/227 writ jurisdiction) were struck down in L. Chandra Kumar v. Union of India (1997); all other clauses of Part XIVA remain valid.",
@@ -305,7 +326,7 @@ def main() -> None:
 
     add_fault(
         "COI-021", "semantic", "Zombie / struck-down bar of court jurisdiction in Tenth Schedule", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.zombie_sch10_para7_invalidated",
+        "IndConst.Proofs.zombie_sch10_para7_invalidated",
         "sch/10/para/7", ["sch/10/para/7", "art/136", "art/226", "art/227"],
         "Constitution (Fifty-second Amendment) Act, 1985, s. 6", 52, "broken_by_judicial_invalidation",
         "Paragraph 7 of the Tenth Schedule was struck down in Kihoto Hollohan v. Zachillhu (1992) for lacking State ratification under art. 368(2) proviso; Paragraphs 1, 2, 4, 5, 6, 8 remain valid (Para 3 omitted in 2003).",
@@ -317,7 +338,7 @@ def main() -> None:
 
     add_fault(
         "COI-022", "semantic", "Zombie / partially struck-down Part IXB co-operative provisions", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", None,
+        None,
         "part/IXB", ["art/243ZH", "art/243Z-I", "art/243ZJ", "art/243ZK", "art/243ZL", "art/243ZM", "art/243ZN", "art/243Z-O", "art/243ZP", "art/243ZQ", "art/243ZS", "art/243ZT"],
         "Constitution (Ninety-seventh Amendment) Act, 2011, s. 4", 97, "broken_by_judicial_invalidation",
         "In Union of India v. Rajendra N. Shah (2021), the Supreme Court struck down Part IXB insofar as it applies to State co-operative societies (for lack of art. 368(2) proviso State ratification), upholding it only for Multi-State Co-operative Societies (art. 243ZR) and UTs (art. 243ZS).",
@@ -329,7 +350,7 @@ def main() -> None:
 
     add_fault(
         "COI-023", "semantic", "Conflicting definitions ('State' excludes J&K vs Appendix III C.O. 273)", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+        "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
         "art/152", ["art/152", "art/308", "app/III", "sch/1"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 & Sch. / C.O. 273 (2019)", 7, "broken_later_by_amendment",
         "Arts. 152 and 308 explicitly exclude 'the State of Jammu and Kashmir', clashing with Appendix III (C.O. 273) which applies all provisions notwithstanding art. 152 or art. 308, and with First Schedule UT Entry 8 (J&K is no longer a State since 2019).",
@@ -341,7 +362,7 @@ def main() -> None:
 
     add_fault(
         "COI-024", "semantic", "Conflicting definitions ('State' in Art. 308 vs Art. 12, 36 & App III)", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+        "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
         "art/308", ["art/308", "art/12", "art/36", "app/III"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 308 restricts 'State' in Part XIV (Services) by excluding J&K, contradicting C.O. 273 (2019) and Part XIV's uniform application across India.",
@@ -353,7 +374,7 @@ def main() -> None:
 
     add_fault(
         "COI-025", "semantic", "Conflicting numeric thresholds (Art. 171(1) 1/3 cap vs min 40)", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art171_threshold_unsatisfiable_lt_120",
+        "IndConst.Proofs.art171_threshold_unsatisfiable_lt_120",
         "art/171/cl/1", ["art/171/cl/1", "art/170/cl/1"],
         "Original Constitution (26 Jan 1950)", None, "wrong_at_birth",
         "In art. 171(1), any State Legislative Assembly with fewer than 120 members makes max <= floor(Assembly/3) < 40 impossible to satisfy simultaneously with 'in no case be less than forty'.",
@@ -365,7 +386,7 @@ def main() -> None:
 
     add_fault(
         "COI-026", "semantic", "Conflicting seat ceiling (Art. 80(1) 250 vs Fourth Sch. 233+12=245)", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art80_cap_exceeds_sch4_headroom",
+        "IndConst.Proofs.art80_cap_exceeds_sch4_headroom",
         "art/80/cl/1", ["art/80/cl/1", "sch/4"],
         "Constitution (Seventh Amendment) Act, 1956 & subsequent State Acts", 7, "broken_later_by_amendment",
         "Art. 80(1) sets Council of States composition at 12 nominated + 'not more than 238' representatives (= 250 max), while Fourth Schedule allocates 233 seats (= 245 total), leaving 5 unallocated slots.",
@@ -377,7 +398,7 @@ def main() -> None:
 
     add_fault(
         "COI-027", "semantic", "Obsolete numeric figure in bare Art. 124(1) vs statutory 37", "Structural",
-        "Tier 3 — Official Note or Judicial Record", None,
+        None,
         "art/124/cl/1", ["art/124/cl/1"],
         "Original Constitution (26 Jan 1950) / Supreme Court (Number of Judges) Amendment Act, 2026", None, "broken_later_by_amendment",
         "Bare Art. 124(1) still prints 'not more than seven other Judges' with a footnote noting Parliament raised it to 37 in 2026 (Act 14 of 2026, w.e.f. 16-5-2026).",
@@ -389,7 +410,7 @@ def main() -> None:
 
     add_fault(
         "COI-028", "semantic", "Omitted saving clause in Art. 170(1) vs Art. 371F-I smaller Assemblies", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art170_min60_vs_part21_exception_gap",
+        "IndConst.Proofs.art170_min60_vs_part21_exception_gap",
         "art/170/cl/1", ["art/170/cl/1", "art/371F", "art/371G", "art/371H", "art/371-I"],
         "Constitution (Thirty-sixth / Fifty-third / Fifty-fifth / Fifty-sixth Amendment) Acts", 36, "broken_later_by_amendment",
         "Art. 170(1) mandates 'not less than sixty' Assembly members subject only to art. 333, with no saving reference to Part XXI overrides (371F=30, 371G=40, 371H=30, 371-I=30).",
@@ -401,7 +422,7 @@ def main() -> None:
 
     add_fault(
         "COI-029", "semantic", "Unresolved mutual 'Notwithstanding anything in this Constitution' overrides", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.mutual_nonObstante_cycle_exists",
+        "IndConst.Proofs.mutual_nonObstante_cycle_exists",
         "art/368/cl/1", ["art/368/cl/1", "art/35", "art/243-O", "art/243ZG", "art/329", "art/363", "art/371A"],
         "Constitution (Twenty-fourth Amendment) Act, 1971 & multiple Amendments", 24, "wrong_at_birth",
         "26 Articles simultaneously assert 'Notwithstanding anything in this Constitution' without an explicit textual precedence hierarchy, creating formal mutual-override cycles resolved only by external judicial doctrine.",
@@ -413,7 +434,7 @@ def main() -> None:
 
     add_fault(
         "COI-030", "semantic", "Unbounded Governor assent window ('as soon as possible') pocket-veto loophole", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art200_pocket_veto_unbounded",
+        "IndConst.Proofs.art200_pocket_veto_unbounded",
         "art/200", ["art/200", "art/201"],
         "Original Constitution (26 Jan 1950)", None, "wrong_at_birth",
         "Art. 200 places no concrete calendar deadline on the Governor's declaration of assent/withholding/reservation, using 'as soon as possible' only in the return proviso.",
@@ -425,7 +446,7 @@ def main() -> None:
 
     add_fault(
         "COI-031", "semantic", "Unbounded Speaker disqualification adjudication window in Tenth Schedule", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.sch10_speaker_delay_unbounded",
+        "IndConst.Proofs.sch10_speaker_delay_unbounded",
         "sch/10/para/6", ["sch/10/para/6", "sch/10/para/2"],
         "Constitution (Fifty-second Amendment) Act, 1985, s. 6", 52, "wrong_at_birth",
         "Paragraph 6(1) vests final disqualification adjudication in the Speaker/Chairman with zero constitutional deadline, enabling indefinite pendency loopholes.",
@@ -437,7 +458,7 @@ def main() -> None:
 
     add_fault(
         "COI-032", "semantic", "Article 368 self-amendment loophole (bare text vs Basic Structure)", "Substantive / Loophole",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art368_self_amendment_reachable",
+        "IndConst.Proofs.art368_self_amendment_reachable",
         "art/368", ["art/368", "art/13"],
         "Constitution (Twenty-fourth Amendment) Act, 1971 & Forty-second Amendment Act, 1976", 24, "broken_later_by_amendment",
         "Art. 368(1) & (2)(e) allow art. 368 itself to be amended with 1/2 State ratification, and clauses (4)-(5) (added by 42nd Amendment, struck down in Minerva Mills) remain printed verbatim attempting to remove all limits.",
@@ -452,7 +473,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-033", "textual", "Extra or repeated words (double 'to')", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "art/243ZH", ["art/243ZH"],
         "Constitution (Ninety-seventh Amendment) Act, 2011, s. 4", 97, "wrong_at_birth",
         "Redundant trailing preposition 'to' in sub-clause (b) of art. 243ZH ('to which ... is entrusted to'); rest of art. 243ZH definitions unaffected.",
@@ -464,7 +485,7 @@ def main() -> None:
 
     add_fault(
         "COI-034", "textual", "Grammar / substitution-seam slip in Art. 335 Proviso ('prevent in making of', 'matters or promotion')", "Slip",
-        "Tier 4 — Adversarial Two-Pass Reading", None,
+        None,
         "art/335", ["art/335"],
         "Constitution (Eighty-second Amendment) Act, 2000, s. 2", 82, "wrong_at_birth",
         "Two clerical slips in the 2000 Proviso to art. 335 ('shall prevent in making of' and 'matters or promotion'); main body of art. 335 is intact.",
@@ -476,7 +497,7 @@ def main() -> None:
 
     add_fault(
         "COI-035", "textual", "Grammar slip in Art. 334A marginal heading & clause (1) ('take effect', 'foregoing provision')", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "art/334A", ["art/334A"],
         "Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 5", 106, "wrong_at_birth",
         "Marginal heading subject-verb error ('Reservation ... take effect') and singular 'foregoing provision' when referencing multiple preceding articles in Part XVI.",
@@ -488,7 +509,7 @@ def main() -> None:
 
     add_fault(
         "COI-036", "textual", "Punctuation/typesetting slip in Art. 330A (missing em-dash & space)", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "art/330A", ["art/330A"],
         "Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 2 (2026 Official Edition)", 106, "wrong_at_birth",
         "Missing '.— ' separator between marginal heading and clause (1) in art. 330A in the official 2026 PDF.",
@@ -500,7 +521,7 @@ def main() -> None:
 
     add_fault(
         "COI-037", "textual", "Garbled 2026 official PDF footnote on Arts. 330A & 334A", "Slip",
-        "Tier 3 — Official Note or Judicial Record", None,
+        None,
         "art/334A", ["art/330A", "art/334A"],
         "Legislative Department 10th Sept 2026 Official Edition (footnotes to 106th Amendment)", 106, "broken_later_by_amendment",
         "Official 2026 PDF pp. 223-224 footnotes interleave '(date yet (w.e.f. 16-4-2026). to be notified).' when updating commencement status.",
@@ -515,7 +536,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-038", "temporal", "Expired sunset deadline & dead-letter references (Arts. 331, 333 via 334(b))", "Structural",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.spent_transitional_windows_still_inForce",
+        "IndConst.Proofs.spent_transitional_windows_still_inForce",
         "art/334", ["art/334", "art/331", "art/333", "art/81/cl/1", "art/170/cl/1"],
         "Constitution (One Hundred and Fourth Amendment) Act, 2019, s. 2 (w.e.f. 25-1-2020)", 104, "expired_by_time",
         "Art. 334(b) ceased Anglo-Indian representation on 25-1-2020 (70 years from 1950), rendering arts. 331 and 333 dead-letter provisions even though arts. 81(1) and 170(1) still say 'Subject to the provisions of article 331/333'.",
@@ -536,7 +557,7 @@ def main() -> None:
     ]:
         add_fault(
             fid, "temporal", "Spent / expired transitional deadline printed as in-force", "Structural",
-            "Tier 1 — Proved in Lean 4", "IndConst.Proofs.spent_transitional_windows_still_inForce",
+            "IndConst.Proofs.spent_transitional_windows_still_inForce",
             art_id, [art_id],
             orig, 7 if art_id == "art/378A" else None, "expired_by_time",
             f"{art_id} retains spent transitional timing ({win_desc}) printed verbatim as active text.",
@@ -551,7 +572,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-046", "designation", "Wrong level word ('clauses (a) to (e)' in Art. 3 Expl. I)", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "art/3", ["art/3"],
         "Constitution (Eighteenth Amendment) Act, 1966, s. 2", 18, "broken_later_by_amendment",
         "Explanation I to art. 3 calls subdivisions (a)-(e) 'clauses (a) to (e)', though lettered subdivisions (a)-(e) are treated elsewhere in the Constitution as sub-clauses/paragraphs.",
@@ -563,7 +584,7 @@ def main() -> None:
 
     add_fault(
         "COI-047", "designation", "Wrong level word ('sub-paragraph (b) of this entry' in Sch. 7 List II Entry 51)", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "sch/7/list/II/entry/51", ["sch/7/list/II/entry/51"],
         "Original Constitution (26 Jan 1950)", None, "wrong_at_birth",
         "Entry 51 of List II divides into (a) and (b), yet refers to '(b)' as 'sub-paragraph (b) of this entry' even though Seventh Schedule lists contain entries, not paragraphs.",
@@ -575,7 +596,7 @@ def main() -> None:
 
     add_fault(
         "COI-048", "designation", "Wrong level word ('clause (b) of sub-paragraph (1)' in Sch. 10 Para 8(1)(b))", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "sch/10/para/8", ["sch/10/para/8", "sch/10/para/2"],
         "Constitution (Fifty-second Amendment) Act, 1985, s. 6", 52, "wrong_at_birth",
         "Sch. 10 Para 8(1)(b) calls '(b)' inside sub-paragraph (1) of paragraph 2 'clause (b)' (and elsewhere Sch. 10 calls paragraphs 'paragraph' and sub-paragraphs 'sub-paragraph').",
@@ -587,7 +608,7 @@ def main() -> None:
 
     add_fault(
         "COI-049", "designation", "TOC vs Body hyphenation mismatch (243-I/243-O/243Z-I/243Z-O/371-I)", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        None,
         "art/243-I", ["art/243-I", "art/243-O", "art/243Z-I", "art/243Z-O", "art/371-I"],
         "Constitution (56th / 73rd / 97th Amendment) Acts (Official 2026 Edition)", 73, "wrong_at_birth",
         "In the 2026 Legislative Department PDF, the Table of Contents prints '243-I', '243-O', '243Z-I', '243Z-O', '371-I' with hyphens, whereas the body text prints '243I', '243O', '243ZI', '243ZO', '371I' without hyphens.",
@@ -599,7 +620,7 @@ def main() -> None:
 
     add_fault(
         "COI-050", "designation", "Incomplete pinpoint & spacing slip in Second Schedule header", "Slip",
-        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.sch2_header_pinpoint_targets_inForce",
+        "IndConst.Proofs.sch2_header_pinpoint_targets_inForce",
         "sch/2", ["sch/2", "art/125", "art/164", "art/221"],
         "Original Constitution (26 Jan 1950) & Seventh Amendment Act, 1956", None, "wrong_at_birth",
         "Second Schedule header '[Articles 59(3), 65(3), 75(6), 97, 125, 148(3), 158(3), 164 (5), 186 and 221]' uses an errant space in '164 (5)' and omits '(1)' on arts. 125 and 221 while pinpointing clauses on all other salary articles.",
@@ -729,9 +750,11 @@ def main() -> None:
             if num and 1 <= num <= 106:
                 am_footnotes[num] += 1
 
-    # Map confirmed faults to introducing_amendment_number
+    # Map confirmed faults to introducing_amendment_number (SW-038: T1-T4 only; Withdrawn excluded)
     faults_by_am: dict[int, list[dict]] = {i: [] for i in range(1, 107)}
     for f in confirmed:
+        if f["audit_tier"] not in ("T1", "T2", "T3", "T4"):
+            continue
         am = f.get("introducing_amendment_number")
         if am and 1 <= am <= 106:
             faults_by_am[am].append(f)
@@ -847,6 +870,7 @@ def main() -> None:
 
     csv_fields = [
         "fault_id", "fault_class", "subtype", "severity", "verification_tier",
+        "audit_tier", "audit_why", "audit_gap",
         "lean_theorem_symbol", "primary_responsible_article", "affected_articles",
         "origin_instrument", "failure_mode", "broken_vs_intact_boundary",
         "bilingual_art394a_note", "verbatim_quote", "plain_english_explanation",

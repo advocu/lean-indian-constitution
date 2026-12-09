@@ -1,15 +1,14 @@
 {
   "total_amendments_audited": 106,
-  "amendments_with_traced_defects": 15,
+  "amendments_with_traced_defects": 11,
   "lowest_hygiene_amendments": [
     {
       "amendment_number": 7,
       "official_title": "The Constitution (Seventh Amendment) Act, 1956",
       "date": "19/10/1956",
       "footnote_citations_in_2026_text": 96,
-      "defects_introduced_count": 12,
+      "defects_introduced_count": 10,
       "defect_ids": [
-        "COI-010",
         "COI-011",
         "COI-012",
         "COI-013",
@@ -19,10 +18,9 @@
         "COI-017",
         "COI-023",
         "COI-024",
-        "COI-026",
         "COI-045"
       ],
-      "dangling_or_inactive_refs_created": 8,
+      "dangling_or_inactive_refs_created": 7,
       "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
@@ -63,39 +61,6 @@
       "hygiene_score": 50
     },
     {
-      "amendment_number": 44,
-      "official_title": "The Constitution (Forty-fourth Amendment) Act, 1978",
-      "date": "1978",
-      "footnote_citations_in_2026_text": 35,
-      "defects_introduced_count": 2,
-      "defect_ids": [
-        "COI-002",
-        "COI-009"
-      ],
-      "dangling_or_inactive_refs_created": 1,
-      "textual_or_designation_slips": 0,
-      "judicial_invalidations": 0,
-      "uncommenced_clauses": 1,
-      "hygiene_score": 65
-    },
-    {
-      "amendment_number": 52,
-      "official_title": "The Constitution (Fifty-second Amendment) Act, 1985",
-      "date": "1985",
-      "footnote_citations_in_2026_text": 5,
-      "defects_introduced_count": 3,
-      "defect_ids": [
-        "COI-021",
-        "COI-031",
-        "COI-048"
-      ],
-      "dangling_or_inactive_refs_created": 0,
-      "textual_or_designation_slips": 1,
-      "judicial_invalidations": 1,
-      "uncommenced_clauses": 0,
-      "hygiene_score": 67
-    },
-    {
       "amendment_number": 97,
       "official_title": "The Constitution (Ninety-seventh Amendment)Act, 2011",
       "date": "12/01/2012",
@@ -112,20 +77,20 @@
       "hygiene_score": 67
     },
     {
-      "amendment_number": 28,
-      "official_title": "The Constitution (Twenty-eighth Amendment) Act, 1972",
-      "date": "27/08/1972",
-      "footnote_citations_in_2026_text": 1,
+      "amendment_number": 52,
+      "official_title": "The Constitution (Fifty-second Amendment) Act, 1985",
+      "date": "1985",
+      "footnote_citations_in_2026_text": 5,
       "defects_introduced_count": 2,
       "defect_ids": [
-        "COI-007",
-        "COI-008"
+        "COI-021",
+        "COI-031"
       ],
-      "dangling_or_inactive_refs_created": 2,
+      "dangling_or_inactive_refs_created": 0,
       "textual_or_designation_slips": 0,
-      "judicial_invalidations": 0,
+      "judicial_invalidations": 1,
       "uncommenced_clauses": 0,
-      "hygiene_score": 70
+      "hygiene_score": 75
     },
     {
       "amendment_number": 106,
@@ -145,13 +110,28 @@
       "hygiene_score": 76
     },
     {
-      "amendment_number": 4,
-      "official_title": "The Constitution (Fourth Amendment) Act, 1955",
-      "date": "27/04/1955",
-      "footnote_citations_in_2026_text": 4,
+      "amendment_number": 44,
+      "official_title": "The Constitution (Forty-fourth Amendment) Act, 1978",
+      "date": "1978",
+      "footnote_citations_in_2026_text": 34,
       "defects_introduced_count": 1,
       "defect_ids": [
-        "COI-006"
+        "COI-009"
+      ],
+      "dangling_or_inactive_refs_created": 1,
+      "textual_or_designation_slips": 0,
+      "judicial_invalidations": 0,
+      "uncommenced_clauses": 0,
+      "hygiene_score": 85
+    },
+    {
+      "amendment_number": 73,
+      "official_title": "The Constitution (Seventy-third Amendment) Act, 1992",
+      "date": "1992",
+      "footnote_citations_in_2026_text": 2,
+      "defects_introduced_count": 1,
+      "defect_ids": [
+        "COI-049"
       ],
       "dangling_or_inactive_refs_created": 0,
       "textual_or_designation_slips": 1,
@@ -160,19 +140,34 @@
       "hygiene_score": 92
     },
     {
-      "amendment_number": 18,
-      "official_title": "The Constitution (Eighteenth Amendment) Act, 1966",
-      "date": "27/08/1966",
+      "amendment_number": 82,
+      "official_title": "The Constitution (Eighty-second Amendment) Act, 2000",
+      "date": "2000",
       "footnote_citations_in_2026_text": 1,
       "defects_introduced_count": 1,
       "defect_ids": [
-        "COI-046"
+        "COI-034"
       ],
       "dangling_or_inactive_refs_created": 0,
       "textual_or_designation_slips": 1,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
       "hygiene_score": 92
+    },
+    {
+      "amendment_number": 24,
+      "official_title": "The Constitution (Twenty-fourth Amendment) Act, 1971",
+      "date": "05/11/1971",
+      "footnote_citations_in_2026_text": 3,
+      "defects_introduced_count": 1,
+      "defect_ids": [
+        "COI-032"
+      ],
+      "dangling_or_inactive_refs_created": 0,
+      "textual_or_designation_slips": 0,
+      "judicial_invalidations": 0,
+      "uncommenced_clauses": 0,
+      "hygiene_score": 100
     }
   ],
   "amendments": [
@@ -220,15 +215,13 @@
       "official_title": "The Constitution (Fourth Amendment) Act, 1955",
       "date": "27/04/1955",
       "footnote_citations_in_2026_text": 4,
-      "defects_introduced_count": 1,
-      "defect_ids": [
-        "COI-006"
-      ],
+      "defects_introduced_count": 0,
+      "defect_ids": [],
       "dangling_or_inactive_refs_created": 0,
-      "textual_or_designation_slips": 1,
+      "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
-      "hygiene_score": 92
+      "hygiene_score": 100
     },
     {
       "amendment_number": 5,
@@ -261,9 +254,8 @@
       "official_title": "The Constitution (Seventh Amendment) Act, 1956",
       "date": "19/10/1956",
       "footnote_citations_in_2026_text": 96,
-      "defects_introduced_count": 12,
+      "defects_introduced_count": 10,
       "defect_ids": [
-        "COI-010",
         "COI-011",
         "COI-012",
         "COI-013",
@@ -273,10 +265,9 @@
         "COI-017",
         "COI-023",
         "COI-024",
-        "COI-026",
         "COI-045"
       ],
-      "dangling_or_inactive_refs_created": 8,
+      "dangling_or_inactive_refs_created": 7,
       "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
@@ -417,15 +408,13 @@
       "official_title": "The Constitution (Eighteenth Amendment) Act, 1966",
       "date": "27/08/1966",
       "footnote_citations_in_2026_text": 1,
-      "defects_introduced_count": 1,
-      "defect_ids": [
-        "COI-046"
-      ],
+      "defects_introduced_count": 0,
+      "defect_ids": [],
       "dangling_or_inactive_refs_created": 0,
-      "textual_or_designation_slips": 1,
+      "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
-      "hygiene_score": 92
+      "hygiene_score": 100
     },
     {
       "amendment_number": 19,
@@ -497,9 +486,8 @@
       "official_title": "The Constitution (Twenty-fourth Amendment) Act, 1971",
       "date": "05/11/1971",
       "footnote_citations_in_2026_text": 3,
-      "defects_introduced_count": 2,
+      "defects_introduced_count": 1,
       "defect_ids": [
-        "COI-029",
         "COI-032"
       ],
       "dangling_or_inactive_refs_created": 0,
@@ -552,16 +540,13 @@
       "official_title": "The Constitution (Twenty-eighth Amendment) Act, 1972",
       "date": "27/08/1972",
       "footnote_citations_in_2026_text": 1,
-      "defects_introduced_count": 2,
-      "defect_ids": [
-        "COI-007",
-        "COI-008"
-      ],
-      "dangling_or_inactive_refs_created": 2,
+      "defects_introduced_count": 0,
+      "defect_ids": [],
+      "dangling_or_inactive_refs_created": 0,
       "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
       "uncommenced_clauses": 0,
-      "hygiene_score": 70
+      "hygiene_score": 100
     },
     {
       "amendment_number": 29,
@@ -659,10 +644,8 @@
       "official_title": "The Constitution (Thirty-sixth Amendment) Act, 1975",
       "date": "16/05/1975",
       "footnote_citations_in_2026_text": 5,
-      "defects_introduced_count": 1,
-      "defect_ids": [
-        "COI-028"
-      ],
+      "defects_introduced_count": 0,
+      "defect_ids": [],
       "dangling_or_inactive_refs_created": 0,
       "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
@@ -767,17 +750,16 @@
       "amendment_number": 44,
       "official_title": "The Constitution (Forty-fourth Amendment) Act, 1978",
       "date": "1978",
-      "footnote_citations_in_2026_text": 35,
-      "defects_introduced_count": 2,
+      "footnote_citations_in_2026_text": 34,
+      "defects_introduced_count": 1,
       "defect_ids": [
-        "COI-002",
         "COI-009"
       ],
       "dangling_or_inactive_refs_created": 1,
       "textual_or_designation_slips": 0,
       "judicial_invalidations": 0,
-      "uncommenced_clauses": 1,
-      "hygiene_score": 65
+      "uncommenced_clauses": 0,
+      "hygiene_score": 85
     },
     {
       "amendment_number": 45,
@@ -875,17 +857,16 @@
       "official_title": "The Constitution (Fifty-second Amendment) Act, 1985",
       "date": "1985",
       "footnote_citations_in_2026_text": 5,
-      "defects_introduced_count": 3,
+      "defects_introduced_count": 2,
       "defect_ids": [
         "COI-021",
-        "COI-031",
-        "COI-048"
+        "COI-031"
       ],
       "dangling_or_inactive_refs_created": 0,
-      "textual_or_designation_slips": 1,
+      "textual_or_designation_slips": 0,
       "judicial_invalidations": 1,
       "uncommenced_clauses": 0,
-      "hygiene_score": 67
+      "hygiene_score": 75
     },
     {
       "amendment_number": 53,

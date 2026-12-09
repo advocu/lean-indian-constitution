@@ -3058,9 +3058,9 @@
     ]
   },
   "module_02_proved_faults_recheck": {
-    "lean_kernel_faults_count": 17,
-    "cleanroom_recomputed_count": 17,
-    "exact_matches": 17,
+    "lean_kernel_faults_count": 15,
+    "cleanroom_recomputed_count": 15,
+    "exact_matches": 15,
     "agreement_pct": 100.0,
     "only_in_lean": [],
     "only_in_cleanroom": [],
@@ -3074,8 +3074,8 @@
       "parts": 26,
       "chapters": 22,
       "articles": 506,
-      "clauses": 856,
-      "sub_clauses": 667,
+      "clauses": 868,
+      "sub_clauses": 670,
       "provisos": 177,
       "explanations": 38,
       "schedules": 12,
@@ -3089,14 +3089,51 @@
   },
   "module_04_quote_fidelity": {
     "total_rules": 1765,
-    "exact_verbatim_matches": 1765,
-    "verbatim_match_pct": 100.0,
+    "exact_verbatim_matches": 1759,
+    "verbatim_match_pct": 99.6601,
     "placeholders": 0,
-    "mismatches_count": 0,
-    "mismatches": [],
+    "mismatches_count": 6,
+    "mismatches": [
+      {
+        "rule_id": "R-0277",
+        "source_provision": "art/123/cl/3",
+        "quote": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut",
+        "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut"
+      },
+      {
+        "rule_id": "R-0374",
+        "source_provision": "art/166/cl/3",
+        "quote": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an",
+        "source_preview": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an"
+      },
+      {
+        "rule_id": "R-0507",
+        "source_provision": "art/227/cl/4",
+        "quote": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun",
+        "source_preview": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun"
+      },
+      {
+        "rule_id": "R-0538",
+        "source_provision": "art/239B/cl/3",
+        "quote": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o",
+        "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o"
+      },
+      {
+        "rule_id": "R-0988",
+        "source_provision": "art/366/cl/4",
+        "quote": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly; (4A)* *",
+        "source_preview": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly;"
+      },
+      {
+        "rule_id": "R-1005",
+        "source_provision": "art/366/cl/20",
+        "quote": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh",
+        "source_preview": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh"
+      }
+    ],
     "lean_quotes_checked": 1765,
     "lean_mismatches": 0,
-    "gate_passed": true
+    "gate_passed": false
   },
   "module_05_broken_refs_clustering": {
     "total_broken_or_inactive_ref_findings": 16,
@@ -3118,19 +3155,11 @@
         "citation_count": 1
       },
       {
-        "target": "art/22/cl/4",
-        "citation_count": 1
-      },
-      {
         "target": "art/19/cl/6/item/ii",
         "citation_count": 1
       },
       {
         "target": "art/329A",
-        "citation_count": 1
-      },
-      {
-        "target": "art/238",
         "citation_count": 1
       },
       {
@@ -3281,7 +3310,7 @@
         "fault_id": "COI-010",
         "source": "art/370/cl/1",
         "primary_culprit": "art/370/cl/1",
-        "subtype": "Repealed target reference (inactiveRef)",
+        "subtype": "Omitted target reference (inactiveRef)",
         "origin_instrument": "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.",
         "failure_mode": "broken_later_by_amendment"
       },
@@ -3767,14 +3796,14 @@
         "art/279A"
       ],
       [
-        "art/344",
-        "art/351",
-        "sch/8"
-      ],
-      [
         "art/204",
         "art/205",
         "art/206"
+      ],
+      [
+        "art/344",
+        "art/351",
+        "sch/8"
       ],
       [
         "art/114",
@@ -3794,12 +3823,16 @@
         "sch/11"
       ],
       [
+        "art/239AA",
+        "art/239AB"
+      ],
+      [
         "art/170",
         "art/333"
       ],
       [
-        "art/239AA",
-        "art/239AB"
+        "art/270",
+        "art/271"
       ],
       [
         "art/331",
@@ -3808,10 +3841,6 @@
       [
         "art/31B",
         "sch/9"
-      ],
-      [
-        "art/270",
-        "art/271"
       ],
       [
         "art/243W",
@@ -3820,65 +3849,64 @@
     ],
     "sample_cycles": [
       [
-        "art/243W",
-        "sch/12"
+        "sch/12",
+        "art/243W"
       ],
       [
-        "art/270",
-        "art/271"
-      ],
-      [
-        "art/31B",
-        "sch/9"
+        "sch/9",
+        "art/31B"
       ],
       [
         "art/331",
         "art/81"
       ],
       [
+        "art/116",
+        "art/114"
+      ],
+      [
         "art/114",
         "art/115"
-      ],
-      [
-        "art/114",
-        "art/116"
-      ],
-      [
-        "art/205",
-        "art/204"
-      ],
-      [
-        "art/206",
-        "art/204"
-      ],
-      [
-        "art/351",
-        "sch/8"
       ],
       [
         "art/344",
         "sch/8"
       ],
       [
-        "art/239AA",
-        "art/239AB"
+        "art/351",
+        "sch/8"
       ],
       [
-        "art/333",
-        "art/170"
+        "art/205",
+        "art/204"
       ],
       [
-        "sch/11",
-        "art/243G"
+        "art/204",
+        "art/206"
       ],
       [
-        "art/275",
+        "art/270",
+        "art/271"
+      ],
+      [
+        "art/170",
+        "art/333"
+      ],
+      [
+        "art/239AB",
+        "art/239AA"
+      ],
+      [
+        "art/244",
+        "sch/5"
+      ],
+      [
+        "art/244",
         "sch/6"
       ],
       [
-        "art/275",
-        "art/244A",
-        "sch/6"
+        "sch/6",
+        "art/275"
       ]
     ],
     "longest_non_cyclic_chain_length": 9,
@@ -5652,8 +5680,8 @@
         "fundamentalRight": 0,
         "immunity": 2,
         "definition": 3,
-        "other": 33,
-        "total": 185
+        "other": 32,
+        "total": 184
       },
       {
         "actor": "otherActor",
@@ -5662,9 +5690,9 @@
         "prohibition": 24,
         "fundamentalRight": 2,
         "immunity": 1,
-        "definition": 595,
+        "definition": 591,
         "other": 22,
-        "total": 697
+        "total": 693
       },
       {
         "actor": "state",
@@ -5674,8 +5702,8 @@
         "fundamentalRight": 2,
         "immunity": 0,
         "definition": 11,
-        "other": 15,
-        "total": 85
+        "other": 14,
+        "total": 84
       },
       {
         "actor": "parliament",
@@ -6026,8 +6054,8 @@
         "fundamentalRight": 0,
         "immunity": 0,
         "definition": 0,
-        "other": 1,
-        "total": 3
+        "other": 0,
+        "total": 2
       }
     ]
   },
@@ -6229,7 +6257,7 @@
     }
   },
   "module_11_deadlines_passed": {
-    "deadlines_count": 14,
+    "deadlines_count": 15,
     "chronological_deadlines": [
       {
         "provision": "art/369",
@@ -6316,18 +6344,25 @@
         "summary": "Special regional council and Governor administration for Tuensang district for 10 years."
       },
       {
-        "provision": "art/334/cl/b",
+        "provision": "art/334/scl/b",
         "window": "70 years from commencement (104th Amendment 2019)",
         "expired_date": "2020-01-25",
         "status": "inForce (expired sunset)",
         "summary": "Anglo-Indian representation in Lok Sabha (art. 331) and State Assemblies (art. 333) ceased after 70 years."
       },
       {
+        "provision": "art/334/scl/a",
+        "window": "80 years from commencement (104th Amendment 2019, s. 2)",
+        "expired_date": "2030-01-25",
+        "status": "inForce (window open until 2030)",
+        "summary": "SC/ST seat reservations in Lok Sabha and State Legislative Assemblies continue for 80 years from commencement."
+      },
+      {
         "provision": "art/22/cl/4",
-        "window": "44th Amendment s. 3 (enacted 1978, unnotified)",
+        "window": "44th Amendment s. 3 substitution (enacted 1978, unnotified)",
         "expired_date": "uncommenced (48 years)",
-        "status": "notYetCommenced",
-        "summary": "2-month Advisory Board preventive detention cap enacted in 1978 but never brought into force."
+        "status": "inForce (original 1950 text; 44th Amdt s.3 substitution unnotified)",
+        "summary": "Original 3-month Advisory Board preventive detention cap remains inForce; 2-month 44th Amendment s. 3 substitution enacted in 1978 has never been notified."
       }
     ]
   },

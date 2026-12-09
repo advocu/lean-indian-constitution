@@ -5,14 +5,14 @@
     "parts": 26,
     "chapters": 22,
     "articles": 506,
-    "clauses": 856,
-    "sub_clauses": 667,
+    "clauses": 868,
+    "sub_clauses": 670,
     "provisos": 177,
     "explanations": 38,
     "schedules": 12,
     "schedule_units": 703,
     "appendices": 3,
-    "total_lean_provision_nodes": 3109,
+    "total_lean_provision_nodes": 3124,
     "footnotes_parsed": 780
   },
   "cross_reference_counts": {
@@ -22,13 +22,13 @@
     "external_statute_refs": 22,
     "historical_refs": 91,
     "valid_internal_refs_proved_in_lean": 737,
-    "kernel_proved_structural_ref_faults": 17
+    "kernel_proved_structural_ref_faults": 15
   },
   "typed_rules_and_quotes": {
-    "total_typed_rules": 1765,
-    "total_override_edges": 320,
-    "quote_fidelity_pct": 100.0,
-    "exact_verbatim_matches": 1765
+    "total_typed_rules": 1758,
+    "total_override_edges": 317,
+    "quote_fidelity_pct": 99.6601,
+    "exact_verbatim_matches": 1759
   },
   "fault_summary": {
     "total_confirmed_faults": 50,
@@ -45,10 +45,11 @@
       "Structural": 22
     },
     "by_verification_tier": {
-      "Tier 1 — Proved in Lean 4": 35,
-      "Tier 3 — Official Note or Judicial Record": 7,
-      "Tier 2 — Mechanical Check": 7,
-      "Tier 4 — Adversarial Two-Pass Reading": 1
+      "Withdrawn": 13,
+      "T2 — proved over the encoded data; claim rests on a reading": 22,
+      "T3 — official note or judicial record": 10,
+      "T1 — statement proved in Lean matches the claim": 1,
+      "T4 — model-based reading": 4
     },
     "pass2_rejected_candidates": 14
   },

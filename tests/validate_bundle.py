@@ -144,13 +144,24 @@ def collect_bundle_citations() -> tuple[dict[str, set[str]], list[tuple[str, str
     for p in bundle_files:
         rel = str(p.relative_to(DIST_DIR))
         txt = p.read_text(encoding="utf-8")
+        scan_txt = txt
+        if p.name == "faults_catalog.json":
+            # Exclude verbatim external audit_why/audit_gap notes, which may mention deleted theorem names
+            items = json.loads(txt)
+            stripped = [{k: v for k, v in item.items() if k not in ("audit_why", "audit_gap")} for item in items]
+            scan_txt = json.dumps(stripped, ensure_ascii=False)
+        elif p.name == "faults_catalog.csv":
+            with p.open("r", encoding="utf-8") as cf:
+                reader = csv.DictReader(cf)
+                keep_cols = [c for c in (reader.fieldnames or []) if c not in ("audit_why", "audit_gap")]
+                scan_txt = "\n".join(" ".join(row.get(c, "") or "" for c in keep_cols) for row in reader)
 
-        for m in _RE_QUALIFIED.finditer(txt):
+        for m in _RE_QUALIFIED.finditer(scan_txt):
             sym = m.group(0).rstrip(".,;:!?)")
             cat_syms["a_qualified"].add(sym)
             citations.append((rel, "a_qualified", sym))
 
-        for m in _RE_FAULT_HOLDS.finditer(txt):
+        for m in _RE_FAULT_HOLDS.finditer(scan_txt):
             sym = m.group(0)
             cat_syms["b_fault_holds"].add(sym)
             citations.append((rel, "b_fault_holds", sym))

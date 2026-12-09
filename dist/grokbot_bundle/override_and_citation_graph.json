@@ -1,7 +1,7 @@
 {
   "nodes_count": 547,
   "citation_edges_count": 417,
-  "override_edges_count": 320,
+  "override_edges_count": 317,
   "nodes": [
     {
       "id": "art/1",
@@ -1828,7 +1828,7 @@
       "type": "article",
       "label": "Art. 238",
       "part": "part/VII",
-      "status": "repealed"
+      "status": "omitted"
     },
     {
       "id": "art/239",
@@ -3683,7 +3683,7 @@
       "type": "part",
       "label": "Part VII",
       "part": "part/VII",
-      "status": "repealed"
+      "status": "omitted"
     },
     {
       "id": "part/VIII",
@@ -5740,7 +5740,7 @@
       "source": "art/370",
       "target": "art/238",
       "kind": "citation",
-      "target_status": "repealed"
+      "target_status": "omitted"
     },
     {
       "source": "art/370",
@@ -7603,24 +7603,6 @@
       "source_rule": "R-1019",
       "kind": "nonObstante",
       "target_scope": "this Constitution"
-    },
-    {
-      "source": "art/370",
-      "source_rule": "R-1020",
-      "kind": "nonObstante",
-      "target_scope": "this Constitution"
-    },
-    {
-      "source": "art/370",
-      "source_rule": "R-1020",
-      "kind": "subjectTo",
-      "target_scope": "such exceptions and modifications as the President may by order specify"
-    },
-    {
-      "source": "art/370",
-      "source_rule": "R-1022",
-      "kind": "nonObstante",
-      "target_scope": "the foregoing provisions of this article"
     },
     {
       "source": "art/371",
