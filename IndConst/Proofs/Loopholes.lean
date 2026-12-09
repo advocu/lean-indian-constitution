@@ -16,20 +16,105 @@ theorem art368_self_amendment_reachable :
     ∃ s : Art368State, s.billTarget = "art/368" ∧ art368ValidTransition s = true := by
   exact ⟨{ billTarget := "art/368", specialMajority := true, statesRatified := 14, totalStates := 28, presidentialAssent := true }, rfl, by decide⟩
 
-/-- 2. Article 110(3) Money Bill bypass of Rajya Sabha consent after 14 days. -/
+/-- 2. Article 109(5) Money Bill 14-day deeming rule (paired with Speaker certification
+    under Art. 110(3)): once a Money Bill passed by the House of the People is transmitted
+    to the Council of States and not returned within 14 days (`daysInRajyaSabha > 14`),
+    it is deemed passed by both Houses in the form passed by the House of the People,
+    without any act of the Council of States.
+    Verified against Constitution of India (2026 English ed.), Art. 109(1)-(5),
+    printed pp. 49-50 (PDF pp. 80-81) and Art. 110(3)-(4), printed p. 51 (PDF p. 82). -/
 theorem art110_money_bill_bypasses_rajya_sabha :
+    ∀ (days : Nat) (acc : RecommendationAcceptance), days > 14 →
+      let s : MoneyBillState :=
+        { route := .moneyBillCertifiedBySpeaker
+          daysInRajyaSabha := days
+          councilAction := .notReturned
+          lokSabhaAcceptance := acc
+          passedLokSabha := true }
+      moneyBillOutcome s = .passedInLokSabhaForm ∧ deemedPassedBothHouses s = true := by
+  intro days acc hDays
+  simp [moneyBillOutcome, deemedPassedBothHouses, hDays]
+
+/-- Non-triviality of the Art. 109 Money Bill model: when the Council of States returns
+    the Bill within 14 days with recommendations and the House of the People accepts them,
+    the Bill is deemed passed with those accepted amendments (Art. 109(3)). -/
+theorem art109_money_bill_recommendations_accepted :
     ∃ s : MoneyBillState,
       s.route = .moneyBillCertifiedBySpeaker ∧
-      s.rajyaSabhaConsent = false ∧
+      s.daysInRajyaSabha ≤ 14 ∧
+      s.councilAction = .returnedWithRecommendations ∧
+      s.lokSabhaAcceptance = .all ∧
+      moneyBillOutcome s = .passedWithAcceptedAmendments ∧
       deemedPassedBothHouses s = true := by
-  exact ⟨{ route := .moneyBillCertifiedBySpeaker, daysInRajyaSabha := 15, rajyaSabhaConsent := false, passedLokSabha := true }, rfl, rfl, by decide⟩
+  exact ⟨{ route := .moneyBillCertifiedBySpeaker
+           daysInRajyaSabha := 7
+           councilAction := .returnedWithRecommendations
+           lokSabhaAcceptance := .all
+           passedLokSabha := true },
+         rfl, by decide, rfl, rfl, rfl, rfl⟩
 
-/-- 3. Articles 123 / 213 unbounded Ordinance re-promulgation loop in bare text. -/
+/-- 3. Article 123 unbounded Ordinance re-promulgation loop in bare text.
+    This is a model of the bare text; it does not model judicial limits (e.g. the Supreme
+    Court's re-promulgation rulings), and it is a model-based reading (audit tier T4 for
+    this topic).
+    Verified against Constitution of India (2026 English ed.), Art. 123(1)-(2) & Explanation,
+    printed pp. 56-57 (PDF pp. 87-88). -/
 theorem art123_ordinance_repromulgation_unbounded :
-    ∀ n : Nat, ∃ s : OrdinanceState, s.promulgationCount = n + 1 ∧ ordinanceActiveInBareText s = true := by
+    ∀ n : Nat, ∃ s : OrdinanceState,
+      OrdinanceSteps n initialOrdinance s ∧
+      s.repromulgationCount = n ∧
+      ordinanceActiveInBareText s = true := by
   intro n
-  refine ⟨{ promulgationCount := n + 1, housesInSession := false, weeksSinceReassem := 0, passedAsAct := false }, rfl, ?_⟩
-  simp [ordinanceActiveInBareText]
+  induction n with
+  | zero =>
+    refine ⟨initialOrdinance, OrdinanceSteps.zero initialOrdinance, rfl, ?_⟩
+    decide
+  | succ k ih =>
+    rcases ih with ⟨s, hSteps, hCount, _hActive⟩
+    let sMid : OrdinanceState :=
+      { s with currentWeek := sixWeekStart s + 6, housesInSession := false }
+    let sNext : OrdinanceState :=
+      { repromulgationCount  := sMid.repromulgationCount + 1
+        promulgated          := true
+        housesInSession      := false
+        currentWeek          := 0
+        house1ReassemWeek    := 0
+        house2ReassemWeek    := 0
+        passedAsAct          := false
+        house1Disapproved    := false
+        house2Disapproved    := false
+        withdrawnByPresident := false }
+    have hLapse :
+        sMid = { s with currentWeek := sixWeekStart s + 6, housesInSession := false } := rfl
+    have hWithin : withinSixWeeks sMid = false := by
+      unfold withinSixWeeks
+      rw [show sMid.currentWeek - sixWeekStart sMid = 6 from
+        Nat.add_sub_cancel_left (sixWeekStart s) 6]
+      decide
+    have hNotActive : ordinanceActiveInBareText sMid = false := by
+      simp [ordinanceActiveInBareText, hWithin]
+    have hReprom : repromulgate sMid = some sNext := by
+      simp [repromulgate, sMid, sNext]
+    have hStep : OrdinanceStep s sNext :=
+      OrdinanceStep.lapseAndRepromulgate s sMid sNext hLapse hNotActive hReprom
+    refine ⟨sNext, OrdinanceSteps.succ hSteps hStep, ?_, ?_⟩
+    · simp [sNext, sMid, hCount]
+    · simp [sNext, ordinanceActiveInBareText, withinSixWeeks, sixWeekStart]
+
+/-- Non-triviality of the Art. 123 bare-text model: an active ordinance can end early
+    before six weeks expire, either by disapproving resolutions passed by both Houses
+    (Art. 123(2)(a)) or by withdrawal by the President (Art. 123(2)(b)). -/
+theorem art123_ordinance_ends_early_by_disapproval_or_withdrawal :
+    (∃ sDis : OrdinanceState,
+      OrdinanceStep initialOrdinance sDis ∧
+      sDis.house1Disapproved = true ∧ sDis.house2Disapproved = true ∧
+      ordinanceActiveInBareText sDis = false) ∧
+    (∃ sWd : OrdinanceState,
+      OrdinanceStep initialOrdinance sWd ∧
+      sWd.withdrawnByPresident = true ∧
+      ordinanceActiveInBareText sWd = false) := by
+  refine ⟨⟨_, OrdinanceStep.disapproveBothHouses initialOrdinance, rfl, rfl, by decide⟩,
+          ⟨_, OrdinanceStep.withdraw initialOrdinance, rfl, by decide⟩⟩
 
 /-- 4. Article 359(1) (44th Amendment) protects Arts. 20 & 21 from Emergency suspension. -/
 theorem art359_protects_art20_art21 :

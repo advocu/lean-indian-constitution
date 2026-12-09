@@ -17,17 +17,17 @@
     },
     {
       "id": "SM-110",
-      "mechanism": "Article 110(3) Money Bill Certification Finality",
+      "mechanism": "Article 109 / 110(3) Money Bill Certification & 14-Day Deeming Rule",
       "lean_theorem": "IndConst.Proofs.art110_money_bill_bypasses_rajya_sabha",
       "lean_aux": "IndConst.StateMachines.deemedPassedBothHouses",
-      "bare_text_finding": "Speaker certification under Art. 110(3) is declared 'final' and forces bicameral passage after 14 days regardless of Rajya Sabha objection.",
+      "bare_text_finding": "Speaker certification under Art. 110(3) is declared 'final', and under Art. 109(1)-(5) the Council of States can only make recommendations within 14 days (which the House of the People may accept or reject); if not returned within 14 days, the Bill is deemed passed by both Houses under Art. 109(5).",
       "judicial_patch": "Limited judicial review for fraud/constitutional colourability (Rojer Mathew v. South Indian Bank, 2019; referred to 7-judge bench)."
     },
     {
       "id": "SM-123",
       "mechanism": "Articles 123 & 213 Ordinance Re-Promulgation Loop",
       "lean_theorem": "IndConst.Proofs.art123_ordinance_repromulgation_unbounded",
-      "bare_text_finding": "Bare text allows unbounded sequential re-promulgation across parliamentary/assembly recesses without legislative enactment.",
+      "bare_text_finding": "Bare text (Art. 123(1)-(2)) allows unbounded sequential re-promulgation across parliamentary recesses without legislative enactment, even though an ordinance ceases to operate at six weeks from the later reassembly date, upon disapproving resolutions by both Houses, or upon presidential withdrawal (model-based reading, audit tier T4).",
       "judicial_patch": "D.C. Wadhwa v. State of Bihar (1987) & Krishna Kumar Singh v. State of Bihar (2017) holding re-promulgation a fraud on the Constitution."
     },
     {
