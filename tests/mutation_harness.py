@@ -176,7 +176,7 @@ def main() -> None:
         ("danglingTarget", '.danglingTarget "art/1" "art/21" "bad: target exists"', "danglingTarget pointing to existing art/21"),
         ("danglingTarget", '.danglingTarget "art/999" "art/998" "bad: source missing"', "danglingTarget with missing source"),
         ("inactiveTarget", '.inactiveTarget "art/1" "art/21" .omitted "bad: target inForce"', "inactiveTarget pointing to inForce art/21"),
-        ("inactiveTarget", '.inactiveTarget "art/370/cl/1" "art/238" .omitted "wrong status"', "inactiveTarget wrong status omitted vs repealed"),
+        ("inactiveTarget", '.inactiveTarget "art/370/cl/1" "art/238" .repealed "wrong status"', "inactiveTarget wrong status repealed vs omitted"),
         ("inactiveTarget", '.inactiveTarget "art/124/cl/2" "art/124A" .repealed "wrong status"', "inactiveTarget wrong status repealed vs judiciallyStruckDown"),
         ("inactiveTarget", '.inactiveTarget "art/372/cl/3" "art/382" .notYetCommenced "wrong status"', "inactiveTarget wrong status notYetCommenced vs omitted"),
         ("missingSubdiv", '.missingSubdiv "art/19/cl/2" "art/19" "art/19/cl/1/scl/a" "bad: child exists"', "missingSubdiv pointing to existing child"),

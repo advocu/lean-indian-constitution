@@ -209,7 +209,7 @@
       "parent_id": null,
       "designation": "VII",
       "title": "Part VII",
-      "status": "repealed",
+      "status": "omitted",
       "part_id": "part/VII",
       "provenance": {
         "page": 142,
@@ -22101,7 +22101,7 @@
       "parent_id": "part/VII",
       "designation": "238",
       "title": "Omitted.]",
-      "status": "repealed",
+      "status": "omitted",
       "part_id": "part/VII",
       "provenance": {
         "page": 142,
@@ -22109,9 +22109,9 @@
         "amendment_number": 7,
         "amendment_year": 1956,
         "amending_section": "s. 29 and Sch.",
-        "action_type": "repealed",
+        "action_type": "omitted",
         "effective_date": "1-11-1956",
-        "raw_footnote_text": "Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
+        "raw_footnote_text": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
       },
       "footnotes": [
         {

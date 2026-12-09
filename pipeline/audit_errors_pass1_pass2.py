@@ -198,15 +198,15 @@ def main() -> None:
     )
 
     add_fault(
-        "COI-010", "reference", "Repealed target reference (inactiveRef)", "Structural",
+        "COI-010", "reference", "Omitted target reference (inactiveRef)", "Structural",
         "Tier 1 — Proved in Lean 4", "IndConst.Proofs.fault_F_0010_holds",
         "art/370/cl/1", ["art/370/cl/1", "art/238"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
-        "Art. 370(1)(a) states 'the provisions of article 238 shall not apply', though Part VII / art. 238 was repealed in 1956 and art. 370 itself was superseded by C.O. 273 (Appendix III) in 2019.",
-        "Diglot Hindi prints the identical repealed reference to Article 238.",
+        "Art. 370(1)(a) states 'the provisions of article 238 shall not apply', though Part VII / art. 238 was omitted in 1956 and art. 370 itself was superseded by C.O. 273 (Appendix III) in 2019.",
+        "Diglot Hindi prints the identical omitted reference to Article 238.",
         "art/370/cl/1", "article 238",
-        "Article 370(1)(a) continues to exempt Jammu and Kashmir from article 238, even though article 238 (and all of Part VII) was repealed by the 7th Amendment Act, 1956.",
-        "Update article 370 alongside Appendix III (C.O. 273) and delete the dead reference to repealed article 238."
+        "Article 370(1)(a) continues to exempt Jammu and Kashmir from article 238, even though article 238 (and all of Part VII) was omitted by the 7th Amendment Act, 1956.",
+        "Update article 370 alongside Appendix III (C.O. 273) and delete the dead reference to omitted article 238."
     )
 
     add_fault(

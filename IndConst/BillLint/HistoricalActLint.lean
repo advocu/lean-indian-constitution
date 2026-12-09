@@ -42,7 +42,7 @@ theorem pre1956_is_clean : lintBill pre1956State = [] := by decide
 /-- Actual Seventh Amendment Act, 1956 (s. 29 & Sch.) patch: omitted those 6 Articles
     without cleaning up the 7 incoming cross-references. -/
 def seventhAmendment1956ActualOps : List PatchOp := [
-  .setNodeStatus "art/238" .repealed,
+  .omitNode "art/238",
   .omitNode "art/379",
   .omitNode "art/380",
   .omitNode "art/382",

@@ -105,7 +105,7 @@
     {
       "id": "part/VII",
       "part": "VII",
-      "status": "repealed",
+      "status": "omitted",
       "page": 142,
       "provenance": [
         {
@@ -19247,12 +19247,12 @@
       "part": "part/VII",
       "chapter": null,
       "title": "Omitted.]",
-      "status": "repealed",
+      "status": "omitted",
       "page_start": 142,
       "page_end": 142,
-      "operative_text": "[238. Provisions in Part B of the First Schedule.—Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
-      "raw_clean_text": "[Part VII / Art. 238 omitted/repealed]",
-      "annotated_text": "[Part VII / Art. 238 omitted/repealed]",
+      "operative_text": "[238. Provisions in Part B of the First Schedule.—Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
+      "raw_clean_text": "[Part VII / Art. 238 omitted]",
+      "annotated_text": "[Part VII / Art. 238 omitted]",
       "subdivisions": {
         "clauses": [],
         "sub_clauses": [],
@@ -19289,9 +19289,9 @@
         "amendment_number": 7,
         "amendment_year": 1956,
         "amending_section": "s. 29 and Sch.",
-        "action_type": "repealed",
+        "action_type": "omitted",
         "effective_date": "1-11-1956",
-        "raw_footnote_text": "Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
+        "raw_footnote_text": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
       }
     },
     {

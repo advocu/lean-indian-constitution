@@ -786,7 +786,8 @@ def main() -> None:
             current_chapter = None
             if p_id not in seen_parts:
                 seen_parts.add(p_id)
-                p_status = "repealed" if p_id == "VII" else "inForce"
+                # PDF p142 / printed p111: PART VII omitted by 7th Amendment Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)
+                p_status = "omitted" if p_id == "VII" else "inForce"
                 parts.append({
                     "id": f"part/{p_id}",
                     "part": p_id,
@@ -831,11 +832,11 @@ def main() -> None:
     # Extract each article's lines
     for i, (line_idx, art_id, part_id, chap_id) in enumerate(art_starts):
         if art_id == "238":
-            # Repealed Part VII / Art 238 tombstone
+            # PDF p142 / printed p111: Omitted Part VII / Art. 238 tombstone (7th Amendment Act, 1956, s. 29 and Sch., w.e.f. 1-11-1956)
             l = art_region[line_idx]
             prov = [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]]
             omit_prov_238 = parse_footnote_provenance(
-                "Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+                "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
                 "",
                 l["page"],
             )
@@ -845,12 +846,12 @@ def main() -> None:
                 "part": f"part/{part_id}",
                 "chapter": chap_id,
                 "title": toc_art_meta[art_id]["title"],
-                "status": "repealed",
+                "status": "omitted",
                 "page_start": l["page"],
                 "page_end": l["page"],
-                "operative_text": "[238. Provisions in Part B of the First Schedule.—Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
-                "raw_clean_text": "[Part VII / Art. 238 omitted/repealed]",
-                "annotated_text": "[Part VII / Art. 238 omitted/repealed]",
+                "operative_text": "[238. Provisions in Part B of the First Schedule.—Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
+                "raw_clean_text": "[Part VII / Art. 238 omitted]",
+                "annotated_text": "[Part VII / Art. 238 omitted]",
                 "subdivisions": {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []},
                 "provenance": prov,
                 "own_footnotes": prov,
