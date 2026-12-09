@@ -312,10 +312,16 @@ def main() -> None:
         "title": "Formal Verification of the Constitution of India in Lean 4",
         "subtitle": "An exhaustive, kernel-checked structural and logical audit of all 506 Articles, 12 Schedules, and 3 Appendices",
         "version": "1.0.0",
-        "generated_at": "2026-12-09T20:05:00+05:30",
+        "generated_at": "2026-12-09T21:30:00+05:30",
         "seo": {
             "title": "Debugging the Constitution of India in Lean 4 | Formal Legal Verification",
-            "description": "100% of the Constitution of India (2026 edition) formalized in Lean 4: 3,137 provision nodes, 1,764 typed rules, 240/240 proof mutants rejected, and 50 verified constitutional defects.",
+            "description": (
+                f"100% of the Constitution of India (2026 edition) formalized in Lean 4: "
+                f"{summary_metrics['structural_counts']['total_lean_provision_nodes']:,} provision nodes, "
+                f"{summary_metrics['typed_rules_and_quotes']['total_typed_rules']:,} typed rules, "
+                f"{summary_metrics['verification_gates']['mutants_rejected']}/{summary_metrics['verification_gates']['mutants_total']} proof mutants rejected, "
+                f"and {summary_metrics['fault_summary']['total_confirmed_faults']} verified constitutional defects."
+            ),
             "keywords": ["Constitution of India", "Lean 4", "Formal Verification", "Computational Law", "Indian Constitutional Law"],
         },
         "routes": [
@@ -346,6 +352,7 @@ def main() -> None:
         ],
         "github_release": {
             "repo_name": "lean-indian-constitution",
+            "repo_url": "https://github.com/advocu/lean-indian-constitution",
             "license": "MIT",
             "lean_toolchain": "leanprover/lean4:v4.33.0",
             "build_command": "./tools/build-all.sh",
