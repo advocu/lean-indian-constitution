@@ -317,6 +317,15 @@ def _format_part_title(raw_heading: str) -> str:
     return " ".join(out)
 
 
+def _clean_article_title(raw_title: str) -> str:
+    """Strip trailing omission marker and brackets from a TOC article title."""
+    title = raw_title.strip()
+    if re.fullmatch(r"Omitted\.?\]?", title):
+        return "Omitted"
+    cleaned = re.sub(r"\s*[—\u23af–-]+\s*Omitted\.?\]?$", "", title).strip()
+    return cleaned or title
+
+
 def extract_toc(doc: pymupdf.Document) -> dict:
     """Parse Table of Contents (pages 4..31, 0-indexed 3..30) using visual row order."""
     skip_text = {"THE CONSTITUTION OF INDIA", "CONTENTS", "ARTICLES", "Contents", "SCHEDULES", "APPENDICES"}
@@ -453,7 +462,7 @@ def extract_toc(doc: pymupdf.Document) -> dict:
                         "article": am.group(2),
                         "part": current_part,
                         "omitted_in_toc": omitted,
-                        "title": am.group(3).strip(),
+                        "title": _clean_article_title(am.group(3)),
                     })
 
     return {

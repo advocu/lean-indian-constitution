@@ -6,6 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NODES_PATH = ROOT / "sources" / "normalized" / "references_and_nodes.json"
+AST_PATH = ROOT / "sources" / "normalized" / "constitution_ast.json"
+SCHEDULE_UNIT_LEVELS = {"scheduleEntry", "schedulePara", "scheduleForm", "scheduleSection"}
 
 
 def main() -> None:
@@ -32,18 +34,47 @@ def main() -> None:
     # Explicit spot checks
     if by_id["art/18"]["title"].strip() != "Abolition of titles.":
         errors.append(f"art/18: expected 'Abolition of titles.', got {by_id['art/18']['title']!r}")
+    if by_id["art/238"]["title"].strip() != "Omitted":
+        errors.append(f"art/238: expected 'Omitted', got {by_id['art/238']['title']!r}")
     for aid in ("art/218", "art/330", "art/332", "art/334"):
         if not by_id[aid]["title"].strip():
             errors.append(f"{aid}: expected non-empty title")
     if "women" not in by_id["art/330A"]["title"].lower():
         errors.append(f"art/330A: expected title to mention 'women', got {by_id['art/330A']['title']!r}")
 
+    # Node-wide title checks on references_and_nodes.json
+    for n in nodes:
+        nid = n["id"]
+        ntitle = n["title"].strip()
+        if not ntitle:
+            errors.append(f"{nid}: empty title")
+            continue
+        if ntitle.endswith("Omitted.]") or ntitle.endswith("Omitted]"):
+            errors.append(f"{nid}: title ends with Omitted bracket: {ntitle!r}")
+        if n["level"] not in SCHEDULE_UNIT_LEVELS and ntitle == nid:
+            errors.append(f"{nid}: title equals node id: {ntitle!r}")
+
+    # Schedule-unit title checks on constitution_ast.json (title != id, literal substring of text)
+    ast = json.loads(AST_PATH.read_text(encoding="utf-8"))
+    sch_units = [u for s in ast["schedules"] for u in s["units"]]
+    for u in sch_units:
+        uid = u["id"]
+        utitle = u.get("title", "").strip()
+        utext = u.get("text", "")
+        if not utitle:
+            errors.append(f"{uid}: empty schedule-unit title")
+            continue
+        if utitle == uid:
+            errors.append(f"{uid}: schedule-unit title equals node id")
+        if utitle not in utext:
+            errors.append(f"{uid}: schedule-unit title {utitle!r} not found in text {utext[:100]!r}")
+
     if errors:
         for e in errors:
             print(f"FAIL: {e}", file=sys.stderr)
         sys.exit(1)
 
-    print(f"Checked {len(articles)} article titles: OK")
+    print(f"Checked {len(articles)} article titles, {len(nodes)} nodes, {len(sch_units)} schedule units: OK")
 
 
 if __name__ == "__main__":

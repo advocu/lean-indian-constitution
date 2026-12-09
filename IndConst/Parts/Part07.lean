@@ -9,7 +9,7 @@ namespace IndConst.Parts.Part07
 
 def nodes : List ProvisionNode := [
   { id := "part/VII", level := .part, parentId := none, designation := "VII", title := "The States in Part B of the First Schedule", status := .omitted, partId := some "part/VII", provenance := { originKind := .amendmentAct, amendmentNumber := some 7, year := 1956, amendingSection := "s. 29 and Sch.", actionType := .omitted, effectiveDate := "1-11-1956", rawFootnote := "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)" } },
-  { id := "art/238", level := .article, parentId := some "part/VII", designation := "238", title := "Omitted.]", status := .omitted, partId := some "part/VII", provenance := { originKind := .amendmentAct, amendmentNumber := some 7, year := 1956, amendingSection := "s. 29 and Sch.", actionType := .omitted, effectiveDate := "1-11-1956", rawFootnote := "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)." } }
+  { id := "art/238", level := .article, parentId := some "part/VII", designation := "238", title := "Omitted", status := .omitted, partId := some "part/VII", provenance := { originKind := .amendmentAct, amendmentNumber := some 7, year := 1956, amendingSection := "s. 29 and Sch.", actionType := .omitted, effectiveDate := "1-11-1956", rawFootnote := "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)." } }
 ]
 
 def validRefs : List CrossRef := [

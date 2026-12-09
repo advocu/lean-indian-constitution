@@ -594,6 +594,30 @@ def unit_has_omit_footnote(
     return False
 
 
+def _derive_schedule_unit_title(uid: str, text: str) -> str:
+    """Derive a schedule unit's title strictly as a literal substring of its own text."""
+    if "/para/" in uid:
+        hm = re.match(r"^\s*[\[\*\s]*\d+[A-Z]*\.?\s*\]*\s*([^—\u23af\n]+?)\.(?:\]|)\s*[—\u23af]+", text)
+        if hm:
+            heading = hm.group(1).strip()
+            if heading and heading in text:
+                return heading
+
+    if "/form/" in uid:
+        rest = re.sub(r"^\s*\[+", "", text).strip()
+    else:
+        rest = re.sub(r"^\s*[\[\*\s]*(?:\d+[A-Z]*\.?\]?\s*)+", "", text).strip()
+    if not rest or rest not in text:
+        rest = text.strip()
+
+    if len(rest) <= 80:
+        return rest
+    cut = rest[:80]
+    if not rest[80].isspace() and " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    return cut or rest[:80]
+
+
 def parse_schedule(
     sch_num: int,
     sch_name: str,
@@ -908,6 +932,7 @@ def parse_schedule(
     # Clean unit texts
     for u in units:
         u["text"] = re.sub(r"\s+", " ", u["text"]).strip()
+        u["title"] = _derive_schedule_unit_title(u["id"], u["text"])
         if "status" not in u:
             u["status"] = "judiciallyStruckDown" if u["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
         if u["status"] == "inForce" and is_star_only_body(u["text"]):

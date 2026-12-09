@@ -26,7 +26,7 @@
       "id": "art/2A",
       "article": "2A",
       "part": "part/I",
-      "title": "Sikkim to be associated with the Union.—Omitted.]",
+      "title": "Sikkim to be associated with the Union.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -313,7 +313,7 @@
       "id": "art/31",
       "article": "31",
       "part": "part/III",
-      "title": "Compulsory acquisition of property —Omitted.]",
+      "title": "Compulsory acquisition of property",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -351,7 +351,7 @@
       "id": "art/31D",
       "article": "31D",
       "part": "part/III",
-      "title": "Saving of laws in respect of anti-national activities.—Omitted.]",
+      "title": "Saving of laws in respect of anti-national activities.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -369,7 +369,7 @@
       "id": "art/32A",
       "article": "32A",
       "part": "part/III",
-      "title": "Constitutional validity of State laws not to be considered in proceedings under article 32.—Omitted.]",
+      "title": "Constitutional validity of State laws not to be considered in proceedings under article 32.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -1368,7 +1368,7 @@
       "id": "art/131A",
       "article": "131A",
       "part": "part/V",
-      "title": "Exclusive jurisdiction of the Supreme Court in regard to questions as to constitutional validity of Central laws.⎯Omitted.]",
+      "title": "Exclusive jurisdiction of the Supreme Court in regard to questions as to constitutional validity of Central laws.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -1514,7 +1514,7 @@
       "id": "art/144A",
       "article": "144A",
       "part": "part/V",
-      "title": "Special provisions as to disposal of questions relating to constitutional validity of laws.⎯Omitted.]",
+      "title": "Special provisions as to disposal of questions relating to constitutional validity of laws.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -2299,7 +2299,7 @@
       "id": "art/226A",
       "article": "226A",
       "part": "part/VI",
-      "title": "Constitutional validity of Central laws not to be considered in proceedings under article 226.⎯Omitted.]",
+      "title": "Constitutional validity of Central laws not to be considered in proceedings under article 226.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -2329,7 +2329,7 @@
       "id": "art/228A",
       "article": "228A",
       "part": "part/VI",
-      "title": "Special provisions as to disposal of questions relating to constitutional validity of State laws.⎯Omitted.]",
+      "title": "Special provisions as to disposal of questions relating to constitutional validity of State laws.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -2430,7 +2430,7 @@
       "id": "art/238",
       "article": "238",
       "part": "part/VII",
-      "title": "Omitted.]",
+      "title": "Omitted",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -2504,7 +2504,7 @@
       "id": "art/242",
       "article": "242",
       "part": "part/VIII",
-      "title": "Coorg.⎯Omitted.]",
+      "title": "Coorg.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3114,7 +3114,7 @@
       "id": "art/257A",
       "article": "257A",
       "part": "part/XI",
-      "title": "Assistance to States by deployment of armed forces or other forces of the Union.⎯Omitted.]",
+      "title": "Assistance to States by deployment of armed forces or other forces of the Union.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3141,7 +3141,7 @@
       "id": "art/259",
       "article": "259",
       "part": "part/XI",
-      "title": "Armed Forces in States in Part B of the First Schedule.⎯ Omitted.]",
+      "title": "Armed Forces in States in Part B of the First Schedule.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3231,7 +3231,7 @@
       "id": "art/268A",
       "article": "268A",
       "part": "part/XII",
-      "title": "Service tax levied by Union and collected by the Union and the States.⎯Omitted.]",
+      "title": "Service tax levied by Union and collected by the Union and the States.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3276,7 +3276,7 @@
       "id": "art/272",
       "article": "272",
       "part": "part/XII",
-      "title": "Taxes which are levied and collected by the Union and may be distributed between the Union and the States.⎯Omitted.]",
+      "title": "Taxes which are levied and collected by the Union and may be distributed between the Union and the States.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3332,7 +3332,7 @@
       "id": "art/278",
       "article": "278",
       "part": "part/XII",
-      "title": "Agreement with States in Part B of the First Schedule with regard to certain financial matters.⎯Omitted.]",
+      "title": "Agreement with States in Part B of the First Schedule with regard to certain financial matters.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3467,7 +3467,7 @@
       "id": "art/291",
       "article": "291",
       "part": "part/XII",
-      "title": "Privy purse sums of Rulers.⎯Omitted.]",
+      "title": "Privy purse sums of Rulers.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3613,7 +3613,7 @@
       "id": "art/306",
       "article": "306",
       "part": "part/XIII",
-      "title": "Power of certain States in Part B of the First Schedule to impose restrictions on trade and commerce.⎯Omitted]",
+      "title": "Power of certain States in Part B of the First Schedule to impose restrictions on trade and commerce.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -3700,7 +3700,7 @@
       "id": "art/314",
       "article": "314",
       "part": "part/XIV",
-      "title": "Provision for protection of existing officers of certain services.⎯ Omitted.]",
+      "title": "Provision for protection of existing officers of certain services.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -3872,7 +3872,7 @@
       "id": "art/329A",
       "article": "329A",
       "part": "part/XV",
-      "title": "Special provision as to elections to Parliament in the case of Prime Minister and Speaker.⎯Omitted.]",
+      "title": "Special provision as to elections to Parliament in the case of Prime Minister and Speaker.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -4247,7 +4247,7 @@
       "id": "art/359A",
       "article": "359A",
       "part": "part/XVIII",
-      "title": "Application of this Part to the State of Punjab.⎯Omitted.]",
+      "title": "Application of this Part to the State of Punjab.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4292,7 +4292,7 @@
       "id": "art/362",
       "article": "362",
       "part": "part/XIX",
-      "title": "Rights and privileges of Rulers of Indian States.⎯Omitted.]",
+      "title": "Rights and privileges of Rulers of Indian States.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4587,7 +4587,7 @@
       "id": "art/379",
       "article": "379",
       "part": "part/XXI",
-      "title": "Provisions as to provisional Parliament and the Speaker and Deputy Speaker thereof.⎯Omitted.]",
+      "title": "Provisions as to provisional Parliament and the Speaker and Deputy Speaker thereof.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -4598,7 +4598,7 @@
       "id": "art/380",
       "article": "380",
       "part": "part/XXI",
-      "title": "Provision as to President.⎯ Omitted.]",
+      "title": "Provision as to President.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -4609,7 +4609,7 @@
       "id": "art/381",
       "article": "381",
       "part": "part/XXI",
-      "title": "Council of Ministers of the President.⎯Omitted.]",
+      "title": "Council of Ministers of the President.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4618,7 +4618,7 @@
       "id": "art/382",
       "article": "382",
       "part": "part/XXI",
-      "title": "Provisions as to provisional Legislatures for States in Part A of the First Schedule. ⎯ Omitted.]",
+      "title": "Provisions as to provisional Legislatures for States in Part A of the First Schedule.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -4630,7 +4630,7 @@
       "id": "art/383",
       "article": "383",
       "part": "part/XXI",
-      "title": "Provision as to Governors of Provinces. ⎯Omitted.]",
+      "title": "Provision as to Governors of Provinces.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4639,7 +4639,7 @@
       "id": "art/384",
       "article": "384",
       "part": "part/XXI",
-      "title": "Council of Ministers of the Governors.⎯Omitted.]",
+      "title": "Council of Ministers of the Governors.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4648,7 +4648,7 @@
       "id": "art/385",
       "article": "385",
       "part": "part/XXI",
-      "title": "Provision as to provisional Legislatures in States in Part B of the First Schedule.⎯Omitted.]",
+      "title": "Provision as to provisional Legislatures in States in Part B of the First Schedule.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4657,7 +4657,7 @@
       "id": "art/386",
       "article": "386",
       "part": "part/XXI",
-      "title": "Council of Ministers for States in Part B of the First Schedule. ⎯ Omitted.]",
+      "title": "Council of Ministers for States in Part B of the First Schedule.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4666,7 +4666,7 @@
       "id": "art/387",
       "article": "387",
       "part": "part/XXI",
-      "title": "Special provision as to determination of population for the purposes of certain elections.⎯Omitted.]",
+      "title": "Special provision as to determination of population for the purposes of certain elections.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4675,7 +4675,7 @@
       "id": "art/388",
       "article": "388",
       "part": "part/XXI",
-      "title": "Provisions as to the filling of casual vacancies in the provisional Parliament and provisional Legislatures of the States. ⎯ Omitted.]",
+      "title": "Provisions as to the filling of casual vacancies in the provisional Parliament and provisional Legislatures of the States.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
@@ -4686,7 +4686,7 @@
       "id": "art/389",
       "article": "389",
       "part": "part/XXI",
-      "title": "Provision as to Bills pending in the Dominion Legislatures and in the Legislatures of Provinces and Indian States.⎯Omitted.]",
+      "title": "Provision as to Bills pending in the Dominion Legislatures and in the Legislatures of Provinces and Indian States.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4695,7 +4695,7 @@
       "id": "art/390",
       "article": "390",
       "part": "part/XXI",
-      "title": "Money received or raised or expenditure incurred between the commencement of the Constitution and the 31st day of March, 1950. ⎯Omitted.]",
+      "title": "Money received or raised or expenditure incurred between the commencement of the Constitution and the 31st day of March, 1950.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": []
@@ -4704,7 +4704,7 @@
       "id": "art/391",
       "article": "391",
       "part": "part/XXI",
-      "title": "Power of the President to amend the First and Fourth Schedules in certain contingencies.⎯Omitted.]",
+      "title": "Power of the President to amend the First and Fourth Schedules in certain contingencies.",
       "status": "omitted",
       "health": "tombstone",
       "fault_ids": [
