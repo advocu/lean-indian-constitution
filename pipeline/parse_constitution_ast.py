@@ -363,7 +363,70 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
     }
 
 
-def parse_schedule(sch_num: int, sch_name: str, lines: list[dict], toc_summary: str) -> dict:
+def is_star_only_body(unit_text: str) -> bool:
+    """Return True if unit_text, after stripping footnote markers, brackets, and leading label, is only asterisks."""
+    t = re.sub(r"⟪fn:[^⟫]+⟫", "", unit_text)
+    t = t.replace("[", "").replace("]", "").strip()
+    t = re.sub(r"^(?:\(\d+[A-Z]*\)|\([a-z]{1,2}\)|\([ivx]+\)|\d+[A-Z]*\.)\s*", "", t)
+    t = re.sub(r"\s+", "", t)
+    return bool(t) and all(ch == "*" for ch in t)
+
+
+def _unit_name_pattern(unit_id: str) -> str | None:
+    """Build a case-insensitive regex matching how footnotes name unit_id."""
+    parts = unit_id.split("/")
+    if len(parts) >= 2 and parts[-2] == "cl":
+        return rf"(?:cl\.|clause)\s*\({re.escape(parts[-1])}\)"
+    if len(parts) >= 2 and parts[-2] == "scl":
+        return rf"(?:sub-clause|scl\.|entry)\s*\({re.escape(parts[-1])}\)"
+    if len(parts) >= 2 and parts[-2] == "item":
+        return rf"(?:item)\s*\({re.escape(parts[-1])}\)"
+    if len(parts) >= 2 and parts[-2] == "para":
+        return rf"(?:paragraph|para\.?)\s*{re.escape(parts[-1])}\b"
+    if len(parts) >= 2 and parts[-2] == "entry":
+        return rf"(?:entry|serial\s+number)\s*{re.escape(parts[-1])}\b"
+    return None
+
+
+def unit_has_omit_footnote(
+    unit_id: str,
+    unit_text: str,
+    lines: list[dict],
+    page_fn_map: dict[int, dict[str, dict]],
+) -> bool:
+    """Check whether the footnote attached to this unit (or naming it on the same page) mentions 'omitted'."""
+    target = re.sub(r"[\[\]\s]+", "", re.sub(r"⟪fn:[^⟫]+⟫", "", unit_text))
+    matched_lines = [l for l in lines if re.sub(r"[\[\]\s]+", "", l["clean"]) == target]
+    if not matched_lines:
+        matched_lines = [l for l in lines if target and target in re.sub(r"[\[\]\s]+", "", l["clean"])]
+
+    for l in matched_lines:
+        pg = l["page"]
+        pg_fns = page_fn_map.get(pg, {})
+        for m in l["markers"]:
+            fn = pg_fns.get(m)
+            if fn and "omitted" in fn["raw_footnote_text"].lower():
+                return True
+
+    # Fallback: unlinked footnote on the matched line's page that names the unit
+    unit_pat = _unit_name_pattern(unit_id)
+    if unit_pat:
+        pages = {l["page"] for l in matched_lines}
+        for pg in pages:
+            for fn in page_fn_map.get(pg, {}).values():
+                raw_fn = fn["raw_footnote_text"]
+                if "omitted" in raw_fn.lower() and re.search(unit_pat, raw_fn, re.IGNORECASE):
+                    return True
+    return False
+
+
+def parse_schedule(
+    sch_num: int,
+    sch_name: str,
+    lines: list[dict],
+    toc_summary: str,
+    page_fn_map: dict[int, dict[str, dict]] | None = None,
+) -> dict:
     """Parse an individual Schedule into header citations, sub-units/entries, and full text."""
     clean_lines = [l["clean"] for l in lines if l["clean"].strip()]
     annot_lines = [l["annotated"] for l in lines if l["annotated"].strip()]
@@ -507,6 +570,11 @@ def parse_schedule(sch_num: int, sch_name: str, lines: list[dict], toc_summary: 
         u["text"] = re.sub(r"\s+", " ", u["text"]).strip()
         if "status" not in u:
             u["status"] = "judiciallyStruckDown" if u["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+        if u["status"] == "inForce" and is_star_only_body(u["text"]):
+            if page_fn_map and unit_has_omit_footnote(u["id"], u["text"], lines, page_fn_map):
+                u["status"] = "omitted"
+            else:
+                print(f"STAR_BODY_NO_OMIT_FOOTNOTE {u['id']}")
 
     return {
         "id": f"sch/{sch_num}",
@@ -702,23 +770,30 @@ def main() -> None:
         # PDF p262 / printed p231, C.O. 273, w.e.f. 6-8-2019: all clauses of Art. 370 ceased to operate
         # while art/370 itself remains inForce in its substituted form.
         default_subdiv_status = "ceasedToOperate" if art_id == "370" else "inForce"
+
+        def resolve_subdiv_status(uid: str, utext: str) -> str:
+            if uid in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
+                return "judiciallyStruckDown"
+            if default_subdiv_status == "inForce" and is_star_only_body(utext):
+                if unit_has_omit_footnote(uid, utext, slice_lines, page_fn_map):
+                    return "omitted"
+                print(f"STAR_BODY_NO_OMIT_FOOTNOTE {uid}")
+            return default_subdiv_status
+
         for cl in subdivs["clauses"]:
-            if cl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
-                cl["status"] = "judiciallyStruckDown"
-            else:
-                cl["status"] = default_subdiv_status
+            cl["status"] = resolve_subdiv_status(cl["id"], cl["text"])
             for it in cl.get("items", []):
-                it["status"] = default_subdiv_status
+                it["status"] = resolve_subdiv_status(it["id"], it["text"])
             for scl in cl["sub_clauses"]:
-                scl["status"] = "judiciallyStruckDown" if scl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
+                scl["status"] = resolve_subdiv_status(scl["id"], scl["text"])
                 for it in scl.get("items", []):
-                    it["status"] = default_subdiv_status
+                    it["status"] = resolve_subdiv_status(it["id"], it["text"])
             for pv in cl["provisos"]:
-                pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
+                pv["status"] = resolve_subdiv_status(pv["id"], pv["text"])
             for ex in cl.get("explanations", []):
-                ex["status"] = default_subdiv_status
+                ex["status"] = resolve_subdiv_status(ex["id"], ex["text"])
         for pv in subdivs["provisos"]:
-            pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
+            pv["status"] = resolve_subdiv_status(pv["id"], pv["text"])
 
         articles.append({
             "id": f"art/{art_id}",
@@ -753,7 +828,7 @@ def main() -> None:
     for i, (s_idx, s_num, s_name) in enumerate(sch_starts):
         e_idx = sch_starts[i + 1][0] if i + 1 < len(sch_starts) else len(sch_region)
         s_lines = sch_region[s_idx:e_idx]
-        sch_obj = parse_schedule(s_num, s_name, s_lines, toc_sch_map.get(s_num, ""))
+        sch_obj = parse_schedule(s_num, s_name, s_lines, toc_sch_map.get(s_num, ""), page_fn_map)
         prov = []
         seen_fn = set()
         for l in s_lines:

@@ -6502,7 +6502,7 @@
       "parent_id": "art/77",
       "designation": "4",
       "title": "(4)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/V",
       "provenance": {
         "page": 66,
@@ -19251,7 +19251,7 @@
       "parent_id": "art/240/cl/1",
       "designation": "f",
       "title": "(f)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/VIII",
       "provenance": {
         "page": 148,
@@ -19270,7 +19270,7 @@
       "parent_id": "art/240/cl/1",
       "designation": "g",
       "title": "(g)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/VIII",
       "provenance": {
         "page": 148,
@@ -27119,7 +27119,7 @@
       "parent_id": "art/286",
       "designation": "3",
       "title": "(3)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/XII",
       "provenance": {
         "page": 195,
@@ -35155,7 +35155,7 @@
       "parent_id": "art/360",
       "designation": "5",
       "title": "(5)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/XVIII",
       "provenance": {
         "page": 248,
@@ -42086,7 +42086,7 @@
       "parent_id": "sch/6",
       "designation": "18",
       "title": "sch/6/para/18",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": null,
       "provenance": {
         "origin_kind": "original1950",

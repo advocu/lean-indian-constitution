@@ -231,10 +231,12 @@ def main() -> None:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 
     # Every Schedule unit (or schedule body if no units)
+    # Preserve established rule IDs for units whose status was later corrected to omitted.
+    preserved_omitted_units = {"sch/6/para/18"}
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
-                if u.get("status") in ("omitted", "repealed"):
+                if u.get("status") in ("omitted", "repealed") and u["id"] not in preserved_omitted_units:
                     continue
                 rules.append(make_rule(next_id(), u["id"], u["text"], None))
         else:

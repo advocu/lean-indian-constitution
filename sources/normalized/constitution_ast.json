@@ -5228,7 +5228,7 @@
             "items": [],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -16025,14 +16025,14 @@
                 "label": "(f)",
                 "text": "(f) * * *",
                 "items": [],
-                "status": "inForce"
+                "status": "omitted"
               },
               {
                 "id": "art/240/cl/1/scl/g",
                 "label": "(g)",
                 "text": "(g) * * *",
                 "items": [],
-                "status": "inForce"
+                "status": "omitted"
               }
             ],
             "items": [],
@@ -22187,7 +22187,7 @@
             "items": [],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -28563,7 +28563,7 @@
             "items": [],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -34414,7 +34414,7 @@
           "id": "sch/6/para/18",
           "para": "18",
           "text": "[18.* * * * *]",
-          "status": "inForce"
+          "status": "omitted"
         },
         {
           "id": "sch/6/para/19",

@@ -1014,8 +1014,8 @@ def constitutionIndex : IndexTree :=
                     (.node "art/240/cl/1/scl/d" .inForce .subClause
                       (.node "art/240/cl/1/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/240/cl/1/scl/g" .inForce .subClause
-                      (.node "art/240/cl/1/scl/f" .inForce .subClause .leaf .leaf)
+                    (.node "art/240/cl/1/scl/g" .omitted .subClause
+                      (.node "art/240/cl/1/scl/f" .omitted .subClause .leaf .leaf)
                       (.leaf))))
                 (.node "art/242" .omitted .article
                   (.node "art/241/cl/2" .inForce .clause
@@ -1697,7 +1697,7 @@ def constitutionIndex : IndexTree :=
                       (.node "art/286/cl/1/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))
                     (.node "art/287" .inForce .article
-                      (.node "art/286/cl/3" .inForce .clause .leaf .leaf)
+                      (.node "art/286/cl/3" .omitted .clause .leaf .leaf)
                       (.leaf)))
                   (.node "art/288/cl/1" .inForce .clause
                     (.node "art/288" .inForce .article
@@ -2366,7 +2366,7 @@ def constitutionIndex : IndexTree :=
                 (.node "art/361/cl/2" .inForce .clause
                   (.node "art/361/cl/1" .inForce .clause
                     (.node "art/361" .inForce .article
-                      (.node "art/360/cl/5" .inForce .clause .leaf .leaf)
+                      (.node "art/360/cl/5" .omitted .clause .leaf .leaf)
                       (.leaf))
                     (.node "art/361/cl/1/proviso/2" .inForce .proviso
                       (.node "art/361/cl/1/proviso/1" .inForce .proviso .leaf .leaf)
@@ -2970,7 +2970,7 @@ def constitutionIndex : IndexTree :=
                     (.node "art/76/cl/2" .inForce .clause
                       (.node "art/76/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/77/cl/4" .inForce .clause
+                (.node "art/77/cl/4" .omitted .clause
                   (.node "art/77/cl/1" .inForce .clause
                     (.node "art/77" .inForce .article
                       (.node "art/76/cl/4" .inForce .clause .leaf .leaf)
@@ -3376,7 +3376,7 @@ def constitutionIndex : IndexTree :=
                     (.node "sch/6/para/13" .inForce .schedulePara
                       (.node "sch/6/para/12B" .inForce .schedulePara .leaf .leaf)
                       (.leaf))
-                    (.node "sch/6/para/18" .inForce .schedulePara
+                    (.node "sch/6/para/18" .omitted .schedulePara
                       (.node "sch/6/para/17" .inForce .schedulePara .leaf .leaf)
                       (.leaf)))
                   (.node "sch/6/para/20A" .inForce .schedulePara
