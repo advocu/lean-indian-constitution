@@ -186,11 +186,18 @@ def extract_definition_info(text: str) -> tuple[str | None, str | None]:
     return term, scope
 
 
-def make_rule(rule_id: str, source_prov: str, text: str, part_id: str | None) -> dict:
+def make_rule(
+    rule_id: str,
+    source_prov: str,
+    text: str,
+    part_id: str | None,
+    *,
+    notes: str | None = None,
+) -> dict:
     clean_text = re.sub(r"\s+", " ", text).strip()
     quote = clean_text[:320]
     def_term, def_scope = extract_definition_info(clean_text)
-    return {
+    rule = {
         "rule_id": rule_id,
         "source_provision": source_prov,
         "actor": detect_actor(clean_text),
@@ -204,6 +211,9 @@ def make_rule(rule_id: str, source_prov: str, text: str, part_id: str | None) ->
         "definition_scope": def_scope,
         "verbatim_quote": quote,
     }
+    if notes is not None:
+        rule["notes"] = notes
+    return rule
 
 
 def is_star_only_clause(text: str) -> bool:
@@ -227,7 +237,8 @@ def main() -> None:
 
     # Policy: typed rules are generated only for inForce sources; omitted, ceasedToOperate and judiciallyStruckDown sources get none.
     # Keep established rule ID slots and merged star-only quotes unchanged.
-    # PDF p262 / printed p231, C.O. 273: Art. 370 clauses are ceasedToOperate; consume their IDs without emitting rules.
+    # PDF p262 / printed p231, C.O. 273: art/370 itself is inForce (live text in C.O. 273 declaration, emitted below);
+    # its clauses (art/370/cl/1..3) are ceasedToOperate, so consume their IDs without emitting rules.
     # PDF p89-90 / printed p58-59 (art/124A-C), p260 / printed p229 (art/368(4),(5)), p379 / printed p348 (sch/10 para 7): judiciallyStruckDown.
     id_slot_articles = {"art/124A", "art/124B", "art/124C"}
     id_slot_clauses = {
@@ -276,6 +287,26 @@ def main() -> None:
     # Every Appendix
     for ap in ast["appendices"]:
         rules.append(make_rule(next_id(), ap["id"], ap["operative_text"], None))
+
+    # Live Art. 370 text from C.O. 273 (2019) declaration in art/370 footnote "**",
+    # appended at the end so no existing rule IDs are shifted.
+    art370_node = next(a for a in ast["articles"] if a["id"] == "art/370")
+    co273_fn = next(
+        fn for fn in art370_node["own_footnotes"]
+        if fn.get("marker") == "**" and "C.O. 273" in fn.get("raw_footnote_text", "")
+    )
+    m370 = re.search(r"“([^”]+)”", co273_fn["raw_footnote_text"])
+    if not m370:
+        raise ValueError("Could not extract live Art. 370 quote from C.O. 273 footnote")
+    rules.append(
+        make_rule(
+            next_id(),
+            "art/370",
+            m370.group(1),
+            art370_node["part"],
+            notes="C.O. 273 (2019), declaration under art 370(3); PDF p262/printed p231",
+        )
+    )
 
     by_mod: dict[str, int] = {}
     by_actor: dict[str, int] = {}

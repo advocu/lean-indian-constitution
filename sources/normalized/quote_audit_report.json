@@ -1,9 +1,9 @@
 {
-  "total_rules": 1752,
+  "total_rules": 1753,
   "exact_verbatim_matches": 1746,
-  "verbatim_match_pct": 99.6575,
+  "verbatim_match_pct": 99.6007,
   "placeholders": 0,
-  "mismatches_count": 6,
+  "mismatches_count": 7,
   "mismatches": [
     {
       "rule_id": "R-0277",
@@ -40,9 +40,15 @@
       "source_provision": "art/366/cl/20",
       "quote": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh",
       "source_preview": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh"
+    },
+    {
+      "rule_id": "R-1766",
+      "source_provision": "art/370",
+      "quote": "370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall a",
+      "source_preview": "370. Temporary provisions with respect to the State of Jammu and Kashmir.—(1) Notwithstanding anything in this Constitut"
     }
   ],
-  "lean_quotes_checked": 1752,
+  "lean_quotes_checked": 1753,
   "lean_mismatches": 0,
   "gate_passed": false
 }

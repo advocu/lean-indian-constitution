@@ -6,7 +6,7 @@
   "generated_at": "2026-12-09T21:30:00+05:30",
   "seo": {
     "title": "Debugging the Constitution of India in Lean 4 | Formal Legal Verification",
-    "description": "100% of the Constitution of India (2026 edition) formalized in Lean 4: 3,124 provision nodes, 1,752 typed rules, 240/240 proof mutants rejected, and 50 verified constitutional defects.",
+    "description": "100% of the Constitution of India (2026 edition) formalized in Lean 4: 3,124 provision nodes, 1,753 typed rules, 240/240 proof mutants rejected, and 50 verified constitutional defects.",
     "keywords": [
       "Constitution of India",
       "Lean 4",

@@ -1,7 +1,7 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1752,
+    "total_typed_rules": 1753,
     "by_modality": {
       "definition": 671,
       "mandatoryDuty": 433,
@@ -13,7 +13,7 @@
       "qualification": 8,
       "immunity": 13,
       "disqualification": 8,
-      "transitional": 47
+      "transitional": 48
     },
     "by_actor": {
       "citizen": 24,
@@ -21,7 +21,7 @@
       "unionOfIndia": 35,
       "parliament": 155,
       "president": 184,
-      "state": 84,
+      "state": 85,
       "person": 20,
       "cooperativeSociety": 10,
       "highCourt": 50,
@@ -27272,6 +27272,21 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "APPENDIX III DECLARATION UNDER ARTICLE 370(3) OF THE CONSTITUTION C.O. 273 In exercise of the powers conferred by clause (3) of article 370 read with clause (1) of article 370 of the Constitution of India, the President, on the recommendation of Parliament, is pleased to declare that, as from the 6th August, 2019, all "
+    },
+    {
+      "rule_id": "R-1766",
+      "source_provision": "art/370",
+      "actor": "state",
+      "modality": "transitional",
+      "action_summary": "370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir notwithstanding anything contrary contained in article 152 or article 308 or any other article of this Constitution or any other provision of the Constitution of",
+      "notes": "C.O. 273 (2019), declaration under art 370(3); PDF p262/printed p231"
     }
   ]
 }
