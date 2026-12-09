@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_nodes": 3137,
+    "total_nodes": 3109,
     "total_refs": 1188,
     "refs_by_kind": {
       "internal": 757,
@@ -1215,23 +1215,9 @@
       }
     },
     {
-      "id": "art/6/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/6",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/II",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/6/scl/ii/item/ii",
+      "id": "art/6/scl/b/item/ii",
       "level": "item",
-      "parent_id": "art/6/scl/ii",
+      "parent_id": "art/6/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -3336,9 +3322,9 @@
       }
     },
     {
-      "id": "art/31A/cl/2/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/31A/cl/2",
+      "id": "art/31A/cl/2/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/31A/cl/2/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -3355,28 +3341,9 @@
       }
     },
     {
-      "id": "art/31A/cl/2/scl/ii/item/ii",
+      "id": "art/31A/cl/2/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/31A/cl/2/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/III",
-      "provenance": {
-        "page": 47,
-        "marker": "4",
-        "amendment_number": 1,
-        "amendment_year": 1951,
-        "amending_section": "s. 4",
-        "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (First Amendment) Act, 1951, s. 4, (with retrospective effect)."
-      }
-    },
-    {
-      "id": "art/31A/cl/2/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/31A/cl/2/scl/ii",
+      "parent_id": "art/31A/cl/2/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -3728,23 +3695,9 @@
       }
     },
     {
-      "id": "art/35/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/35",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/III",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/35/scl/ii/item/ii",
+      "id": "art/35/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/35/scl/ii",
+      "parent_id": "art/35/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -9336,9 +9289,9 @@
       }
     },
     {
-      "id": "art/112/cl/3/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/112/cl/3",
+      "id": "art/112/cl/3/scl/d/item/ii",
+      "level": "item",
+      "parent_id": "art/112/cl/3/scl/d",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -9355,28 +9308,9 @@
       }
     },
     {
-      "id": "art/112/cl/3/scl/ii/item/ii",
+      "id": "art/112/cl/3/scl/d/item/iii",
       "level": "item",
-      "parent_id": "art/112/cl/3/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/V",
-      "provenance": {
-        "page": 83,
-        "marker": "1",
-        "amendment_number": 7,
-        "amendment_year": 1956,
-        "amending_section": "s. 29 and Sch.",
-        "action_type": "substituted",
-        "effective_date": "1-11-1956",
-        "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch., for “a Province corresponding to a State specified in Part A of the First Schedule” (w.e.f. 1-11-1956)."
-      }
-    },
-    {
-      "id": "art/112/cl/3/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/112/cl/3/scl/ii",
+      "parent_id": "art/112/cl/3/scl/d",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -10063,8 +9997,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10082,8 +10016,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10101,8 +10035,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10120,8 +10054,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10139,8 +10073,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10158,8 +10092,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10177,8 +10111,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
       }
     },
     {
@@ -10192,12 +10126,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10211,12 +10145,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10230,12 +10164,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10249,12 +10183,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10268,12 +10202,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10287,12 +10221,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10306,12 +10240,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10325,12 +10259,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10344,12 +10278,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10363,12 +10297,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10382,12 +10316,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10401,12 +10335,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10420,12 +10354,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10439,12 +10373,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10458,12 +10392,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10477,12 +10411,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10496,12 +10430,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": null,
-        "amendment_year": 2026,
-        "amending_section": "s. 2",
-        "action_type": "editorial_note",
-        "effective_date": "16-5-2026",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 16",
+        "action_type": "omitted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -18275,28 +18209,9 @@
       }
     },
     {
-      "id": "art/233A/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/233A",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/VI",
-      "provenance": {
-        "page": 140,
-        "marker": "1",
-        "amendment_number": 20,
-        "amendment_year": 1966,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "22-12-1966",
-        "raw_footnote_text": "Ins. by the Constitution (Twentieth Amendment) Act, 1966, s. 2 (w.e.f. 22-12-1966)."
-      }
-    },
-    {
-      "id": "art/233A/scl/ii/item/ii",
+      "id": "art/233A/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/233A/scl/ii",
+      "parent_id": "art/233A/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -19844,23 +19759,9 @@
       }
     },
     {
-      "id": "art/243C/cl/3/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243C/cl/3",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IX",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243C/cl/3/scl/ii/item/ii",
+      "id": "art/243C/cl/3/scl/d/item/ii",
       "level": "item",
-      "parent_id": "art/243C/cl/3/scl/ii",
+      "parent_id": "art/243C/cl/3/scl/d",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -20460,9 +20361,9 @@
       }
     },
     {
-      "id": "art/243-I/cl/1/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243-I/cl/1",
+      "id": "art/243-I/cl/1/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/243-I/cl/1/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -20474,23 +20375,9 @@
       }
     },
     {
-      "id": "art/243-I/cl/1/scl/ii/item/ii",
+      "id": "art/243-I/cl/1/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/243-I/cl/1/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IX",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243-I/cl/1/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/243-I/cl/1/scl/ii",
+      "parent_id": "art/243-I/cl/1/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -21276,9 +21163,9 @@
       }
     },
     {
-      "id": "art/243R/cl/2/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243R/cl/2",
+      "id": "art/243R/cl/2/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/243R/cl/2/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -21290,23 +21177,9 @@
       }
     },
     {
-      "id": "art/243R/cl/2/scl/ii/item/ii",
+      "id": "art/243R/cl/2/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/243R/cl/2/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243R/cl/2/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/243R/cl/2/scl/ii",
+      "parent_id": "art/243R/cl/2/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -21318,39 +21191,11 @@
       }
     },
     {
-      "id": "art/243R/cl/2/scl/iv",
-      "level": "subClause",
-      "parent_id": "art/243R/cl/2",
+      "id": "art/243R/cl/2/scl/a/item/iv",
+      "level": "item",
+      "parent_id": "art/243R/cl/2/scl/a",
       "designation": "iv",
       "title": "(iv)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243R/cl/2/scl/iv/item/iv",
-      "level": "item",
-      "parent_id": "art/243R/cl/2/scl/iv",
-      "designation": "iv",
-      "title": "(iv)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243R/cl/2/scl/iv/item/i",
-      "level": "item",
-      "parent_id": "art/243R/cl/2/scl/iv",
-      "designation": "i",
-      "title": "(i)",
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
@@ -21878,23 +21723,9 @@
       }
     },
     {
-      "id": "art/243W/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243W",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243W/scl/ii/item/ii",
+      "id": "art/243W/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/243W/scl/ii",
+      "parent_id": "art/243W/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -22046,9 +21877,9 @@
       }
     },
     {
-      "id": "art/243Y/cl/1/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243Y/cl/1",
+      "id": "art/243Y/cl/1/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/243Y/cl/1/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -22060,23 +21891,9 @@
       }
     },
     {
-      "id": "art/243Y/cl/1/scl/ii/item/ii",
+      "id": "art/243Y/cl/1/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/243Y/cl/1/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243Y/cl/1/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/243Y/cl/1/scl/ii",
+      "parent_id": "art/243Y/cl/1/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -22424,23 +22241,9 @@
       }
     },
     {
-      "id": "art/243ZD/cl/3/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243ZD/cl/3",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243ZD/cl/3/scl/ii/item/ii",
+      "id": "art/243ZD/cl/3/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/243ZD/cl/3/scl/ii",
+      "parent_id": "art/243ZD/cl/3/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -22648,9 +22451,9 @@
       }
     },
     {
-      "id": "art/243ZE/cl/3/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/243ZE/cl/3",
+      "id": "art/243ZE/cl/3/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/243ZE/cl/3/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -22662,23 +22465,9 @@
       }
     },
     {
-      "id": "art/243ZE/cl/3/scl/ii/item/ii",
+      "id": "art/243ZE/cl/3/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/243ZE/cl/3/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243ZE/cl/3/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/243ZE/cl/3/scl/ii",
+      "parent_id": "art/243ZE/cl/3/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -22690,23 +22479,9 @@
       }
     },
     {
-      "id": "art/243ZE/cl/3/scl/iv",
-      "level": "subClause",
-      "parent_id": "art/243ZE/cl/3",
-      "designation": "iv",
-      "title": "(iv)",
-      "status": "inForce",
-      "part_id": "part/IXA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      }
-    },
-    {
-      "id": "art/243ZE/cl/3/scl/iv/item/iv",
+      "id": "art/243ZE/cl/3/scl/a/item/iv",
       "level": "item",
-      "parent_id": "art/243ZE/cl/3/scl/iv",
+      "parent_id": "art/243ZE/cl/3/scl/a",
       "designation": "iv",
       "title": "(iv)",
       "status": "inForce",
@@ -23180,11 +22955,11 @@
       }
     },
     {
-      "id": "art/243ZL/cl/1/scl/v",
-      "level": "subClause",
+      "id": "art/243ZL/cl/1/item/i",
+      "level": "item",
       "parent_id": "art/243ZL/cl/1",
-      "designation": "v",
-      "title": "(v)",
+      "designation": "i",
+      "title": "(i)",
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
@@ -23194,9 +22969,51 @@
       }
     },
     {
-      "id": "art/243ZL/cl/1/scl/v/item/v",
+      "id": "art/243ZL/cl/1/item/ii",
       "level": "item",
-      "parent_id": "art/243ZL/cl/1/scl/v",
+      "parent_id": "art/243ZL/cl/1",
+      "designation": "ii",
+      "title": "(ii)",
+      "status": "inForce",
+      "part_id": "part/IXB",
+      "provenance": {
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
+      }
+    },
+    {
+      "id": "art/243ZL/cl/1/item/iii",
+      "level": "item",
+      "parent_id": "art/243ZL/cl/1",
+      "designation": "iii",
+      "title": "(iii)",
+      "status": "inForce",
+      "part_id": "part/IXB",
+      "provenance": {
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
+      }
+    },
+    {
+      "id": "art/243ZL/cl/1/item/iv",
+      "level": "item",
+      "parent_id": "art/243ZL/cl/1",
+      "designation": "iv",
+      "title": "(iv)",
+      "status": "inForce",
+      "part_id": "part/IXB",
+      "provenance": {
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
+      }
+    },
+    {
+      "id": "art/243ZL/cl/1/item/v",
+      "level": "item",
+      "parent_id": "art/243ZL/cl/1",
       "designation": "v",
       "title": "(v)",
       "status": "inForce",
@@ -30874,7 +30691,7 @@
         "amending_section": "s.3",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
       }
     },
     {
@@ -30893,7 +30710,7 @@
         "amending_section": "s.3",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
       }
     },
     {
@@ -30912,7 +30729,7 @@
         "amending_section": "s.3",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
       }
     },
     {
@@ -30931,7 +30748,7 @@
         "amending_section": "s.3",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
       }
     },
     {
@@ -31192,7 +31009,7 @@
         "amending_section": "s.4",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
       }
     },
     {
@@ -31211,7 +31028,7 @@
         "amending_section": "s.4",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
       }
     },
     {
@@ -31230,7 +31047,7 @@
         "amending_section": "s.4",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
       }
     },
     {
@@ -31249,7 +31066,7 @@
         "amending_section": "s.4",
         "action_type": "inserted",
         "effective_date": "16-4-2026",
-        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified)."
+        "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
       }
     },
     {
@@ -33674,9 +33491,9 @@
       }
     },
     {
-      "id": "art/348/cl/1/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/348/cl/1",
+      "id": "art/348/cl/1/scl/b/item/ii",
+      "level": "item",
+      "parent_id": "art/348/cl/1/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -33693,28 +33510,9 @@
       }
     },
     {
-      "id": "art/348/cl/1/scl/ii/item/ii",
+      "id": "art/348/cl/1/scl/b/item/iii",
       "level": "item",
-      "parent_id": "art/348/cl/1/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XVII",
-      "provenance": {
-        "page": 236,
-        "marker": "1",
-        "amendment_number": 7,
-        "amendment_year": 1956,
-        "amending_section": "s. 29 and Sch.",
-        "action_type": "omitted",
-        "effective_date": "1-11-1956",
-        "raw_footnote_text": "The words “or Rajpramukh” omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
-      }
-    },
-    {
-      "id": "art/348/cl/1/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/348/cl/1/scl/ii",
+      "parent_id": "art/348/cl/1/scl/b",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -34257,63 +34055,6 @@
       "parent_id": "art/353",
       "designation": "b",
       "title": "(b)",
-      "status": "inForce",
-      "part_id": "part/XVIII",
-      "provenance": {
-        "page": 242,
-        "marker": "1",
-        "amendment_number": 42,
-        "amendment_year": 1976,
-        "amending_section": "s. 49",
-        "action_type": "inserted",
-        "effective_date": "3-1-1977",
-        "raw_footnote_text": "Added by the Constitution (Forty-second Amendment) Act, 1976, s. 49 (w.e.f. 3-1-1977)."
-      }
-    },
-    {
-      "id": "art/353/scl/b/item/i",
-      "level": "item",
-      "parent_id": "art/353/scl/b",
-      "designation": "i",
-      "title": "(i)",
-      "status": "inForce",
-      "part_id": "part/XVIII",
-      "provenance": {
-        "page": 242,
-        "marker": "1",
-        "amendment_number": 42,
-        "amendment_year": 1976,
-        "amending_section": "s. 49",
-        "action_type": "inserted",
-        "effective_date": "3-1-1977",
-        "raw_footnote_text": "Added by the Constitution (Forty-second Amendment) Act, 1976, s. 49 (w.e.f. 3-1-1977)."
-      }
-    },
-    {
-      "id": "art/353/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/353",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XVIII",
-      "provenance": {
-        "page": 242,
-        "marker": "1",
-        "amendment_number": 42,
-        "amendment_year": 1976,
-        "amending_section": "s. 49",
-        "action_type": "inserted",
-        "effective_date": "3-1-1977",
-        "raw_footnote_text": "Added by the Constitution (Forty-second Amendment) Act, 1976, s. 49 (w.e.f. 3-1-1977)."
-      }
-    },
-    {
-      "id": "art/353/scl/ii/item/ii",
-      "level": "item",
-      "parent_id": "art/353/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
       "status": "inForce",
       "part_id": "part/XVIII",
       "provenance": {
@@ -35372,28 +35113,9 @@
       }
     },
     {
-      "id": "art/360/cl/4/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/360/cl/4",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XVIII",
-      "provenance": {
-        "page": 248,
-        "marker": "4",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 41",
-        "action_type": "substituted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 41, for cl. (2) (w.e.f. 20-6-1979)."
-      }
-    },
-    {
-      "id": "art/360/cl/4/scl/ii/item/ii",
+      "id": "art/360/cl/4/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/360/cl/4/scl/ii",
+      "parent_id": "art/360/cl/4/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -35752,28 +35474,9 @@
       }
     },
     {
-      "id": "art/361B/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/361B",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XIX",
-      "provenance": {
-        "page": 251,
-        "marker": "2",
-        "amendment_number": 91,
-        "amendment_year": 2003,
-        "amending_section": "s. 4",
-        "action_type": "inserted",
-        "effective_date": "1-1-2004",
-        "raw_footnote_text": "Art. 361B ins. by the Constitution (Ninety-first Amendment) Act, 2003, s. 4 (w.e.f. 1-1-2004)."
-      }
-    },
-    {
-      "id": "art/361B/scl/ii/item/ii",
+      "id": "art/361B/scl/b/item/ii",
       "level": "item",
-      "parent_id": "art/361B/scl/ii",
+      "parent_id": "art/361B/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -36926,13 +36629,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -36945,13 +36648,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -36964,13 +36667,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -36983,13 +36686,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37002,13 +36705,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37021,13 +36724,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37040,13 +36743,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37059,13 +36762,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37078,13 +36781,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37097,13 +36800,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37116,13 +36819,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37135,13 +36838,13 @@
       "part_id": "part/XX",
       "provenance": {
         "page": 259,
-        "marker": "2",
-        "amendment_number": null,
+        "marker": "1",
+        "amendment_number": 24,
         "amendment_year": 1971,
-        "amending_section": "",
-        "action_type": "inserted",
+        "amending_section": "s. 3",
+        "action_type": "substituted",
         "effective_date": "5-11-1971",
-        "raw_footnote_text": "Ins. by s. 3, ibid. (w.e.f. 5-11-1971)."
+        "raw_footnote_text": "Subs. by the Constitution (Twenty-fourth Amendment) Act, 1971, s. 3, for “Procedure for amendment of the Constitution” (w.e.f. 5-11-1971)."
       }
     },
     {
@@ -37282,28 +36985,9 @@
       }
     },
     {
-      "id": "art/370/cl/1/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/370/cl/1",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 262,
-        "marker": "**",
-        "amendment_number": null,
-        "amendment_year": 2019,
-        "amending_section": "shall",
-        "action_type": "presidential_order",
-        "effective_date": "",
-        "raw_footnote_text": "In exercise of the powers conferred by clause (3) of article 370 read with clause (1) of article 370 of the Constitution of India, the President, on the recommendation of Parliament, is pleased to declare that, as from the 6th August, 2019 all clauses of said article 370 shall cease to be operative except the following which shall read as under, namely:— “370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir notwithstanding anything contrary contained in article 152 or article 308 or any other article of this Constitution or any other provision of the Constitution of Jammu and Kashmir or any law, document, judgment, ordinance, order, by-law, rule, regulation, notification, custom or usage having the force of law in the territory of India, or any other instrument, treaty or agreement as envisaged under article 363 or otherwise.”. (See Appendix III) (C.O. 273)."
-      }
-    },
-    {
-      "id": "art/370/cl/1/scl/ii/item/ii",
+      "id": "art/370/cl/1/scl/b/item/ii",
       "level": "item",
-      "parent_id": "art/370/cl/1/scl/ii",
+      "parent_id": "art/370/cl/1/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -37662,9 +37346,9 @@
       }
     },
     {
-      "id": "art/371A/cl/1/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371A/cl/1",
+      "id": "art/371A/cl/1/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/371A/cl/1/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -37681,28 +37365,9 @@
       }
     },
     {
-      "id": "art/371A/cl/1/scl/ii/item/ii",
+      "id": "art/371A/cl/1/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/371A/cl/1/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 264,
-        "marker": "6",
-        "amendment_number": 13,
-        "amendment_year": 1962,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "1-12-1963",
-        "raw_footnote_text": "Art. 371A ins. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2 (w.e.f. 1-12-1963)."
-      }
-    },
-    {
-      "id": "art/371A/cl/1/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/371A/cl/1/scl/ii",
+      "parent_id": "art/371A/cl/1/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -37719,28 +37384,9 @@
       }
     },
     {
-      "id": "art/371A/cl/1/scl/iv",
-      "level": "subClause",
-      "parent_id": "art/371A/cl/1",
-      "designation": "iv",
-      "title": "(iv)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 264,
-        "marker": "6",
-        "amendment_number": 13,
-        "amendment_year": 1962,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "1-12-1963",
-        "raw_footnote_text": "Art. 371A ins. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2 (w.e.f. 1-12-1963)."
-      }
-    },
-    {
-      "id": "art/371A/cl/1/scl/iv/item/iv",
+      "id": "art/371A/cl/1/scl/a/item/iv",
       "level": "item",
-      "parent_id": "art/371A/cl/1/scl/iv",
+      "parent_id": "art/371A/cl/1/scl/a",
       "designation": "iv",
       "title": "(iv)",
       "status": "inForce",
@@ -37890,9 +37536,9 @@
       }
     },
     {
-      "id": "art/371A/cl/1/scl/v",
-      "level": "subClause",
-      "parent_id": "art/371A/cl/1",
+      "id": "art/371A/cl/1/scl/d/item/v",
+      "level": "item",
+      "parent_id": "art/371A/cl/1/scl/d",
       "designation": "v",
       "title": "(v)",
       "status": "inForce",
@@ -37909,47 +37555,9 @@
       }
     },
     {
-      "id": "art/371A/cl/1/scl/v/item/v",
+      "id": "art/371A/cl/1/scl/d/item/vi",
       "level": "item",
-      "parent_id": "art/371A/cl/1/scl/v",
-      "designation": "v",
-      "title": "(v)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 264,
-        "marker": "6",
-        "amendment_number": 13,
-        "amendment_year": 1962,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "1-12-1963",
-        "raw_footnote_text": "Art. 371A ins. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2 (w.e.f. 1-12-1963)."
-      }
-    },
-    {
-      "id": "art/371A/cl/1/scl/vi",
-      "level": "subClause",
-      "parent_id": "art/371A/cl/1",
-      "designation": "vi",
-      "title": "(vi)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 264,
-        "marker": "6",
-        "amendment_number": 13,
-        "amendment_year": 1962,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "1-12-1963",
-        "raw_footnote_text": "Art. 371A ins. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2 (w.e.f. 1-12-1963)."
-      }
-    },
-    {
-      "id": "art/371A/cl/1/scl/vi/item/vi",
-      "level": "item",
-      "parent_id": "art/371A/cl/1/scl/vi",
+      "parent_id": "art/371A/cl/1/scl/d",
       "designation": "vi",
       "title": "(vi)",
       "status": "inForce",
@@ -38156,28 +37764,9 @@
       }
     },
     {
-      "id": "art/371A/cl/2/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371A/cl/2",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 264,
-        "marker": "6",
-        "amendment_number": 13,
-        "amendment_year": 1962,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "1-12-1963",
-        "raw_footnote_text": "Art. 371A ins. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2 (w.e.f. 1-12-1963)."
-      }
-    },
-    {
-      "id": "art/371A/cl/2/scl/ii/item/ii",
+      "id": "art/371A/cl/2/scl/e/item/ii",
       "level": "item",
-      "parent_id": "art/371A/cl/2/scl/ii",
+      "parent_id": "art/371A/cl/2/scl/e",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -38612,9 +38201,9 @@
       }
     },
     {
-      "id": "art/371D/cl/2/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371D/cl/2",
+      "id": "art/371D/cl/2/scl/b/item/ii",
+      "level": "item",
+      "parent_id": "art/371D/cl/2/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -38631,28 +38220,9 @@
       }
     },
     {
-      "id": "art/371D/cl/2/scl/ii/item/ii",
+      "id": "art/371D/cl/2/scl/b/item/iii",
       "level": "item",
-      "parent_id": "art/371D/cl/2/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 268,
-        "marker": "3",
-        "amendment_number": 32,
-        "amendment_year": 1973,
-        "amending_section": "s. 3",
-        "action_type": "inserted",
-        "effective_date": "1-7-1974",
-        "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
-      }
-    },
-    {
-      "id": "art/371D/cl/2/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/371D/cl/2/scl/ii",
+      "parent_id": "art/371D/cl/2/scl/b",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -39049,28 +38619,9 @@
       }
     },
     {
-      "id": "art/371D/cl/9/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371D/cl/9",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 268,
-        "marker": "3",
-        "amendment_number": 32,
-        "amendment_year": 1973,
-        "amending_section": "s. 3",
-        "action_type": "inserted",
-        "effective_date": "1-7-1974",
-        "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
-      }
-    },
-    {
-      "id": "art/371D/cl/9/scl/ii/item/ii",
+      "id": "art/371D/cl/9/scl/a/item/ii",
       "level": "item",
-      "parent_id": "art/371D/cl/9/scl/ii",
+      "parent_id": "art/371D/cl/9/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -39215,9 +38766,9 @@
       }
     },
     {
-      "id": "art/371F/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371F",
+      "id": "art/371F/scl/b/item/ii",
+      "level": "item",
+      "parent_id": "art/371F/scl/b",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -39234,28 +38785,9 @@
       }
     },
     {
-      "id": "art/371F/scl/ii/item/ii",
+      "id": "art/371F/scl/b/item/iii",
       "level": "item",
-      "parent_id": "art/371F/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 272,
-        "marker": "1",
-        "amendment_number": 36,
-        "amendment_year": 1975,
-        "amending_section": "s. 3",
-        "action_type": "inserted",
-        "effective_date": "26-4-1975",
-        "raw_footnote_text": "Art. 371F ins. by the Constitution (Thirty-sixth Amendment) Act, 1975, s. 3 (w.e.f. 26-4-1975)."
-      }
-    },
-    {
-      "id": "art/371F/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/371F/scl/ii",
+      "parent_id": "art/371F/scl/b",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -39633,9 +39165,9 @@
       }
     },
     {
-      "id": "art/371G/scl/ii",
-      "level": "subClause",
-      "parent_id": "art/371G",
+      "id": "art/371G/scl/a/item/ii",
+      "level": "item",
+      "parent_id": "art/371G/scl/a",
       "designation": "ii",
       "title": "(ii)",
       "status": "inForce",
@@ -39652,28 +39184,9 @@
       }
     },
     {
-      "id": "art/371G/scl/ii/item/ii",
+      "id": "art/371G/scl/a/item/iii",
       "level": "item",
-      "parent_id": "art/371G/scl/ii",
-      "designation": "ii",
-      "title": "(ii)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 275,
-        "marker": "1",
-        "amendment_number": 53,
-        "amendment_year": 1986,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "20-2-1987",
-        "raw_footnote_text": "Art. 371G ins. by the Constitution (Fifty-third Amendment) Act, 1986, s. 2 (w.e.f. 20-2-1987)."
-      }
-    },
-    {
-      "id": "art/371G/scl/ii/item/iii",
-      "level": "item",
-      "parent_id": "art/371G/scl/ii",
+      "parent_id": "art/371G/scl/a",
       "designation": "iii",
       "title": "(iii)",
       "status": "inForce",
@@ -39690,28 +39203,9 @@
       }
     },
     {
-      "id": "art/371G/scl/iv",
-      "level": "subClause",
-      "parent_id": "art/371G",
-      "designation": "iv",
-      "title": "(iv)",
-      "status": "inForce",
-      "part_id": "part/XXI",
-      "provenance": {
-        "page": 275,
-        "marker": "1",
-        "amendment_number": 53,
-        "amendment_year": 1986,
-        "amending_section": "s. 2",
-        "action_type": "inserted",
-        "effective_date": "20-2-1987",
-        "raw_footnote_text": "Art. 371G ins. by the Constitution (Fifty-third Amendment) Act, 1986, s. 2 (w.e.f. 20-2-1987)."
-      }
-    },
-    {
-      "id": "art/371G/scl/iv/item/iv",
+      "id": "art/371G/scl/a/item/iv",
       "level": "item",
-      "parent_id": "art/371G/scl/iv",
+      "parent_id": "art/371G/scl/a",
       "designation": "iv",
       "title": "(iv)",
       "status": "inForce",
@@ -42663,6 +42157,20 @@
       "parent_id": "sch/6",
       "designation": "3",
       "title": "sch/6/para/3",
+      "status": "inForce",
+      "part_id": null,
+      "provenance": {
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
+      }
+    },
+    {
+      "id": "sch/6/para/20A",
+      "level": "schedulePara",
+      "parent_id": "sch/6",
+      "designation": "20A",
+      "title": "sch/6/para/20A",
       "status": "inForce",
       "part_id": null,
       "provenance": {
@@ -59938,26 +59446,26 @@
     {
       "ref_id": "sch/6/para/3::ref_1",
       "source_provision": "sch/6/para/3",
+      "target_provision": "part/III",
+      "raw_text": "Part III",
+      "ref_kind": "internal",
+      "cited_level": "part"
+    },
+    {
+      "ref_id": "sch/6/para/20A::ref_1",
+      "source_provision": "sch/6/para/20A",
       "target_provision": "rel/this_schedule",
       "raw_text": "this Schedule",
       "ref_kind": "selfOrRelative",
       "cited_level": null
     },
     {
-      "ref_id": "sch/6/para/3::ref_2",
-      "source_provision": "sch/6/para/3",
+      "ref_id": "sch/6/para/20A::ref_2",
+      "source_provision": "sch/6/para/20A",
       "target_provision": "rel/this_paragraph",
       "raw_text": "this paragraph",
       "ref_kind": "selfOrRelative",
       "cited_level": null
-    },
-    {
-      "ref_id": "sch/6/para/3::ref_3",
-      "source_provision": "sch/6/para/3",
-      "target_provision": "part/III",
-      "raw_text": "Part III",
-      "ref_kind": "internal",
-      "cited_level": "part"
     },
     {
       "ref_id": "sch/6/para/20B::ref_1",

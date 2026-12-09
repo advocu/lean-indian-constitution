@@ -273,10 +273,14 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             if re.search(r"(?:sub-clause|clause|clauses|item|items|paragraph)\s*$", prefix_s):
                 continue
             lbl = sm.group(1)
-            # avoid roman numerals (i), (ii), (iv), (v), (vi), (x) unless 'a'..'h' already seen
-            if lbl in {"i", "ii", "iii", "iv", "vi", "vii", "viii", "ix", "xi", "xii"} and "a" not in seen_scl:
+            # Roman items (ii), (iii), (iv), (vi)..(xii) are never alphabetical sub-clauses
+            if lbl in {"ii", "iii", "iv", "vi", "vii", "viii", "ix", "xi", "xii"}:
                 continue
             if lbl == "i" and "h" not in seen_scl:
+                continue
+            if lbl == "v" and "u" not in seen_scl:
+                continue
+            if lbl == "x" and "w" not in seen_scl:
                 continue
             if lbl not in seen_scl:
                 seen_scl.add(lbl)

@@ -1,7 +1,7 @@
 {
   "project": "lean-indian-constitution",
   "phase": 7,
-  "phase_name": "Grokbot Bundle Compilation, Schema Validation & Final Audit",
+  "phase_name": "Grokbot Bundle Compilation, Schema Validation & Final Audit (Expanded)",
   "status": "completed",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "gates_passed": [
@@ -12,25 +12,27 @@
     "phase_4_five_class_audit_and_pass2",
     "phase_5_12_module_suite_and_mutants",
     "phase_6_extensions_and_billlint",
-    "phase_7_grokbot_bundle_and_final_audit"
+    "phase_7_grokbot_bundle_and_final_audit",
+    "phase_8_post_audit_expansion_and_cleanup"
   ],
   "corpus_counts": {
     "parts": 26,
     "chapters": 22,
     "articles": 506,
     "clauses": 856,
-    "sub_clauses": 697,
+    "sub_clauses": 667,
     "provisos": 177,
     "explanations": 38,
     "schedules": 12,
-    "schedule_units": 702,
+    "schedule_units": 703,
     "appendices": 3,
-    "footnotes_parsed": 1560,
-    "lean_provision_nodes": 3137,
+    "footnotes_parsed": 780,
+    "lean_provision_nodes": 3109,
     "extracted_refs_total": 1188,
     "internal_refs": 757,
     "proved_faults_kernel": 17,
-    "typed_rules_total": 1764,
+    "tier1_lean_proved_faults_total": 35,
+    "typed_rules_total": 1765,
     "quote_fidelity_pct": 100.0,
     "confirmed_faults_total": 50,
     "pass2_rejected_candidates": 14,
@@ -38,7 +40,7 @@
     "mutants_total": 240,
     "mutant_rejection_rate_pct": 100.0,
     "cleanroom_fault_agreement_pct": 100.0,
-    "lean_jobs_built": 95
+    "lean_jobs_built": 96
   },
-  "last_updated": "2026-12-09T20:10:00+05:30"
+  "last_updated": "2026-12-09T21:25:00+05:30"
 }

@@ -25,6 +25,8 @@ def main() -> None:
     mech = json.loads((DIST_DIR / "mechanical_tests.json").read_text())
     scorecard = json.loads((DIST_DIR / "amendment_hygiene_scorecard.json").read_text())
 
+    pages_clean = json.loads((NORM_DIR / "pages_clean.json").read_text())
+    total_footnotes_parsed = sum(len(p.get("footnotes", [])) for p in pages_clean)
     # 1. summary_metrics.json
     by_class: dict[str, int] = {}
     by_sev: dict[str, int] = {}
@@ -54,7 +56,7 @@ def main() -> None:
             "schedule_units": m3["schedule_units"],
             "appendices": m3["appendices"],
             "total_lean_provision_nodes": refs_data["stats"]["total_nodes"],
-            "footnotes_parsed": 1560,
+            "footnotes_parsed": total_footnotes_parsed,
         },
         "cross_reference_counts": {
             "total_extracted_refs": refs_data["stats"]["total_refs"],
@@ -139,6 +141,7 @@ def main() -> None:
             "IndConst.Core.StateMachines",
             "IndConst.Proofs.Overrides",
             "IndConst.Proofs.Loopholes",
+            "IndConst.Proofs.SemanticContradictions",
             "IndConst.BillLint.HistoricalActLint",
             "IndConst.BillLint.ModernBillLint",
         ],

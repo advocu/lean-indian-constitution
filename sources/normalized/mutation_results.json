@@ -1,7 +1,7 @@
 {
   "summary": {
     "total_runs": 304,
-    "total_wall_seconds": 20.31,
+    "total_wall_seconds": 19.39,
     "mutants_total": 240,
     "mutants_rejected": 240,
     "mutant_rejection_rate_pct": 100.0,
@@ -22,7 +22,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.962
+      "seconds": 0.717
     },
     {
       "run_id": "MUT-PATH-002",
@@ -32,7 +32,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.978
+      "seconds": 0.813
     },
     {
       "run_id": "MUT-PATH-003",
@@ -42,7 +42,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.888
+      "seconds": 0.703
     },
     {
       "run_id": "MUT-PATH-004",
@@ -52,7 +52,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.459
+      "seconds": 0.923
     },
     {
       "run_id": "MUT-PATH-005",
@@ -62,7 +62,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.945
+      "seconds": 0.677
     },
     {
       "run_id": "MUT-PATH-006",
@@ -72,7 +72,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.206
+      "seconds": 0.964
     },
     {
       "run_id": "MUT-PATH-007",
@@ -82,7 +82,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.953
+      "seconds": 0.721
     },
     {
       "run_id": "MUT-PATH-008",
@@ -92,7 +92,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.01
+      "seconds": 1.044
     },
     {
       "run_id": "MUT-PATH-009",
@@ -102,7 +102,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.128
+      "seconds": 0.669
     },
     {
       "run_id": "MUT-PATH-010",
@@ -112,7 +112,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.133
+      "seconds": 0.848
     },
     {
       "run_id": "MUT-PATH-011",
@@ -122,7 +122,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.168
+      "seconds": 0.697
     },
     {
       "run_id": "MUT-PATH-012",
@@ -132,7 +132,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.206
+      "seconds": 0.893
     },
     {
       "run_id": "MUT-PATH-013",
@@ -142,7 +142,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.881
+      "seconds": 0.697
     },
     {
       "run_id": "MUT-PATH-014",
@@ -152,7 +152,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.234
+      "seconds": 0.993
     },
     {
       "run_id": "MUT-PATH-015",
@@ -162,7 +162,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.073
+      "seconds": 0.659
     },
     {
       "run_id": "MUT-PATH-016",
@@ -172,7 +172,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.177
+      "seconds": 0.937
     },
     {
       "run_id": "MUT-PATH-017",
@@ -182,7 +182,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.031
+      "seconds": 0.832
     },
     {
       "run_id": "MUT-PATH-018",
@@ -192,7 +192,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.156
+      "seconds": 0.892
     },
     {
       "run_id": "MUT-PATH-019",
@@ -202,7 +202,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.925
+      "seconds": 0.684
     },
     {
       "run_id": "MUT-PATH-020",
@@ -212,7 +212,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.174
+      "seconds": 0.881
     },
     {
       "run_id": "MUT-PATH-021",
@@ -222,7 +222,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.91
+      "seconds": 0.723
     },
     {
       "run_id": "MUT-PATH-022",
@@ -232,7 +232,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.113
+      "seconds": 1.01
     },
     {
       "run_id": "MUT-PATH-023",
@@ -242,7 +242,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.839
+      "seconds": 0.683
     },
     {
       "run_id": "MUT-PATH-024",
@@ -252,7 +252,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.019
+      "seconds": 0.9
     },
     {
       "run_id": "MUT-PATH-025",
@@ -262,7 +262,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.046
+      "seconds": 0.675
     },
     {
       "run_id": "MUT-PATH-026",
@@ -272,7 +272,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.063
+      "seconds": 0.841
     },
     {
       "run_id": "MUT-PATH-027",
@@ -282,7 +282,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.126
+      "seconds": 0.739
     },
     {
       "run_id": "MUT-PATH-028",
@@ -292,7 +292,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.135
+      "seconds": 0.9
     },
     {
       "run_id": "MUT-PATH-029",
@@ -302,7 +302,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.829
+      "seconds": 0.738
     },
     {
       "run_id": "MUT-PATH-030",
@@ -312,7 +312,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.178
+      "seconds": 0.864
     },
     {
       "run_id": "MUT-PATH-031",
@@ -322,7 +322,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.874
+      "seconds": 0.686
     },
     {
       "run_id": "MUT-PATH-032",
@@ -332,7 +332,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.997
+      "seconds": 0.955
     },
     {
       "run_id": "MUT-PATH-033",
@@ -342,7 +342,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.025
+      "seconds": 0.695
     },
     {
       "run_id": "MUT-PATH-034",
@@ -352,7 +352,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.51
+      "seconds": 0.888
     },
     {
       "run_id": "MUT-PATH-035",
@@ -362,7 +362,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.973
+      "seconds": 0.671
     },
     {
       "run_id": "MUT-PATH-036",
@@ -372,7 +372,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.137
+      "seconds": 0.856
     },
     {
       "run_id": "MUT-PATH-037",
@@ -382,7 +382,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.905
+      "seconds": 0.763
     },
     {
       "run_id": "MUT-PATH-038",
@@ -392,7 +392,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.128
+      "seconds": 0.885
     },
     {
       "run_id": "MUT-PATH-039",
@@ -402,7 +402,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.935
+      "seconds": 0.866
     },
     {
       "run_id": "MUT-PATH-040",
@@ -412,7 +412,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.001
+      "seconds": 0.875
     },
     {
       "run_id": "MUT-PATH-041",
@@ -422,7 +422,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.914
+      "seconds": 0.712
     },
     {
       "run_id": "MUT-PATH-042",
@@ -432,7 +432,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.159
+      "seconds": 0.884
     },
     {
       "run_id": "MUT-PATH-043",
@@ -442,7 +442,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.059
+      "seconds": 0.775
     },
     {
       "run_id": "MUT-PATH-044",
@@ -452,7 +452,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.09
+      "seconds": 0.919
     },
     {
       "run_id": "MUT-PATH-045",
@@ -462,7 +462,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.891
+      "seconds": 0.692
     },
     {
       "run_id": "MUT-PATH-046",
@@ -472,7 +472,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.113
+      "seconds": 0.772
     },
     {
       "run_id": "MUT-PATH-047",
@@ -482,7 +482,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.011
+      "seconds": 0.777
     },
     {
       "run_id": "MUT-PATH-048",
@@ -492,7 +492,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.82
+      "seconds": 0.703
     },
     {
       "run_id": "MUT-PATH-049",
@@ -502,7 +502,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.955
+      "seconds": 0.78
     },
     {
       "run_id": "MUT-PATH-050",
@@ -512,7 +512,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.889
+      "seconds": 0.742
     },
     {
       "run_id": "MUT-PATH-051",
@@ -522,7 +522,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.917
+      "seconds": 0.733
     },
     {
       "run_id": "MUT-PATH-052",
@@ -532,7 +532,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.951
+      "seconds": 0.801
     },
     {
       "run_id": "MUT-PATH-053",
@@ -542,7 +542,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.08
+      "seconds": 0.78
     },
     {
       "run_id": "MUT-PATH-054",
@@ -552,7 +552,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.019
+      "seconds": 0.758
     },
     {
       "run_id": "MUT-PATH-055",
@@ -562,7 +562,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.868
+      "seconds": 0.79
     },
     {
       "run_id": "MUT-PATH-056",
@@ -572,7 +572,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.922
+      "seconds": 0.768
     },
     {
       "run_id": "MUT-PATH-057",
@@ -582,7 +582,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.911
+      "seconds": 0.81
     },
     {
       "run_id": "MUT-PATH-058",
@@ -592,7 +592,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.912
+      "seconds": 0.717
     },
     {
       "run_id": "MUT-PATH-059",
@@ -602,7 +602,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.888
+      "seconds": 0.76
     },
     {
       "run_id": "MUT-PATH-060",
@@ -612,7 +612,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.914
+      "seconds": 0.809
     },
     {
       "run_id": "MUT-STAT-001",
@@ -622,7 +622,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.044
+      "seconds": 0.826
     },
     {
       "run_id": "MUT-STAT-002",
@@ -632,7 +632,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.049
+      "seconds": 0.732
     },
     {
       "run_id": "MUT-STAT-003",
@@ -642,7 +642,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.934
+      "seconds": 1.117
     },
     {
       "run_id": "MUT-STAT-004",
@@ -652,7 +652,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.099
+      "seconds": 0.771
     },
     {
       "run_id": "MUT-STAT-005",
@@ -662,7 +662,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.762
+      "seconds": 0.825
     },
     {
       "run_id": "MUT-STAT-006",
@@ -672,7 +672,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.96
+      "seconds": 1.12
     },
     {
       "run_id": "MUT-STAT-007",
@@ -682,7 +682,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.055
+      "seconds": 0.91
     },
     {
       "run_id": "MUT-STAT-008",
@@ -692,7 +692,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.065
+      "seconds": 0.929
     },
     {
       "run_id": "MUT-STAT-009",
@@ -702,7 +702,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.725
+      "seconds": 0.852
     },
     {
       "run_id": "MUT-STAT-010",
@@ -712,7 +712,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.042
+      "seconds": 0.827
     },
     {
       "run_id": "MUT-STAT-011",
@@ -722,7 +722,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.99
+      "seconds": 1.073
     },
     {
       "run_id": "MUT-STAT-012",
@@ -732,7 +732,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.268
+      "seconds": 0.928
     },
     {
       "run_id": "MUT-STAT-013",
@@ -742,7 +742,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.921
+      "seconds": 0.997
     },
     {
       "run_id": "MUT-STAT-014",
@@ -752,7 +752,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.937
+      "seconds": 1.24
     },
     {
       "run_id": "MUT-STAT-015",
@@ -762,7 +762,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.996
+      "seconds": 0.991
     },
     {
       "run_id": "MUT-STAT-016",
@@ -772,7 +772,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.033
+      "seconds": 0.696
     },
     {
       "run_id": "MUT-STAT-017",
@@ -782,7 +782,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.151
+      "seconds": 0.933
     },
     {
       "run_id": "MUT-STAT-018",
@@ -792,7 +792,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.109
+      "seconds": 1.053
     },
     {
       "run_id": "MUT-STAT-019",
@@ -802,7 +802,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.981
+      "seconds": 0.976
     },
     {
       "run_id": "MUT-STAT-020",
@@ -812,7 +812,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.854
+      "seconds": 1.004
     },
     {
       "run_id": "MUT-STAT-021",
@@ -822,7 +822,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.887
+      "seconds": 0.985
     },
     {
       "run_id": "MUT-STAT-022",
@@ -832,7 +832,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.092
+      "seconds": 1.246
     },
     {
       "run_id": "MUT-STAT-023",
@@ -842,7 +842,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.369
+      "seconds": 1.136
     },
     {
       "run_id": "MUT-STAT-024",
@@ -852,7 +852,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.157
+      "seconds": 1.141
     },
     {
       "run_id": "MUT-STAT-025",
@@ -862,7 +862,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.94
+      "seconds": 1.149
     },
     {
       "run_id": "MUT-STAT-026",
@@ -872,7 +872,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.131
+      "seconds": 1.293
     },
     {
       "run_id": "MUT-STAT-027",
@@ -882,7 +882,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.255
+      "seconds": 1.067
     },
     {
       "run_id": "MUT-STAT-028",
@@ -892,7 +892,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.915
+      "seconds": 1.66
     },
     {
       "run_id": "MUT-STAT-029",
@@ -902,7 +902,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.36
+      "seconds": 0.996
     },
     {
       "run_id": "MUT-STAT-030",
@@ -912,7 +912,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.264
+      "seconds": 0.677
     },
     {
       "run_id": "MUT-STAT-031",
@@ -922,7 +922,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.463
+      "seconds": 1.304
     },
     {
       "run_id": "MUT-STAT-032",
@@ -932,7 +932,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.218
+      "seconds": 1.019
     },
     {
       "run_id": "MUT-STAT-033",
@@ -942,7 +942,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.233
+      "seconds": 1.126
     },
     {
       "run_id": "MUT-STAT-034",
@@ -952,7 +952,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.083
+      "seconds": 1.03
     },
     {
       "run_id": "MUT-STAT-035",
@@ -962,7 +962,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.095
+      "seconds": 1.019
     },
     {
       "run_id": "MUT-STAT-036",
@@ -972,7 +972,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.957
+      "seconds": 0.851
     },
     {
       "run_id": "MUT-STAT-037",
@@ -982,7 +982,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.059
+      "seconds": 0.862
     },
     {
       "run_id": "MUT-STAT-038",
@@ -992,7 +992,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.36
+      "seconds": 0.985
     },
     {
       "run_id": "MUT-STAT-039",
@@ -1002,7 +1002,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.007
+      "seconds": 0.979
     },
     {
       "run_id": "MUT-STAT-040",
@@ -1012,7 +1012,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.852
+      "seconds": 0.734
     },
     {
       "run_id": "MUT-STAT-041",
@@ -1022,7 +1022,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.155
+      "seconds": 0.977
     },
     {
       "run_id": "MUT-STAT-042",
@@ -1032,7 +1032,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.07
+      "seconds": 0.769
     },
     {
       "run_id": "MUT-STAT-043",
@@ -1042,7 +1042,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.925
+      "seconds": 1.031
     },
     {
       "run_id": "MUT-STAT-044",
@@ -1052,7 +1052,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.169
+      "seconds": 0.984
     },
     {
       "run_id": "MUT-STAT-045",
@@ -1062,7 +1062,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.858
+      "seconds": 1.115
     },
     {
       "run_id": "MUT-STAT-046",
@@ -1072,7 +1072,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.303
+      "seconds": 0.947
     },
     {
       "run_id": "MUT-STAT-047",
@@ -1082,7 +1082,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.505
+      "seconds": 0.982
     },
     {
       "run_id": "MUT-STAT-048",
@@ -1092,7 +1092,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.137
+      "seconds": 0.963
     },
     {
       "run_id": "MUT-STAT-049",
@@ -1102,7 +1102,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.216
+      "seconds": 0.717
     },
     {
       "run_id": "MUT-STAT-050",
@@ -1112,7 +1112,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.44
+      "seconds": 1.026
     },
     {
       "run_id": "MUT-STAT-051",
@@ -1122,7 +1122,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.17
+      "seconds": 1.88
     },
     {
       "run_id": "MUT-STAT-052",
@@ -1132,7 +1132,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.353
+      "seconds": 1.23
     },
     {
       "run_id": "MUT-STAT-053",
@@ -1142,7 +1142,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.677
+      "seconds": 1.54
     },
     {
       "run_id": "MUT-STAT-054",
@@ -1152,7 +1152,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.315
+      "seconds": 1.282
     },
     {
       "run_id": "MUT-STAT-055",
@@ -1162,7 +1162,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.456
+      "seconds": 1.074
     },
     {
       "run_id": "MUT-STAT-056",
@@ -1172,7 +1172,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.097
+      "seconds": 1.141
     },
     {
       "run_id": "MUT-STAT-057",
@@ -1182,7 +1182,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.012
+      "seconds": 1.222
     },
     {
       "run_id": "MUT-STAT-058",
@@ -1192,7 +1192,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.685
+      "seconds": 1.645
     },
     {
       "run_id": "MUT-STAT-059",
@@ -1202,7 +1202,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.492
+      "seconds": 0.961
     },
     {
       "run_id": "MUT-STAT-060",
@@ -1212,7 +1212,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.976
+      "seconds": 0.923
     },
     {
       "run_id": "MUT-DROP-001",
@@ -1222,7 +1222,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.853
+      "seconds": 0.913
     },
     {
       "run_id": "MUT-DROP-002",
@@ -1232,7 +1232,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.948
+      "seconds": 0.985
     },
     {
       "run_id": "MUT-DROP-003",
@@ -1242,7 +1242,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.156
+      "seconds": 0.898
     },
     {
       "run_id": "MUT-DROP-004",
@@ -1252,7 +1252,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.003
+      "seconds": 0.978
     },
     {
       "run_id": "MUT-DROP-005",
@@ -1262,7 +1262,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.037
+      "seconds": 1.094
     },
     {
       "run_id": "MUT-DROP-006",
@@ -1272,7 +1272,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.892
+      "seconds": 1.354
     },
     {
       "run_id": "MUT-DROP-007",
@@ -1282,7 +1282,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.22
+      "seconds": 1.272
     },
     {
       "run_id": "MUT-DROP-008",
@@ -1292,7 +1292,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.282
+      "seconds": 1.085
     },
     {
       "run_id": "MUT-DROP-009",
@@ -1302,7 +1302,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.08
+      "seconds": 0.897
     },
     {
       "run_id": "MUT-DROP-010",
@@ -1312,7 +1312,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.961
+      "seconds": 0.827
     },
     {
       "run_id": "MUT-DROP-011",
@@ -1322,7 +1322,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.219
+      "seconds": 1.062
     },
     {
       "run_id": "MUT-DROP-012",
@@ -1332,7 +1332,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.945
+      "seconds": 0.867
     },
     {
       "run_id": "MUT-DROP-013",
@@ -1342,7 +1342,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.191
+      "seconds": 1.117
     },
     {
       "run_id": "MUT-DROP-014",
@@ -1352,7 +1352,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.902
+      "seconds": 0.893
     },
     {
       "run_id": "MUT-DROP-015",
@@ -1362,7 +1362,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.077
+      "seconds": 1.151
     },
     {
       "run_id": "MUT-DROP-016",
@@ -1372,7 +1372,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.312
+      "seconds": 1.213
     },
     {
       "run_id": "MUT-DROP-017",
@@ -1382,7 +1382,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.008
+      "seconds": 0.998
     },
     {
       "run_id": "MUT-DROP-018",
@@ -1392,7 +1392,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.11
+      "seconds": 1.123
     },
     {
       "run_id": "MUT-DROP-019",
@@ -1402,7 +1402,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.212
+      "seconds": 1.103
     },
     {
       "run_id": "MUT-DROP-020",
@@ -1412,7 +1412,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.937
+      "seconds": 1.098
     },
     {
       "run_id": "MUT-DROP-021",
@@ -1422,7 +1422,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.169
+      "seconds": 1.148
     },
     {
       "run_id": "MUT-DROP-022",
@@ -1432,7 +1432,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.105
+      "seconds": 1.253
     },
     {
       "run_id": "MUT-DROP-023",
@@ -1442,7 +1442,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.98
+      "seconds": 1.216
     },
     {
       "run_id": "MUT-DROP-024",
@@ -1452,7 +1452,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.163
+      "seconds": 1.198
     },
     {
       "run_id": "MUT-DROP-025",
@@ -1462,7 +1462,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.156
+      "seconds": 1.13
     },
     {
       "run_id": "MUT-DROP-026",
@@ -1472,7 +1472,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.988
+      "seconds": 0.953
     },
     {
       "run_id": "MUT-DROP-027",
@@ -1482,7 +1482,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.105
+      "seconds": 1.135
     },
     {
       "run_id": "MUT-DROP-028",
@@ -1492,7 +1492,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.017
+      "seconds": 1.197
     },
     {
       "run_id": "MUT-DROP-029",
@@ -1502,7 +1502,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.921
+      "seconds": 1.087
     },
     {
       "run_id": "MUT-DROP-030",
@@ -1512,7 +1512,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.05
+      "seconds": 1.089
     },
     {
       "run_id": "MUT-DROP-031",
@@ -1522,7 +1522,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.238
+      "seconds": 1.241
     },
     {
       "run_id": "MUT-DROP-032",
@@ -1532,7 +1532,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.261
+      "seconds": 1.173
     },
     {
       "run_id": "MUT-DROP-033",
@@ -1542,7 +1542,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.072
+      "seconds": 1.27
     },
     {
       "run_id": "MUT-DROP-034",
@@ -1552,7 +1552,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.433
+      "seconds": 1.259
     },
     {
       "run_id": "MUT-DROP-035",
@@ -1562,7 +1562,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.32
+      "seconds": 1.22
     },
     {
       "run_id": "MUT-DROP-036",
@@ -1572,7 +1572,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.194
+      "seconds": 1.211
     },
     {
       "run_id": "MUT-DROP-037",
@@ -1582,7 +1582,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.468
+      "seconds": 1.243
     },
     {
       "run_id": "MUT-DROP-038",
@@ -1592,7 +1592,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.146
+      "seconds": 1.351
     },
     {
       "run_id": "MUT-DROP-039",
@@ -1602,7 +1602,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.49
+      "seconds": 1.255
     },
     {
       "run_id": "MUT-DROP-040",
@@ -1612,7 +1612,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.222
+      "seconds": 1.532
     },
     {
       "run_id": "MUT-DROP-041",
@@ -1622,7 +1622,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.223
+      "seconds": 1.457
     },
     {
       "run_id": "MUT-DROP-042",
@@ -1632,7 +1632,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.517
+      "seconds": 1.359
     },
     {
       "run_id": "MUT-DROP-043",
@@ -1642,7 +1642,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.066
+      "seconds": 1.002
     },
     {
       "run_id": "MUT-DROP-044",
@@ -1652,7 +1652,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.369
+      "seconds": 1.316
     },
     {
       "run_id": "MUT-DROP-045",
@@ -1662,7 +1662,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.437
+      "seconds": 1.22
     },
     {
       "run_id": "MUT-DROP-046",
@@ -1672,7 +1672,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.278
+      "seconds": 1.119
     },
     {
       "run_id": "MUT-DROP-047",
@@ -1682,7 +1682,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.144
+      "seconds": 1.207
     },
     {
       "run_id": "MUT-DROP-048",
@@ -1692,7 +1692,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.0
+      "seconds": 0.979
     },
     {
       "run_id": "MUT-DROP-049",
@@ -1702,7 +1702,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.937
+      "seconds": 0.924
     },
     {
       "run_id": "MUT-DROP-050",
@@ -1712,7 +1712,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.996
+      "seconds": 1.035
     },
     {
       "run_id": "MUT-DROP-051",
@@ -1722,7 +1722,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.967
+      "seconds": 0.899
     },
     {
       "run_id": "MUT-DROP-052",
@@ -1732,7 +1732,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.072
+      "seconds": 1.168
     },
     {
       "run_id": "MUT-DROP-053",
@@ -1742,7 +1742,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.189
+      "seconds": 1.269
     },
     {
       "run_id": "MUT-DROP-054",
@@ -1752,7 +1752,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.969
+      "seconds": 0.957
     },
     {
       "run_id": "MUT-DROP-055",
@@ -1762,7 +1762,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.008
+      "seconds": 1.055
     },
     {
       "run_id": "MUT-DROP-056",
@@ -1772,7 +1772,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.875
+      "seconds": 1.06
     },
     {
       "run_id": "MUT-DROP-057",
@@ -1782,7 +1782,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.148
+      "seconds": 1.18
     },
     {
       "run_id": "MUT-DROP-058",
@@ -1792,7 +1792,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.159
+      "seconds": 1.073
     },
     {
       "run_id": "MUT-DROP-059",
@@ -1802,7 +1802,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.122
+      "seconds": 1.1
     },
     {
       "run_id": "MUT-DROP-060",
@@ -1812,7 +1812,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.93
+      "seconds": 0.964
     },
     {
       "run_id": "MUT-EVID-001",
@@ -1822,7 +1822,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.024
+      "seconds": 1.381
     },
     {
       "run_id": "MUT-EVID-002",
@@ -1832,7 +1832,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.865
+      "seconds": 0.663
     },
     {
       "run_id": "MUT-EVID-003",
@@ -1842,7 +1842,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.047
+      "seconds": 1.28
     },
     {
       "run_id": "MUT-EVID-004",
@@ -1852,7 +1852,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.481
+      "seconds": 1.684
     },
     {
       "run_id": "MUT-EVID-005",
@@ -1862,7 +1862,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.21
+      "seconds": 1.142
     },
     {
       "run_id": "MUT-EVID-006",
@@ -1872,7 +1872,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.988
+      "seconds": 1.551
     },
     {
       "run_id": "MUT-EVID-007",
@@ -1882,7 +1882,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.097
+      "seconds": 1.23
     },
     {
       "run_id": "MUT-EVID-008",
@@ -1892,7 +1892,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.357
+      "seconds": 1.182
     },
     {
       "run_id": "MUT-EVID-009",
@@ -1902,7 +1902,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.987
+      "seconds": 0.943
     },
     {
       "run_id": "MUT-EVID-010",
@@ -1912,7 +1912,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.347
+      "seconds": 1.435
     },
     {
       "run_id": "MUT-EVID-011",
@@ -1922,7 +1922,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.863
+      "seconds": 1.086
     },
     {
       "run_id": "MUT-EVID-012",
@@ -1932,7 +1932,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.878
+      "seconds": 0.723
     },
     {
       "run_id": "MUT-EVID-013",
@@ -1942,7 +1942,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.043
+      "seconds": 0.754
     },
     {
       "run_id": "MUT-EVID-014",
@@ -1952,7 +1952,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.22
+      "seconds": 1.401
     },
     {
       "run_id": "MUT-EVID-015",
@@ -1962,7 +1962,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.472
+      "seconds": 1.416
     },
     {
       "run_id": "MUT-EVID-016",
@@ -1972,7 +1972,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.925
+      "seconds": 0.841
     },
     {
       "run_id": "MUT-EVID-017",
@@ -1982,7 +1982,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.837
+      "seconds": 0.688
     },
     {
       "run_id": "MUT-EVID-018",
@@ -1992,7 +1992,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.049
+      "seconds": 1.298
     },
     {
       "run_id": "MUT-EVID-019",
@@ -2002,7 +2002,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.894
+      "seconds": 0.673
     },
     {
       "run_id": "MUT-EVID-020",
@@ -2012,7 +2012,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.046
+      "seconds": 1.405
     },
     {
       "run_id": "MUT-EVID-021",
@@ -2022,7 +2022,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.728
+      "seconds": 1.638
     },
     {
       "run_id": "MUT-EVID-022",
@@ -2032,7 +2032,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.352
+      "seconds": 1.151
     },
     {
       "run_id": "MUT-EVID-023",
@@ -2042,7 +2042,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.949
+      "seconds": 1.91
     },
     {
       "run_id": "MUT-EVID-024",
@@ -2052,7 +2052,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.084
+      "seconds": 1.13
     },
     {
       "run_id": "MUT-EVID-025",
@@ -2062,7 +2062,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.204
+      "seconds": 1.486
     },
     {
       "run_id": "MUT-EVID-026",
@@ -2072,7 +2072,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.862
+      "seconds": 0.945
     },
     {
       "run_id": "MUT-EVID-027",
@@ -2082,7 +2082,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.464
+      "seconds": 1.36
     },
     {
       "run_id": "MUT-EVID-028",
@@ -2092,7 +2092,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.921
+      "seconds": 0.938
     },
     {
       "run_id": "MUT-EVID-029",
@@ -2102,7 +2102,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.848
+      "seconds": 0.704
     },
     {
       "run_id": "MUT-EVID-030",
@@ -2112,7 +2112,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.042
+      "seconds": 0.818
     },
     {
       "run_id": "MUT-EVID-031",
@@ -2122,7 +2122,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.182
+      "seconds": 1.422
     },
     {
       "run_id": "MUT-EVID-032",
@@ -2132,7 +2132,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.451
+      "seconds": 1.329
     },
     {
       "run_id": "MUT-EVID-033",
@@ -2142,7 +2142,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.903
+      "seconds": 0.816
     },
     {
       "run_id": "MUT-EVID-034",
@@ -2152,7 +2152,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.892
+      "seconds": 0.716
     },
     {
       "run_id": "MUT-EVID-035",
@@ -2162,7 +2162,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.205
+      "seconds": 1.275
     },
     {
       "run_id": "MUT-EVID-036",
@@ -2172,7 +2172,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.893
+      "seconds": 0.662
     },
     {
       "run_id": "MUT-EVID-037",
@@ -2182,7 +2182,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.067
+      "seconds": 1.283
     },
     {
       "run_id": "MUT-EVID-038",
@@ -2192,7 +2192,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.454
+      "seconds": 1.722
     },
     {
       "run_id": "MUT-EVID-039",
@@ -2202,7 +2202,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.213
+      "seconds": 1.168
     },
     {
       "run_id": "MUT-EVID-040",
@@ -2212,7 +2212,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.884
+      "seconds": 1.543
     },
     {
       "run_id": "MUT-EVID-041",
@@ -2222,7 +2222,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.013
+      "seconds": 1.067
     },
     {
       "run_id": "MUT-EVID-042",
@@ -2232,7 +2232,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.364
+      "seconds": 1.484
     },
     {
       "run_id": "MUT-EVID-043",
@@ -2242,7 +2242,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.859
+      "seconds": 0.967
     },
     {
       "run_id": "MUT-EVID-044",
@@ -2252,7 +2252,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.558
+      "seconds": 1.324
     },
     {
       "run_id": "MUT-EVID-045",
@@ -2262,7 +2262,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.02
+      "seconds": 1.051
     },
     {
       "run_id": "MUT-EVID-046",
@@ -2272,7 +2272,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.811
+      "seconds": 0.681
     },
     {
       "run_id": "MUT-EVID-047",
@@ -2282,7 +2282,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.133
+      "seconds": 0.856
     },
     {
       "run_id": "MUT-EVID-048",
@@ -2292,7 +2292,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.294
+      "seconds": 1.448
     },
     {
       "run_id": "MUT-EVID-049",
@@ -2302,7 +2302,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.482
+      "seconds": 1.439
     },
     {
       "run_id": "MUT-EVID-050",
@@ -2312,7 +2312,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.908
+      "seconds": 0.814
     },
     {
       "run_id": "MUT-EVID-051",
@@ -2322,7 +2322,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.795
+      "seconds": 0.658
     },
     {
       "run_id": "MUT-EVID-052",
@@ -2332,7 +2332,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.087
+      "seconds": 1.218
     },
     {
       "run_id": "MUT-EVID-053",
@@ -2342,7 +2342,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.794
+      "seconds": 0.651
     },
     {
       "run_id": "MUT-EVID-054",
@@ -2352,7 +2352,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.06
+      "seconds": 1.411
     },
     {
       "run_id": "MUT-EVID-055",
@@ -2362,7 +2362,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.518
+      "seconds": 1.645
     },
     {
       "run_id": "MUT-EVID-056",
@@ -2372,7 +2372,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.404
+      "seconds": 1.219
     },
     {
       "run_id": "MUT-EVID-057",
@@ -2382,7 +2382,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.829
+      "seconds": 1.855
     },
     {
       "run_id": "MUT-EVID-058",
@@ -2392,7 +2392,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.202
+      "seconds": 1.069
     },
     {
       "run_id": "MUT-EVID-059",
@@ -2402,7 +2402,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 1.38
+      "seconds": 1.391
     },
     {
       "run_id": "MUT-EVID-060",
@@ -2412,7 +2412,7 @@
       "expected": "reject",
       "result": "reject",
       "ok": true,
-      "seconds": 0.908
+      "seconds": 0.921
     },
     {
       "run_id": "CTRL-001",
@@ -2422,7 +2422,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.288
+      "seconds": 0.257
     },
     {
       "run_id": "CTRL-002",
@@ -2432,7 +2432,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.263
+      "seconds": 0.245
     },
     {
       "run_id": "CTRL-003",
@@ -2442,7 +2442,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.282
+      "seconds": 0.258
     },
     {
       "run_id": "CTRL-004",
@@ -2452,7 +2452,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.272
+      "seconds": 0.259
     },
     {
       "run_id": "CTRL-005",
@@ -2462,7 +2462,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.279
+      "seconds": 0.254
     },
     {
       "run_id": "CTRL-006",
@@ -2472,7 +2472,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.267
+      "seconds": 0.25
     },
     {
       "run_id": "CTRL-007",
@@ -2482,7 +2482,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.253
+      "seconds": 0.255
     },
     {
       "run_id": "CTRL-008",
@@ -2492,7 +2492,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.292
+      "seconds": 0.24
     },
     {
       "run_id": "CTRL-009",
@@ -2502,7 +2502,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.327
+      "seconds": 0.25
     },
     {
       "run_id": "CTRL-010",
@@ -2512,7 +2512,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.256
+      "seconds": 0.257
     },
     {
       "run_id": "CTRL-011",
@@ -2522,7 +2522,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.269
+      "seconds": 0.346
     },
     {
       "run_id": "CTRL-012",
@@ -2532,7 +2532,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.258
+      "seconds": 0.25
     },
     {
       "run_id": "CTRL-013",
@@ -2542,7 +2542,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.292
+      "seconds": 0.347
     },
     {
       "run_id": "CTRL-014",
@@ -2552,7 +2552,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.276
+      "seconds": 0.248
     },
     {
       "run_id": "CTRL-015",
@@ -2562,7 +2562,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.31
+      "seconds": 0.244
     },
     {
       "run_id": "CTRL-016",
@@ -2572,7 +2572,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.282
+      "seconds": 0.239
     },
     {
       "run_id": "CTRL-017",
@@ -2582,7 +2582,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.288
+      "seconds": 0.248
     },
     {
       "run_id": "CTRL-018",
@@ -2592,7 +2592,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.278
+      "seconds": 0.26
     },
     {
       "run_id": "CTRL-019",
@@ -2602,7 +2602,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.289
+      "seconds": 0.265
     },
     {
       "run_id": "CTRL-020",
@@ -2612,7 +2612,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.329
+      "seconds": 0.27
     },
     {
       "run_id": "CTRL-021",
@@ -2622,7 +2622,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.315
+      "seconds": 0.251
     },
     {
       "run_id": "CTRL-022",
@@ -2632,7 +2632,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.275
+      "seconds": 0.246
     },
     {
       "run_id": "CTRL-023",
@@ -2642,7 +2642,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.289
+      "seconds": 0.279
     },
     {
       "run_id": "CTRL-024",
@@ -2652,7 +2652,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.296
+      "seconds": 0.268
     },
     {
       "run_id": "CTRL-025",
@@ -2662,7 +2662,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.281
+      "seconds": 0.265
     },
     {
       "run_id": "CTRL-026",
@@ -2672,7 +2672,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.296
+      "seconds": 0.235
     },
     {
       "run_id": "CTRL-027",
@@ -2682,7 +2682,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.28
+      "seconds": 0.251
     },
     {
       "run_id": "CTRL-028",
@@ -2692,7 +2692,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.264
+      "seconds": 0.328
     },
     {
       "run_id": "CTRL-029",
@@ -2702,7 +2702,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.324
+      "seconds": 0.292
     },
     {
       "run_id": "CTRL-030",
@@ -2712,7 +2712,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.365
+      "seconds": 0.261
     },
     {
       "run_id": "CTRL-031",
@@ -2722,7 +2722,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.276
+      "seconds": 0.271
     },
     {
       "run_id": "CTRL-032",
@@ -2732,7 +2732,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 0.3
+      "seconds": 0.248
     },
     {
       "run_id": "NEUT-001",
@@ -2742,7 +2742,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.614
+      "seconds": 1.341
     },
     {
       "run_id": "NEUT-002",
@@ -2752,7 +2752,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.231
+      "seconds": 1.391
     },
     {
       "run_id": "NEUT-003",
@@ -2762,7 +2762,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.366
+      "seconds": 0.992
     },
     {
       "run_id": "NEUT-004",
@@ -2772,7 +2772,7 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.502
+      "seconds": 0.928
     },
     {
       "run_id": "NEUT-005",
@@ -2782,277 +2782,277 @@
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.566
+      "seconds": 1.789
     },
     {
       "run_id": "NEUT-006",
-      "module": "art/55/cl/2/scl/a",
+      "module": "art/55/cl/2/scl/b",
       "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/55/cl/2/scl/a",
+      "change": "Neutral drop of uncited tail node art/55/cl/2/scl/b",
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.424
+      "seconds": 1.813
     },
     {
       "run_id": "NEUT-007",
-      "module": "art/59/cl/3",
+      "module": "art/59/cl/4",
       "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/59/cl/3",
+      "change": "Neutral status flip on uncited art/59/cl/4",
       "expected": "pass",
       "result": "pass",
       "ok": true,
-      "seconds": 1.221
+      "seconds": 1.421
     },
     {
       "run_id": "NEUT-008",
-      "module": "art/66/cl/4",
+      "module": "art/66/cl/4/expl/1",
       "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/66/cl/4",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.258
-    },
-    {
-      "run_id": "NEUT-009",
-      "module": "art/75/cl/1A",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/75/cl/1A",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.476
-    },
-    {
-      "run_id": "NEUT-010",
-      "module": "art/81/cl/2/proviso/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/81/cl/2/proviso/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.606
-    },
-    {
-      "run_id": "NEUT-011",
-      "module": "art/92/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/92/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.398
-    },
-    {
-      "run_id": "NEUT-012",
-      "module": "art/101/cl/4/proviso/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/101/cl/4/proviso/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.594
-    },
-    {
-      "run_id": "NEUT-013",
-      "module": "art/108/cl/1/scl/b",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/108/cl/1/scl/b",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.77
-    },
-    {
-      "run_id": "NEUT-014",
-      "module": "art/110/cl/1/scl/e",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/110/cl/1/scl/e",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.757
-    },
-    {
-      "run_id": "NEUT-015",
-      "module": "art/112/cl/3/scl/e",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/112/cl/3/scl/e",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.686
-    },
-    {
-      "run_id": "NEUT-016",
-      "module": "art/117/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/117/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.065
-    },
-    {
-      "run_id": "NEUT-017",
-      "module": "art/124/cl/2/scl/a",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/124/cl/2/scl/a",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.844
-    },
-    {
-      "run_id": "NEUT-018",
-      "module": "art/132/cl/3/expl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/132/cl/3/expl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.285
-    },
-    {
-      "run_id": "NEUT-019",
-      "module": "art/145/cl/1/scl/a",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/145/cl/1/scl/a",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.732
-    },
-    {
-      "run_id": "NEUT-020",
-      "module": "art/146/cl/2/proviso/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/146/cl/2/proviso/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.323
-    },
-    {
-      "run_id": "NEUT-021",
-      "module": "art/158/cl/2",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/158/cl/2",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.561
-    },
-    {
-      "run_id": "NEUT-022",
-      "module": "art/166/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/166/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.725
-    },
-    {
-      "run_id": "NEUT-023",
-      "module": "art/171/cl/1/proviso/1",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/171/cl/1/proviso/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.716
-    },
-    {
-      "run_id": "NEUT-024",
-      "module": "art/180/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/180/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.461
-    },
-    {
-      "run_id": "NEUT-025",
-      "module": "art/190/cl/4",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/190/cl/4",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.686
-    },
-    {
-      "run_id": "NEUT-026",
-      "module": "art/197/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/197/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.708
-    },
-    {
-      "run_id": "NEUT-027",
-      "module": "art/199/cl/1/scl/f",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/199/cl/1/scl/f",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.363
-    },
-    {
-      "run_id": "NEUT-028",
-      "module": "art/204/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/204/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.534
-    },
-    {
-      "run_id": "NEUT-029",
-      "module": "art/210/cl/1",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/210/cl/1",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.596
-    },
-    {
-      "run_id": "NEUT-030",
-      "module": "art/217/cl/1/scl/b",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/217/cl/1/scl/b",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 1.445
-    },
-    {
-      "run_id": "NEUT-031",
-      "module": "art/226/cl/3/scl/b",
-      "class": "neutral_edit",
-      "change": "Neutral status flip on uncited art/226/cl/3/scl/b",
-      "expected": "pass",
-      "result": "pass",
-      "ok": true,
-      "seconds": 0.861
-    },
-    {
-      "run_id": "NEUT-032",
-      "module": "art/231/cl/2/scl/b",
-      "class": "neutral_edit",
-      "change": "Neutral drop of uncited tail node art/231/cl/2/scl/b",
+      "change": "Neutral drop of uncited tail node art/66/cl/4/expl/1",
       "expected": "pass",
       "result": "pass",
       "ok": true,
       "seconds": 1.405
+    },
+    {
+      "run_id": "NEUT-009",
+      "module": "art/75/cl/1B",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/75/cl/1B",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.874
+    },
+    {
+      "run_id": "NEUT-010",
+      "module": "art/81/cl/3",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/81/cl/3",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.679
+    },
+    {
+      "run_id": "NEUT-011",
+      "module": "art/92/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/92/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.833
+    },
+    {
+      "run_id": "NEUT-012",
+      "module": "art/102/cl/1/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/102/cl/1/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.696
+    },
+    {
+      "run_id": "NEUT-013",
+      "module": "art/108/cl/1/scl/c",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/108/cl/1/scl/c",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.32
+    },
+    {
+      "run_id": "NEUT-014",
+      "module": "art/110/cl/1/scl/f",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/110/cl/1/scl/f",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 0.895
+    },
+    {
+      "run_id": "NEUT-015",
+      "module": "art/112/cl/3/scl/g",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/112/cl/3/scl/g",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.581
+    },
+    {
+      "run_id": "NEUT-016",
+      "module": "art/117/cl/1/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/117/cl/1/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.111
+    },
+    {
+      "run_id": "NEUT-017",
+      "module": "art/124/cl/2/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/124/cl/2/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.569
+    },
+    {
+      "run_id": "NEUT-018",
+      "module": "art/133/cl/1/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/133/cl/1/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.533
+    },
+    {
+      "run_id": "NEUT-019",
+      "module": "art/145/cl/1/scl/c",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/145/cl/1/scl/c",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.71
+    },
+    {
+      "run_id": "NEUT-020",
+      "module": "art/148/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/148/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.14
+    },
+    {
+      "run_id": "NEUT-021",
+      "module": "art/158/cl/3A",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/158/cl/3A",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.689
+    },
+    {
+      "run_id": "NEUT-022",
+      "module": "art/166/cl/3",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/166/cl/3",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.645
+    },
+    {
+      "run_id": "NEUT-023",
+      "module": "art/171/cl/3/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/171/cl/3/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.599
+    },
+    {
+      "run_id": "NEUT-024",
+      "module": "art/181/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/181/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.618
+    },
+    {
+      "run_id": "NEUT-025",
+      "module": "art/191/cl/1/scl/a",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/191/cl/1/scl/a",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.441
+    },
+    {
+      "run_id": "NEUT-026",
+      "module": "art/197/cl/1/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/197/cl/1/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.614
+    },
+    {
+      "run_id": "NEUT-027",
+      "module": "art/199/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/199/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.394
+    },
+    {
+      "run_id": "NEUT-028",
+      "module": "art/204/cl/1/scl/b",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/204/cl/1/scl/b",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.474
+    },
+    {
+      "run_id": "NEUT-029",
+      "module": "art/210/cl/2",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/210/cl/2",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.428
+    },
+    {
+      "run_id": "NEUT-030",
+      "module": "art/217/cl/1/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/217/cl/1/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.601
+    },
+    {
+      "run_id": "NEUT-031",
+      "module": "art/227/cl/1",
+      "class": "neutral_edit",
+      "change": "Neutral status flip on uncited art/227/cl/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.467
+    },
+    {
+      "run_id": "NEUT-032",
+      "module": "art/231/cl/2/proviso/1",
+      "class": "neutral_edit",
+      "change": "Neutral drop of uncited tail node art/231/cl/2/proviso/1",
+      "expected": "pass",
+      "result": "pass",
+      "ok": true,
+      "seconds": 1.238
     }
   ]
 }

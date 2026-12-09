@@ -5,7 +5,7 @@
     "articles": 506,
     "schedules": 12,
     "appendices": 3,
-    "total_footnotes_linked": 761
+    "total_footnotes_linked": 762
   },
   "article_status_breakdown": {
     "inForce": 468,
@@ -15,8 +15,8 @@
   },
   "missing_vs_toc": [],
   "missing_vs_gsms": [],
-  "high_similarity_articles": 423,
-  "discrepancy_count": 83,
+  "high_similarity_articles": 424,
+  "discrepancy_count": 82,
   "discrepancies": [
     {
       "article": "2A",
@@ -24,13 +24,6 @@
       "similarity": 0.1628,
       "ast_preview": "Omitted by the Constitution (Thirty-sixth Amendment) Act, 1975, s. 5 (w.e.f. 26-4-1975).",
       "gsms_preview": "Omitted."
-    },
-    {
-      "article": "16",
-      "status": "inForce",
-      "similarity": 0.8958,
-      "ast_preview": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of",
-      "gsms_preview": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of"
     },
     {
       "article": "31",
@@ -636,7 +629,7 @@
       "id": "sch/6",
       "name": "SIXTH SCHEDULE",
       "enabling_citation_raw": "Articles 244(2) and 275(1)",
-      "unit_count": 28
+      "unit_count": 29
     },
     {
       "id": "sch/7",

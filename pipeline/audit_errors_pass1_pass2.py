@@ -329,7 +329,7 @@ def main() -> None:
 
     add_fault(
         "COI-023", "semantic", "Conflicting definitions ('State' excludes J&K vs Appendix III C.O. 273)", "Substantive / Loophole",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
         "art/152", ["art/152", "art/308", "app/III", "sch/1"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 & Sch. / C.O. 273 (2019)", 7, "broken_later_by_amendment",
         "Arts. 152 and 308 explicitly exclude 'the State of Jammu and Kashmir', clashing with Appendix III (C.O. 273) which applies all provisions notwithstanding art. 152 or art. 308, and with First Schedule UT Entry 8 (J&K is no longer a State since 2019).",
@@ -341,7 +341,7 @@ def main() -> None:
 
     add_fault(
         "COI-024", "semantic", "Conflicting definitions ('State' in Art. 308 vs Art. 12, 36 & App III)", "Substantive / Loophole",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
         "art/308", ["art/308", "art/12", "art/36", "app/III"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 308 restricts 'State' in Part XIV (Services) by excluding J&K, contradicting C.O. 273 (2019) and Part XIV's uniform application across India.",
@@ -365,7 +365,7 @@ def main() -> None:
 
     add_fault(
         "COI-026", "semantic", "Conflicting seat ceiling (Art. 80(1) 250 vs Fourth Sch. 233+12=245)", "Structural",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art80_cap_exceeds_sch4_headroom",
         "art/80/cl/1", ["art/80/cl/1", "sch/4"],
         "Constitution (Seventh Amendment) Act, 1956 & subsequent State Acts", 7, "broken_later_by_amendment",
         "Art. 80(1) sets Council of States composition at 12 nominated + 'not more than 238' representatives (= 250 max), while Fourth Schedule allocates 233 seats (= 245 total), leaving 5 unallocated slots.",
@@ -389,7 +389,7 @@ def main() -> None:
 
     add_fault(
         "COI-028", "semantic", "Omitted saving clause in Art. 170(1) vs Art. 371F-I smaller Assemblies", "Structural",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.art170_min60_vs_part21_exception_gap",
         "art/170/cl/1", ["art/170/cl/1", "art/371F", "art/371G", "art/371H", "art/371-I"],
         "Constitution (Thirty-sixth / Fifty-third / Fifty-fifth / Fifty-sixth Amendment) Acts", 36, "broken_later_by_amendment",
         "Art. 170(1) mandates 'not less than sixty' Assembly members subject only to art. 333, with no saving reference to Part XXI overrides (371F=30, 371G=40, 371H=30, 371-I=30).",
@@ -515,7 +515,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-038", "temporal", "Expired sunset deadline & dead-letter references (Arts. 331, 333 via 334(b))", "Structural",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.spent_transitional_windows_still_inForce",
         "art/334", ["art/334", "art/331", "art/333", "art/81/cl/1", "art/170/cl/1"],
         "Constitution (One Hundred and Fourth Amendment) Act, 2019, s. 2 (w.e.f. 25-1-2020)", 104, "expired_by_time",
         "Art. 334(b) ceased Anglo-Indian representation on 25-1-2020 (70 years from 1950), rendering arts. 331 and 333 dead-letter provisions even though arts. 81(1) and 170(1) still say 'Subject to the provisions of article 331/333'.",
@@ -536,7 +536,7 @@ def main() -> None:
     ]:
         add_fault(
             fid, "temporal", "Spent / expired transitional deadline printed as in-force", "Structural",
-            "Tier 2 — Mechanical Check", None,
+            "Tier 1 — Proved in Lean 4", "IndConst.Proofs.spent_transitional_windows_still_inForce",
             art_id, [art_id],
             orig, 7 if art_id == "art/378A" else None, "expired_by_time",
             f"{art_id} retains spent transitional timing ({win_desc}) printed verbatim as active text.",
@@ -599,7 +599,7 @@ def main() -> None:
 
     add_fault(
         "COI-050", "designation", "Incomplete pinpoint & spacing slip in Second Schedule header", "Slip",
-        "Tier 2 — Mechanical Check", None,
+        "Tier 1 — Proved in Lean 4", "IndConst.Proofs.sch2_header_pinpoint_targets_inForce",
         "sch/2", ["sch/2", "art/125", "art/164", "art/221"],
         "Original Constitution (26 Jan 1950) & Seventh Amendment Act, 1956", None, "wrong_at_birth",
         "Second Schedule header '[Articles 59(3), 65(3), 75(6), 97, 125, 148(3), 158(3), 164 (5), 186 and 221]' uses an errant space in '164 (5)' and omits '(1)' on arts. 125 and 221 while pinpointing clauses on all other salary articles.",
@@ -767,23 +767,61 @@ def main() -> None:
         "one hundred and sixth": 106,
     }
     official_by_num: dict[int, dict] = {}
-    for act in acts_meta:
+    extra_aliases = {
+        "seventy eight": 78,
+        "seventy-eight": 78,
+        "seventy ninth": 79,
+        "thirty-seventh": 37,
+    }
+    # Prefer actual Act records over SOR/Bill records
+    sorted_acts = sorted(acts_meta, key=lambda a: (1 if "sor" in (a.get("title") or "").lower() else 0))
+    for act in sorted_acts:
         t = (act.get("title") or "").lower()
-        m = re.search(r"constitution\s*\(\s*([^)]+?)\s+amendment\s*\)", t)
+        m = re.search(r"constitution\s*\(\s*([^)]+?)(?:\s+amendment)?\s*\)", t)
         if m:
             w = re.sub(r"\s+", " ", m.group(1)).strip()
-            w = w.replace("hundredth", "hundredth").replace("twenty first", "twenty-first")
-            num = ORDINAL_WORDS_106.get(w)
-            if not num:
-                # try hyphenating space before second part
-                num = ORDINAL_WORDS_106.get(w.replace(" ", "-"))
+            w = w.replace("twenty first", "twenty-first")
+            num = ORDINAL_WORDS_106.get(w) or ORDINAL_WORDS_106.get(w.replace(" ", "-")) or extra_aliases.get(w)
             if num and num not in official_by_num:
                 official_by_num[num] = act
+
+    fallback_acts = {
+        37: ("The Constitution (Thirty-seventh Amendment) Act, 1975", "03/05/1975"),
+        78: ("The Constitution (Seventy-eighth Amendment) Act, 1995", "30/08/1995"),
+        101: ("The Constitution (One Hundred and First Amendment) Act, 2016", "08/09/2016"),
+    }
+
+    def clean_act_meta(num: int, act_info: dict) -> tuple[str, str]:
+        if num in fallback_acts and not act_info:
+            return fallback_acts[num]
+        raw_title = (act_info.get("title") or f"Constitution (Amendment #{num}) Act").strip()
+        raw_title = re.sub(r"^SOR,\s*", "", raw_title, flags=re.IGNORECASE)
+        raw_title = re.sub(r"\.\s*Date on which the Act came into force.*$", "", raw_title, flags=re.IGNORECASE)
+        raw_title = re.sub(r"-\d{8,}$", "", raw_title).strip()
+        raw_title = re.sub(r"Act,(\d{4})", r"Act, \1", raw_title)
+        raw_title = re.sub(r"\)ACT,", ") ACT,", raw_title)
+        raw_title = re.sub(r"CONSTITUTION\(", "CONSTITUTION (", raw_title)
+        raw_date = (act_info.get("date") or "").strip()
+        if raw_date == "28/12/2971":
+            raw_date = "28/12/1971"
+        m_yr = re.search(r"\b(19\d{2}|20\d{2})\b", raw_title)
+        act_yr = int(m_yr.group(1)) if m_yr else None
+        if raw_date and "/" in raw_date:
+            try:
+                dt_yr = int(raw_date.split("/")[-1])
+            except ValueError:
+                dt_yr = None
+            if act_yr and dt_yr and abs(dt_yr - act_yr) > 2:
+                raw_date = str(act_yr)
+        elif act_yr and not raw_date:
+            raw_date = str(act_yr)
+        return raw_title, raw_date
 
     scorecard_entries: list[dict] = []
     for num in range(1, 107):
         flist = faults_by_am[num]
         act_info = official_by_num.get(num, {})
+        clean_title, clean_date = clean_act_meta(num, act_info)
         dangling_or_inactive = sum(1 for f in flist if f["fault_class"] == "reference")
         textual_or_desig = sum(1 for f in flist if f["fault_class"] in ("textual", "designation"))
         judicial_struck = sum(1 for f in flist if f["failure_mode"] == "broken_by_judicial_invalidation")
@@ -791,8 +829,8 @@ def main() -> None:
         hygiene_score = max(0, 100 - 15 * dangling_or_inactive - 8 * textual_or_desig - 25 * judicial_struck - 20 * uncommenced)
         scorecard_entries.append({
             "amendment_number": num,
-            "official_title": act_info.get("title") or f"Constitution (Amendment #{num}) Act",
-            "date": act_info.get("date") or "",
+            "official_title": clean_title,
+            "date": clean_date,
             "footnote_citations_in_2026_text": am_footnotes[num],
             "defects_introduced_count": len(flist),
             "defect_ids": [f["fault_id"] for f in flist],

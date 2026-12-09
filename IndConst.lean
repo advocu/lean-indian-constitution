@@ -83,10 +83,8 @@ import IndConst.Rules.RulesBatch34
 import IndConst.Rules.RulesBatch35
 import IndConst.Rules.RulesBatch36
 import IndConst.Proofs.RulesCoverage
-import IndConst.Core.MutationHelpers
-import IndConst.Core.StateMachines
 import IndConst.Proofs.Overrides
 import IndConst.Proofs.Loopholes
-import IndConst.BillLint.Engine
+import IndConst.Proofs.SemanticContradictions
 import IndConst.BillLint.HistoricalActLint
 import IndConst.BillLint.ModernBillLint

@@ -490,8 +490,8 @@
     "fault_class": "semantic",
     "subtype": "Conflicting definitions ('State' excludes J&K vs Appendix III C.O. 273)",
     "severity": "Substantive / Loophole",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
     "primary_responsible_article": "art/152",
     "affected_articles": [
       "art/152",
@@ -513,8 +513,8 @@
     "fault_class": "semantic",
     "subtype": "Conflicting definitions ('State' in Art. 308 vs Art. 12, 36 & App III)",
     "severity": "Substantive / Loophole",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
     "primary_responsible_article": "art/308",
     "affected_articles": [
       "art/308",
@@ -557,8 +557,8 @@
     "fault_class": "semantic",
     "subtype": "Conflicting seat ceiling (Art. 80(1) 250 vs Fourth Sch. 233+12=245)",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.art80_cap_exceeds_sch4_headroom",
     "primary_responsible_article": "art/80/cl/1",
     "affected_articles": [
       "art/80/cl/1",
@@ -598,8 +598,8 @@
     "fault_class": "semantic",
     "subtype": "Omitted saving clause in Art. 170(1) vs Art. 371F-I smaller Assemblies",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.art170_min60_vs_part21_exception_gap",
     "primary_responsible_article": "art/170/cl/1",
     "affected_articles": [
       "art/170/cl/1",
@@ -812,8 +812,8 @@
     "fault_class": "temporal",
     "subtype": "Expired sunset deadline & dead-letter references (Arts. 331, 333 via 334(b))",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/334",
     "affected_articles": [
       "art/334",
@@ -836,8 +836,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/337",
     "affected_articles": [
       "art/337"
@@ -856,8 +856,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/343",
     "affected_articles": [
       "art/343"
@@ -876,8 +876,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/344",
     "affected_articles": [
       "art/344"
@@ -896,8 +896,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/349",
     "affected_articles": [
       "art/349"
@@ -916,8 +916,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/273",
     "affected_articles": [
       "art/273"
@@ -936,8 +936,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/369",
     "affected_articles": [
       "art/369"
@@ -956,8 +956,8 @@
     "fault_class": "temporal",
     "subtype": "Spent / expired transitional deadline printed as in-force",
     "severity": "Structural",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.spent_transitional_windows_still_inForce",
     "primary_responsible_article": "art/378A",
     "affected_articles": [
       "art/378A"
@@ -1061,8 +1061,8 @@
     "fault_class": "designation",
     "subtype": "Incomplete pinpoint & spacing slip in Second Schedule header",
     "severity": "Slip",
-    "verification_tier": "Tier 2 — Mechanical Check",
-    "lean_theorem_symbol": null,
+    "verification_tier": "Tier 1 — Proved in Lean 4",
+    "lean_theorem_symbol": "IndConst.Proofs.sch2_header_pinpoint_targets_inForce",
     "primary_responsible_article": "sch/2",
     "affected_articles": [
       "sch/2",

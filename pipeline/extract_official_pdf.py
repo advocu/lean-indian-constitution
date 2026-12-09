@@ -93,13 +93,6 @@ def parse_footnotes_block(fn_lines: list[str]) -> list[dict]:
             prefix = (" ".join(pending_prefix) + " ") if pending_prefix else ""
             pending_prefix = []
             current_parts = [prefix + m.group(2)]
-            if current_marker is not None:
-                entries.append({
-                    "marker": current_marker,
-                    "text": re.sub(r"\s+", " ", " ".join(current_parts)).strip(),
-                })
-            current_marker = m.group(1)
-            current_parts = [m.group(2)]
         else:
             if current_marker is not None:
                 current_parts.append(s)
@@ -121,14 +114,62 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
     body_lines: list[dict] = []
     fn_lines: list[str] = []
 
-    # Collect lines sorted by y0, x0
+    # Collect lines and cluster into visual rows so superscript markers on the right
+    # never sort ahead of left-side text on the same baseline.
+    raw_lines = [
+        l for b in raw_dict["blocks"] if b["type"] == 0 for l in b["lines"]
+    ]
+    raw_lines.sort(key=lambda l: (l["bbox"][1] + l["bbox"][3]) / 2.0)
+
+    visual_rows: list[list[dict]] = []
+    for l in raw_lines:
+        yb = l["bbox"][3]
+        placed = False
+        for row in reversed(visual_rows[-4:]):
+            ry0 = min(x["bbox"][1] for x in row)
+            ry1 = max(x["bbox"][3] for x in row)
+            ryb = sum(x["bbox"][3] for x in row) / len(row)
+            overlap = min(ry1, l["bbox"][3]) - max(ry0, l["bbox"][1])
+            min_h = min(ry1 - ry0, l["bbox"][3] - l["bbox"][1])
+            if (min_h > 0 and overlap / min_h >= 0.45) or abs(yb - ryb) <= 3.0:
+                row.append(l)
+                placed = True
+                break
+        if not placed:
+            visual_rows.append([l])
+
+    visual_rows.sort(key=lambda r: min(x["bbox"][1] for x in r))
     all_lines = []
-    for b in raw_dict["blocks"]:
-        if b["type"] != 0:
-            continue
-        for l in b["lines"]:
-            all_lines.append(l)
-    all_lines.sort(key=lambda l: (round(l["bbox"][1], 1), round(l["bbox"][0], 1)))
+    for row in visual_rows:
+        row.sort(key=lambda x: x["bbox"][0])
+        if len(row) == 1:
+            all_lines.append(row[0])
+        else:
+            # Merge spans across segments on the same visual row in left-to-right order
+            merged_spans = []
+            for idx_seg, seg in enumerate(row):
+                if idx_seg > 0:
+                    prev_x1 = row[idx_seg - 1]["bbox"][2]
+                    cur_x0 = seg["bbox"][0]
+                    prev_txt = "".join(sp["text"] for sp in row[idx_seg - 1]["spans"])
+                    cur_txt = "".join(sp["text"] for sp in seg["spans"])
+                    if cur_x0 - prev_x1 > 2.0 and not prev_txt.endswith(" ") and not cur_txt.startswith(" "):
+                        merged_spans.append({
+                            "text": " ",
+                            "size": seg["spans"][0]["size"] if seg["spans"] else 14.0,
+                            "font": seg["spans"][0]["font"] if seg["spans"] else "TimesNewRomanPSMT",
+                            "bbox": [prev_x1, seg["bbox"][1], cur_x0, seg["bbox"][3]],
+                        })
+                merged_spans.extend(seg["spans"])
+            all_lines.append({
+                "bbox": (
+                    min(x["bbox"][0] for x in row),
+                    min(x["bbox"][1] for x in row),
+                    max(x["bbox"][2] for x in row),
+                    max(x["bbox"][3] for x in row),
+                ),
+                "spans": merged_spans,
+            })
 
     for l in all_lines:
         y0 = l["bbox"][1]

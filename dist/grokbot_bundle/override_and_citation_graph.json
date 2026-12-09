@@ -8032,99 +8032,93 @@
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1190",
+      "source_rule": "R-1191",
       "kind": "nonObstante",
       "target_scope": "this Schedule"
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1190",
+      "source_rule": "R-1191",
       "kind": "subjectTo",
       "target_scope": "such adaptations and modifications"
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1191",
+      "source_rule": "R-1192",
       "kind": "nonObstante",
       "target_scope": "this Schedule"
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1191",
+      "source_rule": "R-1192",
       "kind": "subjectTo",
       "target_scope": "such adaptations and modifications as may be made therein by the Administrator of the Union territor"
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1191",
+      "source_rule": "R-1192",
       "kind": "subjectTo",
       "target_scope": "such adaptations and modifications"
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1194",
+      "source_rule": "R-1195",
       "kind": "subjectTo",
       "target_scope": "any provision made in this behalf"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1197",
+      "source_rule": "R-1198",
       "kind": "subjectTo",
       "target_scope": "the control of the Union or any contingent or unit thereof in any State in aid of the civil power"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1227",
+      "source_rule": "R-1228",
       "kind": "subjectTo",
       "target_scope": "legislation by the State"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1293",
+      "source_rule": "R-1294",
       "kind": "subjectTo",
       "target_scope": "the control of the Union or of any contingent or unit thereof] in aid of the civil power)"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1294",
+      "source_rule": "R-1295",
       "kind": "subjectTo",
       "target_scope": "entry 2A of List I"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1304",
+      "source_rule": "R-1305",
       "kind": "subjectTo",
       "target_scope": "List I and List III with regard to such waterways"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1308",
+      "source_rule": "R-1309",
       "kind": "subjectTo",
       "target_scope": "entry 56 of List I"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1311",
+      "source_rule": "R-1312",
       "kind": "subjectTo",
       "target_scope": "entry 34 of List I"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1312",
+      "source_rule": "R-1313",
       "kind": "subjectTo",
       "target_scope": "List I with respect to regulation and development under the control of the Union"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1313",
+      "source_rule": "R-1314",
       "kind": "subjectTo",
       "target_scope": "[entries 7 and 52] of List I"
-    },
-    {
-      "source": "sch/7",
-      "source_rule": "R-1315",
-      "kind": "subjectTo",
-      "target_scope": "entry 33 of List III"
     },
     {
       "source": "sch/7",
@@ -8134,127 +8128,133 @@
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1321",
+      "source_rule": "R-1317",
+      "kind": "subjectTo",
+      "target_scope": "entry 33 of List III"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1322",
       "kind": "subjectTo",
       "target_scope": "entry 60 of List I"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1324",
+      "source_rule": "R-1325",
       "kind": "subjectTo",
       "target_scope": "any law made by Parliament"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1337",
+      "source_rule": "R-1338",
       "kind": "subjectTo",
       "target_scope": "any limitations imposed by Parliament by law relating to mineral development"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1342",
+      "source_rule": "R-1343",
       "kind": "subjectTo",
       "target_scope": "entry 35 of List III"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1356",
+      "source_rule": "R-1357",
       "kind": "subjectTo",
       "target_scope": "their personal law"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1373",
+      "source_rule": "R-1374",
       "kind": "subjectTo",
       "target_scope": "entry 59 of List I with respect to opium"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1380",
+      "source_rule": "R-1381",
       "kind": "subjectTo",
       "target_scope": "entries 63"
     },
     {
       "source": "sch/7",
-      "source_rule": "R-1387",
+      "source_rule": "R-1388",
       "kind": "subjectTo",
       "target_scope": "List I with respect to national waterways"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1709",
+      "source_rule": "R-1710",
       "kind": "nonObstante",
       "target_scope": "the foregoing provisions of this paragraph"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1709",
+      "source_rule": "R-1710",
       "kind": "subjectTo",
       "target_scope": "[paragraphs 4 and 5]"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1711",
+      "source_rule": "R-1712",
       "kind": "nonObstante",
       "target_scope": "this Schedule"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1712",
+      "source_rule": "R-1713",
       "kind": "subjectTo",
       "target_scope": "disqualification under this Schedule"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1712",
+      "source_rule": "R-1713",
       "kind": "subjectTo",
       "target_scope": "such disqualification"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1713",
+      "source_rule": "R-1714",
       "kind": "nonObstante",
       "target_scope": "this Constitution"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1714",
+      "source_rule": "R-1715",
       "kind": "subjectTo",
       "target_scope": "sub-paragraph (2) of this paragraph"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1714",
+      "source_rule": "R-1715",
       "kind": "withoutPrejudiceTo",
       "target_scope": "the foregoing"
     },
     {
       "source": "sch/10",
-      "source_rule": "R-1714",
+      "source_rule": "R-1715",
       "kind": "withoutPrejudiceTo",
       "target_scope": "article 105 or"
     },
     {
       "source": "app/I",
-      "source_rule": "R-1762",
+      "source_rule": "R-1763",
       "kind": "nonObstante",
       "target_scope": "clause (a) of section 3 of the Constitution (Ninth Amendment) Act"
     },
     {
       "source": "app/I",
-      "source_rule": "R-1762",
+      "source_rule": "R-1763",
       "kind": "nonObstante",
       "target_scope": "clause (c) of section 3 of the Constitution (Ninth Amendment) Act"
     },
     {
       "source": "app/I",
-      "source_rule": "R-1762",
+      "source_rule": "R-1763",
       "kind": "nonObstante",
       "target_scope": "clause (d) of section 3 of the Constitution (Ninth Amendment) Act"
     },
     {
       "source": "app/II",
-      "source_rule": "R-1763",
+      "source_rule": "R-1764",
       "kind": "subjectTo",
       "target_scope": "which they shall so apply shall be as follows"
     }

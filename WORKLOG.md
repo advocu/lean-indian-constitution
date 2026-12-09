@@ -51,3 +51,11 @@
 - Compiled all Grokbot deliverables in `dist/grokbot_bundle/`: `GROKBOT_PUBLISH_MANIFEST.json`, `summary_metrics.json`, `faults_catalog.json` & `.csv`, `rejected_candidates_audit.json`, `mechanical_tests.json`, `amendment_hygiene_scorecard.json`, `override_and_citation_graph.json`, `loopholes_and_state_machines.json`, `articles_health_index.json`, `editorial_report.md`, `legislative_memorandum.md`, `SUGGESTIONS_AND_DISCOVERIES.md`, and 9 strict JSON Schemas in `dist/grokbot_bundle/schemas/`.
 - Added `tests/validate_bundle.py` and `tests/test_suite.py`; verified 100% JSON Schema pass, CSV parity, cross-artifact consistency, and presence of all 35 cited Lean theorem symbols in compiled `.olean` artifacts.
 - Verified full `./tools/build-all.sh` (95 Lean jobs, zero `sorry`/`admit`/`axiom`) and `pytest` pass cleanly after all final edits.
+
+## Post-Audit Expansion & Cleanup (2026-12-09)
+- Fixed visual-row baseline clustering in `pipeline/extract_official_pdf.py` (fixing 129 superscript-offset pairs such as Art. 16(4A), Art. 368, and First Schedule entries) and removed a duplicated append block in `parse_footnotes_block` (780 unique footnotes).
+- Prevented Roman item leakage into alphabetical sub-clauses in `pipeline/parse_constitution_ast.py` (3,109 clean Lean `ProvisionNode`s, 1,765 `TypedRule`s with 100.0% quote fidelity).
+- Added `IndConst/Proofs/SemanticContradictions.lean` and wired all extension/BillLint modules into `IndConst.lean` (96 Lake jobs), expanding Tier 1 Lean 4 kernel-proved faults from 22 to 35 out of 50 (`art152_art308_jk_contradiction_with_sch1`, `art80_cap_exceeds_sch4_headroom`, `art170_min60_vs_part21_exception_gap`, `spent_transitional_windows_still_inForce`, `sch2_header_pinpoint_targets_inForce`).
+- Cleaned `amendment_hygiene_scorecard.json` titles and dates (filtering `SOR` duplicates, portal upload timestamps, and trailing enforcement prose; adding #37/#78/#101 metadata).
+- Expanded `dist/grokbot_bundle/editorial_report.md`, `SUGGESTIONS_AND_DISCOVERIES.md`, and `legislative_memorandum.md` (complete 50-fault drafting schedule).
+- Re-verified `./tools/build-all.sh` (96 jobs, zero `sorry`), `tests/mutation_harness.py` (240/240 rejected, 32/32 controls, 32/32 neutral edits), `tests/validate_bundle.py`, and `pytest`.

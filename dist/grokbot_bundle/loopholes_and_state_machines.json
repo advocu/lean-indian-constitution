@@ -3,6 +3,7 @@
     "IndConst.Core.StateMachines",
     "IndConst.Proofs.Overrides",
     "IndConst.Proofs.Loopholes",
+    "IndConst.Proofs.SemanticContradictions",
     "IndConst.BillLint.HistoricalActLint",
     "IndConst.BillLint.ModernBillLint"
   ],
