@@ -1,9 +1,12 @@
 /-
   IndConst/BillLint/HistoricalActLint.lean
-  Replay of a real historical Amendment Act (Constitution (Seventh Amendment) Act, 1956)
-  showing how omitting Part VII / Art. 238 & Arts. 379, 380, 382, 388, 391 without
-  updating Articles 370, 372, 392, 394 immediately triggers 7 Lean BillLint errors,
-  and how a minimally fixed Bill passes cleanly with `[]`.
+  Demonstration on a hand-built toy slice of 10 nodes and 7 hand-entered references
+  modeled on the Constitution (Seventh Amendment) Act, 1956 (which omitted Part VII /
+  Art. 238 and Arts. 379, 380, 382, 388, 391). The engine computes 7 `INACTIVE_REF`
+  findings over that slice; it is not a replay of the whole 1956 Constitution.
+  The 4 refs from `art/394` are commencement references (Art. 394 lists articles that
+  came into force at once), not operative dangling references. The fixed Bill deletes
+  reference edges via `removeRefsFrom`, not Bill text.
 -/
 import IndConst.BillLint.Engine
 
@@ -11,8 +14,9 @@ namespace IndConst.BillLint.Historical
 
 open IndConst IndConst.BillLint
 
-/-- Pre-1956 snapshot slice where Arts. 238, 379, 380, 382, 388, 391 were still inForce,
-    and Arts. 370(1), 372(3), 392(3), 394 referenced them cleanly. -/
+/-- Hand-built 10-node, 7-reference toy slice where Arts. 238, 379, 380, 382, 388, 391
+    are marked `.inForce` and Arts. 370(1), 372(3), 392(3), and 394 hold hand-entered
+    references to them (the 4 `art/394` refs are commencement references). -/
 def pre1956State : BillState := {
   index := upsertNode (upsertNode (upsertNode (upsertNode (upsertNode (upsertNode (upsertNode (upsertNode (upsertNode (upsertNode .leaf
     "art/370/cl/1" .inForce .clause)
@@ -39,8 +43,8 @@ def pre1956State : BillState := {
 
 theorem pre1956_is_clean : lintBill pre1956State = [] := by decide
 
-/-- Actual Seventh Amendment Act, 1956 (s. 29 & Sch.) patch: omitted those 6 Articles
-    without cleaning up the 7 incoming cross-references. -/
+/-- Seventh Amendment Act, 1956 (s. 29 & Sch.) patch over the 10-node slice: omits those
+    6 Articles without removing the 7 hand-entered references. -/
 def seventhAmendment1956ActualOps : List PatchOp := [
   .omitNode "art/238",
   .omitNode "art/379",
@@ -50,12 +54,13 @@ def seventhAmendment1956ActualOps : List PatchOp := [
   .omitNode "art/391"
 ]
 
-/-- Lean kernel proves the actual 1956 Amendment Act immediately produced 7 INACTIVE_REF faults! -/
+/-- Lean kernel proves the engine computes 7 `INACTIVE_REF` findings over the 10-node slice. -/
 theorem seventhAmendment_introduces_7_faults :
     (lintBill (applyBill pre1956State seventhAmendment1956ActualOps)).length = 7 := by
   decide
 
-/-- Minimally fixed 1956 Bill: also cleans up the consequential dead cross-references. -/
+/-- Fixed 1956 toy Bill: deletes the reference edges (not Bill text) via `removeRefsFrom`,
+    matching source or target `ProvisionId`. -/
 def seventhAmendment1956FixedOps : List PatchOp :=
   seventhAmendment1956ActualOps ++ [
     .removeRefsFrom "art/238",
@@ -66,7 +71,7 @@ def seventhAmendment1956FixedOps : List PatchOp :=
     .removeRefsFrom "art/391"
   ]
 
-/-- Kernel proof that the minimally fixed 1956 Bill passes BillLint with `[]`! -/
+/-- Kernel proof that the fixed toy Bill passes `lintBill` with `[]`. -/
 theorem seventhAmendment_fixed_clean :
     lintBill (applyBill pre1956State seventhAmendment1956FixedOps) = [] := by
   decide

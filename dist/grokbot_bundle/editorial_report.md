@@ -110,13 +110,13 @@ Live Articles pointing into omitted or struck-down targets (with `COI-007`, `COI
 
 ---
 
-## 5. Amendment Hygiene & `BillLint`: Catching Drafting Bugs Before Enactment
+## 5. Amendment Hygiene & `BillLint` (demonstrations on hand-built slices)
 
 Scoring all **106 Constitutional Amendments** (excluding `Withdrawn` entries) reveals that **"reorganisation and omnibus" amendments** generate the highest downstream structural debt: the **7th Amendment Act, 1956** accounts for **10** residual defects (leaving dead pointers to omitted `art/379`, `art/380`, `art/382`, `art/388`, `art/391` and obsolete J&K exclusions in `art/152`/`art/308`, score `0/100`), followed by the **99th Amendment Act, 2014** (`4` defects, score `0/100`), **42nd Amendment Act, 1976** (`2` defects, score `50/100`), **97th Amendment Act, 2011** (`2` defects, score `67/100`), **52nd Amendment Act, 1985** (`2` defects, score `75/100`), **106th Amendment Act, 2023** (`3` defects, score `76/100`), and the **44th Amendment Act, 1978** (`1` defect, score `85/100`).
 
 Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospective and modern linting:
-1. **`HistoricalActLint.lean`:** Replaying the 7th Amendment Act, 1956 against the pre-1956 index immediately emits **7 `INACTIVE_REF` findings** (`seventhAmendment_introduces_7_faults`); adding consequential cleanup patches proves `lintBill ... = []` (`seventhAmendment_fixed_clean`).
-2. **`ModernBillLint.lean`:** Linting the 106th Amendment Act, 2023 flags the `art/334A` grammar slip and `art/330A` punctuation slip (`amendment106_actual_flags_2_issues`), then passes cleanly with `[]` once patched (`amendment106_fixed_clean`).
+1. **`HistoricalActLint.lean`:** On a hand-built 10-node slice with 7 hand-entered references modelled on the 7th Amendment Act, 1956, the engine computes **7 `INACTIVE_REF` findings** (`seventhAmendment_introduces_7_faults`); 4 of the 7 references come from Art. 394 and are commencement references; the fixed toy Bill deletes reference edges, not Bill text (`seventhAmendment_fixed_clean`).
+2. **`ModernBillLint.lean`:** On a hand-built 4-node slice for the 106th Amendment Act, 2023, the reference ops lint clean and the engine reports **1 finding**, an editorial note on the Art. 334A heading that was recorded by hand, not detected (`amendment106_actual_flags_2_issues` — the name is historical; it now states 1); the earlier 330A "punctuation slip" was dropped because the official PDF prints "People.-" (PDF p221 / printed p190).
 
 ---
 

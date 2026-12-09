@@ -15,8 +15,12 @@ inductive PatchOp where
   | setNodeStatus (id : ProvisionId) (status : ProvisionStatus)
   | omitNode (id : ProvisionId)
   | addRef (ref : CrossRef)
+  /-- Remove edges from `st.refs` whose `sourceProvision` or `targetProvision` equals `targetId`
+      (exact match on both source and target, not prefix matching; deletes graph edges, not Bill text). -/
   | removeRefsFrom (sourcePrefix : ProvisionId)
+  /-- Record a hand-entered editorial/text note; `lintBill` emits it verbatim and does not detect text issues. -/
   | addTextIssue (prov : ProvisionId) (detail : String)
+  /-- Clear any hand-entered editorial/text note matching `prov`. -/
   | resolveTextIssue (prov : ProvisionId)
   deriving Repr, DecidableEq
 
@@ -62,7 +66,10 @@ def applyOp (st : BillState) (op : PatchOp) : BillState :=
 def applyBill (init : BillState) (ops : List PatchOp) : BillState :=
   ops.foldl applyOp init
 
-/-- Run mechanical lint checks over the post-patch Constitution state. -/
+/-- Run mechanical reference lint checks (`DANGLING_REF`, `INACTIVE_REF`, `LEVEL_SLIP`) over
+    the post-patch Constitution state, and emit any hand-entered `st.textIssues` verbatim as
+    `TEXT_OR_TEMPORAL_ISSUE`. The engine itself detects no text, grammar, punctuation, or temporal
+    issues. -/
 def lintBill (st : BillState) : List LintFinding :=
   let refFindings := st.refs.filterMap fun r =>
     if r.refKind != .internal then none
