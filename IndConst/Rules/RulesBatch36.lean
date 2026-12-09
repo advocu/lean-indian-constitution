@@ -1,6 +1,6 @@
 /-
   IndConst/Rules/RulesBatch36.lean
-  TypedRule definitions batch 36/36 (15 rules).
+  TypedRule definitions batch 36/36 (11 rules).
 -/
 import IndConst.Core.IndexData
 import IndConst.Core.Rules
@@ -9,10 +9,6 @@ namespace IndConst.Rules.RulesBatch36
 set_option maxRecDepth 2048
 
 def rules : List TypedRule := [
-  { ruleId := "R-1751", sourceProvision := "sch/12/entry/7", actor := .otherActor, modality := .definition, actionSummary := "7. Fire services.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "7. Fire services." },
-  { ruleId := "R-1752", sourceProvision := "sch/12/entry/8", actor := .otherActor, modality := .definition, actionSummary := "8. Urban forestry, protection of the environment and promotion of ecological aspects.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "8. Urban forestry, protection of the environment and promotion of ecological aspects." },
-  { ruleId := "R-1753", sourceProvision := "sch/12/entry/9", actor := .otherActor, modality := .definition, actionSummary := "9. Safeguarding the interests of weaker sections of society, including the handicapped and mentally retarded.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "9. Safeguarding the interests of weaker sections of society, including the handicapped and mentally retarded." },
-  { ruleId := "R-1754", sourceProvision := "sch/12/entry/10", actor := .otherActor, modality := .definition, actionSummary := "10. Slum improvement and upgradation.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "10. Slum improvement and upgradation." },
   { ruleId := "R-1755", sourceProvision := "sch/12/entry/11", actor := .otherActor, modality := .definition, actionSummary := "11. Urban poverty alleviation.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "11. Urban poverty alleviation." },
   { ruleId := "R-1756", sourceProvision := "sch/12/entry/12", actor := .otherActor, modality := .definition, actionSummary := "12. Provision of urban amenities and facilities such as parks, gardens, playgrounds.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "12. Provision of urban amenities and facilities such as parks, gardens, playgrounds." },
   { ruleId := "R-1757", sourceProvision := "sch/12/entry/13", actor := .otherActor, modality := .definition, actionSummary := "13. Promotion of cultural, educational and aesthetic aspects.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "13. Promotion of cultural, educational and aesthetic aspects." },

@@ -226,8 +226,9 @@ def main() -> None:
     rules.append(make_rule(next_id(), "preamble", ast["preamble"]["operative_text"], None))
 
     # Every operative Article (and judiciallyStruckDown printed articles)
-    # Preserve established rule IDs and quotes for units whose status/split was later corrected.
-    preserved_omitted_clauses = {"art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4"}
+    # Keep established rule ID slots and merged star-only quotes unchanged,
+    # while never emitting a rule for a unit whose status is omitted or repealed.
+    id_slot_clauses = {"art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4"}
     preserved_article_level = {"371"}
     for a in ast["articles"]:
         if a["status"] in ("omitted", "repealed"):
@@ -235,24 +236,29 @@ def main() -> None:
         cls = [] if a["article"] in preserved_article_level else a["subdivisions"]["clauses"]
         kept_cls: list[dict] = []
         for cl in cls:
-            if (cl.get("status") in ("omitted", "repealed") or is_star_only_clause(cl["text"])) and cl["id"] not in preserved_omitted_clauses:
+            if (cl.get("status") in ("omitted", "repealed") or is_star_only_clause(cl["text"])) and cl["id"] not in id_slot_clauses:
                 if kept_cls:
                     kept_cls[-1]["_merged_text"] = kept_cls[-1].get("_merged_text", kept_cls[-1]["text"]) + " " + cl["text"]
                 continue
             kept_cls.append(dict(cl))
         if kept_cls:
             for cl in kept_cls:
-                rules.append(make_rule(next_id(), cl["id"], cl.get("_merged_text", cl["text"]), a["part"]))
+                rid = next_id()
+                if cl.get("status") in ("omitted", "repealed"):
+                    continue
+                rules.append(make_rule(rid, cl["id"], cl.get("_merged_text", cl["text"]), a["part"]))
         else:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 
     # Every Schedule unit (or schedule body if no units)
-    # Preserve established rule IDs for units whose status was later corrected to omitted.
-    preserved_omitted_units = {"sch/6/para/18"}
+    # Consume established rule ID slots for omitted units without emitting rules.
+    id_slot_omitted_units = {"sch/6/para/18"}
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
-                if u.get("status") in ("omitted", "repealed") and u["id"] not in preserved_omitted_units:
+                if u.get("status") in ("omitted", "repealed"):
+                    if u["id"] in id_slot_omitted_units:
+                        next_id()
                     continue
                 rules.append(make_rule(next_id(), u["id"], u["text"], None))
         else:

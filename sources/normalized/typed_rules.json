@@ -1,8 +1,8 @@
 {
   "stats": {
-    "total_typed_rules": 1765,
+    "total_typed_rules": 1761,
     "by_modality": {
-      "definition": 675,
+      "definition": 671,
       "mandatoryDuty": 436,
       "discretionaryPower": 222,
       "prohibition": 205,
@@ -16,7 +16,7 @@
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 697,
+      "otherActor": 693,
       "unionOfIndia": 35,
       "parliament": 156,
       "president": 185,
@@ -2699,20 +2699,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "(3) The President shall make rules for the more convenient transaction of the business of the Government of India, and for the allocation among Ministers of the said business."
-    },
-    {
-      "rule_id": "R-0171",
-      "source_provision": "art/77/cl/4",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "(4) * * * *",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(4) * * * *"
     },
     {
       "rule_id": "R-0172",
@@ -12170,20 +12156,6 @@
       "verbatim_quote": "(2) Parliament may by law formulate principles for determining when a supply of goods or of services or both in any of the ways mentioned in clause (1)."
     },
     {
-      "rule_id": "R-0759",
-      "source_provision": "art/286/cl/3",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "(3) * * * *",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(3) * * * *"
-    },
-    {
       "rule_id": "R-0760",
       "source_provision": "art/287",
       "actor": "parliament",
@@ -15639,20 +15611,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "(4) Notwithstanding anything in this Constitution— (a) any such direction may include— (i) a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State; (ii) a provision requiring all Money Bills or other Bills to which the provisions of"
-    },
-    {
-      "rule_id": "R-0971",
-      "source_provision": "art/360/cl/5",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "(5) * * * * *",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(5) * * * * *"
     },
     {
       "rule_id": "R-0972",
@@ -19129,20 +19087,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "17. Exclusion of areas from autonomous districts in forming constituencies in such districts.—For the purposes of elections to [the Legislative Assembly of Assam or Meghalaya] [or Tripura] [or Mizoram], the Governor may by order declare that any area within an autonomous district [in the State of Assam or Meghalaya [or"
-    },
-    {
-      "rule_id": "R-1185",
-      "source_provision": "sch/6/para/18",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "[18.* * * * *]",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "[18.* * * * *]"
     },
     {
       "rule_id": "R-1186",
