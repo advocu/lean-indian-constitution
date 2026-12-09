@@ -1,46 +1,10 @@
 {
-  "total_rules": 1753,
-  "exact_verbatim_matches": 1746,
-  "verbatim_match_pct": 99.6007,
+  "total_rules": 1752,
+  "exact_verbatim_matches": 1751,
+  "verbatim_match_pct": 99.9429,
   "placeholders": 0,
-  "mismatches_count": 7,
+  "mismatches_count": 1,
   "mismatches": [
-    {
-      "rule_id": "R-0277",
-      "source_provision": "art/123/cl/3",
-      "quote": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut",
-      "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut"
-    },
-    {
-      "rule_id": "R-0374",
-      "source_provision": "art/166/cl/3",
-      "quote": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an",
-      "source_preview": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an"
-    },
-    {
-      "rule_id": "R-0507",
-      "source_provision": "art/227/cl/4",
-      "quote": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun",
-      "source_preview": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun"
-    },
-    {
-      "rule_id": "R-0538",
-      "source_provision": "art/239B/cl/3",
-      "quote": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o",
-      "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o"
-    },
-    {
-      "rule_id": "R-0988",
-      "source_provision": "art/366/cl/4",
-      "quote": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly; (4A)* *",
-      "source_preview": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly;"
-    },
-    {
-      "rule_id": "R-1005",
-      "source_provision": "art/366/cl/20",
-      "quote": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh",
-      "source_preview": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh"
-    },
     {
       "rule_id": "R-1766",
       "source_provision": "art/370",
@@ -48,7 +12,7 @@
       "source_preview": "370. Temporary provisions with respect to the State of Jammu and Kashmir.—(1) Notwithstanding anything in this Constitut"
     }
   ],
-  "lean_quotes_checked": 1753,
+  "lean_quotes_checked": 1752,
   "lean_mismatches": 0,
-  "gate_passed": false
+  "gate_passed": true
 }

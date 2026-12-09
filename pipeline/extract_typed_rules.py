@@ -195,7 +195,11 @@ def make_rule(
     notes: str | None = None,
 ) -> dict:
     clean_text = re.sub(r"\s+", " ", text).strip()
-    quote = clean_text[:320]
+    if len(clean_text) <= 320:
+        quote = clean_text
+    else:
+        cut = clean_text.rfind(" ", 0, 321)
+        quote = (clean_text[:cut] if cut > 0 else clean_text[:320]).rstrip()
     def_term, def_scope = extract_definition_info(clean_text)
     rule = {
         "rule_id": rule_id,
@@ -236,7 +240,7 @@ def main() -> None:
     rules.append(make_rule(next_id(), "preamble", ast["preamble"]["operative_text"], None))
 
     # Policy: typed rules are generated only for inForce sources; omitted, ceasedToOperate and judiciallyStruckDown sources get none.
-    # Keep established rule ID slots and merged star-only quotes unchanged.
+    # Keep established rule ID slots unchanged.
     # PDF p262 / printed p231, C.O. 273: art/370 itself is inForce (live text in C.O. 273 declaration, emitted below);
     # its clauses (art/370/cl/1..3) are ceasedToOperate, so consume their IDs without emitting rules.
     # PDF p89-90 / printed p58-59 (art/124A-C), p260 / printed p229 (art/368(4),(5)), p379 / printed p348 (sch/10 para 7): judiciallyStruckDown.
@@ -257,8 +261,6 @@ def main() -> None:
         kept_cls: list[dict] = []
         for cl in cls:
             if (cl.get("status") in inactive_statuses or is_star_only_clause(cl["text"])) and cl["id"] not in id_slot_clauses:
-                if kept_cls:
-                    kept_cls[-1]["_merged_text"] = kept_cls[-1].get("_merged_text", kept_cls[-1]["text"]) + " " + cl["text"]
                 continue
             kept_cls.append(dict(cl))
         if kept_cls:
@@ -266,7 +268,7 @@ def main() -> None:
                 rid = next_id()
                 if cl.get("status") in inactive_statuses:
                     continue
-                rules.append(make_rule(rid, cl["id"], cl.get("_merged_text", cl["text"]), a["part"]))
+                rules.append(make_rule(rid, cl["id"], cl["text"], a["part"]))
         else:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 
