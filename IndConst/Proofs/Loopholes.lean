@@ -14,7 +14,65 @@ open IndConst.StateMachines
     Bare Art. 368 permits amending Art. 368 itself with 1/2 State ratification. -/
 theorem art368_self_amendment_reachable :
     ∃ s : Art368State, s.billTarget = "art/368" ∧ art368ValidTransition s = true := by
-  exact ⟨{ billTarget := "art/368", specialMajority := true, statesRatified := 14, totalStates := 28, presidentialAssent := true }, rfl, by decide⟩
+  exact ⟨{ billTarget := "art/368"
+           changesStateRepresentation := false
+           majorityOfTotalMembership := true
+           twoThirdsPresentAndVoting := true
+           statesRatified := 14
+           totalStates := 28
+           presidentialAssent := true }, rfl, by decide⟩
+
+/-- Amending a sub-provision of Art. 368 (e.g. Art. 368(2)) requires ratification
+    under limb (e) of the proviso to Art. 368(2) (printed p. 228 / PDF p. 259). -/
+theorem art368_clause2_requires_ratification :
+    art368RequiresRatification "art/368/cl/2" = true := by
+  decide
+
+/-- Amending Art. 279A requires ratification under limb (a) of the proviso to
+    Art. 368(2) (printed p. 228 / PDF p. 259). -/
+theorem art368_art279A_requires_ratification :
+    art368RequiresRatification "art/279A" = true := by
+  decide
+
+/-- Non-triviality: amending a non-listed provision such as Art. 21 does not
+    require ratification when State representation is unchanged. -/
+theorem art368_art21_no_ratification :
+    art368RequiresRatification "art/21" = false := by
+  decide
+
+/-- Prefix-boundary guard: `idWithin "art/54"` does not match `"art/54A"`. -/
+theorem art368_idWithin_art54_boundary :
+    idWithin "art/54" "art/54A" = false := by
+  decide
+
+/-- Limb (d) of the proviso to Art. 368(2) (printed p. 228 / PDF p. 259):
+    an amendment changing the representation of States in Parliament requires
+    ratification regardless of `billTarget`. -/
+theorem art368_state_representation_requires_ratification :
+    ∀ target : ProvisionId, art368RequiresRatification target true = true := by
+  intro target
+  simp [art368RequiresRatification]
+
+/-- Prefix-boundary guard for limb (b): Part XI, Chapter II itself does not
+    trigger ratification under limb (b). -/
+theorem art368_partXI_chII_no_ratification :
+    art368RequiresRatification "part/XI/ch/II" = false := by
+  decide
+
+/-- Limb (b) chapter membership: Art. 124 (Part V, Chapter IV) requires ratification. -/
+theorem art368_partV_chIV_article_requires_ratification :
+    art368RequiresRatification "art/124" = true := by
+  decide
+
+/-- Limb (b) chapter membership: Art. 214 (Part VI, Chapter V) requires ratification. -/
+theorem art368_partVI_chV_article_requires_ratification :
+    art368RequiresRatification "art/214" = true := by
+  decide
+
+/-- Limb (b) chapter membership: Art. 245 (Part XI, Chapter I) requires ratification. -/
+theorem art368_partXI_chI_article_requires_ratification :
+    art368RequiresRatification "art/245" = true := by
+  decide
 
 /-- 2. Article 109(5) Money Bill 14-day deeming rule (paired with Speaker certification
     under Art. 110(3)): once a Money Bill passed by the House of the People is transmitted

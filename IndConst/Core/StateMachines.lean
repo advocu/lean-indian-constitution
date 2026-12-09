@@ -7,25 +7,81 @@ import IndConst.Core.Types
 
 namespace IndConst.StateMachines
 
-/-- 1. Article 368 Constitutional Amendment State Machine. -/
+/-- Boundary-aware provision path containment: `true` iff `id` is `p` itself
+    or a descendant path under `p ++ "/"`. Avoids prefix collisions such as
+    `"art/54"` matching `"art/54A"` or `"part/XI/ch/I"` matching `"part/XI/ch/II"`. -/
+def idWithin (p id : String) : Bool :=
+  id == p || (p ++ "/").toList.isPrefixOf id.toList
+
+/-- 1. Article 368 Constitutional Amendment State Machine.
+    Verified against Constitution of India (2026 English ed.),
+    Art. 368(2), printed pp. 228-229 (PDF pp. 259-260):
+    - Parliamentary passage requires both a majority of the total membership
+      of each House (`majorityOfTotalMembership`) and a majority of not less
+      than two-thirds of the members present and voting (`twoThirdsPresentAndVoting`).
+    - Proviso limbs (a)-(e) trigger ratification by at least one-half of the
+      State Legislatures.
+    - Limb (d) ("the representation of States in Parliament") is a substantive
+      category rather than a single provision id, modelled via
+      `changesStateRepresentation`. -/
 structure Art368State where
-  billTarget         : ProvisionId
-  specialMajority    : Bool
-  statesRatified     : Nat
-  totalStates        : Nat
-  presidentialAssent : Bool
+  billTarget                 : ProvisionId
+  changesStateRepresentation : Bool := false
+  majorityOfTotalMembership  : Bool
+  twoThirdsPresentAndVoting  : Bool
+  statesRatified             : Nat
+  totalStates                : Nat
+  presidentialAssent         : Bool
   deriving Repr, DecidableEq
 
-def art368RequiresRatification (target : ProvisionId) : Bool :=
-  target == "art/368" || target == "art/54" || target == "art/55" ||
-  target == "art/73" || target == "art/162" || target == "art/241" ||
-  target.startsWith "part/V/ch/IV" || target.startsWith "part/VI/ch/V" ||
-  target.startsWith "part/XI/ch/I" || target.startsWith "sch/7"
+/-- Provision ids in limb (a) of the Art. 368(2) proviso
+    (printed p. 228 / PDF p. 259; `art/279A` inserted by 101st Amendment Act, 2016, s. 15). -/
+def art368ProvisoLimbAIds : List ProvisionId :=
+  ["art/54", "art/55", "art/73", "art/162", "art/241", "art/279A"]
 
+/-- Chapter ids and member article ids in limb (b) of the Art. 368(2) proviso
+    (printed p. 228 / PDF p. 259).
+    Article lists verified against the official PDF Table of Contents:
+    - Part V, Chapter IV (The Union Judiciary): Contents pp. (viii)-(ix), PDF pp. 11-12
+    - Part VI, Chapter V (The High Courts in the States): Contents pp. (xiii)-(xiv), PDF pp. 16-17
+    - Part XI, Chapter I (Legislative Relations): Contents p. (xvii), PDF p. 20 -/
+def art368ProvisoLimbBIds : List ProvisionId :=
+  [ "part/V/ch/IV", "part/VI/ch/V", "part/XI/ch/I"
+  -- Part V, Chapter IV (PDF pp. 11-12)
+  , "art/124", "art/124A", "art/124B", "art/124C", "art/125", "art/126", "art/127"
+  , "art/128", "art/129", "art/130", "art/131", "art/131A", "art/132", "art/133"
+  , "art/134", "art/134A", "art/135", "art/136", "art/137", "art/138", "art/139"
+  , "art/139A", "art/140", "art/141", "art/142", "art/143", "art/144", "art/144A"
+  , "art/145", "art/146", "art/147"
+  -- Part VI, Chapter V (PDF pp. 16-17)
+  , "art/214", "art/215", "art/216", "art/217", "art/218", "art/219", "art/220"
+  , "art/221", "art/222", "art/223", "art/224", "art/224A", "art/225", "art/226"
+  , "art/226A", "art/227", "art/228", "art/228A", "art/229", "art/230", "art/231"
+  , "art/232"
+  -- Part XI, Chapter I (PDF p. 20)
+  , "art/245", "art/246", "art/246A", "art/247", "art/248", "art/249", "art/250"
+  , "art/251", "art/252", "art/253", "art/254", "art/255"
+  ]
+
+/-- Returns `true` iff amending `target` (or changing State representation in
+    Parliament under limb (d)) requires ratification by not less than one-half
+    of the States under the proviso to Art. 368(2) (printed p. 228 / PDF p. 259). -/
+def art368RequiresRatification (target : ProvisionId)
+    (changesStateRepresentation : Bool := false) : Bool :=
+  art368ProvisoLimbAIds.any (fun p => idWithin p target) ||
+  art368ProvisoLimbBIds.any (fun p => idWithin p target) ||
+  idWithin "sch/7" target ||
+  idWithin "art/368" target ||
+  changesStateRepresentation
+
+/-- Validity of an Art. 368(2) constitutional amendment transition
+    (printed pp. 228-229 / PDF pp. 259-260). -/
 def art368ValidTransition (s : Art368State) : Bool :=
-  s.specialMajority &&
+  s.majorityOfTotalMembership &&
+  s.twoThirdsPresentAndVoting &&
   s.presidentialAssent &&
-  (!art368RequiresRatification s.billTarget || (2 * s.statesRatified ≥ s.totalStates))
+  (!art368RequiresRatification s.billTarget s.changesStateRepresentation ||
+    (2 * s.statesRatified ≥ s.totalStates))
 
 /-- 2. Article 109 / 110 Money Bill Certification & Council of States Recommendations.
     Verified against Constitution of India (2026 English ed.):
