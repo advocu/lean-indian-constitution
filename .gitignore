@@ -1,0 +1,9 @@
+.lake/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/tmp/
+*.tmp
+sources/official/*.pdf
+!sources/MANIFEST.sha256
