@@ -62,7 +62,7 @@ HISTORICAL_PATTERNS = [
 # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
 KNOWN_INACTIVE_SUBDIV_TARGETS = {
     "art/19/cl/1/scl/f": "omitted",   # Right to property omitted by 44th Amendment 1978
-    "art/31C/proviso/1": "judiciallyStruckDown",
+    # PDF p49 / printed p18, fn 4 and 6: art/31C/proviso/1 is inForce; struck parts are word-spans in main body
     "art/323A/cl/2/scl/d": "judiciallyStruckDown",
     "art/323B/cl/3/scl/d": "judiciallyStruckDown",
     "art/368/cl/4": "judiciallyStruckDown",  # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789

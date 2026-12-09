@@ -5,6 +5,7 @@
 import IndConst.Core.IndexData
 import IndConst.Core.Faults
 import IndConst.Core.Rules
+import IndConst.Rules.RulesBatch02
 
 namespace IndConst.Proofs
 
@@ -42,10 +43,26 @@ theorem mutual_nonObstante_cycle_exists :
     hasMutualNonObstanteCycle "art/368/cl/1" "art/329" = true := by
   decide
 
-/-- Kernel proofs verifying printed Zombie Text nodes (judicially invalidated yet printed). -/
-theorem zombie_art31C_invalidated :
-    constitutionIndex.lookupStatus "art/31C/proviso/1" = some .judiciallyStruckDown := by
-  decide
+set_option maxRecDepth 20000 in
+/-- Art. 31C and its proviso are both `inForce` (the proviso was NOT struck down),
+    while the struck 42nd Amendment span remains printed in `R-0077.verbatimQuote` (`rules[26]!`):
+    - Span (i) `"all or any of the principles laid down in Part IV"` — struck down in
+      *Minerva Mills Ltd. v. Union of India*, AIR 1980 SC 1789 (PDF p49 / printed p18, fn 4).
+    - Span (ii) `"and no law containing a declaration that it is for giving effect to such
+      policy shall be called in question in any court on the ground that it does not give
+      effect to such policy"`, *Kesavananda Bharati v. State of Kerala*, AIR 1973 SC 1461
+      (PDF p49 / printed p18, fn 6), is NOT in the encoded quote because `verbatimQuote` is
+      truncated at 320 characters, so this theorem does not claim it. -/
+theorem art31C_struck_words_still_printed :
+    constitutionIndex.lookupStatus "art/31C" = some .inForce ∧
+    constitutionIndex.lookupStatus "art/31C/proviso/1" = some .inForce ∧
+    (IndConst.Rules.RulesBatch02.rules[26]!).ruleId = "R-0077" ∧
+    (IndConst.Rules.RulesBatch02.rules[26]!).sourceProvision = "art/31C" ∧
+    (IndConst.Rules.RulesBatch02.rules[26]!).verbatimQuote =
+      "31C. Saving of laws giving effect to certain directive principles.— Notwithstanding anything contained in article 13, no law giving effect to the policy of the State towards securing " ++
+      "all or any of the principles laid down in Part IV" ++
+      " shall be deemed to be void on the ground that it is inconsistent with, or takes away or" :=
+  ⟨by decide, by decide, by rfl, by rfl, by rfl⟩
 
 theorem zombie_njac_invalidated :
     constitutionIndex.lookupStatus "art/124A" = some .judiciallyStruckDown ∧

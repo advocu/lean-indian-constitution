@@ -72,7 +72,7 @@
       "provision": "art/31C",
       "printed_status_in_2026_pdf": "Printed verbatim as inForce",
       "struck_down_by": "Kesavananda Bharati (1973) [conclusiveness bar] & Minerva Mills (1980) [42nd Amendment 'all or any of the principles laid down in Part IV']",
-      "lean_theorem": "IndConst.Proofs.zombie_art31C_invalidated",
+      "lean_theorem": "IndConst.Proofs.art31C_struck_words_still_printed",
       "citing_articles": [
         "art/31C"
       ]

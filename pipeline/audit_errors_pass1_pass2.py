@@ -269,7 +269,7 @@ def main() -> None:
     # =========================================================================
     add_fault(
         "COI-018", "semantic", "Zombie / judicially struck-down text printed as in-force", "Substantive / Loophole",
-        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.zombie_art31C_invalidated",
+        "Tier 3 — Official Note or Judicial Record", "IndConst.Proofs.art31C_struck_words_still_printed",
         "art/31C", ["art/31C", "art/14", "art/19"],
         "Constitution (Twenty-fifth Amendment) Act, 1971, s. 3 & Forty-second Amendment Act, 1976, s. 4", 42, "broken_by_judicial_invalidation",
         "Two distinct portions of printed Art. 31C are void: (i) the 42nd Amendment words 'all or any of the principles laid down in Part IV' (struck down in Minerva Mills v. UOI, 1980, leaving only art. 39(b)-(c) operative) and (ii) the conclusive declaration bar (struck down in Kesavananda Bharati, 1973).",

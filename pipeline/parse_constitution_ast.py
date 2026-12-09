@@ -22,7 +22,7 @@ ORDINAL_TO_NUM = {
 # Known judicial invalidations and uncommenced enactments (Tier 3 official/judicial records)
 JUDICIALLY_STRUCK_DOWN_ARTICLES = {"124A", "124B", "124C"}
 JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
-    "art/31C/proviso/1",  # Kesavananda Bharati (conclusiveness clause)
+    # PDF p49 / printed p18, fn 4 and 6: art/31C/proviso/1 is inForce; struck parts are word-spans in main body
     "art/323A/cl/2/scl/d",  # L. Chandra Kumar v. Union of India (1997)
     "art/323B/cl/3/scl/d",  # L. Chandra Kumar v. Union of India (1997)
     "art/368/cl/4",         # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789

@@ -17,11 +17,11 @@
   },
   "cross_reference_counts": {
     "total_extracted_refs": 1188,
-    "internal_refs": 757,
+    "internal_refs": 753,
     "self_or_relative_refs": 322,
     "external_statute_refs": 22,
-    "historical_refs": 87,
-    "valid_internal_refs_proved_in_lean": 741,
+    "historical_refs": 91,
+    "valid_internal_refs_proved_in_lean": 737,
     "kernel_proved_structural_ref_faults": 17
   },
   "typed_rules_and_quotes": {

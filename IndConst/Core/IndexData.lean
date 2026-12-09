@@ -1906,7 +1906,7 @@ def constitutionIndex : IndexTree :=
                     (.node "art/31A/cl/2/scl/a/item/iii" .inForce .item
                       (.node "art/31A/cl/2/scl/a/item/ii" .inForce .item .leaf .leaf)
                       (.leaf)))
-                  (.node "art/31C/proviso/1" .judiciallyStruckDown .proviso
+                  (.node "art/31C/proviso/1" .inForce .proviso
                     (.node "art/31C" .inForce .article
                       (.node "art/31B" .inForce .article .leaf .leaf)
                       (.leaf))

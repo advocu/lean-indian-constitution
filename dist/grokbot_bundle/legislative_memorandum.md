@@ -86,7 +86,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-018 — Zombie / judicially struck-down text printed as in-force (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/31C` (Affected: `art/31C`, `art/14`, `art/19`)
-- **Verification:** Tier 3 — Official Note or Judicial Record · Lean symbol: `IndConst.Proofs.zombie_art31C_invalidated`
+- **Verification:** Tier 3 — Official Note or Judicial Record · Lean symbol: `IndConst.Proofs.art31C_struck_words_still_printed`
 - **Origin & Mode:** Constitution (Twenty-fifth Amendment) Act, 1971, s. 3 & Forty-second Amendment Act, 1976, s. 4 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"all or any of the principles laid down in Part IV shall be deemed to be void"`
 - **Finding & Boundary:** The official 2026 text of article 31C still prints both the 42nd Amendment expansion to all Directive Principles (invalidated in Minerva Mills, 1980) and the judicial-review bar (invalidated in Kesavananda Bharati, 1973) with no textual correction or even footnote disclaimer in the 2026 PDF. Two distinct portions of printed Art. 31C are void: (i) the 42nd Amendment words 'all or any of the principles laid down in Part IV' (struck down in Minerva Mills v. UOI, 1980, leaving only art. 39(b)-(c) operative) and (ii) the conclusive declaration bar (struck down in Kesavananda Bharati, 1973).

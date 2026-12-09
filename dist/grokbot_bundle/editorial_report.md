@@ -49,7 +49,7 @@ Inspired by formal-verification-of-law work such as Lexifina's *lean-us-law*, th
 
 | Provision(s) | Struck Down By | Year | Residual Printed Text in 2026 PDF | Lean Kernel Proof |
 | :--- | :--- | :---: | :--- | :--- |
-| `art/31C` (expansion & conclusive bar) | *Kesavananda Bharati* / *Minerva Mills* | 1973 / 1980 | `"all or any of the principles laid down in Part IV"` & `"no law ... shall be called in question"` | `IndConst.Proofs.zombie_art31C_invalidated` |
+| `art/31C` (expansion & conclusive bar) | *Kesavananda Bharati* / *Minerva Mills* | 1973 / 1980 | `"all or any of the principles laid down in Part IV"` & `"no law ... shall be called in question"` | `IndConst.Proofs.art31C_struck_words_still_printed` |
 | `arts. 124A–124C` & `124, 127, 128, 217, 222, 224, 224A, 231` | *SCAORA v. Union of India* | 2015 | Complete NJAC machinery printed verbatim in operative text | `IndConst.Proofs.zombie_njac_invalidated` |
 | `art/323A(2)(d)` & `art/323B(3)(d)` | *L. Chandra Kumar v. Union of India* | 1997 | Purports to exclude High Court Arts. 226/227 writ jurisdiction | `IndConst.Proofs.zombie_tribunals_invalidated` |
 | `sch/10/para/7` | *Kihoto Hollohan v. Zachillhu* | 1992 | `"no court shall have any jurisdiction"` (marked `*7.` with empty footnote block on p. 379) | `IndConst.Proofs.zombie_sch10_para7_invalidated` |

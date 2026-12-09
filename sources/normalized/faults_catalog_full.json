@@ -362,7 +362,7 @@
     "subtype": "Zombie / judicially struck-down text printed as in-force",
     "severity": "Substantive / Loophole",
     "verification_tier": "Tier 3 — Official Note or Judicial Record",
-    "lean_theorem_symbol": "IndConst.Proofs.zombie_art31C_invalidated",
+    "lean_theorem_symbol": "IndConst.Proofs.art31C_struck_words_still_printed",
     "primary_responsible_article": "art/31C",
     "affected_articles": [
       "art/31C",
