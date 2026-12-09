@@ -12,6 +12,10 @@ def test_quote_fidelity():
     subprocess.run([PY, str(ROOT / "tests" / "audit_quotes.py")], check=True, cwd=ROOT)
 
 
+def test_quote_matcher_controls():
+    subprocess.run([PY, str(ROOT / "tests" / "test_quote_matcher_controls.py")], check=True, cwd=ROOT)
+
+
 def test_cleanroom_fault_recheck():
     subprocess.run([PY, str(ROOT / "tests" / "recheck_faults.py")], check=True, cwd=ROOT)
 

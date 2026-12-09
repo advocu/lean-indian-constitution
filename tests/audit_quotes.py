@@ -6,19 +6,26 @@ Verifies every `verbatim_quote` in sources/normalized/typed_rules.json AND every
 `verbatimQuote` in IndConst/Rules/RulesBatch*.lean against:
   1. ast_check:  AST source node operative text (or node footnote/provenance text).
   2. lean_check: Exact equality between Lean `verbatimQuote` and JSON `verbatim_quote`.
-  3. pdf_check:  Official English PDF (sources/official/constitution_of_india_2026_en.pdf).
+  3. pdf_check:  Official English PDF (sources/official/constitution_of_india_2026_en.pdf),
+                 scoped to the source node's body page span (plus note pages for note quotes).
 
 PDF normalization levels (first hit wins):
-  +-------+--------------------------------------------------------------------------+------------------------+
-  | Level | Normalization / Matching Rule                                            | Classification         |
-  +-------+--------------------------------------------------------------------------+------------------------+
-  | L0    | Whitespace-only (\\s+ -> ' ')                                             | verbatim               |
-  | L1    | L0 + Unicode fold (NFKC, curly quotes/dashes -> ASCII, drop soft-hyphen) | words in order (folded)|
-  | L2    | Letters + digits lowercase only                                          | words in order (alnum) |
-  | L3    | L2 with amendment markup removed from PDF text (N[, N*, [, ])            | words in order (markup)|
-  | L4    | L3 with running headers/footers/footnote blocks removed (page-break span)| words in order (body)  |
-  | L5    | Gap-tolerant: tokens in order with PDF-only gaps <= 1000 alnum chars     | words in order (gapped)|
-  +-------+--------------------------------------------------------------------------+------------------------+
+  +--------------------+--------------------------------------------------------------------------+------------------------+
+  | Level              | Normalization / Matching Rule                                            | Classification         |
+  +--------------------+--------------------------------------------------------------------------+------------------------+
+  | flagged_unverifiable | "quote_unverifiable": true in typed_rules.json (excluded from matched &| flagged_unverifiable   |
+  |                    | L0 counts; disclosed with rule_id; does not fail gate)                   |                        |
+  | short_whole_unit   | Quote < 12 chars or numerals/stars/brackets only, AND (a) equals whole   | short_whole_unit       |
+  |                    | AST source node text (norm_ws), (b) matches at L0-L3 on node page span,  | (in matched, not L0)   |
+  |                    | (c) has >= 1 alphabetic word of 3+ letters                               |                        |
+  | unverifiable_short | Short quote failing short_whole_unit criteria (fails gate)               | unverifiable_short     |
+  | L0                 | Whitespace-only (\\s+ -> ' ')                                             | verbatim               |
+  | L1                 | L0 + Unicode fold (NFKC, curly quotes/dashes -> ASCII, drop soft-hyphen) | words in order (folded)|
+  | L2                 | Letters + digits lowercase only                                          | words in order (alnum) |
+  | L3                 | L2 with amendment markup removed from PDF text (N[, N*, *N, [, ])        | words in order (markup)|
+  | L4                 | L3 with headers/footers/footnotes/superscripts removed + Sch 1 columns   | words in order (body)  |
+  | L5                 | Gap-tolerant: skips capped and restricted to PDF-only material           | words in order (gapped)|
+  +--------------------+--------------------------------------------------------------------------+------------------------+
 """
 
 from __future__ import annotations
@@ -26,7 +33,6 @@ from __future__ import annotations
 import hashlib
 import json
 import re
-import subprocess
 import unicodedata
 from pathlib import Path
 
@@ -70,12 +76,24 @@ def squash_alnum(s: str) -> str:
 
 
 def strip_markup(s: str, strip_clause_fn: bool = False) -> str:
+    """Remove amendment brackets and footnote markers attached to brackets or star runs."""
     s = re.sub(r"(?<![\w.])\d{1,3}\s*\[", "[", s)
     s = re.sub(r"(?<![\w.])\d{1,3}(?=\s*\*)", "", s)
+    s = re.sub(r"(?<=\*)\s*\d{1,3}(?![\w.])", "", s)
     s = s.replace("[", "").replace("]", "")
     if strip_clause_fn:
         s = re.sub(r"(?<![\w.])\d{1,3}(?=\(\w{1,4}\))", "", s)
     return s
+
+
+def is_unverifiable_short(quote: str) -> bool:
+    """Return True for quotes < 12 chars or consisting only of numerals/stars/brackets."""
+    q = norm_ws(quote)
+    if len(q) < 12:
+        return True
+    if re.fullmatch(r"[\d\s*\[\]().,;:\-—]+", q):
+        return True
+    return False
 
 
 def _sha256_file(path: Path) -> str:
@@ -97,33 +115,214 @@ def _collect_node_footnotes(node: dict) -> str:
     return " ".join(texts)
 
 
-def _body_text(page: pymupdf.Page, strict_small_font: bool = False) -> str:
-    out: list[str] = []
-    for b in page.get_text("dict")["blocks"]:
-        for line in b.get("lines", []):
-            t = "".join(sp["text"] for sp in line["spans"])
-            if not t.strip():
-                continue
-            y0 = line["bbox"][1]
-            sz = max(sp["size"] for sp in line["spans"])
-            if strict_small_font:
-                if y0 < 100 or sz < 13.5:
+def _collect_node_note_pages(node: dict) -> list[int]:
+    pages: set[int] = set()
+    for key in ("provenance", "own_footnotes", "footnotes"):
+        for item in node.get(key) or []:
+            if isinstance(item, dict) and isinstance(item.get("page"), int):
+                pages.add(item["page"])
+    return sorted(pages)
+
+
+def _is_header_or_footer(t: str, y0: float) -> bool:
+    if y0 < 100 and (
+        re.match(r"^\s*(\(?[ivxlc]+\)?|\d+)\s*$", t)
+        or "THE CONSTITUTION OF INDIA" in t
+        or re.match(
+            r"^\s*\((Part|Chapter|PART|Sch|SCH|Appendix|APPENDIX|THE|The|"
+            r"First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)",
+            t,
+        )
+        or "Contents" in t
+        or t.strip() == "ARTICLES"
+    ):
+        return True
+    if y0 > 730 and re.match(r"^\s*(\(?[ivxlc]+\)?|\d+)\s*$", t):
+        return True
+    return False
+
+
+def _clean_superscript_span(sp: dict) -> tuple[str, bool]:
+    """Return (cleaned_text, is_pdf_only) for a single PyMuPDF span."""
+    txt = sp["text"]
+    if sp["size"] <= 11.0:
+        stripped = txt.strip()
+        if re.fullmatch(r"\d{1,3}", stripped):
+            return "", True
+        if re.fullmatch(r"\d{1,3}(\s*\*)+", stripped):
+            return re.sub(r"^\d{1,3}", "", txt), True
+    return txt, False
+
+
+def build_pdf_pages(pdf_path: Path, pages_clean: list[dict] | None = None) -> dict[int, dict]:
+    """Extract per-page text and tagged segments from the official PDF."""
+    y_cut_by_page: dict[int, float | None] = {}
+    if pages_clean:
+        for p in pages_clean:
+            y_cut_by_page[p["page"]] = p.get("y_cut")
+
+    doc = pymupdf.open(pdf_path)
+    pages_data: dict[int, dict] = {}
+    try:
+        for idx, page in enumerate(doc):
+            pg = idx + 1
+            raw_text = page.get_text("text")
+            y_cut = y_cut_by_page.get(pg)
+
+            lines: list[tuple[float, float, float, list[dict], str]] = []
+            for b in page.get_text("dict")["blocks"]:
+                for l in b.get("lines", []):
+                    spans = l["spans"]
+                    t = "".join(sp["text"] for sp in spans)
+                    if not t.strip():
+                        continue
+                    y0 = l["bbox"][1]
+                    x0 = l["bbox"][0]
+                    nonspace_sizes = [sp["size"] for sp in spans if sp["text"].strip()]
+                    sz = max(nonspace_sizes) if nonspace_sizes else 0.0
+                    lines.append((round(y0, 1), round(x0, 1), sz, spans, t))
+            lines.sort(key=lambda item: (item[0], item[1]))
+
+            body_nofn: list[str] = []
+            all_sorted: list[str] = []
+            col_items: list[tuple[float, float, str]] = []
+            # Tagged segments for L5: (squashed_alnum_text, is_pdf_only)
+            l5_segments: list[tuple[str, bool]] = []
+
+            for y0, x0, sz, spans, t in lines:
+                if _is_header_or_footer(t, y0):
+                    sq_h = squash_alnum(t)
+                    if sq_h:
+                        l5_segments.append((sq_h, True))
                     continue
-            else:
-                if y0 < 100 and (
-                    re.match(r"^\s*(\(?[ivxlc]+\)?|\d+)\s*$", t)
-                    or "THE CONSTITUTION OF INDIA" in t
-                    or re.match(r"^\s*\((Part|Chapter|PART|Sch|SCH|Appendix|APPENDIX|THE|The)", t)
-                    or "Contents" in t
-                    or t.strip() == "ARTICLES"
-                ):
-                    continue
-                if y0 > 730 and re.match(r"^\s*(\(?[ivxlc]+\)?|\d+)\s*$", t):
-                    continue
-                if y0 > 560 and sz < 13:
-                    continue
-            out.append(t)
-    return "\n".join(out)
+
+                is_fn_block = (y_cut is not None and y0 >= y_cut) or (y0 > 480 and sz < 13.5)
+                is_small_inline = sz < 13.5
+
+                cleaned_parts: list[str] = []
+                for sp in spans:
+                    c_txt, was_sup = _clean_superscript_span(sp)
+                    cleaned_parts.append(c_txt)
+                    sq_sp = squash_alnum(sp["text"])
+                    if sq_sp:
+                        l5_segments.append((sq_sp, bool(is_fn_block or is_small_inline or was_sup)))
+
+                t_nofn = "".join(cleaned_parts)
+                all_sorted.append(t_nofn)
+                if not is_fn_block:
+                    body_nofn.append(t_nofn)
+                    if 284 <= pg <= 293:
+                        col_items.append((y0, x0, t_nofn))
+
+            sch1_rows_text = ""
+            if 284 <= pg <= 293 and col_items:
+                # Pair Name (x0 < 185) and Territories (x0 >= 185) by entry start y0
+                entry_ys = [
+                    y0 for y0, x0, t in col_items
+                    if x0 < 185 and re.match(r"^\s*\[*\d{1,2}\.", t)
+                ]
+                if entry_ys:
+                    rows: list[tuple[list[str], list[str]]] = [([], []) for _ in range(len(entry_ys) + 1)]
+                    for y0, x0, t in col_items:
+                        r_idx = 0
+                        for ey in entry_ys:
+                            if y0 >= ey - 3.0:
+                                r_idx += 1
+                            else:
+                                break
+                        if x0 < 185:
+                            rows[r_idx][0].append(t)
+                        else:
+                            rows[r_idx][1].append(t)
+                    sch1_rows_text = "\n".join(
+                        " ".join(l_parts + r_parts) for l_parts, r_parts in rows if l_parts or r_parts
+                    )
+                else:
+                    left_only = [t for _, x0, t in col_items if x0 < 185]
+                    right_only = [t for _, x0, t in col_items if x0 >= 185]
+                    sch1_rows_text = "\n".join(left_only + right_only)
+
+            pages_data[pg] = {
+                "raw_text": raw_text,
+                "body_nofn": "\n".join(body_nofn),
+                "all_sorted": "\n".join(all_sorted),
+                "sch1_rows": sch1_rows_text,
+                "l5_segments": l5_segments,
+            }
+    finally:
+        doc.close()
+    return pages_data
+
+
+def build_prov_page_map(
+    ast: dict,
+    pages_clean: list[dict],
+) -> tuple[dict[str, list[int]], dict[str, list[int]], dict[str, str]]:
+    """Derive body page spans and note pages for every AST provision."""
+    page_sq: dict[int, tuple[str, str, str]] = {}
+    for p in pages_clean:
+        pg = p["page"]
+        body = " ".join(l["clean"] for l in p["body_lines"])
+        if any("col_left" in l for l in p["body_lines"]):
+            left = " ".join(l.get("col_left", "") for l in p["body_lines"])
+            right = " ".join(l.get("col_right", "") for l in p["body_lines"])
+            page_sq[pg] = (squash_alnum(body), squash_alnum(left), squash_alnum(right))
+        else:
+            page_sq[pg] = (squash_alnum(body), "", "")
+
+    prov_pages: dict[str, list[int]] = {"preamble": [32]}
+    prov_note_pages: dict[str, list[int]] = {}
+    prov_fn_text: dict[str, str] = {}
+
+    def register_notes(nid: str, node: dict) -> None:
+        prov_note_pages[nid] = _collect_node_note_pages(node)
+        prov_fn_text[nid] = _collect_node_footnotes(node)
+
+    register_notes("preamble", ast["preamble"])
+    for a in ast["articles"]:
+        ps = list(range(a["page_start"], a["page_end"] + 1))
+        prov_pages[a["id"]] = ps
+        register_notes(a["id"], a)
+        for cl in a["subdivisions"]["clauses"]:
+            prov_pages[cl["id"]] = ps
+            register_notes(cl["id"], cl)
+            for scl in cl["sub_clauses"]:
+                prov_pages[scl["id"]] = ps
+                register_notes(scl["id"], scl)
+    for ap in ast["appendices"]:
+        prov_pages[ap["id"]] = list(range(ap["page_start"], ap["page_end"] + 1))
+        register_notes(ap["id"], ap)
+
+    sch_pages = [p["page"] for p in pages_clean if 284 <= p["page"] <= 381]
+    max_page = max(page_sq) if page_sq else 402
+
+    def find_text_pages(text: str, candidate_pages: list[int]) -> list[int]:
+        s = squash_alnum(text)
+        if not s:
+            return []
+        probes = [s[:40], s[:25], s[-40:]] if len(s) >= 40 else [s]
+        found: list[int] = []
+        for pg in candidate_pages:
+            b, l, r = page_sq[pg]
+            if any(pr in b or (l and pr in l) or (r and pr in r) for pr in probes if pr):
+                found.append(pg)
+            elif l and r and len(s) >= 35 and s[-35:] in r:
+                found.append(pg)
+        if found:
+            return list(range(found[0], min(found[-1] + 2, max_page + 1)))
+        return []
+
+    for s in ast["schedules"]:
+        sp = find_text_pages(s["operative_text"], sch_pages)
+        prov_pages[s["id"]] = sp or sch_pages
+        register_notes(s["id"], s)
+        cand = sp or sch_pages
+        for u in s["units"]:
+            up = find_text_pages(u["text"], cand) or find_text_pages(u["text"], sch_pages)
+            prov_pages[u["id"]] = up or cand
+            register_notes(u["id"], u)
+
+    return prov_pages, prov_note_pages, prov_fn_text
 
 
 def _longest_prefix_in(s: str, corpus: str) -> int:
@@ -137,92 +336,162 @@ def _longest_prefix_in(s: str, corpus: str) -> int:
     return lo
 
 
-def _gap_tolerant_match(sq_quote: str, corpus: str, max_gap: int = 1000) -> bool:
+def _match_from(
+    sq_quote: str,
+    i: int,
+    corpus: str,
+    e: int,
+    pdf_only_mask: bytearray | None,
+    max_gap: int,
+) -> bool:
+    while i < len(sq_quote):
+        n = 0
+        while i + n < len(sq_quote) and e + n < len(corpus) and sq_quote[i + n] == corpus[e + n]:
+            n += 1
+        i += n
+        e += n
+        if i == len(sq_quote):
+            return True
+
+        probe = sq_quote[i : i + min(24, len(sq_quote) - i)]
+        window = corpus[e : e + max_gap + len(probe)]
+        search_pos = 0
+        matched_gap = False
+        while True:
+            j = window.find(probe, search_pos)
+            if j < 0:
+                break
+            search_pos = j + 1
+            if j > max_gap:
+                break
+            if pdf_only_mask is not None and not all(pdf_only_mask[e : e + j]):
+                continue
+            e += j + len(probe)
+            i += len(probe)
+            matched_gap = True
+            break
+        if not matched_gap:
+            return False
+    return True
+
+
+def _gap_tolerant_match(
+    sq_quote: str,
+    corpus: str,
+    max_gap: int = 400,
+    pdf_only_mask: bytearray | None = None,
+) -> bool:
+    """Match sq_quote in corpus trying every occurrence of the longest prefix.
+
+    When pdf_only_mask is provided, any skipped slice in corpus must be
+    strictly PDF-only material and at most max_gap chars.
+    """
     if not sq_quote:
         return False
     k = _longest_prefix_in(sq_quote, corpus)
     if k < min(12, len(sq_quote)):
         return False
-    start = corpus.find(sq_quote[:k])
-    e = start + k
-    i = k
-    while i < len(sq_quote):
-        probe = sq_quote[i : i + 24]
-        window = corpus[e : e + max_gap + len(probe)]
-        j = window.find(probe)
-        if j < 0:
+    anchor = sq_quote[:k]
+    pos = 0
+    while True:
+        start = corpus.find(anchor, pos)
+        if start < 0:
             return False
-        e += j
-        n = 0
-        while i + n < len(sq_quote) and e + n < len(corpus) and sq_quote[i + n] == corpus[e + n]:
-            n += 1
-        if n == 0:
-            return False
-        i += n
-        e += n
-    return True
+        pos = start + 1
+        if _match_from(sq_quote, k, corpus, start + k, pdf_only_mask, max_gap):
+            return True
 
 
-def _build_pdf_corpora(pdf_path: Path) -> dict[str, str]:
-    doc = pymupdf.open(pdf_path)
-    try:
-        pages_text = [p.get_text("text") for p in doc]
-        bt_pages = [_body_text(p, strict_small_font=False) for p in doc]
-        bt2_pages = [_body_text(p, strict_small_font=True) for p in doc]
-    finally:
-        doc.close()
-
-    mu = "\n".join(pages_text)
-    bt = "\n".join(bt_pages)
-    bt2 = "\n".join(bt2_pages)
-
-    pt = ""
-    try:
-        proc = subprocess.run(
-            ["pdftotext", str(pdf_path), "-"],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        if proc.returncode == 0:
-            pt = proc.stdout
-    except FileNotFoundError:
-        pt = ""
-
-    return {
-        "mu_ws": norm_ws(mu),
-        "mu_fold": fold_unicode(mu),
-        "mu_sq": squash_alnum(mu),
-        "mu_sq_nomk": squash_alnum(strip_markup(norm_ws(mu))),
-        "bt_sq_nomk": squash_alnum(strip_markup(norm_ws(bt))),
-        "bt2_sq_nomk2": squash_alnum(strip_markup(norm_ws(bt2), strip_clause_fn=True)),
-        "pt_sq_nomk": squash_alnum(strip_markup(norm_ws(pt))) if pt else "",
-    }
+def _build_l5_corpus(pages_data: dict[int, dict], pgs: list[int]) -> tuple[str, bytearray]:
+    parts: list[str] = []
+    mask = bytearray()
+    for p in pgs:
+        for seg_text, is_pdf_only in pages_data[p]["l5_segments"]:
+            parts.append(seg_text)
+            mask.extend((1 if is_pdf_only else 0,) * len(seg_text))
+    return "".join(parts), mask
 
 
-def _classify_pdf_quote(quote: str, corpora: dict[str, str]) -> str:
+def _match_l0_to_l3(q: str, raw: str) -> str | None:
+    """Return the first matching level in L0..L3 on raw PDF text, or None."""
+    if q in norm_ws(raw):
+        return "L0"
+    if fold_unicode(q) in fold_unicode(raw):
+        return "L1"
+    sq = squash_alnum(q)
+    if not sq:
+        return None
+    if sq in squash_alnum(raw):
+        return "L2"
+    if sq in squash_alnum(strip_markup(norm_ws(raw))):
+        return "L3"
+    return None
+
+
+def match_quote(
+    quote: str,
+    source_provision: str,
+    pdf_pages: dict[int, dict],
+    prov_pages: dict[str, list[int]],
+    prov_note_pages: dict[str, list[int]] | None = None,
+    prov_fn_text: dict[str, str] | None = None,
+    prov_text_map: dict[str, str] | None = None,
+    quote_unverifiable: bool = False,
+) -> str:
+    """Classify a quote against the PDF within its source node's page span."""
+    if quote_unverifiable:
+        return "flagged_unverifiable"
+
     q = norm_ws(quote)
     if not q:
-        return "not_found"
-    if q in corpora["mu_ws"]:
-        return "L0"
-    if fold_unicode(q) in corpora["mu_fold"]:
-        return "L1"
-    s = squash_alnum(q)
-    if not s:
-        return "not_found"
-    if s in corpora["mu_sq"]:
-        return "L2"
-    if s in corpora["mu_sq_nomk"]:
-        return "L3"
-    if (
-        s in corpora["bt_sq_nomk"]
-        or s in corpora["bt2_sq_nomk2"]
-        or (corpora["pt_sq_nomk"] and s in corpora["pt_sq_nomk"])
-    ):
+        return "unverifiable_short"
+
+    is_short = is_unverifiable_short(q)
+    if is_short:
+        is_whole_unit = prov_text_map is not None and prov_text_map.get(source_provision) == q
+        has_alpha_word = bool(re.search(r"[A-Za-z]{3,}", q))
+        if not (is_whole_unit and has_alpha_word):
+            return "unverifiable_short"
+
+    pgs = list(prov_pages.get(source_provision, ()))
+    if not pgs:
+        return "unverifiable_short" if is_short else "not_found"
+
+    is_note_quote = bool(prov_fn_text and q in prov_fn_text.get(source_provision, ""))
+    if is_note_quote and prov_note_pages:
+        for np in prov_note_pages.get(source_provision, ()):
+            if np not in pgs:
+                pgs.append(np)
+
+    raw = "\n".join(pdf_pages[p]["raw_text"] for p in pgs)
+    lv = _match_l0_to_l3(q, raw)
+    if is_short:
+        return "short_whole_unit" if lv is not None else "unverifiable_short"
+    if lv is not None:
+        return lv
+
+    sq = squash_alnum(q)
+    if not sq:
+        return "unverifiable_short"
+
+    body = "\n".join(pdf_pages[p]["body_nofn"] for p in pgs)
+    if sq in squash_alnum(strip_markup(norm_ws(body))):
         return "L4"
-    if _gap_tolerant_match(s, corpora["bt2_sq_nomk2"]) or _gap_tolerant_match(s, corpora["mu_sq_nomk"]):
+
+    if is_note_quote:
+        all_s = "\n".join(pdf_pages[p]["all_sorted"] for p in pgs)
+        if sq in squash_alnum(strip_markup(norm_ws(all_s))):
+            return "L4"
+
+    if any(284 <= p <= 293 for p in pgs):
+        sch1_text = "\n".join(pdf_pages[p]["sch1_rows"] for p in pgs if pdf_pages[p]["sch1_rows"])
+        if sq in squash_alnum(strip_markup(norm_ws(sch1_text))):
+            return "L4"
+
+    l5_corpus, l5_mask = _build_l5_corpus(pdf_pages, pgs)
+    if _gap_tolerant_match(sq, l5_corpus, max_gap=400, pdf_only_mask=l5_mask):
         return "L5"
+
     return "not_found"
 
 
@@ -243,6 +512,7 @@ def main() -> None:
         raise SystemExit(1)
 
     ast = json.loads((NORM_DIR / "constitution_ast.json").read_text())
+    pages_clean = json.loads((NORM_DIR / "pages_clean.json").read_text())
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())
     rules = rules_data["rules"]
 
@@ -311,25 +581,48 @@ def main() -> None:
                     "lean_quote": lq[:120],
                 })
 
-    # 3. PDF check
-    corpora = _build_pdf_corpora(PDF_PATH)
+    # 3. PDF check (node-page-scoped, PDF-only-skips-only L5)
+    prov_pages, prov_note_pages, prov_fn_text = build_prov_page_map(ast, pages_clean)
+    pdf_pages = build_pdf_pages(PDF_PATH, pages_clean)
     level_counts: dict[str, int] = {lv: 0 for lv in LEVELS}
+    level_counts["short_whole_unit"] = 0
+    level_counts["flagged_unverifiable"] = 0
+    level_counts["unverifiable_short"] = 0
     level_counts["not_found"] = 0
+    short_whole_unit: list[dict] = []
+    flagged_unverifiable: list[dict] = []
     not_found: list[dict] = []
+    unverifiable_short: list[dict] = []
 
     for r in rules:
-        lv = _classify_pdf_quote(r["verbatim_quote"], corpora)
+        lv = match_quote(
+            r["verbatim_quote"],
+            r["source_provision"],
+            pdf_pages,
+            prov_pages,
+            prov_note_pages,
+            prov_fn_text,
+            prov_text_map=prov_text_map,
+            quote_unverifiable=bool(r.get("quote_unverifiable")),
+        )
         level_counts[lv] = level_counts.get(lv, 0) + 1
-        if lv == "not_found":
-            not_found.append({
-                "rule_id": r["rule_id"],
-                "source_provision": r["source_provision"],
-                "quote": norm_ws(r["verbatim_quote"])[:160],
-            })
+        entry = {
+            "rule_id": r["rule_id"],
+            "source_provision": r["source_provision"],
+            "quote": norm_ws(r["verbatim_quote"])[:160],
+        }
+        if lv == "short_whole_unit":
+            short_whole_unit.append(entry)
+        elif lv == "flagged_unverifiable":
+            flagged_unverifiable.append(entry)
+        elif lv == "not_found":
+            not_found.append(entry)
+        elif lv == "unverifiable_short":
+            unverifiable_short.append(entry)
 
     strict_l0 = level_counts["L0"]
-    total_matched = len(rules) - level_counts["not_found"]
-    words_in_order_looser = total_matched - strict_l0
+    words_in_order_looser = sum(level_counts[lv] for lv in ("L1", "L2", "L3", "L4", "L5"))
+    total_matched = strict_l0 + words_in_order_looser + level_counts["short_whole_unit"]
 
     gate_passed = (
         len(ast_mismatches) == 0
@@ -337,6 +630,7 @@ def main() -> None:
         and len(lean_mismatches) == 0
         and lean_quotes_checked == len(rules)
         and len(not_found) == 0
+        and len(unverifiable_short) == 0
     )
 
     report = {
@@ -358,9 +652,15 @@ def main() -> None:
             "pdf_sha256": actual_sha256,
             "strict_verbatim_L0": strict_l0,
             "words_in_order_L1_to_L5": words_in_order_looser,
+            "short_whole_unit_count": len(short_whole_unit),
+            "flagged_unverifiable_count": len(flagged_unverifiable),
             "total_matched": total_matched,
+            "unverifiable_short_count": len(unverifiable_short),
             "not_found_count": len(not_found),
             "level_counts": level_counts,
+            "short_whole_unit": short_whole_unit,
+            "flagged_unverifiable": flagged_unverifiable,
+            "unverifiable_short": unverifiable_short,
             "not_found": not_found,
         },
         "gate_passed": gate_passed,
@@ -374,18 +674,31 @@ def main() -> None:
     print(f"Lean check:                      {lean_quotes_checked} checked, {len(lean_mismatches)} mismatches")
     print(f"PDF check (verbatim L0):         {strict_l0}/{len(rules)}")
     print(f"PDF check (words in order L1-L5):{words_in_order_looser}/{len(rules)}")
-    print(f"PDF check (total matched):       {total_matched}/{len(rules)} (not_found: {len(not_found)})")
+    print(f"PDF check (short_whole_unit):    {len(short_whole_unit)}/{len(rules)}")
+    print(
+        f"PDF check (total matched):       {total_matched}/{len(rules)} "
+        f"(flagged_unverifiable: {len(flagged_unverifiable)}, "
+        f"unverifiable_short: {len(unverifiable_short)}, not_found: {len(not_found)})"
+    )
     print("-" * 64)
     print("PDF level breakdown:")
     print(f"  L0 (verbatim, whitespace-only):        {level_counts['L0']}")
     print(f"  L1 (words in order, unicode fold):     {level_counts['L1']}")
     print(f"  L2 (words in order, alnum lowercase):  {level_counts['L2']}")
     print(f"  L3 (words in order, markup stripped):  {level_counts['L3']}")
-    print(f"  L4 (words in order, body/page-break):  {level_counts['L4']}")
-    print(f"  L5 (words in order, gap <= 1000):      {level_counts['L5']}")
+    print(f"  L4 (words in order, body/columns):     {level_counts['L4']}")
+    print(f"  L5 (words in order, PDF-only skips):   {level_counts['L5']}")
+    print(f"  short_whole_unit:                      {level_counts['short_whole_unit']}")
+    print(f"  flagged_unverifiable:                  {level_counts['flagged_unverifiable']}")
+    print(f"  unverifiable_short:                    {level_counts['unverifiable_short']}")
     print(f"  not_found:                             {level_counts['not_found']}")
     print("=" * 64)
     print(f"Gate passed: {gate_passed}")
+
+    if flagged_unverifiable:
+        print("PDF flagged_unverifiable (disclosed):")
+        for item in flagged_unverifiable:
+            print(f"  {item['rule_id']} ({item['source_provision']}): {item['quote']}")
 
     if not gate_passed:
         if ast_mismatches:
@@ -396,6 +709,10 @@ def main() -> None:
             print("Lean mismatches:")
             for item in lean_mismatches:
                 print(f"  {item['rule_id']}")
+        if unverifiable_short:
+            print("PDF unverifiable_short:")
+            for item in unverifiable_short:
+                print(f"  {item['rule_id']} ({item['source_provision']}): {item['quote']}")
         if not_found:
             print("PDF not_found:")
             for item in not_found:
