@@ -1,0 +1,54 @@
+/-
+  IndConst/Schedules/Sch10.lean
+  Auto-generated from official Legislative Department 2026 Constitution AST.
+-/
+import IndConst.Core.IndexData
+import IndConst.Core.Reference
+
+namespace IndConst.Schedules.Sch10
+
+def nodes : List ProvisionNode := [
+  { id := "sch/10", level := .schedule, parentId := none, designation := "10", title := "TENTH SCHEDULE", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/1", level := .schedulePara, parentId := some "sch/10", designation := "1", title := "sch/10/para/1", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/2", level := .schedulePara, parentId := some "sch/10", designation := "2", title := "sch/10/para/2", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/3", level := .schedulePara, parentId := some "sch/10", designation := "3", title := "sch/10/para/3", status := .omitted, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/4", level := .schedulePara, parentId := some "sch/10", designation := "4", title := "sch/10/para/4", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/5", level := .schedulePara, parentId := some "sch/10", designation := "5", title := "sch/10/para/5", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/6", level := .schedulePara, parentId := some "sch/10", designation := "6", title := "sch/10/para/6", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/7", level := .schedulePara, parentId := some "sch/10", designation := "7", title := "sch/10/para/7", status := .judiciallyStruckDown, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/10/para/8", level := .schedulePara, parentId := some "sch/10", designation := "8", title := "sch/10/para/8", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } }
+]
+
+def validRefs : List CrossRef := [
+  { refId := "sch/10::ref_1", sourceProvision := "sch/10", targetProvision := "art/102", rawText := "Articles 102(2) and 191(2)", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10::ref_2", sourceProvision := "sch/10", targetProvision := "art/191", rawText := "Articles 102(2) and 191(2)", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/1::ref_1", sourceProvision := "sch/10/para/1", targetProvision := "rel/this_schedule", rawText := "this Schedule", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/1::ref_2", sourceProvision := "sch/10/para/1", targetProvision := "sch/10/para/2", rawText := "paragraph 2", refKind := .internal, citedLevel := some .schedulePara },
+  { refId := "sch/10/para/1::ref_3", sourceProvision := "sch/10/para/1", targetProvision := "sch/10/para/4", rawText := "paragraph 4", refKind := .internal, citedLevel := some .schedulePara },
+  { refId := "sch/10/para/2::ref_1", sourceProvision := "sch/10/para/2", targetProvision := "hist/commencement_of_the_constitution_fifty_second_am", rawText := "commencement of the Constitution (Fifty- second Amendment) Act, 1985", refKind := .historical, citedLevel := none },
+  { refId := "sch/10/para/2::ref_2", sourceProvision := "sch/10/para/2", targetProvision := "rel/this_paragraph", rawText := "this paragraph", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/2::ref_3", sourceProvision := "sch/10/para/2", targetProvision := "art/99", rawText := "article 99", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/2::ref_4", sourceProvision := "sch/10/para/2", targetProvision := "art/188", rawText := "article 188", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/4::ref_1", sourceProvision := "sch/10/para/4", targetProvision := "rel/this_paragraph", rawText := "this paragraph", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/4::ref_2", sourceProvision := "sch/10/para/4", targetProvision := "sch/10/para/2", rawText := "paragraph 2", refKind := .internal, citedLevel := some .schedulePara },
+  { refId := "sch/10/para/5::ref_1", sourceProvision := "sch/10/para/5", targetProvision := "rel/this_schedule", rawText := "this Schedule", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/6::ref_1", sourceProvision := "sch/10/para/6", targetProvision := "rel/this_schedule", rawText := "this Schedule", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/6::ref_2", sourceProvision := "sch/10/para/6", targetProvision := "rel/this_paragraph", rawText := "this paragraph", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/6::ref_3", sourceProvision := "sch/10/para/6", targetProvision := "art/122", rawText := "article 122", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/6::ref_4", sourceProvision := "sch/10/para/6", targetProvision := "art/212", rawText := "article 212", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/7::ref_1", sourceProvision := "sch/10/para/7", targetProvision := "rel/this_schedule", rawText := "this Schedule", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/8::ref_1", sourceProvision := "sch/10/para/8", targetProvision := "rel/this_paragraph", rawText := "this paragraph", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/8::ref_2", sourceProvision := "sch/10/para/8", targetProvision := "rel/this_schedule", rawText := "this Schedule", refKind := .selfOrRelative, citedLevel := none },
+  { refId := "sch/10/para/8::ref_3", sourceProvision := "sch/10/para/8", targetProvision := "art/105", rawText := "article 105", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/8::ref_4", sourceProvision := "sch/10/para/8", targetProvision := "art/194", rawText := "article 194, ", refKind := .internal, citedLevel := some .article },
+  { refId := "sch/10/para/8::ref_5", sourceProvision := "sch/10/para/8", targetProvision := "sch/10/para/2", rawText := "paragraph 2", refKind := .internal, citedLevel := some .schedulePara },
+  { refId := "sch/10/para/8::ref_6", sourceProvision := "sch/10/para/8", targetProvision := "sch/10/para/6", rawText := "paragraph 6", refKind := .internal, citedLevel := some .schedulePara }
+]
+
+def nonInternalOrFlaggedRefs : List CrossRef := [
+
+]
+
+theorem validRefs_hold : allValidRefs constitutionIndex validRefs = true := by decide
+
+end IndConst.Schedules.Sch10

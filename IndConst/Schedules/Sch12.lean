@@ -1,0 +1,42 @@
+/-
+  IndConst/Schedules/Sch12.lean
+  Auto-generated from official Legislative Department 2026 Constitution AST.
+-/
+import IndConst.Core.IndexData
+import IndConst.Core.Reference
+
+namespace IndConst.Schedules.Sch12
+
+def nodes : List ProvisionNode := [
+  { id := "sch/12", level := .schedule, parentId := none, designation := "12", title := "TWELFTH SCHEDULE", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/1", level := .scheduleEntry, parentId := some "sch/12", designation := "1", title := "sch/12/entry/1", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/2", level := .scheduleEntry, parentId := some "sch/12", designation := "2", title := "sch/12/entry/2", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/3", level := .scheduleEntry, parentId := some "sch/12", designation := "3", title := "sch/12/entry/3", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/4", level := .scheduleEntry, parentId := some "sch/12", designation := "4", title := "sch/12/entry/4", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/5", level := .scheduleEntry, parentId := some "sch/12", designation := "5", title := "sch/12/entry/5", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/6", level := .scheduleEntry, parentId := some "sch/12", designation := "6", title := "sch/12/entry/6", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/7", level := .scheduleEntry, parentId := some "sch/12", designation := "7", title := "sch/12/entry/7", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/8", level := .scheduleEntry, parentId := some "sch/12", designation := "8", title := "sch/12/entry/8", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/9", level := .scheduleEntry, parentId := some "sch/12", designation := "9", title := "sch/12/entry/9", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/10", level := .scheduleEntry, parentId := some "sch/12", designation := "10", title := "sch/12/entry/10", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/11", level := .scheduleEntry, parentId := some "sch/12", designation := "11", title := "sch/12/entry/11", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/12", level := .scheduleEntry, parentId := some "sch/12", designation := "12", title := "sch/12/entry/12", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/13", level := .scheduleEntry, parentId := some "sch/12", designation := "13", title := "sch/12/entry/13", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/14", level := .scheduleEntry, parentId := some "sch/12", designation := "14", title := "sch/12/entry/14", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/15", level := .scheduleEntry, parentId := some "sch/12", designation := "15", title := "sch/12/entry/15", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/16", level := .scheduleEntry, parentId := some "sch/12", designation := "16", title := "sch/12/entry/16", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/17", level := .scheduleEntry, parentId := some "sch/12", designation := "17", title := "sch/12/entry/17", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "sch/12/entry/18", level := .scheduleEntry, parentId := some "sch/12", designation := "18", title := "sch/12/entry/18", status := .inForce, partId := none, provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } }
+]
+
+def validRefs : List CrossRef := [
+  { refId := "sch/12::ref_1", sourceProvision := "sch/12", targetProvision := "art/243W", rawText := "Article 243W", refKind := .internal, citedLevel := some .article }
+]
+
+def nonInternalOrFlaggedRefs : List CrossRef := [
+
+]
+
+theorem validRefs_hold : allValidRefs constitutionIndex validRefs = true := by decide
+
+end IndConst.Schedules.Sch12

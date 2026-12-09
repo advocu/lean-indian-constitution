@@ -8,8 +8,8 @@
     "total_footnotes_linked": 761
   },
   "article_status_breakdown": {
-    "inForce": 467,
-    "omitted": 35,
+    "inForce": 469,
+    "omitted": 33,
     "judiciallyStruckDown": 3,
     "repealed": 1
   },
@@ -237,7 +237,7 @@
     },
     {
       "article": "217",
-      "status": "omitted",
+      "status": "inForce",
       "similarity": 0.5592,
       "ast_preview": "(1) Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referr",
       "gsms_preview": "(1) Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referr"
@@ -279,7 +279,7 @@
     },
     {
       "article": "232",
-      "status": "omitted",
+      "status": "inForce",
       "similarity": 0.0938,
       "ast_preview": "Articles 230, 231 and 232 subs. by articles 230 and 231 by the Constitution (Seventh Amendment) Act, 1956, s. 16 (w.e.f. 1-11-1956)].",
       "gsms_preview": "Omitted."

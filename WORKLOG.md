@@ -16,3 +16,9 @@
 - Implemented `pipeline/extract_official_pdf.py`, `pipeline/parse_constitution_ast.py`, and `pipeline/reconcile_official_pdf.py`.
 - Reconciled 100% of TOC (26 Parts, 22 Chapters, 506 Articles, 12 Schedules, 3 Appendices) and cross-checked against `GSMS-B/constitution-of-india-json` (0 missing articles, 0 footnote leaks, 0 hyphenation join slips).
 - Parsed 910 clauses, 735 sub-clauses, 176 provisos, 37 explanations, 693 schedule units, and 1,560 footnotes.
+
+## Phase 2 — Lean 4 Structural Model & Kernel Reference Proofs (2026-12-09)
+- Implemented `IndConst/Core/Structure.lean`, `Reference.lean`, `Rules.lean`, `Faults.lean`, and `IndexData.lean` (3,128 canonical `ProvisionNode`s in a pre-balanced BST).
+- Implemented `pipeline/extract_references.py` extracting 1,188 typed references (757 internal, 322 self/relative, 87 historical, 22 external statute refs) and 17 structural/reference faults.
+- Implemented `pipeline/generate_lean_phase2.py` generating 40 sharded Lean modules (`Preamble`, 26 Parts, 12 Schedules, `Appendices`), `AllValidRefs.lean`, and `ProvedFaults.lean`.
+- Verified `./tools/build-all.sh` passes all 51 Lake build jobs with zero `sorry`/`admit`/`axiom`.

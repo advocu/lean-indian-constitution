@@ -213,16 +213,21 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             "explanations": explanations,
         }
 
-    # Split top-level clauses (1), (1A), (2), ... only at boundaries where clause numbers increase or start at (1)
-    # Match `(digit+ optional caps)` preceded by start or whitespace/punctuation
-    cl_matches = list(re.finditer(r"(?:^|(?<=[\s\.\;\:\—]))\((\d+[A-Z]*)\)\s+", text))
-    # Filter plausible clause sequence (starts with 1 or 1A, monotonic digits)
+    # Split top-level clauses (1), (1A), (2), ... only at genuine clause starts (never inline citations like "clause (1) of")
+    cl_matches = list(re.finditer(r"(?:^|(?<=[\s\.\;\:\—\]]))\((\d+[A-Z]*)\)(?:\s+|(?=\([a-z]+\)))", text))
+    # Filter plausible clause sequence (starts with 1 or 1A, strictly incremental digits, not inline citation)
     valid_cl: list[re.Match] = []
     last_num = 0
     for m in cl_matches:
+        prefix = text[max(0, m.start() - 32) : m.start()].lower()
+        suffix = text[m.end() : m.end() + 18]
+        if re.search(r"(?:clause|clauses|article|articles|section|sub-section|para|paragraph|item|entry)\s*$", prefix):
+            continue
+        if re.match(r"^(?:of\s+|and\s+\(|or\s+\(|,\s*\()", suffix):
+            continue
         c_str = m.group(1)
         c_num = int(re.match(r"^\d+", c_str).group(0))
-        if c_num <= 25 and (not valid_cl and c_num == 1 or (valid_cl and last_num <= c_num <= last_num + 3)):
+        if c_num <= 25 and ((not valid_cl and c_num == 1) or (valid_cl and last_num <= c_num <= last_num + 2)):
             valid_cl.append(m)
             last_num = c_num
 
@@ -260,17 +265,37 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             del obj["start_offset"]
 
         # Extract sub-clauses (a), (aa), (b), ...
-        scl_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;\:]))\(([a-z]{1,2})\)\s+", seg_text))
+        scl_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;\:\]]))(?:\(([a-z]{1,2})\))(?:\s+|(?=\([ivx]+\)))", seg_text))
         seen_scl: set[str] = set()
         valid_scl: list[re.Match] = []
         for sm in scl_matches:
+            prefix_s = seg_text[max(0, sm.start() - 28) : sm.start()].lower()
+            if re.search(r"(?:sub-clause|clause|clauses|item|items|paragraph)\s*$", prefix_s):
+                continue
             lbl = sm.group(1)
-            # avoid roman numerals (i), (ii), (iv), (v), (vi), (x) unless they fit alpha flow
+            # avoid roman numerals (i), (ii), (iv), (v), (vi), (x) unless 'a'..'h' already seen
             if lbl in {"i", "ii", "iii", "iv", "vi", "vii", "viii", "ix", "xi", "xii"} and "a" not in seen_scl:
+                continue
+            if lbl == "i" and "h" not in seen_scl:
                 continue
             if lbl not in seen_scl:
                 seen_scl.add(lbl)
                 valid_scl.append(sm)
+
+        root_items: list[dict] = []
+        if not valid_scl:
+            it_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;]))\(([ivx]+)\)\s+", seg_text))
+            for ii, im in enumerate(it_matches):
+                prefix_i = seg_text[max(0, im.start() - 24) : im.start()].lower()
+                if re.search(r"(?:item|sub-clause|clause)\s*$", prefix_i):
+                    continue
+                i_start = im.start()
+                i_end = it_matches[ii + 1].start() if ii + 1 < len(it_matches) else (cuts[0][0] if cuts and cuts[0][0] > i_start else len(seg_text))
+                root_items.append({
+                    "id": f"{parent_id}/item/{im.group(1)}",
+                    "label": f"({im.group(1)})",
+                    "text": seg_text[i_start:i_end].strip(),
+                })
 
         for si, sm in enumerate(valid_scl):
             lbl = sm.group(1)
@@ -296,8 +321,9 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
                 "items": items,
             })
 
-        return scls, provs, expls
+        return scls, provs, expls, root_items
 
+    root_items_all: list[dict] = []
     if valid_cl:
         for ci, cm in enumerate(valid_cl):
             cl_label = cm.group(1)
@@ -305,24 +331,27 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             c_end = valid_cl[ci + 1].start() if ci + 1 < len(valid_cl) else len(text)
             c_text = text[c_start:c_end].strip()
             cl_id = f"art/{art_id}/cl/{cl_label}"
-            scls, provs, expls = extract_sub_units(cl_id, c_text)
+            scls, provs, expls, r_items = extract_sub_units(cl_id, c_text)
             clauses.append({
                 "id": cl_id,
                 "label": f"({cl_label})",
                 "text": c_text,
                 "sub_clauses": scls,
+                "items": r_items,
                 "provisos": provs,
                 "explanations": expls,
             })
     else:
-        scls, provs, expls = extract_sub_units(f"art/{art_id}", text)
+        scls, provs, expls, r_items = extract_sub_units(f"art/{art_id}", text)
         sub_clauses.extend(scls)
+        root_items_all.extend(r_items)
         provisos.extend(provs)
         explanations.extend(expls)
 
     return {
         "clauses": clauses,
         "sub_clauses": sub_clauses,
+        "items": root_items_all,
         "provisos": provisos,
         "explanations": explanations,
     }
@@ -635,13 +664,16 @@ def main() -> None:
         if m_head:
             body_part = m_head.group(1).strip()
 
-        # Determine status
-        is_omitted_toc = toc_art_meta[art_id]["omitted_in_toc"]
+        # Determine status directly from operative body text (never from TOC noise)
         if art_id == "395":
             status = "inForce"  # Art. 395 itself is the repealing article in the Constitution
         elif art_id in JUDICIALLY_STRUCK_DOWN_ARTICLES:
             status = "judiciallyStruckDown"
-        elif is_omitted_toc or ("Omitted by" in operative and len(operative) < 260) or ("Repealed by" in operative and len(operative) < 260):
+        elif (
+            art_id == "232"
+            or (re.search(r"—\s*(?:Omitted|Repealed)\s+by\b", operative) and len(operative) < 320)
+            or (("Omitted by" in operative or "Repealed by" in operative) and len(operative) < 260)
+        ):
             status = "repealed" if "Repealed" in operative else "omitted"
         else:
             status = "inForce"
