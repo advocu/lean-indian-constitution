@@ -224,14 +224,14 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 - **Art. 394A Bilingual Note:** Not assessed: this analysis uses the official English edition only.
 - **Minimal Remedial Patch:** In article 323B(2)(f), omit the words 'or article 329A'.
 
-#### COI-010 — Repealed target reference (inactiveRef) (`reference` | `Structural`)
+#### COI-010 — Omitted target reference (inactiveRef) (`reference` | `Structural`)
 - **Primary Responsible Provision:** `art/370/cl/1` (Affected: `art/370/cl/1`, `art/238`)
 - **Verification:** Withdrawn · Lean symbol: None
 - **Origin & Mode:** Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (`broken_later_by_amendment`)
 - **Verbatim Quote:** `"article 238"`
-- **Finding & Boundary:** Article 370(1)(a) continues to exempt Jammu and Kashmir from article 238, even though article 238 (and all of Part VII) was repealed by the 7th Amendment Act, 1956. Art. 370(1)(a) states 'the provisions of article 238 shall not apply', though Part VII / art. 238 was repealed in 1956 and art. 370 itself was superseded by C.O. 273 (Appendix III) in 2019.
+- **Finding & Boundary:** Article 370(1)(a) continues to exempt Jammu and Kashmir from article 238, even though article 238 (and all of Part VII) was omitted by the 7th Amendment Act, 1956. Art. 370(1)(a) states 'the provisions of article 238 shall not apply', though Part VII / art. 238 was omitted in 1956 and art. 370 itself was superseded by C.O. 273 (Appendix III) in 2019.
 - **Art. 394A Bilingual Note:** Not assessed: this analysis uses the official English edition only.
-- **Minimal Remedial Patch:** Update article 370 alongside Appendix III (C.O. 273) and delete the dead reference to repealed article 238.
+- **Minimal Remedial Patch:** Update article 370 alongside Appendix III (C.O. 273) and delete the dead reference to omitted article 238.
 
 #### COI-011 — Missing subdivision in omitted article (missingSubdivision) (`reference` | `Structural`)
 - **Primary Responsible Provision:** `art/372/cl/3` (Affected: `art/372/cl/3`, `art/382`)
