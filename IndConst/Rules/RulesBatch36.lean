@@ -1,6 +1,6 @@
 /-
   IndConst/Rules/RulesBatch36.lean
-  TypedRule definitions batch 36/36 (11 rules).
+  TypedRule definitions batch 36/36 (8 rules).
 -/
 import IndConst.Core.IndexData
 import IndConst.Core.Rules
@@ -9,9 +9,6 @@ namespace IndConst.Rules.RulesBatch36
 set_option maxRecDepth 2048
 
 def rules : List TypedRule := [
-  { ruleId := "R-1755", sourceProvision := "sch/12/entry/11", actor := .otherActor, modality := .definition, actionSummary := "11. Urban poverty alleviation.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "11. Urban poverty alleviation." },
-  { ruleId := "R-1756", sourceProvision := "sch/12/entry/12", actor := .otherActor, modality := .definition, actionSummary := "12. Provision of urban amenities and facilities such as parks, gardens, playgrounds.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "12. Provision of urban amenities and facilities such as parks, gardens, playgrounds." },
-  { ruleId := "R-1757", sourceProvision := "sch/12/entry/13", actor := .otherActor, modality := .definition, actionSummary := "13. Promotion of cultural, educational and aesthetic aspects.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "13. Promotion of cultural, educational and aesthetic aspects." },
   { ruleId := "R-1758", sourceProvision := "sch/12/entry/14", actor := .otherActor, modality := .definition, actionSummary := "14. Burials and burial grounds; cremations, cremation grounds; and electric crematoriums.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "14. Burials and burial grounds; cremations, cremation grounds; and electric crematoriums." },
   { ruleId := "R-1759", sourceProvision := "sch/12/entry/15", actor := .otherActor, modality := .definition, actionSummary := "15. Cattle pounds; prevention of cruelty to animals.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "15. Cattle pounds; prevention of cruelty to animals." },
   { ruleId := "R-1760", sourceProvision := "sch/12/entry/16", actor := .otherActor, modality := .definition, actionSummary := "16. Vital statistics including registration of births and deaths.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "16. Vital statistics including registration of births and deaths." },

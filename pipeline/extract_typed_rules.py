@@ -227,16 +227,21 @@ def main() -> None:
 
     # Every operative Article (and judiciallyStruckDown printed articles)
     # Keep established rule ID slots and merged star-only quotes unchanged,
-    # while never emitting a rule for a unit whose status is omitted or repealed.
-    id_slot_clauses = {"art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4"}
+    # while never emitting a rule for a unit whose status is omitted, repealed, or ceasedToOperate.
+    # PDF p262 / printed p231, C.O. 273: Art. 370 clauses are ceasedToOperate; consume their IDs without emitting rules.
+    id_slot_clauses = {
+        "art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4",
+        "art/370/cl/1", "art/370/cl/2", "art/370/cl/3",
+    }
+    inactive_statuses = ("omitted", "repealed", "ceasedToOperate")
     preserved_article_level = {"371"}
     for a in ast["articles"]:
-        if a["status"] in ("omitted", "repealed"):
+        if a["status"] in inactive_statuses:
             continue
         cls = [] if a["article"] in preserved_article_level else a["subdivisions"]["clauses"]
         kept_cls: list[dict] = []
         for cl in cls:
-            if (cl.get("status") in ("omitted", "repealed") or is_star_only_clause(cl["text"])) and cl["id"] not in id_slot_clauses:
+            if (cl.get("status") in inactive_statuses or is_star_only_clause(cl["text"])) and cl["id"] not in id_slot_clauses:
                 if kept_cls:
                     kept_cls[-1]["_merged_text"] = kept_cls[-1].get("_merged_text", kept_cls[-1]["text"]) + " " + cl["text"]
                 continue
@@ -244,7 +249,7 @@ def main() -> None:
         if kept_cls:
             for cl in kept_cls:
                 rid = next_id()
-                if cl.get("status") in ("omitted", "repealed"):
+                if cl.get("status") in inactive_statuses:
                     continue
                 rules.append(make_rule(rid, cl["id"], cl.get("_merged_text", cl["text"]), a["part"]))
         else:
@@ -256,7 +261,7 @@ def main() -> None:
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
-                if u.get("status") in ("omitted", "repealed"):
+                if u.get("status") in inactive_statuses:
                     if u["id"] in id_slot_omitted_units:
                         next_id()
                     continue

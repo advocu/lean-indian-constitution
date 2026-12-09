@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_typed_rules": 1761,
+    "total_typed_rules": 1758,
     "by_modality": {
       "definition": 671,
       "mandatoryDuty": 436,
@@ -12,15 +12,15 @@
       "qualification": 8,
       "immunity": 13,
       "disqualification": 8,
-      "transitional": 50
+      "transitional": 47
     },
     "by_actor": {
       "citizen": 24,
       "otherActor": 693,
       "unionOfIndia": 35,
       "parliament": 156,
-      "president": 185,
-      "state": 85,
+      "president": 184,
+      "state": 84,
       "person": 20,
       "cooperativeSociety": 10,
       "highCourt": 50,
@@ -44,14 +44,14 @@
       "stateLegislature": 63,
       "advocateGeneral": 3,
       "legislativeCouncil": 4,
-      "councilOfMinistersUnion": 3,
+      "councilOfMinistersUnion": 2,
       "financeCommission": 8,
       "municipality": 12,
       "gstCouncil": 13,
       "statePsc": 14,
       "upsc": 6
     },
-    "total_override_edges": 320
+    "total_override_edges": 317
   },
   "rules": [
     {
@@ -16349,62 +16349,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "369. Temporary power to Parliament to make laws with respect to certain matters in the State List as if they were matters in the Concurrent List.—Notwithstanding anything in this Constitution, Parliament shall, during a period of five years from the commencement of this Constitution, have power to make laws with respec"
-    },
-    {
-      "rule_id": "R-1020",
-      "source_provision": "art/370/cl/1",
-      "actor": "councilOfMinistersUnion",
-      "modality": "transitional",
-      "action_summary": "(1) Notwithstanding anything in this Constitution,— (a) the provisions of article 238 shall not apply in relation to the State of Jammu and ",
-      "condition": "Provided that no such order which relates to the matters specified in the Instrument of Accession of the State referred to in paragrap",
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [
-        {
-          "kind": "nonObstante",
-          "target": "this Constitution"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "such exceptions and modifications as the President may by order specify"
-        }
-      ],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(1) Notwithstanding anything in this Constitution,— (a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir; (b) the power of Parliament to make laws for the said State shall be limited to— (i) those matters in the Union List and the Concurrent List which, in consultation with th"
-    },
-    {
-      "rule_id": "R-1021",
-      "source_provision": "art/370/cl/2",
-      "actor": "state",
-      "modality": "transitional",
-      "action_summary": "(2) If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the second proviso",
-      "condition": "If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the s",
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(2) If the concurrence of the Government of the State referred to in paragraph (ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Asse"
-    },
-    {
-      "rule_id": "R-1022",
-      "source_provision": "art/370/cl/3",
-      "actor": "president",
-      "modality": "transitional",
-      "action_summary": "(3) Notwithstanding anything in the foregoing provisions of this article, the President may, by public notification, declare that this artic",
-      "condition": "Provided that the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues",
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [
-        {
-          "kind": "nonObstante",
-          "target": "the foregoing provisions of this article"
-        }
-      ],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(3) Notwithstanding anything in the foregoing provisions of this article, the President may, by public notification, declare that this article shall cease to be operative or shall be operative only with such exceptions and modifications and from such date as he may specify: Provided that the recommendation of the claus"
     },
     {
       "rule_id": "R-1023",

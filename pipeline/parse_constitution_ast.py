@@ -208,8 +208,22 @@ def join_wrapped_lines(lines: list[str]) -> str:
 def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
     """Parse an official Legislative Department footnote into structured provenance metadata."""
     t = fn_text.strip()
-    action = "editorial_note"
     tl = t.lower()
+    # PDF p262 / printed p231, C.O. 273: Art. 370 substituted w.e.f. 6-8-2019
+    if page == 262 and "c.o. 273" in tl and "article 370" in tl:
+        return {
+            "page": page,
+            "marker": marker,
+            "origin_kind": "presidentialOrder",
+            "amendment_number": None,
+            "amendment_year": 2019,
+            "amending_section": "C.O. 273",
+            "action_type": "substituted",
+            "effective_date": "6-8-2019",
+            "raw_footnote_text": t,
+        }
+
+    action = "editorial_note"
     if tl.startswith(("ins.", "added", "part ")) or " ins. by" in tl or " added by" in tl:
         action = "inserted"
     elif tl.startswith(("subs.", "for ")) or " subs. by" in tl:
