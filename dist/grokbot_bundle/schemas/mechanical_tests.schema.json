@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "module_01_proof_mutations",
+    "module_02_proved_faults_recheck",
+    "module_03_structure_rederivation",
+    "module_04_quote_fidelity",
+    "module_05_broken_refs_clustering",
+    "module_06_missing_authority",
+    "module_07_cycles_and_chains",
+    "module_08_uncited_orphans",
+    "module_09_duty_holders",
+    "module_10_duty_prohibition_clashes",
+    "module_11_deadlines_passed",
+    "module_12_defunct_bodies"
+  ]
+}

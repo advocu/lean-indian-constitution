@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "total_articles",
+    "clean_count",
+    "flagged_count",
+    "tombstone_count",
+    "articles"
+  ],
+  "properties": {
+    "total_articles": {
+      "type": "integer",
+      "const": 506
+    }
+  }
+}

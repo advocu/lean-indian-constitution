@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "lean_modules",
+    "state_machines",
+    "zombie_text_inventory",
+    "billlint_demonstrations"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "project": "lean-indian-constitution",
+  "title": "Formal Verification of the Constitution of India in Lean 4",
+  "subtitle": "An exhaustive, kernel-checked structural and logical audit of all 506 Articles, 12 Schedules, and 3 Appendices",
+  "version": "1.0.0",
+  "generated_at": "2026-12-09T20:05:00+05:30",
+  "seo": {
+    "title": "Debugging the Constitution of India in Lean 4 | Formal Legal Verification",
+    "description": "100% of the Constitution of India (2026 edition) formalized in Lean 4: 3,137 provision nodes, 1,764 typed rules, 240/240 proof mutants rejected, and 50 verified constitutional defects.",
+    "keywords": [
+      "Constitution of India",
+      "Lean 4",
+      "Formal Verification",
+      "Computational Law",
+      "Indian Constitutional Law"
+    ]
+  },
+  "routes": [
+    {
+      "path": "/",
+      "title": "Overview & Headline Metrics",
+      "data": [
+        "summary_metrics.json"
+      ]
+    },
+    {
+      "path": "/report",
+      "title": "Investigative Technical Essay",
+      "data": [
+        "editorial_report.md"
+      ]
+    },
+    {
+      "path": "/faults",
+      "title": "Searchable Faults Catalog",
+      "data": [
+        "faults_catalog.json",
+        "faults_catalog.csv"
+      ]
+    },
+    {
+      "path": "/explorer",
+      "title": "Interactive Constitution Explorer",
+      "data": [
+        "articles_health_index.json"
+      ]
+    },
+    {
+      "path": "/tests",
+      "title": "12-Module Mechanical Verification Suite",
+      "data": [
+        "mechanical_tests.json"
+      ]
+    },
+    {
+      "path": "/amendments",
+      "title": "1st–106th Amendment Hygiene Scorecard",
+      "data": [
+        "amendment_hygiene_scorecard.json"
+      ]
+    },
+    {
+      "path": "/graph",
+      "title": "Override & Cross-Reference Graph",
+      "data": [
+        "override_and_citation_graph.json"
+      ]
+    },
+    {
+      "path": "/loopholes",
+      "title": "State Machines, Loopholes & Zombie Text",
+      "data": [
+        "loopholes_and_state_machines.json"
+      ]
+    },
+    {
+      "path": "/memorandum",
+      "title": "Legislative Drafting Memorandum",
+      "data": [
+        "legislative_memorandum.md"
+      ]
+    },
+    {
+      "path": "/audit",
+      "title": "Pass 2 Rejected Candidates & Discoveries",
+      "data": [
+        "rejected_candidates_audit.json",
+        "SUGGESTIONS_AND_DISCOVERIES.md"
+      ]
+    }
+  ],
+  "mechanical_dashboard_tabs": [
+    {
+      "tab": 1,
+      "key": "module_01_proof_mutations",
+      "label": "Proof Mutations (240 Mutants)"
+    },
+    {
+      "tab": 2,
+      "key": "module_02_proved_faults_recheck",
+      "label": "Clean-Room Fault Recheck"
+    },
+    {
+      "tab": 3,
+      "key": "module_03_structure_rederivation",
+      "label": "Structure Re-Derivation"
+    },
+    {
+      "tab": 4,
+      "key": "module_04_quote_fidelity",
+      "label": "Quote Fidelity (100%)"
+    },
+    {
+      "tab": 5,
+      "key": "module_05_broken_refs_clustering",
+      "label": "Broken Refs & Clustering"
+    },
+    {
+      "tab": 6,
+      "key": "module_06_missing_authority",
+      "label": "Schedule Enabling Authority"
+    },
+    {
+      "tab": 7,
+      "key": "module_07_cycles_and_chains",
+      "label": "Cycles & Dependency Chains"
+    },
+    {
+      "tab": 8,
+      "key": "module_08_uncited_orphans",
+      "label": "Uncited / Orphan Provisions"
+    },
+    {
+      "tab": 9,
+      "key": "module_09_duty_holders",
+      "label": "Constitutional Duty Holders"
+    },
+    {
+      "tab": 10,
+      "key": "module_10_duty_prohibition_clashes",
+      "label": "Duty vs. Prohibition Clashes"
+    },
+    {
+      "tab": 11,
+      "key": "module_11_deadlines_passed",
+      "label": "Passed Deadlines"
+    },
+    {
+      "tab": 12,
+      "key": "module_12_defunct_bodies",
+      "label": "Defunct Bodies & Designations"
+    }
+  ],
+  "github_release": {
+    "repo_name": "lean-indian-constitution",
+    "license": "MIT",
+    "lean_toolchain": "leanprover/lean4:v4.33.0",
+    "build_command": "./tools/build-all.sh",
+    "source_manifest": "sources/MANIFEST.sha256"
+  }
+}

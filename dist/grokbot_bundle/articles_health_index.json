@@ -1,0 +1,4768 @@
+{
+  "total_articles": 506,
+  "clean_count": 391,
+  "flagged_count": 80,
+  "tombstone_count": 35,
+  "articles": [
+    {
+      "id": "art/1",
+      "article": "1",
+      "part": "part/I",
+      "title": "Name and territory of the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/2",
+      "article": "2",
+      "part": "part/I",
+      "title": "Admission or establishment of new States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/2A",
+      "article": "2A",
+      "part": "part/I",
+      "title": "Sikkim to be associated with the Union.—Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/3",
+      "article": "3",
+      "part": "part/I",
+      "title": "Formation of new States and alteration of areas, boundaries or names of existing States.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-046"
+      ]
+    },
+    {
+      "id": "art/4",
+      "article": "4",
+      "part": "part/I",
+      "title": "Laws made under articles 2 and 3 to provide for the amendment of the First and the Fourth Schedules and supplemental, incidental and consequential matters.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/5",
+      "article": "5",
+      "part": "part/II",
+      "title": "Citizenship at the commencement of the Constitution.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/6",
+      "article": "6",
+      "part": "part/II",
+      "title": "Rights of citizenship of certain persons who have migrated to India from Pakistan.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-001"
+      ]
+    },
+    {
+      "id": "art/7",
+      "article": "7",
+      "part": "part/II",
+      "title": "Rights of citizenship of certain migrants to Pakistan.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-001"
+      ]
+    },
+    {
+      "id": "art/8",
+      "article": "8",
+      "part": "part/II",
+      "title": "Rights of citizenship of certain persons of Indian origin residing outside India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/9",
+      "article": "9",
+      "part": "part/II",
+      "title": "Persons voluntarily acquiring citizenship of a foreign State not to be citizens.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/10",
+      "article": "10",
+      "part": "part/II",
+      "title": "Continuance of the rights of citizenship.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/11",
+      "article": "11",
+      "part": "part/II",
+      "title": "Parliament to regulate the right of citizenship by law.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/12",
+      "article": "12",
+      "part": "part/III",
+      "title": "Definition.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-024"
+      ]
+    },
+    {
+      "id": "art/13",
+      "article": "13",
+      "part": "part/III",
+      "title": "Laws inconsistent with or in derogation of the fundamental rights. Right to Equality",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-032"
+      ]
+    },
+    {
+      "id": "art/14",
+      "article": "14",
+      "part": "part/III",
+      "title": "Equality before law.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-018"
+      ]
+    },
+    {
+      "id": "art/15",
+      "article": "15",
+      "part": "part/III",
+      "title": "Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/16",
+      "article": "16",
+      "part": "part/III",
+      "title": "Equality of opportunity in matters of public employment.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/17",
+      "article": "17",
+      "part": "part/III",
+      "title": "Abolition of Untouchability.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/18",
+      "article": "18",
+      "part": "part/III",
+      "title": "Abolition of titles. Right to Freedom",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/19",
+      "article": "19",
+      "part": "part/III",
+      "title": "Protection of certain rights regarding freedom of speech, etc.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-006",
+        "COI-018"
+      ]
+    },
+    {
+      "id": "art/20",
+      "article": "20",
+      "part": "part/III",
+      "title": "Protection in respect of conviction for offences.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/21",
+      "article": "21",
+      "part": "part/III",
+      "title": "Protection of life and personal liberty.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/21A",
+      "article": "21A",
+      "part": "part/III",
+      "title": "Right to education.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/22",
+      "article": "22",
+      "part": "part/III",
+      "title": "Protection against arrest and detention in certain cases. Right against Exploitation",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-002"
+      ]
+    },
+    {
+      "id": "art/23",
+      "article": "23",
+      "part": "part/III",
+      "title": "Prohibition of traffic in human beings and forced labour.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/24",
+      "article": "24",
+      "part": "part/III",
+      "title": "Prohibition of employment of children in factories, etc. Right to Freedom of Religion",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/25",
+      "article": "25",
+      "part": "part/III",
+      "title": "Freedom of conscience and free profession, practice and propagation of religion.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/26",
+      "article": "26",
+      "part": "part/III",
+      "title": "Freedom to manage religious affairs.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/27",
+      "article": "27",
+      "part": "part/III",
+      "title": "Freedom as to payment of taxes for promotion of any particular religion.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/28",
+      "article": "28",
+      "part": "part/III",
+      "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions. Cultural and Educational Rights",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/29",
+      "article": "29",
+      "part": "part/III",
+      "title": "Protection of interests of minorities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/30",
+      "article": "30",
+      "part": "part/III",
+      "title": "Right of minorities to establish and administer educational institutions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/31",
+      "article": "31",
+      "part": "part/III",
+      "title": "Compulsory acquisition of property —Omitted.] Saving of Certain Laws",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/31A",
+      "article": "31A",
+      "part": "part/III",
+      "title": "Saving of Laws providing for acquisition of estates, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/31B",
+      "article": "31B",
+      "part": "part/III",
+      "title": "Validation of certain Acts and Regulations.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/31C",
+      "article": "31C",
+      "part": "part/III",
+      "title": "Saving of laws giving effect to certain directive principles.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-018"
+      ]
+    },
+    {
+      "id": "art/31D",
+      "article": "31D",
+      "part": "part/III",
+      "title": "Saving of laws in respect of anti-national activities.—Omitted.] Right to Constitutional Remedies",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/32",
+      "article": "32",
+      "part": "part/III",
+      "title": "Remedies for enforcement of rights conferred by this Part.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/32A",
+      "article": "32A",
+      "part": "part/III",
+      "title": "Constitutional validity of State laws not to be considered in proceedings under article 32.—Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/33",
+      "article": "33",
+      "part": "part/III",
+      "title": "Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/34",
+      "article": "34",
+      "part": "part/III",
+      "title": "Restriction on rights conferred by this Part while martial law is in force in any area.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/35",
+      "article": "35",
+      "part": "part/III",
+      "title": "Legislation to give effect to the provisions of this Part.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029"
+      ]
+    },
+    {
+      "id": "art/36",
+      "article": "36",
+      "part": "part/IV",
+      "title": "Definition.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-024"
+      ]
+    },
+    {
+      "id": "art/37",
+      "article": "37",
+      "part": "part/IV",
+      "title": "Application of the principles contained in this Part.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/38",
+      "article": "38",
+      "part": "part/IV",
+      "title": "State to secure a social order for the promotion of welfare of the people.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/39",
+      "article": "39",
+      "part": "part/IV",
+      "title": "Certain principles of policy to be followed by the State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/39A",
+      "article": "39A",
+      "part": "part/IV",
+      "title": "Equal justice and free legal aid.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/40",
+      "article": "40",
+      "part": "part/IV",
+      "title": "Organisation of village panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/41",
+      "article": "41",
+      "part": "part/IV",
+      "title": "Right to work, to education and to public assistance in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/42",
+      "article": "42",
+      "part": "part/IV",
+      "title": "Provision for just and humane conditions of work and maternity relief.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/43",
+      "article": "43",
+      "part": "part/IV",
+      "title": "Living wage, etc., for workers.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/43A",
+      "article": "43A",
+      "part": "part/IV",
+      "title": "Participation of workers in management of Industries.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/43B",
+      "article": "43B",
+      "part": "part/IV",
+      "title": "Promotion of co-operative societies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/44",
+      "article": "44",
+      "part": "part/IV",
+      "title": "Uniform civil code for the citizens.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/45",
+      "article": "45",
+      "part": "part/IV",
+      "title": "Provision for early childhood care and education to children below the age of six years.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/46",
+      "article": "46",
+      "part": "part/IV",
+      "title": "Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/47",
+      "article": "47",
+      "part": "part/IV",
+      "title": "Duty of the State to raise the level of nutrition and the standard of living and to improve public health.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/48",
+      "article": "48",
+      "part": "part/IV",
+      "title": "Organisation of agriculture and animal husbandry.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/48A",
+      "article": "48A",
+      "part": "part/IV",
+      "title": "Protection and improvement of environment and safeguarding of forests and wild life.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/49",
+      "article": "49",
+      "part": "part/IV",
+      "title": "Protection of monuments and places and objects of national importance.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/50",
+      "article": "50",
+      "part": "part/IV",
+      "title": "Separation of judiciary from executive.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/51",
+      "article": "51",
+      "part": "part/IV",
+      "title": "Promotion of international peace and security.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/51A",
+      "article": "51A",
+      "part": "part/IVA",
+      "title": "Fundamental duties.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/52",
+      "article": "52",
+      "part": "part/V",
+      "title": "The President of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/53",
+      "article": "53",
+      "part": "part/V",
+      "title": "Executive power of the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/54",
+      "article": "54",
+      "part": "part/V",
+      "title": "Election of President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/55",
+      "article": "55",
+      "part": "part/V",
+      "title": "Manner of election of President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/56",
+      "article": "56",
+      "part": "part/V",
+      "title": "Term of office of President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/57",
+      "article": "57",
+      "part": "part/V",
+      "title": "Eligibility for re-election.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/58",
+      "article": "58",
+      "part": "part/V",
+      "title": "Qualifications for election as President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/59",
+      "article": "59",
+      "part": "part/V",
+      "title": "Conditions of President’s office.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/60",
+      "article": "60",
+      "part": "part/V",
+      "title": "Oath or affirmation by the President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/61",
+      "article": "61",
+      "part": "part/V",
+      "title": "Procedure for impeachment of the President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/62",
+      "article": "62",
+      "part": "part/V",
+      "title": "Time of holding election to fill vacancy in the office of President and the term of office of person elected to fill casual vacancy.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/63",
+      "article": "63",
+      "part": "part/V",
+      "title": "The Vice-President of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/64",
+      "article": "64",
+      "part": "part/V",
+      "title": "The Vice-President to be ex officio Chairman of the Council of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/65",
+      "article": "65",
+      "part": "part/V",
+      "title": "The Vice-President to act as President or to discharge his functions during casual vacancies in the office, or during the absence, of President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/66",
+      "article": "66",
+      "part": "part/V",
+      "title": "Election of Vice-President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/67",
+      "article": "67",
+      "part": "part/V",
+      "title": "Term of office of Vice-President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/68",
+      "article": "68",
+      "part": "part/V",
+      "title": "Time of holding election to fill vacancy in the office of Vice-President and the term of office of person elected to fill casual vacancy.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/69",
+      "article": "69",
+      "part": "part/V",
+      "title": "Oath or affirmation by the Vice-President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/70",
+      "article": "70",
+      "part": "part/V",
+      "title": "Discharge of President’s functions in other contingencies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/71",
+      "article": "71",
+      "part": "part/V",
+      "title": "Matters relating to, or connected with, the election of a President or Vice-President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/72",
+      "article": "72",
+      "part": "part/V",
+      "title": "Power of President to grant pardons, etc., and to suspend, remit or commute sentences in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/73",
+      "article": "73",
+      "part": "part/V",
+      "title": "Extent of executive power of the Union. Council of Ministers",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/74",
+      "article": "74",
+      "part": "part/V",
+      "title": "Council of Ministers to aid and advise President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/75",
+      "article": "75",
+      "part": "part/V",
+      "title": "Other provisions as to Ministers. The Attorney-General for India",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/76",
+      "article": "76",
+      "part": "part/V",
+      "title": "Attorney-General for India. Conduct of Government Business",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/77",
+      "article": "77",
+      "part": "part/V",
+      "title": "Conduct of business of the Government of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/78",
+      "article": "78",
+      "part": "part/V",
+      "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc. CHAPTER II.⎯PARLIAMENT General",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/79",
+      "article": "79",
+      "part": "part/V",
+      "title": "Constitution of Parliament.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/80",
+      "article": "80",
+      "part": "part/V",
+      "title": "Composition of the Council of States.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-026"
+      ]
+    },
+    {
+      "id": "art/81",
+      "article": "81",
+      "part": "part/V",
+      "title": "Composition of the House of the People.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-038"
+      ]
+    },
+    {
+      "id": "art/82",
+      "article": "82",
+      "part": "part/V",
+      "title": "Readjustment after each census.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/83",
+      "article": "83",
+      "part": "part/V",
+      "title": "Duration of Houses of Parliament.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/84",
+      "article": "84",
+      "part": "part/V",
+      "title": "Qualification for membership of Parliament.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/85",
+      "article": "85",
+      "part": "part/V",
+      "title": "Sessions of Parliament, prorogation and dissolution.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/86",
+      "article": "86",
+      "part": "part/V",
+      "title": "Right of President to address and send messages to Houses.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/87",
+      "article": "87",
+      "part": "part/V",
+      "title": "Special address by the President.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/88",
+      "article": "88",
+      "part": "part/V",
+      "title": "Rights of Ministers and Attorney-General as respects Houses. Officers of Parliament",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/89",
+      "article": "89",
+      "part": "part/V",
+      "title": "The Chairman and Deputy Chairman of the Council of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/90",
+      "article": "90",
+      "part": "part/V",
+      "title": "Vacation and resignation of, and removal from, the office of Deputy Chairman.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/91",
+      "article": "91",
+      "part": "part/V",
+      "title": "Power of the Deputy Chairman or other person to perform the duties of the office of, or to act as, Chairman.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/92",
+      "article": "92",
+      "part": "part/V",
+      "title": "The Chairman or the Deputy Chairman not to preside while a resolution for his removal from office is under consideration.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/93",
+      "article": "93",
+      "part": "part/V",
+      "title": "The Speaker and Deputy Speaker of the House of the People.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/94",
+      "article": "94",
+      "part": "part/V",
+      "title": "Vacation and resignation of, and removal from, the offices of Speaker and Deputy Speaker.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/95",
+      "article": "95",
+      "part": "part/V",
+      "title": "Power of the Deputy Speaker or other person to perform the duties of the office of, or to act as, Speaker.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/96",
+      "article": "96",
+      "part": "part/V",
+      "title": "The Speaker or the Deputy Speaker not to preside while a resolution for his removal from office is under consideration.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/97",
+      "article": "97",
+      "part": "part/V",
+      "title": "Salaries and allowances of the Chairman and Deputy Chairman and the Speaker and Deputy Speaker.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/98",
+      "article": "98",
+      "part": "part/V",
+      "title": "Secretariat of Parliament. Conduct of Business",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/99",
+      "article": "99",
+      "part": "part/V",
+      "title": "Oath or affirmation by members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/100",
+      "article": "100",
+      "part": "part/V",
+      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum. Disqualifications of Members",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/101",
+      "article": "101",
+      "part": "part/V",
+      "title": "Vacation of seats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/102",
+      "article": "102",
+      "part": "part/V",
+      "title": "Disqualifications for membership.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/103",
+      "article": "103",
+      "part": "part/V",
+      "title": "Decision on questions as to disqualifications of members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/104",
+      "article": "104",
+      "part": "part/V",
+      "title": "Penalty for sitting and voting before making oath or affirmation under article 99 or when not qualified or when disqualified. Powers, Privileges and Immunities of Parliament and its Members",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/105",
+      "article": "105",
+      "part": "part/V",
+      "title": "Powers, privileges, etc., of the Houses of Parliament and of the members and committees thereof.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/106",
+      "article": "106",
+      "part": "part/V",
+      "title": "Salaries and allowances of members. Legislative Procedure",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/107",
+      "article": "107",
+      "part": "part/V",
+      "title": "Provisions as to introduction and passing of Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/108",
+      "article": "108",
+      "part": "part/V",
+      "title": "Joint sitting of both Houses in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/109",
+      "article": "109",
+      "part": "part/V",
+      "title": "Special procedure in respect of Money Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/110",
+      "article": "110",
+      "part": "part/V",
+      "title": "Definition of “Money Bills”.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/111",
+      "article": "111",
+      "part": "part/V",
+      "title": "Assent to Bills. Procedure in Financial Matters",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/112",
+      "article": "112",
+      "part": "part/V",
+      "title": "Annual financial statement.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/113",
+      "article": "113",
+      "part": "part/V",
+      "title": "Procedure in Parliament with respect to estimates.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/114",
+      "article": "114",
+      "part": "part/V",
+      "title": "Appropriation Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/115",
+      "article": "115",
+      "part": "part/V",
+      "title": "Supplementary, additional or excess grants.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/116",
+      "article": "116",
+      "part": "part/V",
+      "title": "Votes on account, votes of credit and exceptional grants.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/117",
+      "article": "117",
+      "part": "part/V",
+      "title": "Special provisions as to financial Bills. Procedure Generally",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/118",
+      "article": "118",
+      "part": "part/V",
+      "title": "Rules of procedure.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/119",
+      "article": "119",
+      "part": "part/V",
+      "title": "Regulation by law of procedure in Parliament in relation to financial business.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/120",
+      "article": "120",
+      "part": "part/V",
+      "title": "Language to be used in Parliament.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/121",
+      "article": "121",
+      "part": "part/V",
+      "title": "Restriction on discussion in Parliament.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/122",
+      "article": "122",
+      "part": "part/V",
+      "title": "Courts not to inquire into proceedings of Parliament. CHAPTER III.⎯LEGISLATIVE POWERS OF THE PRESIDENT",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/123",
+      "article": "123",
+      "part": "part/V",
+      "title": "Power of President to promulgate Ordinances during recess of Parliament. CHAPTER IV.⎯ THE UNION JUDICIARY",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/124",
+      "article": "124",
+      "part": "part/V",
+      "title": "Establishment and constitution of the Supreme Court.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-003",
+        "COI-019",
+        "COI-027"
+      ]
+    },
+    {
+      "id": "art/124A",
+      "article": "124A",
+      "part": "part/V",
+      "title": "National Judicial Appointments Commission.",
+      "status": "judiciallyStruckDown",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-003",
+        "COI-004",
+        "COI-005",
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/124B",
+      "article": "124B",
+      "part": "part/V",
+      "title": "Functions of Commission.",
+      "status": "judiciallyStruckDown",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/124C",
+      "article": "124C",
+      "part": "part/V",
+      "title": "Power of Parliament to make law.",
+      "status": "judiciallyStruckDown",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/125",
+      "article": "125",
+      "part": "part/V",
+      "title": "Salaries, etc., of Judges.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-050"
+      ]
+    },
+    {
+      "id": "art/126",
+      "article": "126",
+      "part": "part/V",
+      "title": "Appointment of acting Chief Justice.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/127",
+      "article": "127",
+      "part": "part/V",
+      "title": "Appointment of ad hoc Judges.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/128",
+      "article": "128",
+      "part": "part/V",
+      "title": "Attendance of retired Judges at sittings of the Supreme Court.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/129",
+      "article": "129",
+      "part": "part/V",
+      "title": "Supreme Court to be a court of record.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/130",
+      "article": "130",
+      "part": "part/V",
+      "title": "Seat of Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/131",
+      "article": "131",
+      "part": "part/V",
+      "title": "Original jurisdiction of the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/131A",
+      "article": "131A",
+      "part": "part/V",
+      "title": "Exclusive jurisdiction of the Supreme Court in regard to questions as to constitutional validity of Central laws.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/132",
+      "article": "132",
+      "part": "part/V",
+      "title": "Appellate jurisdiction of the Supreme Court in appeals from High Courts in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/133",
+      "article": "133",
+      "part": "part/V",
+      "title": "Appellate jurisdiction of the Supreme Court in appeals from High Courts in regard to civil matters.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/134",
+      "article": "134",
+      "part": "part/V",
+      "title": "Appellate jurisdiction of the Supreme Court in regard to criminal matters.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/134A",
+      "article": "134A",
+      "part": "part/V",
+      "title": "Certificate for appeal to the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/135",
+      "article": "135",
+      "part": "part/V",
+      "title": "Jurisdiction and powers of the Federal Court under existing law to be exercisable by the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/136",
+      "article": "136",
+      "part": "part/V",
+      "title": "Special leave to appeal by the Supreme Court.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-021"
+      ]
+    },
+    {
+      "id": "art/137",
+      "article": "137",
+      "part": "part/V",
+      "title": "Review of judgments or orders by the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/138",
+      "article": "138",
+      "part": "part/V",
+      "title": "Enlargement of the jurisdiction of the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/139",
+      "article": "139",
+      "part": "part/V",
+      "title": "Conferment on the Supreme Court of powers to issue certain writs.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/139A",
+      "article": "139A",
+      "part": "part/V",
+      "title": "Transfer of certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/140",
+      "article": "140",
+      "part": "part/V",
+      "title": "Ancillary powers of the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/141",
+      "article": "141",
+      "part": "part/V",
+      "title": "Law declared by Supreme Court to be binding on all courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/142",
+      "article": "142",
+      "part": "part/V",
+      "title": "Enforcement of decrees and orders of the Supreme Court and orders as to discovery, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/143",
+      "article": "143",
+      "part": "part/V",
+      "title": "Power of the President to consult the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/144",
+      "article": "144",
+      "part": "part/V",
+      "title": "Civil and judicial authorities to act in aid of the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/144A",
+      "article": "144A",
+      "part": "part/V",
+      "title": "Special provisions as to disposal of questions relating to constitutional validity of laws.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/145",
+      "article": "145",
+      "part": "part/V",
+      "title": "Rules of Court, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/146",
+      "article": "146",
+      "part": "part/V",
+      "title": "Officers and servants and the expenses of the Supreme Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/147",
+      "article": "147",
+      "part": "part/V",
+      "title": "Interpretation. CHAPTER V.⎯COMPTROLLER AND AUDITOR- GENERAL OF INDIA",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/148",
+      "article": "148",
+      "part": "part/V",
+      "title": "Comptroller and Auditor-General of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/149",
+      "article": "149",
+      "part": "part/V",
+      "title": "Duties and powers of the Comptroller and Auditor-General.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/150",
+      "article": "150",
+      "part": "part/V",
+      "title": "Form of accounts of the Union and of the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/151",
+      "article": "151",
+      "part": "part/V",
+      "title": "Audit reports.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/152",
+      "article": "152",
+      "part": "part/VI",
+      "title": "Definition. CHAPTER II.⎯ THE EXECUTIVE The Governor",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-023"
+      ]
+    },
+    {
+      "id": "art/153",
+      "article": "153",
+      "part": "part/VI",
+      "title": "Governors of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/154",
+      "article": "154",
+      "part": "part/VI",
+      "title": "Executive power of State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/155",
+      "article": "155",
+      "part": "part/VI",
+      "title": "Appointment of Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/156",
+      "article": "156",
+      "part": "part/VI",
+      "title": "Term of office of Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/157",
+      "article": "157",
+      "part": "part/VI",
+      "title": "Qualifications for appointment as Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/158",
+      "article": "158",
+      "part": "part/VI",
+      "title": "Conditions of Governor’s office.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/159",
+      "article": "159",
+      "part": "part/VI",
+      "title": "Oath or affirmation by the Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/160",
+      "article": "160",
+      "part": "part/VI",
+      "title": "Discharge of the functions of the Governor in certain contingencies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/161",
+      "article": "161",
+      "part": "part/VI",
+      "title": "Power of Governor to grant pardons, etc., and to suspend, remit or commute sentences in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/162",
+      "article": "162",
+      "part": "part/VI",
+      "title": "Extent of executive power of State. Council of Ministers",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/163",
+      "article": "163",
+      "part": "part/VI",
+      "title": "Council of Ministers to aid and advise Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/164",
+      "article": "164",
+      "part": "part/VI",
+      "title": "Other provisions as to Ministers. The Advocate-General for the State",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-050"
+      ]
+    },
+    {
+      "id": "art/165",
+      "article": "165",
+      "part": "part/VI",
+      "title": "Advocate-General for the State. Conduct of Government Business",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/166",
+      "article": "166",
+      "part": "part/VI",
+      "title": "Conduct of business of the Government of a State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/167",
+      "article": "167",
+      "part": "part/VI",
+      "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc. CHAPTER III.⎯THE STATE LEGISLATURE General",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/168",
+      "article": "168",
+      "part": "part/VI",
+      "title": "Constitution of Legislatures in States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/169",
+      "article": "169",
+      "part": "part/VI",
+      "title": "Abolition or creation of Legislative Councils in States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/170",
+      "article": "170",
+      "part": "part/VI",
+      "title": "Composition of the Legislative Assemblies.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-025",
+        "COI-028",
+        "COI-038"
+      ]
+    },
+    {
+      "id": "art/171",
+      "article": "171",
+      "part": "part/VI",
+      "title": "Composition of the Legislative Councils.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-025"
+      ]
+    },
+    {
+      "id": "art/172",
+      "article": "172",
+      "part": "part/VI",
+      "title": "Duration of State Legislatures.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/173",
+      "article": "173",
+      "part": "part/VI",
+      "title": "Qualification for membership of the State Legislature.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/174",
+      "article": "174",
+      "part": "part/VI",
+      "title": "Sessions of the State Legislature, prorogation and dissolution.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/175",
+      "article": "175",
+      "part": "part/VI",
+      "title": "Right of Governor to address and send messages to the House or Houses.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/176",
+      "article": "176",
+      "part": "part/VI",
+      "title": "Special address by the Governor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/177",
+      "article": "177",
+      "part": "part/VI",
+      "title": "Rights of Ministers and Advocate-General as respects the Houses. Officers of the State Legislature",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/178",
+      "article": "178",
+      "part": "part/VI",
+      "title": "The Speaker and Deputy Speaker of the Legislative Assembly.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/179",
+      "article": "179",
+      "part": "part/VI",
+      "title": "Vacation and resignation of, and removal from, the offices of Speaker and Deputy Speaker.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/180",
+      "article": "180",
+      "part": "part/VI",
+      "title": "Power of the Deputy Speaker or other person to perform the duties of the office of, or to act as, Speaker.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/181",
+      "article": "181",
+      "part": "part/VI",
+      "title": "The Speaker or the Deputy Speaker not to preside while a resolution for his removal from office is under consideration.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/182",
+      "article": "182",
+      "part": "part/VI",
+      "title": "The Chairman and Deputy Chairman of the Legislative Council.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/183",
+      "article": "183",
+      "part": "part/VI",
+      "title": "Vacation and resignation of, and removal from, the offices of Chairman and Deputy Chairman.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/184",
+      "article": "184",
+      "part": "part/VI",
+      "title": "Power of the Deputy Chairman or other person to perform the duties of the office of, or to act as, Chairman.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/185",
+      "article": "185",
+      "part": "part/VI",
+      "title": "The Chairman or the Deputy Chairman not to preside while a resolution for his removal from office is under consideration.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/186",
+      "article": "186",
+      "part": "part/VI",
+      "title": "Salaries and allowances of the Speaker and Deputy Speaker and the Chairman and Deputy Chairman.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/187",
+      "article": "187",
+      "part": "part/VI",
+      "title": "Secretariat of State Legislature. Conduct of Business",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/188",
+      "article": "188",
+      "part": "part/VI",
+      "title": "Oath or affirmation by members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/189",
+      "article": "189",
+      "part": "part/VI",
+      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum. Disqualifications of Members",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/190",
+      "article": "190",
+      "part": "part/VI",
+      "title": "Vacation of seats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/191",
+      "article": "191",
+      "part": "part/VI",
+      "title": "Disqualifications for membership.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/192",
+      "article": "192",
+      "part": "part/VI",
+      "title": "Decision on questions as to disqualifications of members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/193",
+      "article": "193",
+      "part": "part/VI",
+      "title": "Penalty for sitting and voting before making oath or affirmation under article 188 or when not qualified or when disqualified. Powers, privileges and immunities of State Legislatures and their Members",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/194",
+      "article": "194",
+      "part": "part/VI",
+      "title": "Powers, privileges, etc., of the Houses of Legislatures and of the members and committees thereof.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/195",
+      "article": "195",
+      "part": "part/VI",
+      "title": "Salaries and allowances of members. Legislative Procedure",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/196",
+      "article": "196",
+      "part": "part/VI",
+      "title": "Provisions as to introduction and passing of Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/197",
+      "article": "197",
+      "part": "part/VI",
+      "title": "Restriction on powers of Legislative Council as to Bills other than Money Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/198",
+      "article": "198",
+      "part": "part/VI",
+      "title": "Special procedure in respect of Money Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/199",
+      "article": "199",
+      "part": "part/VI",
+      "title": "Definition of “Money Bills”.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/200",
+      "article": "200",
+      "part": "part/VI",
+      "title": "Assent to Bills.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-030"
+      ]
+    },
+    {
+      "id": "art/201",
+      "article": "201",
+      "part": "part/VI",
+      "title": "Bills reserved for consideration. Procedure in Financial Matters",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-030"
+      ]
+    },
+    {
+      "id": "art/202",
+      "article": "202",
+      "part": "part/VI",
+      "title": "Annual financial statement.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/203",
+      "article": "203",
+      "part": "part/VI",
+      "title": "Procedure in Legislature with respect to estimates.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/204",
+      "article": "204",
+      "part": "part/VI",
+      "title": "Appropriation Bills.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/205",
+      "article": "205",
+      "part": "part/VI",
+      "title": "Supplementary, additional or excess grants.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/206",
+      "article": "206",
+      "part": "part/VI",
+      "title": "Votes on account, votes of credit and exceptional grants.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/207",
+      "article": "207",
+      "part": "part/VI",
+      "title": "Special provisions as to financial Bills. Procedure Generally",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/208",
+      "article": "208",
+      "part": "part/VI",
+      "title": "Rules of procedure.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/209",
+      "article": "209",
+      "part": "part/VI",
+      "title": "Regulation by law of procedure in the Legislature of the State in relation to financial business.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/210",
+      "article": "210",
+      "part": "part/VI",
+      "title": "Language to be used in the Legislature.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/211",
+      "article": "211",
+      "part": "part/VI",
+      "title": "Restriction on discussion in the Legislature.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/212",
+      "article": "212",
+      "part": "part/VI",
+      "title": "Courts not to inquire into proceedings of the Legislature. CHAPTER IV.⎯LEGISLATIVE POWER OF THE GOVERNOR",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/213",
+      "article": "213",
+      "part": "part/VI",
+      "title": "Power of Governor to promulgate Ordinances during recess of Legislature. CHAPTER V.⎯THE HIGH COURTS IN THE STATES",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/214",
+      "article": "214",
+      "part": "part/VI",
+      "title": "High Courts for States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/215",
+      "article": "215",
+      "part": "part/VI",
+      "title": "High Courts to be courts of record.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/216",
+      "article": "216",
+      "part": "part/VI",
+      "title": "Constitution of High Courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/217",
+      "article": "217",
+      "part": "part/VI",
+      "title": "Appointment and conditions of the office of a Judge of a High Court. proceedings under article 226.⎯Omitted.] constitutional validity of State laws.⎯Omitted.]",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-004",
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/218",
+      "article": "218",
+      "part": "part/VI",
+      "title": "",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/219",
+      "article": "219",
+      "part": "part/VI",
+      "title": "Application of certain provisions relating to Supreme Court High Courts. Oath or affirmation by Judges of High Courts. to",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/220",
+      "article": "220",
+      "part": "part/VI",
+      "title": "Restriction on practice after being a permanent Judge.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/221",
+      "article": "221",
+      "part": "part/VI",
+      "title": "Salaries, etc., of Judges.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-050"
+      ]
+    },
+    {
+      "id": "art/222",
+      "article": "222",
+      "part": "part/VI",
+      "title": "Transfer of a Judge from one High Court to another.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-005",
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/223",
+      "article": "223",
+      "part": "part/VI",
+      "title": "Appointment of acting Chief Justice.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/224",
+      "article": "224",
+      "part": "part/VI",
+      "title": "Appointment of additional and acting Judges.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/224A",
+      "article": "224A",
+      "part": "part/VI",
+      "title": "Appointment of retired Judges at sittings of High Courts.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/225",
+      "article": "225",
+      "part": "part/VI",
+      "title": "Jurisdiction of existing High Courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/226",
+      "article": "226",
+      "part": "part/VI",
+      "title": "Power of High Courts to issue certain writs.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-020",
+        "COI-021"
+      ]
+    },
+    {
+      "id": "art/226A",
+      "article": "226A",
+      "part": "part/VI",
+      "title": "Constitutional validity of Central laws not to be considered in",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/227",
+      "article": "227",
+      "part": "part/VI",
+      "title": "Power of superintendence over all courts by the High Court.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-020",
+        "COI-021"
+      ]
+    },
+    {
+      "id": "art/228",
+      "article": "228",
+      "part": "part/VI",
+      "title": "Transfer of certain cases to High Court.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/228A",
+      "article": "228A",
+      "part": "part/VI",
+      "title": "Special provisions as  to  disposal  of questions  relating to",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/229",
+      "article": "229",
+      "part": "part/VI",
+      "title": "Officers and servants and the expenses of High Courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/230",
+      "article": "230",
+      "part": "part/VI",
+      "title": "Extension of jurisdiction of High Courts to Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/231",
+      "article": "231",
+      "part": "part/VI",
+      "title": "Establishment of a common High Court for two or more States.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-019"
+      ]
+    },
+    {
+      "id": "art/232",
+      "article": "232",
+      "part": "part/VI",
+      "title": "Articles 230, 231 and 232 substituted by articles 230 and 231]. CHAPTER VI.⎯SUBORDINATE COURTS",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/233",
+      "article": "233",
+      "part": "part/VI",
+      "title": "Appointment of district judges.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/233A",
+      "article": "233A",
+      "part": "part/VI",
+      "title": "Validation of appointments of, and judgments, etc., delivered by, certain district judges.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/234",
+      "article": "234",
+      "part": "part/VI",
+      "title": "Recruitment of persons other than district judges to the judicial service.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/235",
+      "article": "235",
+      "part": "part/VI",
+      "title": "Control over subordinate courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/236",
+      "article": "236",
+      "part": "part/VI",
+      "title": "Interpretation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/237",
+      "article": "237",
+      "part": "part/VI",
+      "title": "Application of the provisions of this Chapter to certain class or classes of magistrates.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/238",
+      "article": "238",
+      "part": "part/VII",
+      "title": "Omitted.]",
+      "status": "repealed",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-010"
+      ]
+    },
+    {
+      "id": "art/239",
+      "article": "239",
+      "part": "part/VIII",
+      "title": "Administration of Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/239A",
+      "article": "239A",
+      "part": "part/VIII",
+      "title": "Creation of local Legislatures or Council of Ministers or both for certain Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/239AA",
+      "article": "239AA",
+      "part": "part/VIII",
+      "title": "Special provisions with respect to Delhi.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/239AB",
+      "article": "239AB",
+      "part": "part/VIII",
+      "title": "Provision in case of failure of constitutional machinery.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/239B",
+      "article": "239B",
+      "part": "part/VIII",
+      "title": "Power of administrator to promulgate Ordinances during recess of Legislature.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/240",
+      "article": "240",
+      "part": "part/VIII",
+      "title": "Power of President to make regulations for certain Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/241",
+      "article": "241",
+      "part": "part/VIII",
+      "title": "High Courts for Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/242",
+      "article": "242",
+      "part": "part/VIII",
+      "title": "Coorg.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243",
+      "article": "243",
+      "part": "part/IX",
+      "title": "Definitions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243A",
+      "article": "243A",
+      "part": "part/IX",
+      "title": "Gram Sabha.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243B",
+      "article": "243B",
+      "part": "part/IX",
+      "title": "Constitution of Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243C",
+      "article": "243C",
+      "part": "part/IX",
+      "title": "Composition of Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243D",
+      "article": "243D",
+      "part": "part/IX",
+      "title": "Reservation of seats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243E",
+      "article": "243E",
+      "part": "part/IX",
+      "title": "Duration of Panchayats, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243F",
+      "article": "243F",
+      "part": "part/IX",
+      "title": "Disqualifications for membership.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243G",
+      "article": "243G",
+      "part": "part/IX",
+      "title": "Powers, authority and responsibilities of Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243H",
+      "article": "243H",
+      "part": "part/IX",
+      "title": "Powers to impose taxes by, and Funds of, the Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243-I",
+      "article": "243-I",
+      "part": "part/IX",
+      "title": "Constitution of Finance Commission to review financial position.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-049"
+      ]
+    },
+    {
+      "id": "art/243J",
+      "article": "243J",
+      "part": "part/IX",
+      "title": "Audit of accounts of Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243K",
+      "article": "243K",
+      "part": "part/IX",
+      "title": "Elections to the Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243L",
+      "article": "243L",
+      "part": "part/IX",
+      "title": "Application to Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243M",
+      "article": "243M",
+      "part": "part/IX",
+      "title": "Part not to apply to certain areas.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243N",
+      "article": "243N",
+      "part": "part/IX",
+      "title": "Continuance of existing laws and Panchayats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243-O",
+      "article": "243-O",
+      "part": "part/IX",
+      "title": "Bar to interference by courts in electoral matters.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029",
+        "COI-049"
+      ]
+    },
+    {
+      "id": "art/243P",
+      "article": "243P",
+      "part": "part/IXA",
+      "title": "Definitions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243Q",
+      "article": "243Q",
+      "part": "part/IXA",
+      "title": "Constitution of Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243R",
+      "article": "243R",
+      "part": "part/IXA",
+      "title": "Composition of Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243S",
+      "article": "243S",
+      "part": "part/IXA",
+      "title": "Constitution and composition of Wards Committees, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243T",
+      "article": "243T",
+      "part": "part/IXA",
+      "title": "Reservation of seats.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243U",
+      "article": "243U",
+      "part": "part/IXA",
+      "title": "Duration of Municipalities, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243V",
+      "article": "243V",
+      "part": "part/IXA",
+      "title": "Disqualifications for membership.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243W",
+      "article": "243W",
+      "part": "part/IXA",
+      "title": "Powers, authority and responsibilities of Municipalities, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243X",
+      "article": "243X",
+      "part": "part/IXA",
+      "title": "Power to impose taxes by, and Funds of, the Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243Y",
+      "article": "243Y",
+      "part": "part/IXA",
+      "title": "Finance Commission.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243Z",
+      "article": "243Z",
+      "part": "part/IXA",
+      "title": "Audit of accounts of Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZA",
+      "article": "243ZA",
+      "part": "part/IXA",
+      "title": "Elections to the Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZB",
+      "article": "243ZB",
+      "part": "part/IXA",
+      "title": "Application to Union territories.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZC",
+      "article": "243ZC",
+      "part": "part/IXA",
+      "title": "Part not to apply to certain areas.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZD",
+      "article": "243ZD",
+      "part": "part/IXA",
+      "title": "Committee for district planning.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZE",
+      "article": "243ZE",
+      "part": "part/IXA",
+      "title": "Committee for Metropolitan planning.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZF",
+      "article": "243ZF",
+      "part": "part/IXA",
+      "title": "Continuance of existing laws and Municipalities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZG",
+      "article": "243ZG",
+      "part": "part/IXA",
+      "title": "Bar to interference by courts in electoral matters.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029"
+      ]
+    },
+    {
+      "id": "art/243ZH",
+      "article": "243ZH",
+      "part": "part/IXB",
+      "title": "Definitions.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022",
+        "COI-033"
+      ]
+    },
+    {
+      "id": "art/243Z-I",
+      "article": "243Z-I",
+      "part": "part/IXB",
+      "title": "Incorporation of co-operative societies.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022",
+        "COI-049"
+      ]
+    },
+    {
+      "id": "art/243ZJ",
+      "article": "243ZJ",
+      "part": "part/IXB",
+      "title": "Number and term of members of board and its office bearers.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZK",
+      "article": "243ZK",
+      "part": "part/IXB",
+      "title": "Election of members of board.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZL",
+      "article": "243ZL",
+      "part": "part/IXB",
+      "title": "Supersession and suspension of board and interim management.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZM",
+      "article": "243ZM",
+      "part": "part/IXB",
+      "title": "Audit of accounts of co-operative societies.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZN",
+      "article": "243ZN",
+      "part": "part/IXB",
+      "title": "Convening of general body meetings.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243Z-O",
+      "article": "243Z-O",
+      "part": "part/IXB",
+      "title": "Right of a member to get information.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022",
+        "COI-049"
+      ]
+    },
+    {
+      "id": "art/243ZP",
+      "article": "243ZP",
+      "part": "part/IXB",
+      "title": "Returns.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZQ",
+      "article": "243ZQ",
+      "part": "part/IXB",
+      "title": "Offences and penalties.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZR",
+      "article": "243ZR",
+      "part": "part/IXB",
+      "title": "Application to multi-State co-operative societies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/243ZS",
+      "article": "243ZS",
+      "part": "part/IXB",
+      "title": "Application to Union territories.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/243ZT",
+      "article": "243ZT",
+      "part": "part/IXB",
+      "title": "Continuance of existing laws.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-022"
+      ]
+    },
+    {
+      "id": "art/244",
+      "article": "244",
+      "part": "part/X",
+      "title": "Administration of Scheduled Areas and Tribal Areas.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/244A",
+      "article": "244A",
+      "part": "part/X",
+      "title": "Formation of an autonomous State comprising certain tribal areas in Assam and creation of local Legislature or Council of Ministers or both therefor.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/245",
+      "article": "245",
+      "part": "part/XI",
+      "title": "Extent of laws made by Parliament and by the Legislatures of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/246",
+      "article": "246",
+      "part": "part/XI",
+      "title": "Subject-matter of laws made by Parliament and by the Legislatures of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/246A",
+      "article": "246A",
+      "part": "part/XI",
+      "title": "Special provision with respect to goods and services tax.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/247",
+      "article": "247",
+      "part": "part/XI",
+      "title": "Power of Parliament to provide for the establishment of certain additional courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/248",
+      "article": "248",
+      "part": "part/XI",
+      "title": "Residuary powers of legislation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/249",
+      "article": "249",
+      "part": "part/XI",
+      "title": "Power of Parliament to legislate with respect to a matter in the State List in the national interest.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/250",
+      "article": "250",
+      "part": "part/XI",
+      "title": "Power of Parliament to legislate with respect to any matter in the State List if a Proclamation of Emergency is in operation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/251",
+      "article": "251",
+      "part": "part/XI",
+      "title": "Inconsistency between laws made by Parliament under articles 249 and 250 and laws made by the Legislatures of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/252",
+      "article": "252",
+      "part": "part/XI",
+      "title": "Power of Parliament to legislate for two or more States by consent and adoption of such legislation by any other State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/253",
+      "article": "253",
+      "part": "part/XI",
+      "title": "Legislation for giving effect to international agreements.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/254",
+      "article": "254",
+      "part": "part/XI",
+      "title": "Inconsistency between laws made by Parliament and laws made by the Legislatures of States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/255",
+      "article": "255",
+      "part": "part/XI",
+      "title": "Requirements as to recommendations and previous sanctions to be regarded as matters of procedure only. CHAPTER II.⎯ ADMINISTRATIVE RELATIONS General",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/256",
+      "article": "256",
+      "part": "part/XI",
+      "title": "Obligation of States and the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/257",
+      "article": "257",
+      "part": "part/XI",
+      "title": "Control of the Union over States in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/257A",
+      "article": "257A",
+      "part": "part/XI",
+      "title": "Assistance to States by deployment of armed forces or other forces of the Union.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/258",
+      "article": "258",
+      "part": "part/XI",
+      "title": "Power of the Union to confer powers, etc., on States in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/258A",
+      "article": "258A",
+      "part": "part/XI",
+      "title": "Power of the States to entrust functions to the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/259",
+      "article": "259",
+      "part": "part/XI",
+      "title": "Armed Forces in States in Part B of the First Schedule.⎯ Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/260",
+      "article": "260",
+      "part": "part/XI",
+      "title": "Jurisdiction of the Union in relation to territories outside India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/261",
+      "article": "261",
+      "part": "part/XI",
+      "title": "Public acts, records and judicial proceedings. Disputes relating to Waters",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/262",
+      "article": "262",
+      "part": "part/XI",
+      "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys. Co-ordination between States",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/263",
+      "article": "263",
+      "part": "part/XI",
+      "title": "Provisions with respect to an inter-State Council.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/264",
+      "article": "264",
+      "part": "part/XII",
+      "title": "Interpretation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/265",
+      "article": "265",
+      "part": "part/XII",
+      "title": "Taxes not to be imposed save by authority of law.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/266",
+      "article": "266",
+      "part": "part/XII",
+      "title": "Consolidated Funds and public accounts of India and of the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/267",
+      "article": "267",
+      "part": "part/XII",
+      "title": "Contingency Fund. Distribution of Revenues between the Union and the States",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/268",
+      "article": "268",
+      "part": "part/XII",
+      "title": "Duties levied by the Union but collected and appropriated by the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/268A",
+      "article": "268A",
+      "part": "part/XII",
+      "title": "Service tax levied by Union and collected by the Union and the States.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/269",
+      "article": "269",
+      "part": "part/XII",
+      "title": "Taxes levied and collected by the Union but assigned to the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/269A",
+      "article": "269A",
+      "part": "part/XII",
+      "title": "Levy and collection of goods and services tax in course of inter- State trade or commerce.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/270",
+      "article": "270",
+      "part": "part/XII",
+      "title": "Taxes levied and distributed between the Union and the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/271",
+      "article": "271",
+      "part": "part/XII",
+      "title": "Surcharge on certain duties and taxes for purposes of the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/272",
+      "article": "272",
+      "part": "part/XII",
+      "title": "Taxes which are levied and collected by the Union and may be distributed between the Union and the States.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/273",
+      "article": "273",
+      "part": "part/XII",
+      "title": "Grants in lieu of export duty on jute and jute products.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-043"
+      ]
+    },
+    {
+      "id": "art/274",
+      "article": "274",
+      "part": "part/XII",
+      "title": "Prior recommendation of President required to Bills affecting taxation in which States are interested.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/275",
+      "article": "275",
+      "part": "part/XII",
+      "title": "Grants from the Union to certain States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/276",
+      "article": "276",
+      "part": "part/XII",
+      "title": "Taxes on professions, trades, callings and employments.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/277",
+      "article": "277",
+      "part": "part/XII",
+      "title": "Savings.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/278",
+      "article": "278",
+      "part": "part/XII",
+      "title": "Agreement with States in Part B of the First Schedule with regard to certain financial matters.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/279",
+      "article": "279",
+      "part": "part/XII",
+      "title": "Calculation of “net proceeds”, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/279A",
+      "article": "279A",
+      "part": "part/XII",
+      "title": "Goods and Services Tax Council.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/280",
+      "article": "280",
+      "part": "part/XII",
+      "title": "Finance Commission.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/281",
+      "article": "281",
+      "part": "part/XII",
+      "title": "Recommendations of the Finance Commission. Miscellaneous Financial Provisions",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/282",
+      "article": "282",
+      "part": "part/XII",
+      "title": "Expenditure defrayable by the Union or a State out of its revenues.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/283",
+      "article": "283",
+      "part": "part/XII",
+      "title": "Custody, etc., of Consolidated Funds, Contingency Funds and moneys credited to the public accounts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/284",
+      "article": "284",
+      "part": "part/XII",
+      "title": "Custody of suitors’ deposits and other moneys received by public servants and courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/285",
+      "article": "285",
+      "part": "part/XII",
+      "title": "Exemption of property of the Union from State taxation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/286",
+      "article": "286",
+      "part": "part/XII",
+      "title": "Restrictions as to imposition of tax on the sale or purchase of goods.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/287",
+      "article": "287",
+      "part": "part/XII",
+      "title": "Exemption from taxes on electricity.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/288",
+      "article": "288",
+      "part": "part/XII",
+      "title": "Exemption from taxation by States in respect of water or electricity in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/289",
+      "article": "289",
+      "part": "part/XII",
+      "title": "Exemption of property and income of a State from Union taxation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/290",
+      "article": "290",
+      "part": "part/XII",
+      "title": "Adjustment in respect of certain expenses and pensions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/290A",
+      "article": "290A",
+      "part": "part/XII",
+      "title": "Annual payment to certain Devaswom Funds.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/291",
+      "article": "291",
+      "part": "part/XII",
+      "title": "Privy purse sums of Rulers.⎯Omitted.] CHAPTER II.⎯ BORROWING",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/292",
+      "article": "292",
+      "part": "part/XII",
+      "title": "Borrowing by the Government of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/293",
+      "article": "293",
+      "part": "part/XII",
+      "title": "Borrowing by States. CHAPTER III.⎯ PROPERTY, CONTRACTS, RIGHTS, LIABILITIES, OBLIGATIONS AND SUITS",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/294",
+      "article": "294",
+      "part": "part/XII",
+      "title": "Succession to property, assets, rights, liabilities and obligations in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/295",
+      "article": "295",
+      "part": "part/XII",
+      "title": "Succession to property, assets, rights, liabilities and obligations in other cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/296",
+      "article": "296",
+      "part": "part/XII",
+      "title": "Property accruing by escheat or lapse or as bona vacantia.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/297",
+      "article": "297",
+      "part": "part/XII",
+      "title": "Things of value within territorial waters or continental shelf and resources of the exclusive economic zone to vest in the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/298",
+      "article": "298",
+      "part": "part/XII",
+      "title": "Power to carry on trade, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/299",
+      "article": "299",
+      "part": "part/XII",
+      "title": "Contracts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/300",
+      "article": "300",
+      "part": "part/XII",
+      "title": "Suits and proceedings. CHAPTER IV.⎯ RIGHT TO PROPERTY",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/300A",
+      "article": "300A",
+      "part": "part/XII",
+      "title": "Persons not to be deprived of property save by authority of law.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/301",
+      "article": "301",
+      "part": "part/XIII",
+      "title": "Freedom of trade, commerce and intercourse.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/302",
+      "article": "302",
+      "part": "part/XIII",
+      "title": "Power of Parliament to impose restrictions on trade, commerce",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/303",
+      "article": "303",
+      "part": "part/XIII",
+      "title": "and intercourse. Restrictions on the legislative powers of the Union and of the States with regard to trade and commerce.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/304",
+      "article": "304",
+      "part": "part/XIII",
+      "title": "Restrictions on trade, commerce and intercourse among States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/305",
+      "article": "305",
+      "part": "part/XIII",
+      "title": "Saving of existing laws and laws providing for State monopolies.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-006"
+      ]
+    },
+    {
+      "id": "art/306",
+      "article": "306",
+      "part": "part/XIII",
+      "title": "Power of certain States in Part B of the First Schedule to impose restrictions on trade and commerce.⎯Omitted]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/307",
+      "article": "307",
+      "part": "part/XIII",
+      "title": "Appointment of authority for carrying out the  purposes of articles 301 to 304.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/308",
+      "article": "308",
+      "part": "part/XIV",
+      "title": "Interpretation.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-023",
+        "COI-024"
+      ]
+    },
+    {
+      "id": "art/309",
+      "article": "309",
+      "part": "part/XIV",
+      "title": "Recruitment and conditions of service of persons serving the Union or a State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/310",
+      "article": "310",
+      "part": "part/XIV",
+      "title": "Tenure of office of persons serving the Union or a State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/311",
+      "article": "311",
+      "part": "part/XIV",
+      "title": "Dismissal, removal or reduction in rank of persons employed in civil capacities under the Union or a State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/312",
+      "article": "312",
+      "part": "part/XIV",
+      "title": "All-India services.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/312A",
+      "article": "312A",
+      "part": "part/XIV",
+      "title": "Power of Parliament to vary or revoke conditions of service of officers of certain services.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-007",
+        "COI-008"
+      ]
+    },
+    {
+      "id": "art/313",
+      "article": "313",
+      "part": "part/XIV",
+      "title": "Transitional provisions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/314",
+      "article": "314",
+      "part": "part/XIV",
+      "title": "Provision for protection of existing officers of certain services.⎯ Omitted.] CHAPTER II.—PUBLIC SERVICE COMMISSIONS",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-007",
+        "COI-008"
+      ]
+    },
+    {
+      "id": "art/315",
+      "article": "315",
+      "part": "part/XIV",
+      "title": "Public Service Commissions for the Union and for the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/316",
+      "article": "316",
+      "part": "part/XIV",
+      "title": "Appointment and term of office of members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/317",
+      "article": "317",
+      "part": "part/XIV",
+      "title": "Removal and suspension of a member of a Public Service Commission.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/318",
+      "article": "318",
+      "part": "part/XIV",
+      "title": "Power to make regulations as to conditions of service of members and staff of the Commission.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/319",
+      "article": "319",
+      "part": "part/XIV",
+      "title": "Prohibition as to the holding of offices by members of Commission on ceasing to be such members.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/320",
+      "article": "320",
+      "part": "part/XIV",
+      "title": "Functions of Public Service Commissions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/321",
+      "article": "321",
+      "part": "part/XIV",
+      "title": "Power to extend functions of Public Service Commissions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/322",
+      "article": "322",
+      "part": "part/XIV",
+      "title": "Expenses of Public Service Commissions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/323",
+      "article": "323",
+      "part": "part/XIV",
+      "title": "Reports of Public Service Commissions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/323A",
+      "article": "323A",
+      "part": "part/XIVA",
+      "title": "Administrative tribunals.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-020"
+      ]
+    },
+    {
+      "id": "art/323B",
+      "article": "323B",
+      "part": "part/XIVA",
+      "title": "Tribunals for other matters.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-009",
+        "COI-020"
+      ]
+    },
+    {
+      "id": "art/324",
+      "article": "324",
+      "part": "part/XV",
+      "title": "Superintendence, direction and control of elections to be vested in an Election Commission.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/325",
+      "article": "325",
+      "part": "part/XV",
+      "title": "No person to be ineligible for inclusion in, or to claim to be included in a special, electoral roll on grounds of religion, race, caste or sex.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/326",
+      "article": "326",
+      "part": "part/XV",
+      "title": "Elections to the House of the People and to the Legislative Assemblies of States to be on the basis of adult suffrage.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/327",
+      "article": "327",
+      "part": "part/XV",
+      "title": "Power of Parliament to make provision with respect to elections to Legislatures.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/328",
+      "article": "328",
+      "part": "part/XV",
+      "title": "Power of Legislature of a State to make provision with respect to elections to such Legislature.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/329",
+      "article": "329",
+      "part": "part/XV",
+      "title": "Bar to interference by courts in electoral matters.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029"
+      ]
+    },
+    {
+      "id": "art/329A",
+      "article": "329A",
+      "part": "part/XV",
+      "title": "Special provision as to elections to Parliament in the case of Prime Minister and Speaker.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-009"
+      ]
+    },
+    {
+      "id": "art/330",
+      "article": "330",
+      "part": "part/XVI",
+      "title": "",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/330A",
+      "article": "330A",
+      "part": "part/XVI",
+      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People. Reservation of seats for women in the House of the People.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-036",
+        "COI-037"
+      ]
+    },
+    {
+      "id": "art/331",
+      "article": "331",
+      "part": "part/XVI",
+      "title": "Representation of the Anglo-Indian community in the House of the People.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-038"
+      ]
+    },
+    {
+      "id": "art/332",
+      "article": "332",
+      "part": "part/XVI",
+      "title": "",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/332A",
+      "article": "332A",
+      "part": "part/XVI",
+      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States. Reservation of seats for women in the Legislative Assemblies of the States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/333",
+      "article": "333",
+      "part": "part/XVI",
+      "title": "Representation of the Anglo-Indian community in the Legislative Assemblies of the States.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-038"
+      ]
+    },
+    {
+      "id": "art/334",
+      "article": "334",
+      "part": "part/XVI",
+      "title": "",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-038"
+      ]
+    },
+    {
+      "id": "art/334A",
+      "article": "334A",
+      "part": "part/XVI",
+      "title": "Reservation of seats and special representation to cease after certain period. Reservation of seats for women take effect.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-035",
+        "COI-037"
+      ]
+    },
+    {
+      "id": "art/335",
+      "article": "335",
+      "part": "part/XVI",
+      "title": "Claims of Scheduled Castes and Scheduled Tribes to services and posts.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-034"
+      ]
+    },
+    {
+      "id": "art/336",
+      "article": "336",
+      "part": "part/XVI",
+      "title": "Special provision for Anglo-Indian community in certain services.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/337",
+      "article": "337",
+      "part": "part/XVI",
+      "title": "Special provision with respect to educational grants for the benefit of Anglo-Indian Community.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-039"
+      ]
+    },
+    {
+      "id": "art/338",
+      "article": "338",
+      "part": "part/XVI",
+      "title": "National Commission for Scheduled Castes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/338A",
+      "article": "338A",
+      "part": "part/XVI",
+      "title": "National Commission for Scheduled Tribes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/338B",
+      "article": "338B",
+      "part": "part/XVI",
+      "title": "National Commission for Backward Classes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/339",
+      "article": "339",
+      "part": "part/XVI",
+      "title": "Control of the Union over the administration of Scheduled Areas and the welfare of Scheduled Tribes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/340",
+      "article": "340",
+      "part": "part/XVI",
+      "title": "Appointment of a Commission to investigate the conditions of backward classes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/341",
+      "article": "341",
+      "part": "part/XVI",
+      "title": "Scheduled Castes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/342",
+      "article": "342",
+      "part": "part/XVI",
+      "title": "Scheduled Tribes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/342A",
+      "article": "342A",
+      "part": "part/XVI",
+      "title": "Socially and educationally backward classes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/343",
+      "article": "343",
+      "part": "part/XVII",
+      "title": "Official language of the Union.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-040"
+      ]
+    },
+    {
+      "id": "art/344",
+      "article": "344",
+      "part": "part/XVII",
+      "title": "Commission and Committee of Parliament on official language. CHAPTER II.⎯ REGIONAL LANGUAGES",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-041"
+      ]
+    },
+    {
+      "id": "art/345",
+      "article": "345",
+      "part": "part/XVII",
+      "title": "Official language or languages of a State.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/346",
+      "article": "346",
+      "part": "part/XVII",
+      "title": "Official language for communication between one State and another or between a State and the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/347",
+      "article": "347",
+      "part": "part/XVII",
+      "title": "Special provision relating to language spoken by a section of the population of a State. CHAPTER III.⎯LANGUAGE OF THE SUPREME COURT, HIGH COURTS, ETC.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/348",
+      "article": "348",
+      "part": "part/XVII",
+      "title": "Language to be used in the Supreme Court and in the High Courts and for Acts, Bills, etc.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/349",
+      "article": "349",
+      "part": "part/XVII",
+      "title": "Special procedure for enactment of certain laws relating to language. CHAPTER IV.⎯SPECIAL DIRECTIVES",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-042"
+      ]
+    },
+    {
+      "id": "art/350",
+      "article": "350",
+      "part": "part/XVII",
+      "title": "Language to be used in representations for redress of grievances.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/350A",
+      "article": "350A",
+      "part": "part/XVII",
+      "title": "Facilities for instruction in mother-tongue at primary stage.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/350B",
+      "article": "350B",
+      "part": "part/XVII",
+      "title": "Special Officer for linguistic minorities.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/351",
+      "article": "351",
+      "part": "part/XVII",
+      "title": "Directive for development of the Hindi language.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/352",
+      "article": "352",
+      "part": "part/XVIII",
+      "title": "Proclamation of Emergency.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/353",
+      "article": "353",
+      "part": "part/XVIII",
+      "title": "Effect of Proclamation of Emergency.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/354",
+      "article": "354",
+      "part": "part/XVIII",
+      "title": "Application of provisions relating to distribution of revenues while a Proclamation of Emergency is in operation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/355",
+      "article": "355",
+      "part": "part/XVIII",
+      "title": "Duty of the Union to protect States against external aggression and internal disturbance.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/356",
+      "article": "356",
+      "part": "part/XVIII",
+      "title": "Provisions in case of failure of constitutional machinery in States.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/357",
+      "article": "357",
+      "part": "part/XVIII",
+      "title": "Exercise of legislative powers under Proclamation issued under article 356.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/358",
+      "article": "358",
+      "part": "part/XVIII",
+      "title": "Suspension of provisions of article 19 during emergencies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/359",
+      "article": "359",
+      "part": "part/XVIII",
+      "title": "Suspension of the enforcement of the rights conferred by Part III during emergencies.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/359A",
+      "article": "359A",
+      "part": "part/XVIII",
+      "title": "Application of this Part to the State of Punjab.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/360",
+      "article": "360",
+      "part": "part/XVIII",
+      "title": "Provisions as to financial emergency.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/361",
+      "article": "361",
+      "part": "part/XIX",
+      "title": "Protection of President and Governors and Rajpramukhs.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/361A",
+      "article": "361A",
+      "part": "part/XIX",
+      "title": "Protection of publication of proceedings of Parliament and State Legislatures.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/361B",
+      "article": "361B",
+      "part": "part/XIX",
+      "title": "Disqualification for appointment on remunerative political post.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/362",
+      "article": "362",
+      "part": "part/XIX",
+      "title": "Rights and privileges of Rulers of Indian States.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/363",
+      "article": "363",
+      "part": "part/XIX",
+      "title": "Bar to interference by courts in disputes arising out of certain treaties, agreements, etc.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029"
+      ]
+    },
+    {
+      "id": "art/363A",
+      "article": "363A",
+      "part": "part/XIX",
+      "title": "Recognition granted to Rulers of Indian States to cease and privy purses to be abolished.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/364",
+      "article": "364",
+      "part": "part/XIX",
+      "title": "Special provisions as to major ports and aerodromes.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/365",
+      "article": "365",
+      "part": "part/XIX",
+      "title": "Effect of failure to comply with, or to give effect to, directions given by the Union.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/366",
+      "article": "366",
+      "part": "part/XIX",
+      "title": "Definitions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/367",
+      "article": "367",
+      "part": "part/XIX",
+      "title": "Interpretation.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/368",
+      "article": "368",
+      "part": "part/XX",
+      "title": "Power of Parliament to amend the Constitution and procedure therefor.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029",
+        "COI-032"
+      ]
+    },
+    {
+      "id": "art/369",
+      "article": "369",
+      "part": "part/XXI",
+      "title": "Temporary power to Parliament to make laws with respect to certain matters in the State List as if they were matters in the Concurrent List.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-044"
+      ]
+    },
+    {
+      "id": "art/370",
+      "article": "370",
+      "part": "part/XXI",
+      "title": "Temporary provisions with respect to the State of Jammu and Kashmir.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-010"
+      ]
+    },
+    {
+      "id": "art/371",
+      "article": "371",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the States of Maharashtra and Gujarat.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/371A",
+      "article": "371A",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Nagaland.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-029"
+      ]
+    },
+    {
+      "id": "art/371B",
+      "article": "371B",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Assam.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/371C",
+      "article": "371C",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Manipur.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/371D",
+      "article": "371D",
+      "part": "part/XXI",
+      "title": "Special provisions with respect to the State of Andhra Pradesh or the State of Telangana.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/371E",
+      "article": "371E",
+      "part": "part/XXI",
+      "title": "Establishment of Central University in Andhra Pradesh.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/371F",
+      "article": "371F",
+      "part": "part/XXI",
+      "title": "Special provisions with respect to the State of Sikkim.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-028"
+      ]
+    },
+    {
+      "id": "art/371G",
+      "article": "371G",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Mizoram.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-028"
+      ]
+    },
+    {
+      "id": "art/371H",
+      "article": "371H",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Arunachal Pradesh.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-028"
+      ]
+    },
+    {
+      "id": "art/371-I",
+      "article": "371-I",
+      "part": "part/XXI",
+      "title": "Special provision with respect to the State of Goa.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-028",
+        "COI-049"
+      ]
+    },
+    {
+      "id": "art/371J",
+      "article": "371J",
+      "part": "part/XXI",
+      "title": "Special provisions with respect to the State of Karnataka.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/372",
+      "article": "372",
+      "part": "part/XXI",
+      "title": "Continuance in force of existing laws and their adaptation.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-011",
+        "COI-012"
+      ]
+    },
+    {
+      "id": "art/372A",
+      "article": "372A",
+      "part": "part/XXI",
+      "title": "Power of the President to adapt laws.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/373",
+      "article": "373",
+      "part": "part/XXI",
+      "title": "Power of President to make order in respect of persons under preventive detention in certain cases.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/374",
+      "article": "374",
+      "part": "part/XXI",
+      "title": "Provisions as to Judges of the Federal Court and proceedings pending in the Federal Court or before His Majesty in Council.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/375",
+      "article": "375",
+      "part": "part/XXI",
+      "title": "Courts, authorities and officers to continue to function subject to the provisions of the Constitution.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/376",
+      "article": "376",
+      "part": "part/XXI",
+      "title": "Provisions as to Judges of High Courts.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/377",
+      "article": "377",
+      "part": "part/XXI",
+      "title": "Provisions as to Comptroller and Auditor-General of India.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/378",
+      "article": "378",
+      "part": "part/XXI",
+      "title": "Provisions as to Public Service Commissions.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/378A",
+      "article": "378A",
+      "part": "part/XXI",
+      "title": "Special provision as to duration of Andhra Pradesh Legislative Assembly.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-045"
+      ]
+    },
+    {
+      "id": "art/379",
+      "article": "379",
+      "part": "part/XXI",
+      "title": "Provisions as to provisional Parliament and the Speaker and Deputy Speaker thereof.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-014"
+      ]
+    },
+    {
+      "id": "art/380",
+      "article": "380",
+      "part": "part/XXI",
+      "title": "Provision as to President.⎯ Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-015"
+      ]
+    },
+    {
+      "id": "art/381",
+      "article": "381",
+      "part": "part/XXI",
+      "title": "Council of Ministers of the President.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/382",
+      "article": "382",
+      "part": "part/XXI",
+      "title": "Provisions as to provisional Legislatures for States in Part A of the First Schedule. ⎯ Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-011",
+        "COI-012"
+      ]
+    },
+    {
+      "id": "art/383",
+      "article": "383",
+      "part": "part/XXI",
+      "title": "Provision as to Governors of Provinces. ⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/384",
+      "article": "384",
+      "part": "part/XXI",
+      "title": "Council of Ministers of the Governors.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/385",
+      "article": "385",
+      "part": "part/XXI",
+      "title": "Provision as to provisional Legislatures in States in Part B of the First Schedule.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/386",
+      "article": "386",
+      "part": "part/XXI",
+      "title": "Council of Ministers for States in Part B of the First Schedule. ⎯ Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/387",
+      "article": "387",
+      "part": "part/XXI",
+      "title": "Special provision as to determination of population for the purposes of certain elections.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/388",
+      "article": "388",
+      "part": "part/XXI",
+      "title": "Provisions as to the filling of casual vacancies in the provisional Parliament and provisional Legislatures of the States. ⎯ Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-016"
+      ]
+    },
+    {
+      "id": "art/389",
+      "article": "389",
+      "part": "part/XXI",
+      "title": "Provision as to Bills pending in the Dominion Legislatures and in the Legislatures of Provinces and Indian States.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/390",
+      "article": "390",
+      "part": "part/XXI",
+      "title": "Money received or raised or expenditure incurred between the commencement of the Constitution and the 31st day of March, 1950. ⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": []
+    },
+    {
+      "id": "art/391",
+      "article": "391",
+      "part": "part/XXI",
+      "title": "Power of the President to amend the First and Fourth Schedules in certain contingencies.⎯Omitted.]",
+      "status": "omitted",
+      "health": "tombstone",
+      "fault_ids": [
+        "COI-013",
+        "COI-017"
+      ]
+    },
+    {
+      "id": "art/392",
+      "article": "392",
+      "part": "part/XXI",
+      "title": "Power of the President to remove difficulties.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-013"
+      ]
+    },
+    {
+      "id": "art/393",
+      "article": "393",
+      "part": "part/XXII",
+      "title": "Short title.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/394",
+      "article": "394",
+      "part": "part/XXII",
+      "title": "Commencement.",
+      "status": "inForce",
+      "health": "flagged",
+      "fault_ids": [
+        "COI-014",
+        "COI-015",
+        "COI-016",
+        "COI-017"
+      ]
+    },
+    {
+      "id": "art/394A",
+      "article": "394A",
+      "part": "part/XXII",
+      "title": "Authoritative text in the Hindi language.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    },
+    {
+      "id": "art/395",
+      "article": "395",
+      "part": "part/XXII",
+      "title": "Repeals.",
+      "status": "inForce",
+      "health": "clean",
+      "fault_ids": []
+    }
+  ]
+}

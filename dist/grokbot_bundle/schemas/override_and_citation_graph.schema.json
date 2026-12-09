@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "nodes_count",
+    "citation_edges_count",
+    "override_edges_count",
+    "nodes",
+    "citation_edges",
+    "override_edges"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "total_rejected",
+    "candidates"
+  ],
+  "properties": {
+    "total_rejected": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "candidate_id",
+          "provision",
+          "pass1_flag",
+          "pass2_refutation_reason"
+        ]
+      }
+    }
+  }
+}

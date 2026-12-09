@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "total_amendments_audited",
+    "amendments"
+  ],
+  "properties": {
+    "total_amendments_audited": {
+      "type": "integer",
+      "const": 106
+    },
+    "amendments": {
+      "type": "array",
+      "minItems": 106,
+      "maxItems": 106
+    }
+  }
+}

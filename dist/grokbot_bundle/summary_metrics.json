@@ -1,0 +1,65 @@
+{
+  "edition": "As on 10th September, 2026 (incorporating up to 106th Amendment Act, 2023)",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "structural_counts": {
+    "parts": 26,
+    "chapters": 22,
+    "articles": 506,
+    "clauses": 856,
+    "sub_clauses": 697,
+    "provisos": 177,
+    "explanations": 38,
+    "schedules": 12,
+    "schedule_units": 702,
+    "appendices": 3,
+    "total_lean_provision_nodes": 3137,
+    "footnotes_parsed": 1560
+  },
+  "cross_reference_counts": {
+    "total_extracted_refs": 1188,
+    "internal_refs": 757,
+    "self_or_relative_refs": 322,
+    "external_statute_refs": 22,
+    "historical_refs": 87,
+    "valid_internal_refs_proved_in_lean": 741,
+    "kernel_proved_structural_ref_faults": 17
+  },
+  "typed_rules_and_quotes": {
+    "total_typed_rules": 1764,
+    "total_override_edges": 320,
+    "quote_fidelity_pct": 100.0,
+    "exact_verbatim_matches": 1764
+  },
+  "fault_summary": {
+    "total_confirmed_faults": 50,
+    "by_class": {
+      "designation": 7,
+      "temporal": 9,
+      "reference": 14,
+      "semantic": 15,
+      "textual": 5
+    },
+    "by_severity": {
+      "Slip": 12,
+      "Substantive / Loophole": 16,
+      "Structural": 22
+    },
+    "by_verification_tier": {
+      "Tier 1 — Proved in Lean 4": 22,
+      "Tier 3 — Official Note or Judicial Record": 7,
+      "Tier 2 — Mechanical Check": 20,
+      "Tier 4 — Adversarial Two-Pass Reading": 1
+    },
+    "pass2_rejected_candidates": 14
+  },
+  "verification_gates": {
+    "mutants_total": 240,
+    "mutants_rejected": 240,
+    "mutant_kill_rate_pct": 100.0,
+    "controls_passed": "32/32",
+    "neutral_edits_passed": "32/32",
+    "cleanroom_fault_agreement_pct": 100.0,
+    "amendments_scored": 106,
+    "zero_sorry_zero_axiom": true
+  }
+}

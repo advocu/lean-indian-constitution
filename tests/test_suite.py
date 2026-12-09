@@ -1,0 +1,20 @@
+"""Pytest wrapper verifying all automated Phase 1-7 verification gates."""
+
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PY = sys.executable
+
+
+def test_quote_fidelity():
+    subprocess.run([PY, str(ROOT / "tests" / "audit_quotes.py")], check=True, cwd=ROOT)
+
+
+def test_cleanroom_fault_recheck():
+    subprocess.run([PY, str(ROOT / "tests" / "recheck_faults.py")], check=True, cwd=ROOT)
+
+
+def test_bundle_validation():
+    subprocess.run([PY, str(ROOT / "tests" / "validate_bundle.py")], check=True, cwd=ROOT)

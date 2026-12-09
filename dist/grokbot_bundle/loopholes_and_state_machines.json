@@ -1,0 +1,155 @@
+{
+  "lean_modules": [
+    "IndConst.Core.StateMachines",
+    "IndConst.Proofs.Overrides",
+    "IndConst.Proofs.Loopholes",
+    "IndConst.BillLint.HistoricalActLint",
+    "IndConst.BillLint.ModernBillLint"
+  ],
+  "state_machines": [
+    {
+      "id": "SM-368",
+      "mechanism": "Article 368 Constitutional Amendment Self-Application",
+      "lean_theorem": "IndConst.Proofs.art368_self_amendment_reachable",
+      "bare_text_finding": "Art. 368 permits amending Art. 368 itself with 2/3 parliamentary majority and 1/2 State ratification; clauses (4)-(5) (struck down in Minerva Mills) remain printed verbatim.",
+      "judicial_patch": "Basic Structure Doctrine (Kesavananda Bharati v. State of Kerala, 1973; Minerva Mills, 1980)."
+    },
+    {
+      "id": "SM-110",
+      "mechanism": "Article 110(3) Money Bill Certification Finality",
+      "lean_theorem": "IndConst.Proofs.art110_money_bill_bypasses_rajya_sabha",
+      "lean_aux": "IndConst.StateMachines.deemedPassedBothHouses",
+      "bare_text_finding": "Speaker certification under Art. 110(3) is declared 'final' and forces bicameral passage after 14 days regardless of Rajya Sabha objection.",
+      "judicial_patch": "Limited judicial review for fraud/constitutional colourability (Rojer Mathew v. South Indian Bank, 2019; referred to 7-judge bench)."
+    },
+    {
+      "id": "SM-123",
+      "mechanism": "Articles 123 & 213 Ordinance Re-Promulgation Loop",
+      "lean_theorem": "IndConst.Proofs.art123_ordinance_repromulgation_unbounded",
+      "bare_text_finding": "Bare text allows unbounded sequential re-promulgation across parliamentary/assembly recesses without legislative enactment.",
+      "judicial_patch": "D.C. Wadhwa v. State of Bihar (1987) & Krishna Kumar Singh v. State of Bihar (2017) holding re-promulgation a fraud on the Constitution."
+    },
+    {
+      "id": "SM-359",
+      "mechanism": "Articles 352 / 358 / 359 Emergency Rights Suspension Matrix",
+      "lean_theorem": "IndConst.Proofs.art359_protects_art20_art21",
+      "bare_text_finding": "44th Amendment Act, 1978 restricts Art. 358 automatic Art. 19 suspension to war/external aggression and shields Arts. 20 & 21 from Art. 359 suspension.",
+      "judicial_patch": "44th Amendment statutory codification post ADM Jabalpur."
+    },
+    {
+      "id": "SM-SCH10",
+      "mechanism": "Tenth Schedule Anti-Defection & Speaker Adjudication",
+      "lean_theorem": "IndConst.Proofs.sch10_speaker_delay_unbounded",
+      "lean_aux_theorem": "IndConst.Proofs.sch10_merger_two_thirds_boundary",
+      "bare_text_finding": "Para 6(1) imposes zero deadline on Speaker adjudication, enabling indefinite pendency while Para 4(2) sets exact 2/3 merger threshold.",
+      "judicial_patch": "Kihoto Hollohan (1992) struck down Para 7 bar; Keisham Meghachandra Singh (2020) set 3-month judicial guideline."
+    },
+    {
+      "id": "SM-200",
+      "mechanism": "Article 200 Governor Assent Pocket-Veto",
+      "lean_theorem": "IndConst.Proofs.art200_pocket_veto_unbounded",
+      "bare_text_finding": "Bare Art. 200 states no calendar day limit on assent/withholding/reservation, using 'as soon as possible' only in the return proviso.",
+      "judicial_patch": "State of Punjab v. Principal Secretary to Governor (2023) & State of Tamil Nadu v. Governor (2025) directives."
+    },
+    {
+      "id": "SM-171",
+      "mechanism": "Article 171(1) Legislative Council Threshold Contradiction",
+      "lean_theorem": "IndConst.Proofs.art171_threshold_unsatisfiable_lt_120",
+      "bare_text_finding": "Mathematical impossibility proved for any State Assembly < 120 seats to satisfy both <= 1/3 cap and >= 40 floor.",
+      "judicial_patch": "None (requires constitutional amendment if applied to smaller States)."
+    },
+    {
+      "id": "SM-OVR",
+      "mechanism": "Mutual Constitution-Wide Non-Obstante Override Cycles",
+      "lean_theorem": "IndConst.Proofs.mutual_nonObstante_cycle_exists",
+      "bare_text_finding": "26 provisions simultaneously assert 'Notwithstanding anything in this Constitution' creating formal precedence cycles.",
+      "judicial_patch": "Harmonious construction & Basic Structure hierarchy."
+    }
+  ],
+  "zombie_text_inventory": [
+    {
+      "provision": "art/31C",
+      "printed_status_in_2026_pdf": "Printed verbatim as inForce",
+      "struck_down_by": "Kesavananda Bharati (1973) [conclusiveness bar] & Minerva Mills (1980) [42nd Amendment 'all or any of the principles laid down in Part IV']",
+      "lean_theorem": "IndConst.Proofs.zombie_art31C_invalidated",
+      "citing_articles": [
+        "art/31C"
+      ]
+    },
+    {
+      "provision": "art/124A, art/124B, art/124C (+ 99th Amendment edits in 124, 127, 128, 217, 222, 224, 224A, 231)",
+      "printed_status_in_2026_pdf": "Printed verbatim as inForce with footnotes",
+      "struck_down_by": "Supreme Court Advocates-on-Record Association v. Union of India (16-10-2015, AIR 2016 SC 117)",
+      "lean_theorem": "IndConst.Proofs.zombie_njac_invalidated",
+      "citing_articles": [
+        "art/124",
+        "art/127",
+        "art/128",
+        "art/217",
+        "art/222",
+        "art/224",
+        "art/224A",
+        "art/231"
+      ]
+    },
+    {
+      "provision": "art/323A/cl/2/scl/d & art/323B/cl/3/scl/d",
+      "printed_status_in_2026_pdf": "Printed verbatim as inForce",
+      "struck_down_by": "L. Chandra Kumar v. Union of India (1997) [exclusion of High Court Art. 226/227 judicial review]",
+      "lean_theorem": "IndConst.Proofs.zombie_tribunals_invalidated",
+      "citing_articles": [
+        "art/323A",
+        "art/323B"
+      ]
+    },
+    {
+      "provision": "sch/10/para/7",
+      "printed_status_in_2026_pdf": "Printed verbatim with '*7.' and missing footnote on p.379",
+      "struck_down_by": "Kihoto Hollohan v. Zachillhu (1992)",
+      "lean_theorem": "IndConst.Proofs.zombie_sch10_para7_invalidated",
+      "citing_articles": [
+        "art/102",
+        "art/191"
+      ]
+    },
+    {
+      "provision": "art/368/cl/4 & art/368/cl/5",
+      "printed_status_in_2026_pdf": "Printed verbatim as inForce",
+      "struck_down_by": "Minerva Mills v. Union of India (1980)",
+      "lean_theorem": "IndConst.Proofs.art368_self_amendment_reachable",
+      "citing_articles": [
+        "art/368"
+      ]
+    },
+    {
+      "provision": "part/IXB (art/243ZH - art/243ZT state co-op provisions)",
+      "printed_status_in_2026_pdf": "Printed verbatim as inForce with no 2021 invalidation footnote",
+      "struck_down_by": "Union of India v. Rajendra N. Shah (2021) [struck down as applied to State co-operatives; upheld for multi-State & UTs]",
+      "lean_theorem": null,
+      "citing_articles": [
+        "art/243ZH",
+        "art/243Z-I",
+        "art/243ZR",
+        "art/243ZS"
+      ]
+    }
+  ],
+  "billlint_demonstrations": [
+    {
+      "file": "IndConst/BillLint/HistoricalActLint.lean",
+      "subject": "Constitution (Seventh Amendment) Act, 1956 (s. 29 & Sch.)",
+      "unfixed_theorem": "IndConst.BillLint.Historical.seventhAmendment_introduces_7_faults",
+      "fixed_theorem": "IndConst.BillLint.Historical.seventhAmendment_fixed_clean",
+      "findings_before_fix": 7,
+      "findings_after_fix": 0
+    },
+    {
+      "file": "IndConst/BillLint/ModernBillLint.lean",
+      "subject": "Constitution (One Hundred and Sixth Amendment) Act, 2023 (128th Bill)",
+      "unfixed_theorem": "IndConst.BillLint.Modern.amendment106_actual_flags_2_issues",
+      "fixed_theorem": "IndConst.BillLint.Modern.amendment106_fixed_clean",
+      "findings_before_fix": 2,
+      "findings_after_fix": 0
+    }
+  ]
+}

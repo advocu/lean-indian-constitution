@@ -1,0 +1,8262 @@
+{
+  "nodes_count": 547,
+  "citation_edges_count": 417,
+  "override_edges_count": 320,
+  "nodes": [
+    {
+      "id": "art/1",
+      "type": "article",
+      "label": "Art. 1",
+      "part": "part/I",
+      "status": "inForce"
+    },
+    {
+      "id": "art/2",
+      "type": "article",
+      "label": "Art. 2",
+      "part": "part/I",
+      "status": "inForce"
+    },
+    {
+      "id": "art/2A",
+      "type": "article",
+      "label": "Art. 2A",
+      "part": "part/I",
+      "status": "omitted"
+    },
+    {
+      "id": "art/3",
+      "type": "article",
+      "label": "Art. 3",
+      "part": "part/I",
+      "status": "inForce"
+    },
+    {
+      "id": "art/4",
+      "type": "article",
+      "label": "Art. 4",
+      "part": "part/I",
+      "status": "inForce"
+    },
+    {
+      "id": "art/5",
+      "type": "article",
+      "label": "Art. 5",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/6",
+      "type": "article",
+      "label": "Art. 6",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/7",
+      "type": "article",
+      "label": "Art. 7",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/8",
+      "type": "article",
+      "label": "Art. 8",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/9",
+      "type": "article",
+      "label": "Art. 9",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/10",
+      "type": "article",
+      "label": "Art. 10",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/11",
+      "type": "article",
+      "label": "Art. 11",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "art/12",
+      "type": "article",
+      "label": "Art. 12",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/13",
+      "type": "article",
+      "label": "Art. 13",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/14",
+      "type": "article",
+      "label": "Art. 14",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/15",
+      "type": "article",
+      "label": "Art. 15",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/16",
+      "type": "article",
+      "label": "Art. 16",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/17",
+      "type": "article",
+      "label": "Art. 17",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/18",
+      "type": "article",
+      "label": "Art. 18",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/19",
+      "type": "article",
+      "label": "Art. 19",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/20",
+      "type": "article",
+      "label": "Art. 20",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/21",
+      "type": "article",
+      "label": "Art. 21",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/21A",
+      "type": "article",
+      "label": "Art. 21A",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/22",
+      "type": "article",
+      "label": "Art. 22",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/23",
+      "type": "article",
+      "label": "Art. 23",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/24",
+      "type": "article",
+      "label": "Art. 24",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/25",
+      "type": "article",
+      "label": "Art. 25",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/26",
+      "type": "article",
+      "label": "Art. 26",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/27",
+      "type": "article",
+      "label": "Art. 27",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/28",
+      "type": "article",
+      "label": "Art. 28",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/29",
+      "type": "article",
+      "label": "Art. 29",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/30",
+      "type": "article",
+      "label": "Art. 30",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/31",
+      "type": "article",
+      "label": "Art. 31",
+      "part": "part/III",
+      "status": "omitted"
+    },
+    {
+      "id": "art/31A",
+      "type": "article",
+      "label": "Art. 31A",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/31B",
+      "type": "article",
+      "label": "Art. 31B",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/31C",
+      "type": "article",
+      "label": "Art. 31C",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/31D",
+      "type": "article",
+      "label": "Art. 31D",
+      "part": "part/III",
+      "status": "omitted"
+    },
+    {
+      "id": "art/32",
+      "type": "article",
+      "label": "Art. 32",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/32A",
+      "type": "article",
+      "label": "Art. 32A",
+      "part": "part/III",
+      "status": "omitted"
+    },
+    {
+      "id": "art/33",
+      "type": "article",
+      "label": "Art. 33",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/34",
+      "type": "article",
+      "label": "Art. 34",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/35",
+      "type": "article",
+      "label": "Art. 35",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "art/36",
+      "type": "article",
+      "label": "Art. 36",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/37",
+      "type": "article",
+      "label": "Art. 37",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/38",
+      "type": "article",
+      "label": "Art. 38",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/39",
+      "type": "article",
+      "label": "Art. 39",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/39A",
+      "type": "article",
+      "label": "Art. 39A",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/40",
+      "type": "article",
+      "label": "Art. 40",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/41",
+      "type": "article",
+      "label": "Art. 41",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/42",
+      "type": "article",
+      "label": "Art. 42",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/43",
+      "type": "article",
+      "label": "Art. 43",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/43A",
+      "type": "article",
+      "label": "Art. 43A",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/43B",
+      "type": "article",
+      "label": "Art. 43B",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/44",
+      "type": "article",
+      "label": "Art. 44",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/45",
+      "type": "article",
+      "label": "Art. 45",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/46",
+      "type": "article",
+      "label": "Art. 46",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/47",
+      "type": "article",
+      "label": "Art. 47",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/48",
+      "type": "article",
+      "label": "Art. 48",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/48A",
+      "type": "article",
+      "label": "Art. 48A",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/49",
+      "type": "article",
+      "label": "Art. 49",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/50",
+      "type": "article",
+      "label": "Art. 50",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/51",
+      "type": "article",
+      "label": "Art. 51",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/51A",
+      "type": "article",
+      "label": "Art. 51A",
+      "part": "part/IVA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/52",
+      "type": "article",
+      "label": "Art. 52",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/53",
+      "type": "article",
+      "label": "Art. 53",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/54",
+      "type": "article",
+      "label": "Art. 54",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/55",
+      "type": "article",
+      "label": "Art. 55",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/56",
+      "type": "article",
+      "label": "Art. 56",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/57",
+      "type": "article",
+      "label": "Art. 57",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/58",
+      "type": "article",
+      "label": "Art. 58",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/59",
+      "type": "article",
+      "label": "Art. 59",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/60",
+      "type": "article",
+      "label": "Art. 60",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/61",
+      "type": "article",
+      "label": "Art. 61",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/62",
+      "type": "article",
+      "label": "Art. 62",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/63",
+      "type": "article",
+      "label": "Art. 63",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/64",
+      "type": "article",
+      "label": "Art. 64",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/65",
+      "type": "article",
+      "label": "Art. 65",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/66",
+      "type": "article",
+      "label": "Art. 66",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/67",
+      "type": "article",
+      "label": "Art. 67",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/68",
+      "type": "article",
+      "label": "Art. 68",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/69",
+      "type": "article",
+      "label": "Art. 69",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/70",
+      "type": "article",
+      "label": "Art. 70",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/71",
+      "type": "article",
+      "label": "Art. 71",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/72",
+      "type": "article",
+      "label": "Art. 72",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/73",
+      "type": "article",
+      "label": "Art. 73",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/74",
+      "type": "article",
+      "label": "Art. 74",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/75",
+      "type": "article",
+      "label": "Art. 75",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/76",
+      "type": "article",
+      "label": "Art. 76",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/77",
+      "type": "article",
+      "label": "Art. 77",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/78",
+      "type": "article",
+      "label": "Art. 78",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/79",
+      "type": "article",
+      "label": "Art. 79",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/80",
+      "type": "article",
+      "label": "Art. 80",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/81",
+      "type": "article",
+      "label": "Art. 81",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/82",
+      "type": "article",
+      "label": "Art. 82",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/83",
+      "type": "article",
+      "label": "Art. 83",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/84",
+      "type": "article",
+      "label": "Art. 84",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/85",
+      "type": "article",
+      "label": "Art. 85",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/86",
+      "type": "article",
+      "label": "Art. 86",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/87",
+      "type": "article",
+      "label": "Art. 87",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/88",
+      "type": "article",
+      "label": "Art. 88",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/89",
+      "type": "article",
+      "label": "Art. 89",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/90",
+      "type": "article",
+      "label": "Art. 90",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/91",
+      "type": "article",
+      "label": "Art. 91",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/92",
+      "type": "article",
+      "label": "Art. 92",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/93",
+      "type": "article",
+      "label": "Art. 93",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/94",
+      "type": "article",
+      "label": "Art. 94",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/95",
+      "type": "article",
+      "label": "Art. 95",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/96",
+      "type": "article",
+      "label": "Art. 96",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/97",
+      "type": "article",
+      "label": "Art. 97",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/98",
+      "type": "article",
+      "label": "Art. 98",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/99",
+      "type": "article",
+      "label": "Art. 99",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/100",
+      "type": "article",
+      "label": "Art. 100",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/101",
+      "type": "article",
+      "label": "Art. 101",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/102",
+      "type": "article",
+      "label": "Art. 102",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/103",
+      "type": "article",
+      "label": "Art. 103",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/104",
+      "type": "article",
+      "label": "Art. 104",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/105",
+      "type": "article",
+      "label": "Art. 105",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/106",
+      "type": "article",
+      "label": "Art. 106",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/107",
+      "type": "article",
+      "label": "Art. 107",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/108",
+      "type": "article",
+      "label": "Art. 108",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/109",
+      "type": "article",
+      "label": "Art. 109",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/110",
+      "type": "article",
+      "label": "Art. 110",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/111",
+      "type": "article",
+      "label": "Art. 111",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/112",
+      "type": "article",
+      "label": "Art. 112",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/113",
+      "type": "article",
+      "label": "Art. 113",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/114",
+      "type": "article",
+      "label": "Art. 114",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/115",
+      "type": "article",
+      "label": "Art. 115",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/116",
+      "type": "article",
+      "label": "Art. 116",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/117",
+      "type": "article",
+      "label": "Art. 117",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/118",
+      "type": "article",
+      "label": "Art. 118",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/119",
+      "type": "article",
+      "label": "Art. 119",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/120",
+      "type": "article",
+      "label": "Art. 120",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/121",
+      "type": "article",
+      "label": "Art. 121",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/122",
+      "type": "article",
+      "label": "Art. 122",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/123",
+      "type": "article",
+      "label": "Art. 123",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/124",
+      "type": "article",
+      "label": "Art. 124",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/124A",
+      "type": "article",
+      "label": "Art. 124A",
+      "part": "part/V",
+      "status": "judiciallyStruckDown"
+    },
+    {
+      "id": "art/124B",
+      "type": "article",
+      "label": "Art. 124B",
+      "part": "part/V",
+      "status": "judiciallyStruckDown"
+    },
+    {
+      "id": "art/124C",
+      "type": "article",
+      "label": "Art. 124C",
+      "part": "part/V",
+      "status": "judiciallyStruckDown"
+    },
+    {
+      "id": "art/125",
+      "type": "article",
+      "label": "Art. 125",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/126",
+      "type": "article",
+      "label": "Art. 126",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/127",
+      "type": "article",
+      "label": "Art. 127",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/128",
+      "type": "article",
+      "label": "Art. 128",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/129",
+      "type": "article",
+      "label": "Art. 129",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/130",
+      "type": "article",
+      "label": "Art. 130",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/131",
+      "type": "article",
+      "label": "Art. 131",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/131A",
+      "type": "article",
+      "label": "Art. 131A",
+      "part": "part/V",
+      "status": "omitted"
+    },
+    {
+      "id": "art/132",
+      "type": "article",
+      "label": "Art. 132",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/133",
+      "type": "article",
+      "label": "Art. 133",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/134",
+      "type": "article",
+      "label": "Art. 134",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/134A",
+      "type": "article",
+      "label": "Art. 134A",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/135",
+      "type": "article",
+      "label": "Art. 135",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/136",
+      "type": "article",
+      "label": "Art. 136",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/137",
+      "type": "article",
+      "label": "Art. 137",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/138",
+      "type": "article",
+      "label": "Art. 138",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/139",
+      "type": "article",
+      "label": "Art. 139",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/139A",
+      "type": "article",
+      "label": "Art. 139A",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/140",
+      "type": "article",
+      "label": "Art. 140",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/141",
+      "type": "article",
+      "label": "Art. 141",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/142",
+      "type": "article",
+      "label": "Art. 142",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/143",
+      "type": "article",
+      "label": "Art. 143",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/144",
+      "type": "article",
+      "label": "Art. 144",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/144A",
+      "type": "article",
+      "label": "Art. 144A",
+      "part": "part/V",
+      "status": "omitted"
+    },
+    {
+      "id": "art/145",
+      "type": "article",
+      "label": "Art. 145",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/146",
+      "type": "article",
+      "label": "Art. 146",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/147",
+      "type": "article",
+      "label": "Art. 147",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/148",
+      "type": "article",
+      "label": "Art. 148",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/149",
+      "type": "article",
+      "label": "Art. 149",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/150",
+      "type": "article",
+      "label": "Art. 150",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/151",
+      "type": "article",
+      "label": "Art. 151",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "art/152",
+      "type": "article",
+      "label": "Art. 152",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/153",
+      "type": "article",
+      "label": "Art. 153",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/154",
+      "type": "article",
+      "label": "Art. 154",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/155",
+      "type": "article",
+      "label": "Art. 155",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/156",
+      "type": "article",
+      "label": "Art. 156",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/157",
+      "type": "article",
+      "label": "Art. 157",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/158",
+      "type": "article",
+      "label": "Art. 158",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/159",
+      "type": "article",
+      "label": "Art. 159",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/160",
+      "type": "article",
+      "label": "Art. 160",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/161",
+      "type": "article",
+      "label": "Art. 161",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/162",
+      "type": "article",
+      "label": "Art. 162",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/163",
+      "type": "article",
+      "label": "Art. 163",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/164",
+      "type": "article",
+      "label": "Art. 164",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/165",
+      "type": "article",
+      "label": "Art. 165",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/166",
+      "type": "article",
+      "label": "Art. 166",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/167",
+      "type": "article",
+      "label": "Art. 167",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/168",
+      "type": "article",
+      "label": "Art. 168",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/169",
+      "type": "article",
+      "label": "Art. 169",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/170",
+      "type": "article",
+      "label": "Art. 170",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/171",
+      "type": "article",
+      "label": "Art. 171",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/172",
+      "type": "article",
+      "label": "Art. 172",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/173",
+      "type": "article",
+      "label": "Art. 173",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/174",
+      "type": "article",
+      "label": "Art. 174",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/175",
+      "type": "article",
+      "label": "Art. 175",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/176",
+      "type": "article",
+      "label": "Art. 176",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/177",
+      "type": "article",
+      "label": "Art. 177",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/178",
+      "type": "article",
+      "label": "Art. 178",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/179",
+      "type": "article",
+      "label": "Art. 179",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/180",
+      "type": "article",
+      "label": "Art. 180",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/181",
+      "type": "article",
+      "label": "Art. 181",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/182",
+      "type": "article",
+      "label": "Art. 182",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/183",
+      "type": "article",
+      "label": "Art. 183",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/184",
+      "type": "article",
+      "label": "Art. 184",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/185",
+      "type": "article",
+      "label": "Art. 185",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/186",
+      "type": "article",
+      "label": "Art. 186",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/187",
+      "type": "article",
+      "label": "Art. 187",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/188",
+      "type": "article",
+      "label": "Art. 188",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/189",
+      "type": "article",
+      "label": "Art. 189",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/190",
+      "type": "article",
+      "label": "Art. 190",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/191",
+      "type": "article",
+      "label": "Art. 191",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/192",
+      "type": "article",
+      "label": "Art. 192",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/193",
+      "type": "article",
+      "label": "Art. 193",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/194",
+      "type": "article",
+      "label": "Art. 194",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/195",
+      "type": "article",
+      "label": "Art. 195",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/196",
+      "type": "article",
+      "label": "Art. 196",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/197",
+      "type": "article",
+      "label": "Art. 197",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/198",
+      "type": "article",
+      "label": "Art. 198",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/199",
+      "type": "article",
+      "label": "Art. 199",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/200",
+      "type": "article",
+      "label": "Art. 200",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/201",
+      "type": "article",
+      "label": "Art. 201",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/202",
+      "type": "article",
+      "label": "Art. 202",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/203",
+      "type": "article",
+      "label": "Art. 203",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/204",
+      "type": "article",
+      "label": "Art. 204",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/205",
+      "type": "article",
+      "label": "Art. 205",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/206",
+      "type": "article",
+      "label": "Art. 206",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/207",
+      "type": "article",
+      "label": "Art. 207",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/208",
+      "type": "article",
+      "label": "Art. 208",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/209",
+      "type": "article",
+      "label": "Art. 209",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/210",
+      "type": "article",
+      "label": "Art. 210",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/211",
+      "type": "article",
+      "label": "Art. 211",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/212",
+      "type": "article",
+      "label": "Art. 212",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/213",
+      "type": "article",
+      "label": "Art. 213",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/214",
+      "type": "article",
+      "label": "Art. 214",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/215",
+      "type": "article",
+      "label": "Art. 215",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/216",
+      "type": "article",
+      "label": "Art. 216",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/217",
+      "type": "article",
+      "label": "Art. 217",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/218",
+      "type": "article",
+      "label": "Art. 218",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/219",
+      "type": "article",
+      "label": "Art. 219",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/220",
+      "type": "article",
+      "label": "Art. 220",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/221",
+      "type": "article",
+      "label": "Art. 221",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/222",
+      "type": "article",
+      "label": "Art. 222",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/223",
+      "type": "article",
+      "label": "Art. 223",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/224",
+      "type": "article",
+      "label": "Art. 224",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/224A",
+      "type": "article",
+      "label": "Art. 224A",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/225",
+      "type": "article",
+      "label": "Art. 225",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/226",
+      "type": "article",
+      "label": "Art. 226",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/226A",
+      "type": "article",
+      "label": "Art. 226A",
+      "part": "part/VI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/227",
+      "type": "article",
+      "label": "Art. 227",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/228",
+      "type": "article",
+      "label": "Art. 228",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/228A",
+      "type": "article",
+      "label": "Art. 228A",
+      "part": "part/VI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/229",
+      "type": "article",
+      "label": "Art. 229",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/230",
+      "type": "article",
+      "label": "Art. 230",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/231",
+      "type": "article",
+      "label": "Art. 231",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/232",
+      "type": "article",
+      "label": "Art. 232",
+      "part": "part/VI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/233",
+      "type": "article",
+      "label": "Art. 233",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/233A",
+      "type": "article",
+      "label": "Art. 233A",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/234",
+      "type": "article",
+      "label": "Art. 234",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/235",
+      "type": "article",
+      "label": "Art. 235",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/236",
+      "type": "article",
+      "label": "Art. 236",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/237",
+      "type": "article",
+      "label": "Art. 237",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/238",
+      "type": "article",
+      "label": "Art. 238",
+      "part": "part/VII",
+      "status": "repealed"
+    },
+    {
+      "id": "art/239",
+      "type": "article",
+      "label": "Art. 239",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/239A",
+      "type": "article",
+      "label": "Art. 239A",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/239AA",
+      "type": "article",
+      "label": "Art. 239AA",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/239AB",
+      "type": "article",
+      "label": "Art. 239AB",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/239B",
+      "type": "article",
+      "label": "Art. 239B",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/240",
+      "type": "article",
+      "label": "Art. 240",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/241",
+      "type": "article",
+      "label": "Art. 241",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/242",
+      "type": "article",
+      "label": "Art. 242",
+      "part": "part/VIII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/243",
+      "type": "article",
+      "label": "Art. 243",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243A",
+      "type": "article",
+      "label": "Art. 243A",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243B",
+      "type": "article",
+      "label": "Art. 243B",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243C",
+      "type": "article",
+      "label": "Art. 243C",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243D",
+      "type": "article",
+      "label": "Art. 243D",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243E",
+      "type": "article",
+      "label": "Art. 243E",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243F",
+      "type": "article",
+      "label": "Art. 243F",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243G",
+      "type": "article",
+      "label": "Art. 243G",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243H",
+      "type": "article",
+      "label": "Art. 243H",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243-I",
+      "type": "article",
+      "label": "Art. 243-I",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243J",
+      "type": "article",
+      "label": "Art. 243J",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243K",
+      "type": "article",
+      "label": "Art. 243K",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243L",
+      "type": "article",
+      "label": "Art. 243L",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243M",
+      "type": "article",
+      "label": "Art. 243M",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243N",
+      "type": "article",
+      "label": "Art. 243N",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243-O",
+      "type": "article",
+      "label": "Art. 243-O",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243P",
+      "type": "article",
+      "label": "Art. 243P",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243Q",
+      "type": "article",
+      "label": "Art. 243Q",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243R",
+      "type": "article",
+      "label": "Art. 243R",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243S",
+      "type": "article",
+      "label": "Art. 243S",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243T",
+      "type": "article",
+      "label": "Art. 243T",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243U",
+      "type": "article",
+      "label": "Art. 243U",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243V",
+      "type": "article",
+      "label": "Art. 243V",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243W",
+      "type": "article",
+      "label": "Art. 243W",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243X",
+      "type": "article",
+      "label": "Art. 243X",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243Y",
+      "type": "article",
+      "label": "Art. 243Y",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243Z",
+      "type": "article",
+      "label": "Art. 243Z",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZA",
+      "type": "article",
+      "label": "Art. 243ZA",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZB",
+      "type": "article",
+      "label": "Art. 243ZB",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZC",
+      "type": "article",
+      "label": "Art. 243ZC",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZD",
+      "type": "article",
+      "label": "Art. 243ZD",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZE",
+      "type": "article",
+      "label": "Art. 243ZE",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZF",
+      "type": "article",
+      "label": "Art. 243ZF",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZG",
+      "type": "article",
+      "label": "Art. 243ZG",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZH",
+      "type": "article",
+      "label": "Art. 243ZH",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243Z-I",
+      "type": "article",
+      "label": "Art. 243Z-I",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZJ",
+      "type": "article",
+      "label": "Art. 243ZJ",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZK",
+      "type": "article",
+      "label": "Art. 243ZK",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZL",
+      "type": "article",
+      "label": "Art. 243ZL",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZM",
+      "type": "article",
+      "label": "Art. 243ZM",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZN",
+      "type": "article",
+      "label": "Art. 243ZN",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243Z-O",
+      "type": "article",
+      "label": "Art. 243Z-O",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZP",
+      "type": "article",
+      "label": "Art. 243ZP",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZQ",
+      "type": "article",
+      "label": "Art. 243ZQ",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZR",
+      "type": "article",
+      "label": "Art. 243ZR",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZS",
+      "type": "article",
+      "label": "Art. 243ZS",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/243ZT",
+      "type": "article",
+      "label": "Art. 243ZT",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "art/244",
+      "type": "article",
+      "label": "Art. 244",
+      "part": "part/X",
+      "status": "inForce"
+    },
+    {
+      "id": "art/244A",
+      "type": "article",
+      "label": "Art. 244A",
+      "part": "part/X",
+      "status": "inForce"
+    },
+    {
+      "id": "art/245",
+      "type": "article",
+      "label": "Art. 245",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/246",
+      "type": "article",
+      "label": "Art. 246",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/246A",
+      "type": "article",
+      "label": "Art. 246A",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/247",
+      "type": "article",
+      "label": "Art. 247",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/248",
+      "type": "article",
+      "label": "Art. 248",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/249",
+      "type": "article",
+      "label": "Art. 249",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/250",
+      "type": "article",
+      "label": "Art. 250",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/251",
+      "type": "article",
+      "label": "Art. 251",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/252",
+      "type": "article",
+      "label": "Art. 252",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/253",
+      "type": "article",
+      "label": "Art. 253",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/254",
+      "type": "article",
+      "label": "Art. 254",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/255",
+      "type": "article",
+      "label": "Art. 255",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/256",
+      "type": "article",
+      "label": "Art. 256",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/257",
+      "type": "article",
+      "label": "Art. 257",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/257A",
+      "type": "article",
+      "label": "Art. 257A",
+      "part": "part/XI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/258",
+      "type": "article",
+      "label": "Art. 258",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/258A",
+      "type": "article",
+      "label": "Art. 258A",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/259",
+      "type": "article",
+      "label": "Art. 259",
+      "part": "part/XI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/260",
+      "type": "article",
+      "label": "Art. 260",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/261",
+      "type": "article",
+      "label": "Art. 261",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/262",
+      "type": "article",
+      "label": "Art. 262",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/263",
+      "type": "article",
+      "label": "Art. 263",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/264",
+      "type": "article",
+      "label": "Art. 264",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/265",
+      "type": "article",
+      "label": "Art. 265",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/266",
+      "type": "article",
+      "label": "Art. 266",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/267",
+      "type": "article",
+      "label": "Art. 267",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/268",
+      "type": "article",
+      "label": "Art. 268",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/268A",
+      "type": "article",
+      "label": "Art. 268A",
+      "part": "part/XII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/269",
+      "type": "article",
+      "label": "Art. 269",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/269A",
+      "type": "article",
+      "label": "Art. 269A",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/270",
+      "type": "article",
+      "label": "Art. 270",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/271",
+      "type": "article",
+      "label": "Art. 271",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/272",
+      "type": "article",
+      "label": "Art. 272",
+      "part": "part/XII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/273",
+      "type": "article",
+      "label": "Art. 273",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/274",
+      "type": "article",
+      "label": "Art. 274",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/275",
+      "type": "article",
+      "label": "Art. 275",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/276",
+      "type": "article",
+      "label": "Art. 276",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/277",
+      "type": "article",
+      "label": "Art. 277",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/278",
+      "type": "article",
+      "label": "Art. 278",
+      "part": "part/XII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/279",
+      "type": "article",
+      "label": "Art. 279",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/279A",
+      "type": "article",
+      "label": "Art. 279A",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/280",
+      "type": "article",
+      "label": "Art. 280",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/281",
+      "type": "article",
+      "label": "Art. 281",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/282",
+      "type": "article",
+      "label": "Art. 282",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/283",
+      "type": "article",
+      "label": "Art. 283",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/284",
+      "type": "article",
+      "label": "Art. 284",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/285",
+      "type": "article",
+      "label": "Art. 285",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/286",
+      "type": "article",
+      "label": "Art. 286",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/287",
+      "type": "article",
+      "label": "Art. 287",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/288",
+      "type": "article",
+      "label": "Art. 288",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/289",
+      "type": "article",
+      "label": "Art. 289",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/290",
+      "type": "article",
+      "label": "Art. 290",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/290A",
+      "type": "article",
+      "label": "Art. 290A",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/291",
+      "type": "article",
+      "label": "Art. 291",
+      "part": "part/XII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/292",
+      "type": "article",
+      "label": "Art. 292",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/293",
+      "type": "article",
+      "label": "Art. 293",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/294",
+      "type": "article",
+      "label": "Art. 294",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/295",
+      "type": "article",
+      "label": "Art. 295",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/296",
+      "type": "article",
+      "label": "Art. 296",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/297",
+      "type": "article",
+      "label": "Art. 297",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/298",
+      "type": "article",
+      "label": "Art. 298",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/299",
+      "type": "article",
+      "label": "Art. 299",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/300",
+      "type": "article",
+      "label": "Art. 300",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/300A",
+      "type": "article",
+      "label": "Art. 300A",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/301",
+      "type": "article",
+      "label": "Art. 301",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/302",
+      "type": "article",
+      "label": "Art. 302",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/303",
+      "type": "article",
+      "label": "Art. 303",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/304",
+      "type": "article",
+      "label": "Art. 304",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/305",
+      "type": "article",
+      "label": "Art. 305",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/306",
+      "type": "article",
+      "label": "Art. 306",
+      "part": "part/XIII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/307",
+      "type": "article",
+      "label": "Art. 307",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/308",
+      "type": "article",
+      "label": "Art. 308",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/309",
+      "type": "article",
+      "label": "Art. 309",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/310",
+      "type": "article",
+      "label": "Art. 310",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/311",
+      "type": "article",
+      "label": "Art. 311",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/312",
+      "type": "article",
+      "label": "Art. 312",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/312A",
+      "type": "article",
+      "label": "Art. 312A",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/313",
+      "type": "article",
+      "label": "Art. 313",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/314",
+      "type": "article",
+      "label": "Art. 314",
+      "part": "part/XIV",
+      "status": "omitted"
+    },
+    {
+      "id": "art/315",
+      "type": "article",
+      "label": "Art. 315",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/316",
+      "type": "article",
+      "label": "Art. 316",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/317",
+      "type": "article",
+      "label": "Art. 317",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/318",
+      "type": "article",
+      "label": "Art. 318",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/319",
+      "type": "article",
+      "label": "Art. 319",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/320",
+      "type": "article",
+      "label": "Art. 320",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/321",
+      "type": "article",
+      "label": "Art. 321",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/322",
+      "type": "article",
+      "label": "Art. 322",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/323",
+      "type": "article",
+      "label": "Art. 323",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/323A",
+      "type": "article",
+      "label": "Art. 323A",
+      "part": "part/XIVA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/323B",
+      "type": "article",
+      "label": "Art. 323B",
+      "part": "part/XIVA",
+      "status": "inForce"
+    },
+    {
+      "id": "art/324",
+      "type": "article",
+      "label": "Art. 324",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/325",
+      "type": "article",
+      "label": "Art. 325",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/326",
+      "type": "article",
+      "label": "Art. 326",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/327",
+      "type": "article",
+      "label": "Art. 327",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/328",
+      "type": "article",
+      "label": "Art. 328",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/329",
+      "type": "article",
+      "label": "Art. 329",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "art/329A",
+      "type": "article",
+      "label": "Art. 329A",
+      "part": "part/XV",
+      "status": "omitted"
+    },
+    {
+      "id": "art/330",
+      "type": "article",
+      "label": "Art. 330",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/330A",
+      "type": "article",
+      "label": "Art. 330A",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/331",
+      "type": "article",
+      "label": "Art. 331",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/332",
+      "type": "article",
+      "label": "Art. 332",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/332A",
+      "type": "article",
+      "label": "Art. 332A",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/333",
+      "type": "article",
+      "label": "Art. 333",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/334",
+      "type": "article",
+      "label": "Art. 334",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/334A",
+      "type": "article",
+      "label": "Art. 334A",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/335",
+      "type": "article",
+      "label": "Art. 335",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/336",
+      "type": "article",
+      "label": "Art. 336",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/337",
+      "type": "article",
+      "label": "Art. 337",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/338",
+      "type": "article",
+      "label": "Art. 338",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/338A",
+      "type": "article",
+      "label": "Art. 338A",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/338B",
+      "type": "article",
+      "label": "Art. 338B",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/339",
+      "type": "article",
+      "label": "Art. 339",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/340",
+      "type": "article",
+      "label": "Art. 340",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/341",
+      "type": "article",
+      "label": "Art. 341",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/342",
+      "type": "article",
+      "label": "Art. 342",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/342A",
+      "type": "article",
+      "label": "Art. 342A",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/343",
+      "type": "article",
+      "label": "Art. 343",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/344",
+      "type": "article",
+      "label": "Art. 344",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/345",
+      "type": "article",
+      "label": "Art. 345",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/346",
+      "type": "article",
+      "label": "Art. 346",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/347",
+      "type": "article",
+      "label": "Art. 347",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/348",
+      "type": "article",
+      "label": "Art. 348",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/349",
+      "type": "article",
+      "label": "Art. 349",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/350",
+      "type": "article",
+      "label": "Art. 350",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/350A",
+      "type": "article",
+      "label": "Art. 350A",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/350B",
+      "type": "article",
+      "label": "Art. 350B",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/351",
+      "type": "article",
+      "label": "Art. 351",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/352",
+      "type": "article",
+      "label": "Art. 352",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/353",
+      "type": "article",
+      "label": "Art. 353",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/354",
+      "type": "article",
+      "label": "Art. 354",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/355",
+      "type": "article",
+      "label": "Art. 355",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/356",
+      "type": "article",
+      "label": "Art. 356",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/357",
+      "type": "article",
+      "label": "Art. 357",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/358",
+      "type": "article",
+      "label": "Art. 358",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/359",
+      "type": "article",
+      "label": "Art. 359",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/359A",
+      "type": "article",
+      "label": "Art. 359A",
+      "part": "part/XVIII",
+      "status": "omitted"
+    },
+    {
+      "id": "art/360",
+      "type": "article",
+      "label": "Art. 360",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/361",
+      "type": "article",
+      "label": "Art. 361",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/361A",
+      "type": "article",
+      "label": "Art. 361A",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/361B",
+      "type": "article",
+      "label": "Art. 361B",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/362",
+      "type": "article",
+      "label": "Art. 362",
+      "part": "part/XIX",
+      "status": "omitted"
+    },
+    {
+      "id": "art/363",
+      "type": "article",
+      "label": "Art. 363",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/363A",
+      "type": "article",
+      "label": "Art. 363A",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/364",
+      "type": "article",
+      "label": "Art. 364",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/365",
+      "type": "article",
+      "label": "Art. 365",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/366",
+      "type": "article",
+      "label": "Art. 366",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/367",
+      "type": "article",
+      "label": "Art. 367",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/368",
+      "type": "article",
+      "label": "Art. 368",
+      "part": "part/XX",
+      "status": "inForce"
+    },
+    {
+      "id": "art/369",
+      "type": "article",
+      "label": "Art. 369",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/370",
+      "type": "article",
+      "label": "Art. 370",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371",
+      "type": "article",
+      "label": "Art. 371",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371A",
+      "type": "article",
+      "label": "Art. 371A",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371B",
+      "type": "article",
+      "label": "Art. 371B",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371C",
+      "type": "article",
+      "label": "Art. 371C",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371D",
+      "type": "article",
+      "label": "Art. 371D",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371E",
+      "type": "article",
+      "label": "Art. 371E",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371F",
+      "type": "article",
+      "label": "Art. 371F",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371G",
+      "type": "article",
+      "label": "Art. 371G",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371H",
+      "type": "article",
+      "label": "Art. 371H",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371-I",
+      "type": "article",
+      "label": "Art. 371-I",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/371J",
+      "type": "article",
+      "label": "Art. 371J",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/372",
+      "type": "article",
+      "label": "Art. 372",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/372A",
+      "type": "article",
+      "label": "Art. 372A",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/373",
+      "type": "article",
+      "label": "Art. 373",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/374",
+      "type": "article",
+      "label": "Art. 374",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/375",
+      "type": "article",
+      "label": "Art. 375",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/376",
+      "type": "article",
+      "label": "Art. 376",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/377",
+      "type": "article",
+      "label": "Art. 377",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/378",
+      "type": "article",
+      "label": "Art. 378",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/378A",
+      "type": "article",
+      "label": "Art. 378A",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/379",
+      "type": "article",
+      "label": "Art. 379",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/380",
+      "type": "article",
+      "label": "Art. 380",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/381",
+      "type": "article",
+      "label": "Art. 381",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/382",
+      "type": "article",
+      "label": "Art. 382",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/383",
+      "type": "article",
+      "label": "Art. 383",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/384",
+      "type": "article",
+      "label": "Art. 384",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/385",
+      "type": "article",
+      "label": "Art. 385",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/386",
+      "type": "article",
+      "label": "Art. 386",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/387",
+      "type": "article",
+      "label": "Art. 387",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/388",
+      "type": "article",
+      "label": "Art. 388",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/389",
+      "type": "article",
+      "label": "Art. 389",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/390",
+      "type": "article",
+      "label": "Art. 390",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/391",
+      "type": "article",
+      "label": "Art. 391",
+      "part": "part/XXI",
+      "status": "omitted"
+    },
+    {
+      "id": "art/392",
+      "type": "article",
+      "label": "Art. 392",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "art/393",
+      "type": "article",
+      "label": "Art. 393",
+      "part": "part/XXII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/394",
+      "type": "article",
+      "label": "Art. 394",
+      "part": "part/XXII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/394A",
+      "type": "article",
+      "label": "Art. 394A",
+      "part": "part/XXII",
+      "status": "inForce"
+    },
+    {
+      "id": "art/395",
+      "type": "article",
+      "label": "Art. 395",
+      "part": "part/XXII",
+      "status": "inForce"
+    },
+    {
+      "id": "sch/1",
+      "type": "schedule",
+      "label": "FIRST SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/2",
+      "type": "schedule",
+      "label": "SECOND SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/3",
+      "type": "schedule",
+      "label": "THIRD SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/4",
+      "type": "schedule",
+      "label": "FOURTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/5",
+      "type": "schedule",
+      "label": "FIFTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/6",
+      "type": "schedule",
+      "label": "SIXTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/7",
+      "type": "schedule",
+      "label": "SEVENTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/8",
+      "type": "schedule",
+      "label": "EIGHTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/9",
+      "type": "schedule",
+      "label": "NINTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/10",
+      "type": "schedule",
+      "label": "TENTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/11",
+      "type": "schedule",
+      "label": "ELEVENTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "sch/12",
+      "type": "schedule",
+      "label": "TWELFTH SCHEDULE",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "part/I",
+      "type": "part",
+      "label": "Part I",
+      "part": "part/I",
+      "status": "inForce"
+    },
+    {
+      "id": "part/II",
+      "type": "part",
+      "label": "Part II",
+      "part": "part/II",
+      "status": "inForce"
+    },
+    {
+      "id": "part/III",
+      "type": "part",
+      "label": "Part III",
+      "part": "part/III",
+      "status": "inForce"
+    },
+    {
+      "id": "part/IV",
+      "type": "part",
+      "label": "Part IV",
+      "part": "part/IV",
+      "status": "inForce"
+    },
+    {
+      "id": "part/IVA",
+      "type": "part",
+      "label": "Part IVA",
+      "part": "part/IVA",
+      "status": "inForce"
+    },
+    {
+      "id": "part/V",
+      "type": "part",
+      "label": "Part V",
+      "part": "part/V",
+      "status": "inForce"
+    },
+    {
+      "id": "part/VI",
+      "type": "part",
+      "label": "Part VI",
+      "part": "part/VI",
+      "status": "inForce"
+    },
+    {
+      "id": "part/VII",
+      "type": "part",
+      "label": "Part VII",
+      "part": "part/VII",
+      "status": "repealed"
+    },
+    {
+      "id": "part/VIII",
+      "type": "part",
+      "label": "Part VIII",
+      "part": "part/VIII",
+      "status": "inForce"
+    },
+    {
+      "id": "part/IX",
+      "type": "part",
+      "label": "Part IX",
+      "part": "part/IX",
+      "status": "inForce"
+    },
+    {
+      "id": "part/IXA",
+      "type": "part",
+      "label": "Part IXA",
+      "part": "part/IXA",
+      "status": "inForce"
+    },
+    {
+      "id": "part/IXB",
+      "type": "part",
+      "label": "Part IXB",
+      "part": "part/IXB",
+      "status": "inForce"
+    },
+    {
+      "id": "part/X",
+      "type": "part",
+      "label": "Part X",
+      "part": "part/X",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XI",
+      "type": "part",
+      "label": "Part XI",
+      "part": "part/XI",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XII",
+      "type": "part",
+      "label": "Part XII",
+      "part": "part/XII",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XIII",
+      "type": "part",
+      "label": "Part XIII",
+      "part": "part/XIII",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XIV",
+      "type": "part",
+      "label": "Part XIV",
+      "part": "part/XIV",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XIVA",
+      "type": "part",
+      "label": "Part XIVA",
+      "part": "part/XIVA",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XV",
+      "type": "part",
+      "label": "Part XV",
+      "part": "part/XV",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XVI",
+      "type": "part",
+      "label": "Part XVI",
+      "part": "part/XVI",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XVII",
+      "type": "part",
+      "label": "Part XVII",
+      "part": "part/XVII",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XVIII",
+      "type": "part",
+      "label": "Part XVIII",
+      "part": "part/XVIII",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XIX",
+      "type": "part",
+      "label": "Part XIX",
+      "part": "part/XIX",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XX",
+      "type": "part",
+      "label": "Part XX",
+      "part": "part/XX",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XXI",
+      "type": "part",
+      "label": "Part XXI",
+      "part": "part/XXI",
+      "status": "inForce"
+    },
+    {
+      "id": "part/XXII",
+      "type": "part",
+      "label": "Part XXII",
+      "part": "part/XXII",
+      "status": "inForce"
+    },
+    {
+      "id": "app/I",
+      "type": "appendix",
+      "label": "Appendix I",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "app/II",
+      "type": "appendix",
+      "label": "Appendix II",
+      "part": null,
+      "status": "inForce"
+    },
+    {
+      "id": "app/III",
+      "type": "appendix",
+      "label": "Appendix III",
+      "part": null,
+      "status": "inForce"
+    }
+  ],
+  "citation_edges": [
+    {
+      "source": "art/1",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/4",
+      "target": "art/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/4",
+      "target": "art/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/4",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/4",
+      "target": "sch/4",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/4",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/6",
+      "target": "art/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/7",
+      "target": "art/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/7",
+      "target": "art/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/8",
+      "target": "art/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/9",
+      "target": "art/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/9",
+      "target": "art/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/9",
+      "target": "art/8",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/13",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/15",
+      "target": "art/29",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/15",
+      "target": "art/19",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/15",
+      "target": "art/30",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/15",
+      "target": "art/16",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31A",
+      "target": "art/13",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31A",
+      "target": "art/14",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31A",
+      "target": "art/19",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31B",
+      "target": "art/31A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31B",
+      "target": "sch/9",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31C",
+      "target": "art/13",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31C",
+      "target": "art/14",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31C",
+      "target": "art/19",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/31C",
+      "target": "part/IV",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/35",
+      "target": "art/16",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/35",
+      "target": "art/32",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/35",
+      "target": "art/33",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/35",
+      "target": "art/34",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/35",
+      "target": "art/372",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/36",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/54",
+      "target": "art/55",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/56",
+      "target": "art/61",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/59",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/62",
+      "target": "art/56",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/64",
+      "target": "art/65",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/64",
+      "target": "art/97",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/65",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/68",
+      "target": "art/67",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/75",
+      "target": "sch/10",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/75",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/75",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/80",
+      "target": "sch/4",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/81",
+      "target": "art/331",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/84",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/92",
+      "target": "art/91",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/92",
+      "target": "art/100",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/96",
+      "target": "art/95",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/96",
+      "target": "art/100",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/97",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/99",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/101",
+      "target": "art/102",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/102",
+      "target": "sch/10",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/103",
+      "target": "art/102",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/104",
+      "target": "art/99",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/107",
+      "target": "art/109",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/107",
+      "target": "art/117",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/107",
+      "target": "art/108",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/110",
+      "target": "art/109",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/110",
+      "target": "art/111",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/114",
+      "target": "art/113",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/114",
+      "target": "art/115",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/114",
+      "target": "art/116",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/115",
+      "target": "art/114",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/115",
+      "target": "art/112",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/115",
+      "target": "art/113",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/116",
+      "target": "art/113",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/116",
+      "target": "art/114",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/117",
+      "target": "art/110",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/119",
+      "target": "art/118",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/120",
+      "target": "art/348",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/120",
+      "target": "part/XVII",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/124",
+      "target": "art/124A",
+      "kind": "citation",
+      "target_status": "judiciallyStruckDown"
+    },
+    {
+      "source": "art/124",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/125",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/132",
+      "target": "art/134A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/133",
+      "target": "art/134A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/133",
+      "target": "art/132",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/134",
+      "target": "art/145",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/134",
+      "target": "art/134A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/134A",
+      "target": "art/134",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/134A",
+      "target": "art/132",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/134A",
+      "target": "art/133",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/135",
+      "target": "art/133",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/135",
+      "target": "art/134",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/137",
+      "target": "art/145",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/139",
+      "target": "art/32",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/143",
+      "target": "art/131",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "art/134",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "art/317",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "art/139A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "art/143",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/145",
+      "target": "art/132",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/147",
+      "target": "part/VI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/148",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/148",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/158",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/158",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/164",
+      "target": "sch/10",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/164",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/164",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/169",
+      "target": "art/168",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/169",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/170",
+      "target": "art/333",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/173",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/181",
+      "target": "art/180",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/181",
+      "target": "art/189",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/185",
+      "target": "art/184",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/185",
+      "target": "art/189",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/186",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/188",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/190",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/190",
+      "target": "art/191",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/191",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/191",
+      "target": "sch/10",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/192",
+      "target": "art/191",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/193",
+      "target": "art/188",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/196",
+      "target": "art/198",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/196",
+      "target": "art/207",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/196",
+      "target": "art/197",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/199",
+      "target": "art/198",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/199",
+      "target": "art/200",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/201",
+      "target": "art/200",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/204",
+      "target": "art/203",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/204",
+      "target": "art/205",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/204",
+      "target": "art/206",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/205",
+      "target": "art/204",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/205",
+      "target": "art/202",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/205",
+      "target": "art/203",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/206",
+      "target": "art/203",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/206",
+      "target": "art/204",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/207",
+      "target": "art/199",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/209",
+      "target": "art/208",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/210",
+      "target": "art/348",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/210",
+      "target": "part/XVII",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/217",
+      "target": "art/124",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/217",
+      "target": "art/124A",
+      "kind": "citation",
+      "target_status": "judiciallyStruckDown"
+    },
+    {
+      "source": "art/217",
+      "target": "art/224",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/218",
+      "target": "art/124",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/219",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/220",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/221",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/222",
+      "target": "art/124A",
+      "kind": "citation",
+      "target_status": "judiciallyStruckDown"
+    },
+    {
+      "source": "art/226",
+      "target": "art/32",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/226",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/230",
+      "target": "art/227",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/231",
+      "target": "art/227",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/231",
+      "target": "art/219",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/231",
+      "target": "art/229",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/233A",
+      "target": "art/233",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/233A",
+      "target": "art/235",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239",
+      "target": "part/VI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239A",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/324",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/326",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/329",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/239A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/239B",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AA",
+      "target": "art/239AB",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AB",
+      "target": "art/239AA",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239AB",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/239B",
+      "target": "art/239A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/240",
+      "target": "art/239A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/241",
+      "target": "art/214",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/241",
+      "target": "part/VI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243",
+      "target": "art/243B",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243D",
+      "target": "art/334",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243G",
+      "target": "sch/11",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243L",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243M",
+      "target": "art/244",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243M",
+      "target": "art/243D",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243M",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243-O",
+      "target": "art/243K",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243P",
+      "target": "art/243S",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243P",
+      "target": "art/243Q",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243P",
+      "target": "art/243B",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243R",
+      "target": "art/243S",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243T",
+      "target": "art/334",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243W",
+      "target": "sch/12",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243Y",
+      "target": "art/243-I",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZA",
+      "target": "art/243K",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZB",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZC",
+      "target": "art/244",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZC",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZG",
+      "target": "art/243ZA",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZH",
+      "target": "art/243ZQ",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZL",
+      "target": "art/243ZK",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/243ZS",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/244",
+      "target": "sch/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/244",
+      "target": "sch/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/244A",
+      "target": "part/I",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/244A",
+      "target": "sch/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/244A",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/246",
+      "target": "sch/7",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/246A",
+      "target": "art/246",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/246A",
+      "target": "art/254",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/246A",
+      "target": "art/279A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/248",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/249",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/250",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/251",
+      "target": "art/249",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/251",
+      "target": "art/250",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/252",
+      "target": "art/249",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/252",
+      "target": "art/250",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/264",
+      "target": "art/280",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/266",
+      "target": "art/267",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/267",
+      "target": "art/115",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/267",
+      "target": "art/116",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/267",
+      "target": "art/205",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/267",
+      "target": "art/206",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/269",
+      "target": "art/269A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/269A",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/270",
+      "target": "art/268",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/270",
+      "target": "art/269",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/270",
+      "target": "art/269A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/270",
+      "target": "art/271",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/270",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/271",
+      "target": "art/269",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/271",
+      "target": "art/270",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/271",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/273",
+      "target": "art/270",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/275",
+      "target": "part/I",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/275",
+      "target": "sch/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/275",
+      "target": "art/244A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/276",
+      "target": "art/246",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/279A",
+      "target": "art/269A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/293",
+      "target": "art/292",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/295",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/296",
+      "target": "art/363",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/303",
+      "target": "art/302",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/303",
+      "target": "sch/7",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/304",
+      "target": "art/301",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/304",
+      "target": "art/303",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/305",
+      "target": "art/19",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/305",
+      "target": "art/301",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/305",
+      "target": "art/303",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/307",
+      "target": "art/301",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/307",
+      "target": "art/302",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/307",
+      "target": "art/303",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/307",
+      "target": "art/304",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/312",
+      "target": "part/VI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/312",
+      "target": "part/XI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/312",
+      "target": "art/236",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/312",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/312A",
+      "target": "art/314",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/316",
+      "target": "art/317",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/317",
+      "target": "art/145",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/320",
+      "target": "art/16",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/320",
+      "target": "art/335",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323A",
+      "target": "art/371D",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323A",
+      "target": "art/136",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323B",
+      "target": "art/31A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323B",
+      "target": "art/329",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323B",
+      "target": "art/329A",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/323B",
+      "target": "art/136",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/323B",
+      "target": "part/XI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/329",
+      "target": "art/327",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/329",
+      "target": "art/328",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/330",
+      "target": "art/332",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/330A",
+      "target": "art/330",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/331",
+      "target": "art/81",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/332",
+      "target": "art/170",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/332A",
+      "target": "art/332",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/333",
+      "target": "art/170",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/334A",
+      "target": "part/VIII",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/334A",
+      "target": "art/239AA",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/334A",
+      "target": "art/330A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/334A",
+      "target": "art/332A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/338B",
+      "target": "art/342A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/344",
+      "target": "sch/8",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/344",
+      "target": "art/348",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/344",
+      "target": "art/343",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/345",
+      "target": "art/346",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/345",
+      "target": "art/347",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/349",
+      "target": "art/348",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/349",
+      "target": "art/344",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/351",
+      "target": "sch/8",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/352",
+      "target": "art/75",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/354",
+      "target": "art/268",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/357",
+      "target": "art/356",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/358",
+      "target": "art/19",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/358",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/359",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/359",
+      "target": "art/20",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/359",
+      "target": "art/21",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/360",
+      "target": "art/207",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/361",
+      "target": "art/61",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/361B",
+      "target": "sch/10",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/363",
+      "target": "art/143",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/352",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/341",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/342",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/246A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/268",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/269",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/269A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/279A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "art/342A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/366",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/367",
+      "target": "art/372",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/54",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/55",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/73",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/162",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/241",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/279A",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "part/V",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "part/VI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "part/XI",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "sch/7",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "art/13",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/368",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/370",
+      "target": "art/238",
+      "kind": "citation",
+      "target_status": "repealed"
+    },
+    {
+      "source": "art/370",
+      "target": "art/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371A",
+      "target": "art/80",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371A",
+      "target": "art/54",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371A",
+      "target": "art/55",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371A",
+      "target": "art/170",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371B",
+      "target": "part/I",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371B",
+      "target": "sch/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371F",
+      "target": "art/172",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/371F",
+      "target": "art/143",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/372",
+      "target": "art/395",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/372",
+      "target": "art/382",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/373",
+      "target": "art/22",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/374",
+      "target": "art/125",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/374",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/376",
+      "target": "art/217",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/376",
+      "target": "art/221",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/376",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/377",
+      "target": "art/148",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/378",
+      "target": "art/316",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/378A",
+      "target": "art/172",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/392",
+      "target": "part/V",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/392",
+      "target": "art/367",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/392",
+      "target": "art/324",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/392",
+      "target": "art/391",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/394",
+      "target": "art/5",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/6",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/7",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/8",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/9",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/60",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/324",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/366",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/367",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/379",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/394",
+      "target": "art/380",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/394",
+      "target": "art/388",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/394",
+      "target": "art/391",
+      "kind": "citation",
+      "target_status": "omitted"
+    },
+    {
+      "source": "art/394",
+      "target": "art/392",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "art/394",
+      "target": "art/393",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/1",
+      "target": "art/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/1",
+      "target": "art/4",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/59",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/65",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/75",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/97",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/125",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/148",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/158",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/164",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/186",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/2",
+      "target": "art/221",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/75",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/99",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/124",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/148",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/164",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/188",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/3",
+      "target": "art/219",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/4",
+      "target": "art/4",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/4",
+      "target": "art/80",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/5",
+      "target": "art/244",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/5",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "art/244",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "art/275",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "part/III",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "sch/7",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "art/202",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "part/I",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "part/II",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "art/239",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/6",
+      "target": "art/368",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/7",
+      "target": "art/246",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/7",
+      "target": "art/371E",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/8",
+      "target": "art/344",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/8",
+      "target": "art/351",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/9",
+      "target": "art/31B",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/102",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/191",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/99",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/188",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/122",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/212",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/105",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/10",
+      "target": "art/194",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/11",
+      "target": "art/243G",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "sch/12",
+      "target": "art/243W",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "art/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "art/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "art/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "sch/1",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/I",
+      "target": "sch/3",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/II",
+      "target": "art/370",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/II",
+      "target": "art/367",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/III",
+      "target": "art/370",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/III",
+      "target": "art/152",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/III",
+      "target": "art/308",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
+      "source": "app/III",
+      "target": "art/363",
+      "kind": "citation",
+      "target_status": "inForce"
+    }
+  ],
+  "override_edges": [
+    {
+      "source": "art/6",
+      "source_rule": "R-0010",
+      "kind": "nonObstante",
+      "target_scope": "article 5"
+    },
+    {
+      "source": "art/7",
+      "source_rule": "R-0011",
+      "kind": "nonObstante",
+      "target_scope": "articles 5 and 6"
+    },
+    {
+      "source": "art/8",
+      "source_rule": "R-0012",
+      "kind": "nonObstante",
+      "target_scope": "article 5"
+    },
+    {
+      "source": "art/10",
+      "source_rule": "R-0014",
+      "kind": "subjectTo",
+      "target_scope": "any law that may be made by Parliament"
+    },
+    {
+      "source": "art/15",
+      "source_rule": "R-0023",
+      "kind": "subjectTo",
+      "target_scope": "any disability"
+    },
+    {
+      "source": "art/15",
+      "source_rule": "R-0027",
+      "kind": "subjectTo",
+      "target_scope": "a maximum of ten per cent"
+    },
+    {
+      "source": "art/16",
+      "source_rule": "R-0035",
+      "kind": "subjectTo",
+      "target_scope": "a maximum of ten per cent"
+    },
+    {
+      "source": "art/25",
+      "source_rule": "R-0062",
+      "kind": "subjectTo",
+      "target_scope": "public order"
+    },
+    {
+      "source": "art/26",
+      "source_rule": "R-0064",
+      "kind": "subjectTo",
+      "target_scope": "public order"
+    },
+    {
+      "source": "art/31A",
+      "source_rule": "R-0074",
+      "kind": "nonObstante",
+      "target_scope": "article 13"
+    },
+    {
+      "source": "art/31B",
+      "source_rule": "R-0076",
+      "kind": "subjectTo",
+      "target_scope": "the power of any competent Legislature to repeal or amend it"
+    },
+    {
+      "source": "art/31B",
+      "source_rule": "R-0076",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the provisions contained in article 31A"
+    },
+    {
+      "source": "art/31C",
+      "source_rule": "R-0077",
+      "kind": "nonObstante",
+      "target_scope": "article 13"
+    },
+    {
+      "source": "art/32",
+      "source_rule": "R-0080",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the powers conferred on the Supreme Court by clauses (1) and (2)"
+    },
+    {
+      "source": "art/34",
+      "source_rule": "R-0083",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Part"
+    },
+    {
+      "source": "art/35",
+      "source_rule": "R-0084",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/35",
+      "source_rule": "R-0084",
+      "kind": "subjectTo",
+      "target_scope": "the terms thereof and to any adaptations and modifications that may be made therein under article 37"
+    },
+    {
+      "source": "art/53",
+      "source_rule": "R-0109",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the foregoing provision"
+    },
+    {
+      "source": "art/57",
+      "source_rule": "R-0117",
+      "kind": "subjectTo",
+      "target_scope": "the other provisions of this Constitution"
+    },
+    {
+      "source": "art/58",
+      "source_rule": "R-0119",
+      "kind": "subjectTo",
+      "target_scope": "the control of any of the said Governments"
+    },
+    {
+      "source": "art/62",
+      "source_rule": "R-0130",
+      "kind": "subjectTo",
+      "target_scope": "article 56"
+    },
+    {
+      "source": "art/66",
+      "source_rule": "R-0139",
+      "kind": "subjectTo",
+      "target_scope": "the control of any of the said Governments"
+    },
+    {
+      "source": "art/68",
+      "source_rule": "R-0142",
+      "kind": "subjectTo",
+      "target_scope": "article 67"
+    },
+    {
+      "source": "art/71",
+      "source_rule": "R-0147",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/73",
+      "source_rule": "R-0152",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/73",
+      "source_rule": "R-0153",
+      "kind": "nonObstante",
+      "target_scope": "this article"
+    },
+    {
+      "source": "art/81",
+      "source_rule": "R-0179",
+      "kind": "subjectTo",
+      "target_scope": "article 331 ***"
+    },
+    {
+      "source": "art/83",
+      "source_rule": "R-0183",
+      "kind": "subjectTo",
+      "target_scope": "dissolution"
+    },
+    {
+      "source": "art/92",
+      "source_rule": "R-0199",
+      "kind": "nonObstante",
+      "target_scope": "article 100"
+    },
+    {
+      "source": "art/96",
+      "source_rule": "R-0205",
+      "kind": "nonObstante",
+      "target_scope": "article 100"
+    },
+    {
+      "source": "art/98",
+      "source_rule": "R-0209",
+      "kind": "subjectTo",
+      "target_scope": "any law made under the said clause"
+    },
+    {
+      "source": "art/100",
+      "source_rule": "R-0211",
+      "kind": "saveAsOtherwiseProvided",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/101",
+      "source_rule": "R-0217",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1) or clause (2) of article 102"
+    },
+    {
+      "source": "art/103",
+      "source_rule": "R-0221",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1) of article 102"
+    },
+    {
+      "source": "art/105",
+      "source_rule": "R-0224",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and to the rules and standing orders regulating the procedure of Parliament"
+    },
+    {
+      "source": "art/107",
+      "source_rule": "R-0229",
+      "kind": "subjectTo",
+      "target_scope": "articles 109 and 117 with respect to Money Bills and other financial Bills"
+    },
+    {
+      "source": "art/107",
+      "source_rule": "R-0230",
+      "kind": "subjectTo",
+      "target_scope": "articles 108 and 109"
+    },
+    {
+      "source": "art/107",
+      "source_rule": "R-0233",
+      "kind": "subjectTo",
+      "target_scope": "article 108"
+    },
+    {
+      "source": "art/113",
+      "source_rule": "R-0253",
+      "kind": "subjectTo",
+      "target_scope": "a reduction of the amount specified therein"
+    },
+    {
+      "source": "art/114",
+      "source_rule": "R-0257",
+      "kind": "subjectTo",
+      "target_scope": "articles 115 and 116"
+    },
+    {
+      "source": "art/116",
+      "source_rule": "R-0260",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Chapter"
+    },
+    {
+      "source": "art/118",
+      "source_rule": "R-0265",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/118",
+      "source_rule": "R-0266",
+      "kind": "subjectTo",
+      "target_scope": "such modifications and adaptations as may be made therein by the Chairman of the Council of States o"
+    },
+    {
+      "source": "art/120",
+      "source_rule": "R-0270",
+      "kind": "nonObstante",
+      "target_scope": "Part XVII"
+    },
+    {
+      "source": "art/120",
+      "source_rule": "R-0270",
+      "kind": "subjectTo",
+      "target_scope": "article 348"
+    },
+    {
+      "source": "art/122",
+      "source_rule": "R-0274",
+      "kind": "subjectTo",
+      "target_scope": "the jurisdiction of any court in respect of the exercise by him of those powers"
+    },
+    {
+      "source": "art/128",
+      "source_rule": "R-0294",
+      "kind": "nonObstante",
+      "target_scope": "this Chapter"
+    },
+    {
+      "source": "art/131",
+      "source_rule": "R-0297",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/133",
+      "source_rule": "R-0301",
+      "kind": "nonObstante",
+      "target_scope": "article 132"
+    },
+    {
+      "source": "art/133",
+      "source_rule": "R-0302",
+      "kind": "nonObstante",
+      "target_scope": "this article"
+    },
+    {
+      "source": "art/134",
+      "source_rule": "R-0303",
+      "kind": "subjectTo",
+      "target_scope": "such provisions as may be made in that behalf under clause (1) of article 145 and to such conditions"
+    },
+    {
+      "source": "art/134",
+      "source_rule": "R-0304",
+      "kind": "subjectTo",
+      "target_scope": "such conditions and limitations as may be specified in such law"
+    },
+    {
+      "source": "art/136",
+      "source_rule": "R-0307",
+      "kind": "nonObstante",
+      "target_scope": "this Chapter"
+    },
+    {
+      "source": "art/137",
+      "source_rule": "R-0309",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament or any rules made under article 145"
+    },
+    {
+      "source": "art/142",
+      "source_rule": "R-0318",
+      "kind": "subjectTo",
+      "target_scope": "any law made in this behalf by Parliament"
+    },
+    {
+      "source": "art/143",
+      "source_rule": "R-0320",
+      "kind": "nonObstante",
+      "target_scope": "*** the proviso to article 131"
+    },
+    {
+      "source": "art/145",
+      "source_rule": "R-0322",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/145",
+      "source_rule": "R-0322",
+      "kind": "subjectTo",
+      "target_scope": "which any judgment pronounced or order made by the Court may be reviewed and the procedure for such "
+    },
+    {
+      "source": "art/145",
+      "source_rule": "R-0323",
+      "kind": "subjectTo",
+      "target_scope": "*** clause (3)"
+    },
+    {
+      "source": "art/146",
+      "source_rule": "R-0328",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/148",
+      "source_rule": "R-0335",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and of any law made by Parliament"
+    },
+    {
+      "source": "art/156",
+      "source_rule": "R-0348",
+      "kind": "subjectTo",
+      "target_scope": "the foregoing provisions of this article"
+    },
+    {
+      "source": "art/162",
+      "source_rule": "R-0358",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/169",
+      "source_rule": "R-0378",
+      "kind": "nonObstante",
+      "target_scope": "article 168"
+    },
+    {
+      "source": "art/170",
+      "source_rule": "R-0381",
+      "kind": "subjectTo",
+      "target_scope": "article 333"
+    },
+    {
+      "source": "art/172",
+      "source_rule": "R-0390",
+      "kind": "subjectTo",
+      "target_scope": "dissolution"
+    },
+    {
+      "source": "art/181",
+      "source_rule": "R-0404",
+      "kind": "nonObstante",
+      "target_scope": "article 189"
+    },
+    {
+      "source": "art/185",
+      "source_rule": "R-0410",
+      "kind": "nonObstante",
+      "target_scope": "article 189"
+    },
+    {
+      "source": "art/187",
+      "source_rule": "R-0414",
+      "kind": "subjectTo",
+      "target_scope": "any law made under the said clause"
+    },
+    {
+      "source": "art/189",
+      "source_rule": "R-0416",
+      "kind": "saveAsOtherwiseProvided",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/190",
+      "source_rule": "R-0422",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1) or clause (2) of article 191"
+    },
+    {
+      "source": "art/192",
+      "source_rule": "R-0426",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1) of article 191"
+    },
+    {
+      "source": "art/194",
+      "source_rule": "R-0429",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and to the rules and standing orders regulating the procedure of the Legislature"
+    },
+    {
+      "source": "art/196",
+      "source_rule": "R-0434",
+      "kind": "subjectTo",
+      "target_scope": "articles 198 and 207 with respect to Money Bills and other financial Bills"
+    },
+    {
+      "source": "art/196",
+      "source_rule": "R-0435",
+      "kind": "subjectTo",
+      "target_scope": "articles 197 and 198"
+    },
+    {
+      "source": "art/197",
+      "source_rule": "R-0439",
+      "kind": "subjectTo",
+      "target_scope": "the rules regulating its procedure"
+    },
+    {
+      "source": "art/203",
+      "source_rule": "R-0457",
+      "kind": "subjectTo",
+      "target_scope": "a reduction of the amount specified therein"
+    },
+    {
+      "source": "art/204",
+      "source_rule": "R-0461",
+      "kind": "subjectTo",
+      "target_scope": "articles 205 and 206"
+    },
+    {
+      "source": "art/206",
+      "source_rule": "R-0464",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Chapter"
+    },
+    {
+      "source": "art/208",
+      "source_rule": "R-0469",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/208",
+      "source_rule": "R-0470",
+      "kind": "subjectTo",
+      "target_scope": "such modifications and adaptations as may be made therein by the Speaker of the Legislative Assembly"
+    },
+    {
+      "source": "art/210",
+      "source_rule": "R-0473",
+      "kind": "nonObstante",
+      "target_scope": "Part XVII"
+    },
+    {
+      "source": "art/210",
+      "source_rule": "R-0473",
+      "kind": "subjectTo",
+      "target_scope": "article 348"
+    },
+    {
+      "source": "art/212",
+      "source_rule": "R-0477",
+      "kind": "subjectTo",
+      "target_scope": "the jurisdiction of any court in respect of the exercise by him of those powers"
+    },
+    {
+      "source": "art/224A",
+      "source_rule": "R-0498",
+      "kind": "nonObstante",
+      "target_scope": "this Chapter"
+    },
+    {
+      "source": "art/225",
+      "source_rule": "R-0499",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and to the provisions of any law of the appropriate Legislature made by virtue of "
+    },
+    {
+      "source": "art/226",
+      "source_rule": "R-0500",
+      "kind": "nonObstante",
+      "target_scope": "article 32 ***"
+    },
+    {
+      "source": "art/227",
+      "source_rule": "R-0505",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the foregoing provision"
+    },
+    {
+      "source": "art/229",
+      "source_rule": "R-0510",
+      "kind": "subjectTo",
+      "target_scope": "any law made by the Legislature of the State"
+    },
+    {
+      "source": "art/231",
+      "source_rule": "R-0514",
+      "kind": "nonObstante",
+      "target_scope": "the preceding provisions of this Chapter"
+    },
+    {
+      "source": "art/237",
+      "source_rule": "R-0522",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as may be specified in the notification"
+    },
+    {
+      "source": "art/239",
+      "source_rule": "R-0523",
+      "kind": "saveAsOtherwiseProvided",
+      "target_scope": "Parliament by law"
+    },
+    {
+      "source": "art/239",
+      "source_rule": "R-0524",
+      "kind": "nonObstante",
+      "target_scope": "Part VI"
+    },
+    {
+      "source": "art/239AA",
+      "source_rule": "R-0529",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/239AB",
+      "source_rule": "R-0535",
+      "kind": "subjectTo",
+      "target_scope": "such conditions as may be specified in such law and make such incidental and consequential provision"
+    },
+    {
+      "source": "art/241",
+      "source_rule": "R-0542",
+      "kind": "subjectTo",
+      "target_scope": "such modifications or exceptions as Parliament may by law provide"
+    },
+    {
+      "source": "art/241",
+      "source_rule": "R-0543",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and to the provisions of any law of the appropriate Legislature made by virtue of "
+    },
+    {
+      "source": "art/243B",
+      "source_rule": "R-0548",
+      "kind": "nonObstante",
+      "target_scope": "clause (1)"
+    },
+    {
+      "source": "art/243C",
+      "source_rule": "R-0549",
+      "kind": "subjectTo",
+      "target_scope": "this Part"
+    },
+    {
+      "source": "art/243F",
+      "source_rule": "R-0565",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1)"
+    },
+    {
+      "source": "art/243G",
+      "source_rule": "R-0566",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243G",
+      "source_rule": "R-0566",
+      "kind": "subjectTo",
+      "target_scope": "such conditions as may be specified therein"
+    },
+    {
+      "source": "art/243H",
+      "source_rule": "R-0567",
+      "kind": "subjectTo",
+      "target_scope": "such limits"
+    },
+    {
+      "source": "art/243H",
+      "source_rule": "R-0567",
+      "kind": "subjectTo",
+      "target_scope": "such conditions and limits"
+    },
+    {
+      "source": "art/243K",
+      "source_rule": "R-0574",
+      "kind": "subjectTo",
+      "target_scope": "any law made by the Legislature of a State"
+    },
+    {
+      "source": "art/243K",
+      "source_rule": "R-0576",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243L",
+      "source_rule": "R-0577",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as he may specify in the notification"
+    },
+    {
+      "source": "art/243M",
+      "source_rule": "R-0582",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243M",
+      "source_rule": "R-0582",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as may be specified in such law"
+    },
+    {
+      "source": "art/243N",
+      "source_rule": "R-0583",
+      "kind": "nonObstante",
+      "target_scope": "this Part"
+    },
+    {
+      "source": "art/243-O",
+      "source_rule": "R-0584",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243V",
+      "source_rule": "R-0606",
+      "kind": "subjectTo",
+      "target_scope": "any of the disqualifications mentioned in clause (1)"
+    },
+    {
+      "source": "art/243W",
+      "source_rule": "R-0607",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243W",
+      "source_rule": "R-0607",
+      "kind": "subjectTo",
+      "target_scope": "such conditions as may be specified therein"
+    },
+    {
+      "source": "art/243X",
+      "source_rule": "R-0608",
+      "kind": "subjectTo",
+      "target_scope": "such limits"
+    },
+    {
+      "source": "art/243X",
+      "source_rule": "R-0608",
+      "kind": "subjectTo",
+      "target_scope": "such conditions and limits"
+    },
+    {
+      "source": "art/243ZA",
+      "source_rule": "R-0613",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243ZB",
+      "source_rule": "R-0614",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as he may specify in the notification"
+    },
+    {
+      "source": "art/243ZC",
+      "source_rule": "R-0617",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243ZC",
+      "source_rule": "R-0617",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as may be specified in such law"
+    },
+    {
+      "source": "art/243ZF",
+      "source_rule": "R-0626",
+      "kind": "nonObstante",
+      "target_scope": "this Part"
+    },
+    {
+      "source": "art/243ZG",
+      "source_rule": "R-0627",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/243Z-I",
+      "source_rule": "R-0629",
+      "kind": "subjectTo",
+      "target_scope": "this Part"
+    },
+    {
+      "source": "art/243ZK",
+      "source_rule": "R-0633",
+      "kind": "nonObstante",
+      "target_scope": "any law made by the Legislature of a State"
+    },
+    {
+      "source": "art/243ZL",
+      "source_rule": "R-0635",
+      "kind": "nonObstante",
+      "target_scope": "any law for the time being in force"
+    },
+    {
+      "source": "art/243ZR",
+      "source_rule": "R-0650",
+      "kind": "subjectTo",
+      "target_scope": "the modification that any reference to “Legislature of a State”"
+    },
+    {
+      "source": "art/243ZT",
+      "source_rule": "R-0652",
+      "kind": "nonObstante",
+      "target_scope": "this Part"
+    },
+    {
+      "source": "art/244A",
+      "source_rule": "R-0655",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/245",
+      "source_rule": "R-0659",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/246",
+      "source_rule": "R-0661",
+      "kind": "nonObstante",
+      "target_scope": "clauses (2) and (3)"
+    },
+    {
+      "source": "art/246",
+      "source_rule": "R-0662",
+      "kind": "nonObstante",
+      "target_scope": "clause (3)"
+    },
+    {
+      "source": "art/246",
+      "source_rule": "R-0662",
+      "kind": "subjectTo",
+      "target_scope": "clause (1)"
+    },
+    {
+      "source": "art/246",
+      "source_rule": "R-0663",
+      "kind": "subjectTo",
+      "target_scope": "clauses (1) and (2)"
+    },
+    {
+      "source": "art/246A",
+      "source_rule": "R-0665",
+      "kind": "nonObstante",
+      "target_scope": "articles 246 and 254"
+    },
+    {
+      "source": "art/246A",
+      "source_rule": "R-0665",
+      "kind": "subjectTo",
+      "target_scope": "clause (2)"
+    },
+    {
+      "source": "art/247",
+      "source_rule": "R-0667",
+      "kind": "nonObstante",
+      "target_scope": "this Chapter"
+    },
+    {
+      "source": "art/248",
+      "source_rule": "R-0668",
+      "kind": "subjectTo",
+      "target_scope": "article 246A"
+    },
+    {
+      "source": "art/249",
+      "source_rule": "R-0670",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Chapter"
+    },
+    {
+      "source": "art/250",
+      "source_rule": "R-0673",
+      "kind": "nonObstante",
+      "target_scope": "this Chapter"
+    },
+    {
+      "source": "art/253",
+      "source_rule": "R-0678",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Chapter"
+    },
+    {
+      "source": "art/254",
+      "source_rule": "R-0679",
+      "kind": "subjectTo",
+      "target_scope": "clause (2)"
+    },
+    {
+      "source": "art/258",
+      "source_rule": "R-0687",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/258A",
+      "source_rule": "R-0690",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/262",
+      "source_rule": "R-0696",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/266",
+      "source_rule": "R-0700",
+      "kind": "subjectTo",
+      "target_scope": "article 267 and to the provisions of this Chapter with respect to the assignment of the whole or par"
+    },
+    {
+      "source": "art/271",
+      "source_rule": "R-0720",
+      "kind": "nonObstante",
+      "target_scope": "articles 269 and 270"
+    },
+    {
+      "source": "art/275",
+      "source_rule": "R-0728",
+      "kind": "subjectTo",
+      "target_scope": "any provision so made by Parliament"
+    },
+    {
+      "source": "art/276",
+      "source_rule": "R-0729",
+      "kind": "nonObstante",
+      "target_scope": "article 246"
+    },
+    {
+      "source": "art/293",
+      "source_rule": "R-0769",
+      "kind": "subjectTo",
+      "target_scope": "this article"
+    },
+    {
+      "source": "art/293",
+      "source_rule": "R-0770",
+      "kind": "subjectTo",
+      "target_scope": "such conditions as may be laid down by or under any law made by Parliament"
+    },
+    {
+      "source": "art/293",
+      "source_rule": "R-0772",
+      "kind": "subjectTo",
+      "target_scope": "such conditions"
+    },
+    {
+      "source": "art/294",
+      "source_rule": "R-0773",
+      "kind": "subjectTo",
+      "target_scope": "any adjustment made or to be made by reason of the creation before the commencement of this Constitu"
+    },
+    {
+      "source": "art/295",
+      "source_rule": "R-0774",
+      "kind": "subjectTo",
+      "target_scope": "any agreement entered into in that behalf by the Government of India with the Government of that Sta"
+    },
+    {
+      "source": "art/298",
+      "source_rule": "R-0780",
+      "kind": "subjectTo",
+      "target_scope": "legislation by Parliament"
+    },
+    {
+      "source": "art/300",
+      "source_rule": "R-0783",
+      "kind": "subjectTo",
+      "target_scope": "any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by"
+    },
+    {
+      "source": "art/301",
+      "source_rule": "R-0786",
+      "kind": "subjectTo",
+      "target_scope": "the other provisions of this Part"
+    },
+    {
+      "source": "art/303",
+      "source_rule": "R-0788",
+      "kind": "nonObstante",
+      "target_scope": "article 302"
+    },
+    {
+      "source": "art/304",
+      "source_rule": "R-0790",
+      "kind": "nonObstante",
+      "target_scope": "article 301 or article 303"
+    },
+    {
+      "source": "art/309",
+      "source_rule": "R-0794",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/309",
+      "source_rule": "R-0794",
+      "kind": "subjectTo",
+      "target_scope": "any such Act"
+    },
+    {
+      "source": "art/312",
+      "source_rule": "R-0800",
+      "kind": "nonObstante",
+      "target_scope": "Chapter VI of Part VI or Part XI"
+    },
+    {
+      "source": "art/312",
+      "source_rule": "R-0800",
+      "kind": "subjectTo",
+      "target_scope": "the other provisions of this Chapter"
+    },
+    {
+      "source": "art/312A",
+      "source_rule": "R-0807",
+      "kind": "nonObstante",
+      "target_scope": "article 314 as originally enacted or in any other provision of this Constitution"
+    },
+    {
+      "source": "art/315",
+      "source_rule": "R-0809",
+      "kind": "subjectTo",
+      "target_scope": "this article"
+    },
+    {
+      "source": "art/317",
+      "source_rule": "R-0818",
+      "kind": "subjectTo",
+      "target_scope": "clause (3)"
+    },
+    {
+      "source": "art/317",
+      "source_rule": "R-0820",
+      "kind": "nonObstante",
+      "target_scope": "clause (1)"
+    },
+    {
+      "source": "art/320",
+      "source_rule": "R-0828",
+      "kind": "subjectTo",
+      "target_scope": "such modifications"
+    },
+    {
+      "source": "art/323A",
+      "source_rule": "R-0835",
+      "kind": "nonObstante",
+      "target_scope": "any other provision of this Constitution or in any other law for the time being in force"
+    },
+    {
+      "source": "art/323B",
+      "source_rule": "R-0839",
+      "kind": "nonObstante",
+      "target_scope": "any other provision of this Constitution or in any other law for the time being in force"
+    },
+    {
+      "source": "art/324",
+      "source_rule": "R-0841",
+      "kind": "subjectTo",
+      "target_scope": "any law made in that behalf by Parliament"
+    },
+    {
+      "source": "art/324",
+      "source_rule": "R-0844",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/327",
+      "source_rule": "R-0848",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/328",
+      "source_rule": "R-0849",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution and in so far as provision in that behalf is not made by Parliament"
+    },
+    {
+      "source": "art/329",
+      "source_rule": "R-0850",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution ***"
+    },
+    {
+      "source": "art/330",
+      "source_rule": "R-0853",
+      "kind": "nonObstante",
+      "target_scope": "clause (2)"
+    },
+    {
+      "source": "art/331",
+      "source_rule": "R-0857",
+      "kind": "nonObstante",
+      "target_scope": "article 81"
+    },
+    {
+      "source": "art/332",
+      "source_rule": "R-0861",
+      "kind": "nonObstante",
+      "target_scope": "clause (3)"
+    },
+    {
+      "source": "art/332",
+      "source_rule": "R-0862",
+      "kind": "nonObstante",
+      "target_scope": "clause (3)"
+    },
+    {
+      "source": "art/333",
+      "source_rule": "R-0869",
+      "kind": "nonObstante",
+      "target_scope": "article 170"
+    },
+    {
+      "source": "art/334",
+      "source_rule": "R-0870",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Part"
+    },
+    {
+      "source": "art/334A",
+      "source_rule": "R-0871",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provision of this Part or Part VIII"
+    },
+    {
+      "source": "art/334A",
+      "source_rule": "R-0872",
+      "kind": "subjectTo",
+      "target_scope": "articles 239AA"
+    },
+    {
+      "source": "art/338",
+      "source_rule": "R-0880",
+      "kind": "subjectTo",
+      "target_scope": "any law made in this behalf by Parliament"
+    },
+    {
+      "source": "art/338",
+      "source_rule": "R-0883",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/338A",
+      "source_rule": "R-0890",
+      "kind": "subjectTo",
+      "target_scope": "any law made in this behalf by Parliament"
+    },
+    {
+      "source": "art/338A",
+      "source_rule": "R-0893",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/338B",
+      "source_rule": "R-0899",
+      "kind": "subjectTo",
+      "target_scope": "any law made in this behalf by Parliament"
+    },
+    {
+      "source": "art/338B",
+      "source_rule": "R-0902",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/340",
+      "source_rule": "R-0909",
+      "kind": "subjectTo",
+      "target_scope": "which such grants should be made"
+    },
+    {
+      "source": "art/343",
+      "source_rule": "R-0920",
+      "kind": "nonObstante",
+      "target_scope": "clause (1)"
+    },
+    {
+      "source": "art/343",
+      "source_rule": "R-0921",
+      "kind": "nonObstante",
+      "target_scope": "this article"
+    },
+    {
+      "source": "art/344",
+      "source_rule": "R-0927",
+      "kind": "nonObstante",
+      "target_scope": "article 343"
+    },
+    {
+      "source": "art/345",
+      "source_rule": "R-0928",
+      "kind": "subjectTo",
+      "target_scope": "articles 346 and 347"
+    },
+    {
+      "source": "art/348",
+      "source_rule": "R-0931",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this Part"
+    },
+    {
+      "source": "art/348",
+      "source_rule": "R-0932",
+      "kind": "nonObstante",
+      "target_scope": "sub-clause (a) of clause (1)"
+    },
+    {
+      "source": "art/348",
+      "source_rule": "R-0933",
+      "kind": "nonObstante",
+      "target_scope": "sub-clause (b) of clause (1)"
+    },
+    {
+      "source": "art/352",
+      "source_rule": "R-0946",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing clauses"
+    },
+    {
+      "source": "art/353",
+      "source_rule": "R-0949",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/354",
+      "source_rule": "R-0950",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he thinks fit"
+    },
+    {
+      "source": "art/356",
+      "source_rule": "R-0957",
+      "kind": "nonObstante",
+      "target_scope": "clause (4)"
+    },
+    {
+      "source": "art/357",
+      "source_rule": "R-0958",
+      "kind": "subjectTo",
+      "target_scope": "such conditions as he may think fit to impose"
+    },
+    {
+      "source": "art/360",
+      "source_rule": "R-0970",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/363",
+      "source_rule": "R-0979",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution but subject to the provisions of article 143"
+    },
+    {
+      "source": "art/363",
+      "source_rule": "R-0979",
+      "kind": "subjectTo",
+      "target_scope": "article 143"
+    },
+    {
+      "source": "art/363A",
+      "source_rule": "R-0981",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution or in any law for the time being in force"
+    },
+    {
+      "source": "art/364",
+      "source_rule": "R-0982",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/364",
+      "source_rule": "R-0982",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as may be specified in the notification"
+    },
+    {
+      "source": "art/367",
+      "source_rule": "R-1010",
+      "kind": "subjectTo",
+      "target_scope": "any adaptations and modifications that may be made therein under article 372"
+    },
+    {
+      "source": "art/367",
+      "source_rule": "R-1012",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "art/368",
+      "source_rule": "R-1014",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/369",
+      "source_rule": "R-1019",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/370",
+      "source_rule": "R-1020",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/370",
+      "source_rule": "R-1020",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as the President may by order specify"
+    },
+    {
+      "source": "art/370",
+      "source_rule": "R-1022",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this article"
+    },
+    {
+      "source": "art/371",
+      "source_rule": "R-1023",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371",
+      "source_rule": "R-1023",
+      "kind": "subjectTo",
+      "target_scope": "the requirements of the State as a whole"
+    },
+    {
+      "source": "art/371A",
+      "source_rule": "R-1024",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371A",
+      "source_rule": "R-1025",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371A",
+      "source_rule": "R-1025",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this clause"
+    },
+    {
+      "source": "art/371A",
+      "source_rule": "R-1025",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as the Governor may specify on the recommendation of the regional c"
+    },
+    {
+      "source": "art/371B",
+      "source_rule": "R-1027",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371C",
+      "source_rule": "R-1028",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371D",
+      "source_rule": "R-1031",
+      "kind": "subjectTo",
+      "target_scope": "the control of the State Government"
+    },
+    {
+      "source": "art/371D",
+      "source_rule": "R-1031",
+      "kind": "subjectTo",
+      "target_scope": "which"
+    },
+    {
+      "source": "art/371D",
+      "source_rule": "R-1033",
+      "kind": "subjectTo",
+      "target_scope": "any exceptions or modifications) as the President may deem necessary"
+    },
+    {
+      "source": "art/371D",
+      "source_rule": "R-1036",
+      "kind": "subjectTo",
+      "target_scope": "the jurisdiction"
+    },
+    {
+      "source": "art/371D",
+      "source_rule": "R-1039",
+      "kind": "nonObstante",
+      "target_scope": "any other provision of this Constitution or in any other law for the time being in force"
+    },
+    {
+      "source": "art/371F",
+      "source_rule": "R-1041",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371F",
+      "source_rule": "R-1041",
+      "kind": "subjectTo",
+      "target_scope": "such directions as the President may"
+    },
+    {
+      "source": "art/371F",
+      "source_rule": "R-1041",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371F",
+      "source_rule": "R-1041",
+      "kind": "subjectTo",
+      "target_scope": "the adaptations and modifications so made"
+    },
+    {
+      "source": "art/371G",
+      "source_rule": "R-1042",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371H",
+      "source_rule": "R-1043",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371-I",
+      "source_rule": "R-1044",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/371J",
+      "source_rule": "R-1045",
+      "kind": "subjectTo",
+      "target_scope": "the requirements of the State as a whole"
+    },
+    {
+      "source": "art/372",
+      "source_rule": "R-1047",
+      "kind": "subjectTo",
+      "target_scope": "the other provisions of this Constitution"
+    },
+    {
+      "source": "art/372",
+      "source_rule": "R-1048",
+      "kind": "subjectTo",
+      "target_scope": "the adaptations and modifications so made"
+    },
+    {
+      "source": "art/372",
+      "source_rule": "R-1049",
+      "kind": "subjectTo",
+      "target_scope": "any such adaptations and modifications as aforesaid"
+    },
+    {
+      "source": "art/372A",
+      "source_rule": "R-1050",
+      "kind": "subjectTo",
+      "target_scope": "the adaptations and modifications so made"
+    },
+    {
+      "source": "art/375",
+      "source_rule": "R-1058",
+      "kind": "subjectTo",
+      "target_scope": "the Constitution"
+    },
+    {
+      "source": "art/375",
+      "source_rule": "R-1058",
+      "kind": "subjectTo",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "art/376",
+      "source_rule": "R-1059",
+      "kind": "nonObstante",
+      "target_scope": "clause (2) of article 217"
+    },
+    {
+      "source": "art/376",
+      "source_rule": "R-1060",
+      "kind": "nonObstante",
+      "target_scope": "clauses (1) and (2) of article 217 but subject to the proviso to clause (1) of that article"
+    },
+    {
+      "source": "art/376",
+      "source_rule": "R-1060",
+      "kind": "subjectTo",
+      "target_scope": "the proviso to clause (1) of that article"
+    },
+    {
+      "source": "art/378",
+      "source_rule": "R-1063",
+      "kind": "nonObstante",
+      "target_scope": "clauses (1) and (2) of article 316 but subject to the proviso to clause (2) of that article"
+    },
+    {
+      "source": "art/378",
+      "source_rule": "R-1063",
+      "kind": "subjectTo",
+      "target_scope": "the proviso to clause (2) of that article"
+    },
+    {
+      "source": "art/378",
+      "source_rule": "R-1064",
+      "kind": "nonObstante",
+      "target_scope": "clauses (1) and (2) of article 316 but subject to the proviso to clause (2) of that article"
+    },
+    {
+      "source": "art/378",
+      "source_rule": "R-1064",
+      "kind": "subjectTo",
+      "target_scope": "the proviso to clause (2) of that article"
+    },
+    {
+      "source": "art/378A",
+      "source_rule": "R-1065",
+      "kind": "nonObstante",
+      "target_scope": "article 172"
+    },
+    {
+      "source": "art/392",
+      "source_rule": "R-1066",
+      "kind": "subjectTo",
+      "target_scope": "such adaptations"
+    },
+    {
+      "source": "sch/5",
+      "source_rule": "R-1161",
+      "kind": "subjectTo",
+      "target_scope": "this Schedule"
+    },
+    {
+      "source": "sch/5",
+      "source_rule": "R-1164",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/5",
+      "source_rule": "R-1164",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions and modifications as he may specify in the notification and any direction given unde"
+    },
+    {
+      "source": "sch/5",
+      "source_rule": "R-1164",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the foregoing power"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1167",
+      "kind": "subjectTo",
+      "target_scope": "this paragraph"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1168",
+      "kind": "subjectTo",
+      "target_scope": "this Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1169",
+      "kind": "subjectTo",
+      "target_scope": "entry 56 of List I of the Seventh Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1169",
+      "kind": "subjectTo",
+      "target_scope": "entry 60 of List I of the Seventh Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "entry 84 of List I of the Seventh Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "entry 40 of List I of the Seventh Schedule)"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "entry 60 of List I of the Seventh Schedule)"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "entries 7 and 52 of List I of the Seventh Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "the provision of List I and List III of the Seventh Schedule with regard to such waterways"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "subjectTo",
+      "target_scope": "entry 50 of List I of the Seventh Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1170",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "paragraph 3"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1171",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1177",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the foregoing power"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1178",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1178",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as it thinks fit"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1178",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he may specify in the notification"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1179",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1179",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he may specify in the notification and any such direction may be"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1180",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1180",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as it thinks fit"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1180",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1180",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he may specify in the notification and any such direction may be"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1181",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1181",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as it thinks fit"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1181",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1181",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he may specify in the notification and any such direction may be"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1183",
+      "kind": "subjectTo",
+      "target_scope": "the previous approval of the Legislature of the State assume the administration of the area under th"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1186",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he thinks fit"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1190",
+      "kind": "nonObstante",
+      "target_scope": "this Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1190",
+      "kind": "subjectTo",
+      "target_scope": "such adaptations and modifications"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1191",
+      "kind": "nonObstante",
+      "target_scope": "this Schedule"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1191",
+      "kind": "subjectTo",
+      "target_scope": "such adaptations and modifications as may be made therein by the Administrator of the Union territor"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1191",
+      "kind": "subjectTo",
+      "target_scope": "such adaptations and modifications"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1194",
+      "kind": "subjectTo",
+      "target_scope": "any provision made in this behalf"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1197",
+      "kind": "subjectTo",
+      "target_scope": "the control of the Union or any contingent or unit thereof in any State in aid of the civil power"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1227",
+      "kind": "subjectTo",
+      "target_scope": "legislation by the State"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1293",
+      "kind": "subjectTo",
+      "target_scope": "the control of the Union or of any contingent or unit thereof] in aid of the civil power)"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1294",
+      "kind": "subjectTo",
+      "target_scope": "entry 2A of List I"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1304",
+      "kind": "subjectTo",
+      "target_scope": "List I and List III with regard to such waterways"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1308",
+      "kind": "subjectTo",
+      "target_scope": "entry 56 of List I"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1311",
+      "kind": "subjectTo",
+      "target_scope": "entry 34 of List I"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1312",
+      "kind": "subjectTo",
+      "target_scope": "List I with respect to regulation and development under the control of the Union"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1313",
+      "kind": "subjectTo",
+      "target_scope": "[entries 7 and 52] of List I"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1315",
+      "kind": "subjectTo",
+      "target_scope": "entry 33 of List III"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1316",
+      "kind": "subjectTo",
+      "target_scope": "entry 33 of List III"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1321",
+      "kind": "subjectTo",
+      "target_scope": "entry 60 of List I"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1324",
+      "kind": "subjectTo",
+      "target_scope": "any law made by Parliament"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1337",
+      "kind": "subjectTo",
+      "target_scope": "any limitations imposed by Parliament by law relating to mineral development"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1342",
+      "kind": "subjectTo",
+      "target_scope": "entry 35 of List III"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1356",
+      "kind": "subjectTo",
+      "target_scope": "their personal law"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1373",
+      "kind": "subjectTo",
+      "target_scope": "entry 59 of List I with respect to opium"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1380",
+      "kind": "subjectTo",
+      "target_scope": "entries 63"
+    },
+    {
+      "source": "sch/7",
+      "source_rule": "R-1387",
+      "kind": "subjectTo",
+      "target_scope": "List I with respect to national waterways"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1709",
+      "kind": "nonObstante",
+      "target_scope": "the foregoing provisions of this paragraph"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1709",
+      "kind": "subjectTo",
+      "target_scope": "[paragraphs 4 and 5]"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1711",
+      "kind": "nonObstante",
+      "target_scope": "this Schedule"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1712",
+      "kind": "subjectTo",
+      "target_scope": "disqualification under this Schedule"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1712",
+      "kind": "subjectTo",
+      "target_scope": "such disqualification"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1713",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1714",
+      "kind": "subjectTo",
+      "target_scope": "sub-paragraph (2) of this paragraph"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1714",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "the foregoing"
+    },
+    {
+      "source": "sch/10",
+      "source_rule": "R-1714",
+      "kind": "withoutPrejudiceTo",
+      "target_scope": "article 105 or"
+    },
+    {
+      "source": "app/I",
+      "source_rule": "R-1762",
+      "kind": "nonObstante",
+      "target_scope": "clause (a) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
+      "source": "app/I",
+      "source_rule": "R-1762",
+      "kind": "nonObstante",
+      "target_scope": "clause (c) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
+      "source": "app/I",
+      "source_rule": "R-1762",
+      "kind": "nonObstante",
+      "target_scope": "clause (d) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
+      "source": "app/II",
+      "source_rule": "R-1763",
+      "kind": "subjectTo",
+      "target_scope": "which they shall so apply shall be as follows"
+    }
+  ]
+}
