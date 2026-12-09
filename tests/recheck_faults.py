@@ -10,15 +10,103 @@ from __future__ import annotations
 
 import json
 import re
+import sys
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NORM_DIR = ROOT / "sources" / "normalized"
 PROVED_FAULTS_LEAN = ROOT / "IndConst" / "Proofs" / "ProvedFaults.lean"
 
+KNOWN_FAULT_KINDS = {
+    "danglingRef",
+    "inactiveRef",
+    "missingSubdivision",
+    "duplicateDesignation",
+    "designationGap",
+    "levelSlip",
+    "nestingOrParensFault",
+    "missingEnablingAuthority",
+    "overrideClash",
+    "conflictingThreshold",
+    "conflictingDefinition",
+    "circularDefinition",
+    "vacuousCondition",
+    "dutyProhibitionClash",
+    "textualSlip",
+    "expiredDeadline",
+    "uncommencedLimbo",
+    "defunctBodyRef",
+}
+
 
 def norm_art(raw: str) -> str:
     return {"243I": "243-I", "243O": "243-O", "243ZI": "243Z-I", "243ZO": "243Z-O", "371I": "371-I"}.get(raw.strip(), raw.strip())
+
+
+def is_omission_marked(text: str, footnotes: list[dict] | None = None) -> bool:
+    if "* * *" in text or "***" in text:
+        return True
+    for fn in footnotes or []:
+        if fn.get("action_type") == "omitted":
+            return True
+        raw = fn.get("raw_footnote_text", "").lower()
+        if "omitted" in raw or "repealed" in raw:
+            return True
+    return False
+
+
+def has_unlabelled_first_clause(article: dict) -> bool:
+    op = article.get("operative_text", "")
+    # Strip article heading ("214. High Courts for States.—")
+    body = op.split("—", 1)[1] if "—" in op else op
+    before_cl2 = re.split(r"\(\s*2\s*\)", body, maxsplit=1)[0]
+    cleaned = before_cl2.replace("* * *", "").replace("***", "").strip()
+    return bool(cleaned) and not re.match(r"^\(\s*1\s*\)", cleaned)
+
+
+def parse_lean_faults(lean_txt: str) -> set[tuple[str, str, str]]:
+    lean_triples: set[tuple[str, str, str]] = set()
+    for lineno, line in enumerate(lean_txt.splitlines(), start=1):
+        if "faultKind :=" not in line and "faultId :=" not in line:
+            continue
+        fk_m = re.search(r"faultKind\s*:=\s*\.(\w+)", line)
+        if not fk_m:
+            print(f"ERROR: Missing faultKind on line {lineno} of ProvedFaults.lean: {line}", file=sys.stderr)
+            sys.exit(1)
+        fk = fk_m.group(1)
+        if fk not in KNOWN_FAULT_KINDS:
+            print(f"ERROR: Unknown faultKind '.{fk}' on line {lineno} of ProvedFaults.lean", file=sys.stderr)
+            sys.exit(1)
+
+        ev_m = re.search(r"evidence\s*:=\s*\.(\w+)\s+(.*)", line)
+        if not ev_m:
+            print(f"ERROR: Could not parse evidence for '.{fk}' on line {lineno} of ProvedFaults.lean", file=sys.stderr)
+            sys.exit(1)
+        ev_ctor = ev_m.group(1)
+        ev_args = ev_m.group(2)
+        q = re.findall(r'"([^"]*)"', ev_args)
+
+        if ev_ctor in ("danglingTarget", "inactiveTarget", "levelMismatch") and len(q) >= 2:
+            lean_triples.add((fk, q[0], q[1]))
+        elif ev_ctor == "missingSubdiv" and len(q) >= 3:
+            # arg1 is source, arg2 is parentTarget, arg3 is missingChild
+            lean_triples.add((fk, q[0], q[2]))
+        elif ev_ctor == "duplicateDesig" and len(q) >= 4:
+            # arg1 is parentId, arg2 is designation, arg3 is firstId, arg4 is secondId
+            lean_triples.add((fk, q[0], f"{q[1]}:{q[2]}:{q[3]}"))
+        elif ev_ctor == "gapDesig" and len(q) >= 4:
+            # arg1 is parentId, arg4 is missingDesig
+            lean_triples.add((fk, q[0], q[3]))
+        elif ev_ctor == "brokenEnablingAuthority" and len(q) >= 2:
+            lean_triples.add((fk, q[0], q[1]))
+        elif ev_ctor == "structuralSyntax" and len(q) >= 2:
+            lean_triples.add((fk, q[0], q[1]))
+        else:
+            print(f"ERROR: Unhandled evidence '.{ev_ctor}' for '.{fk}' on line {lineno} of ProvedFaults.lean", file=sys.stderr)
+            sys.exit(1)
+
+    return lean_triples
 
 
 def main() -> None:
@@ -124,40 +212,137 @@ def main() -> None:
                 if tgt in status_of and status_of[tgt] != "inForce":
                     recomputed.add(("inactiveRef", src_id, tgt))
 
-    # 3. Parse ProvedFaults.lean directly to compare against Lean's kernel-proved list
-    lean_txt = PROVED_FAULTS_LEAN.read_text()
-    lean_triples: set[tuple[str, str, str]] = set()
-    for line in lean_txt.splitlines():
-        if "faultKind := ." not in line:
+    # 2b. Independently recompute designationGap and duplicateDesignation faults from AST
+    def check_duplicate_siblings(parent_id: str, nodes: list[dict], key_field: str = "label") -> None:
+        by_desig: dict[str, list[str]] = defaultdict(list)
+        for node in nodes:
+            desig = (node.get(key_field) or "").strip()
+            nid = node.get("id", "")
+            if desig and nid and nid not in by_desig[desig]:
+                by_desig[desig].append(nid)
+        for desig, ids in by_desig.items():
+            if len(ids) >= 2:
+                ids_sorted = sorted(ids)
+                recomputed.add(("duplicateDesignation", parent_id, f"{desig}:{ids_sorted[0]}:{ids_sorted[1]}"))
+
+    def check_subclause_gaps(parent_id: str, parent_text: str, parent_fns: list[dict], scls: list[dict]) -> None:
+        letters: list[tuple[int, dict]] = []
+        for scl in scls:
+            m = re.match(r"^\(([a-z])\)$", (scl.get("label") or "").strip())
+            if not m:
+                continue
+            scl_txt = scl.get("text", "")
+            # Ignore cross-reference split artifacts (e.g. "sub-clauses (d) and (e) of the said clause")
+            if re.match(r"^\([a-z]\)\s+(?:and\b|of\s+(?:the\s+said\s+clause|clause\b))", scl_txt, re.I):
+                continue
+            letters.append((ord(m.group(1)) - ord("a"), scl))
+        if not letters:
+            return
+        if letters[0][0] > 0:
+            first_scl = letters[0][1]
+            # Check if (a) is inline in parent_text (e.g. "(2)(a)")
+            has_inline_a = bool(re.search(r"\(\d+\)\s*\(a\)", parent_text))
+            if not has_inline_a and not is_omission_marked(parent_text, parent_fns) and not is_omission_marked(first_scl.get("text", ""), first_scl.get("footnotes", [])):
+                for k in range(0, letters[0][0]):
+                    recomputed.add(("designationGap", parent_id, f"{parent_id}/scl/{chr(97 + k)}"))
+        for i in range(len(letters) - 1):
+            n1, s1 = letters[i]
+            n2, s2 = letters[i + 1]
+            if n2 - n1 > 1:
+                if is_omission_marked(parent_text, parent_fns) or is_omission_marked(s1.get("text", ""), s1.get("footnotes", [])) or is_omission_marked(s2.get("text", ""), s2.get("footnotes", [])):
+                    continue
+                for k in range(n1 + 1, n2):
+                    recomputed.add(("designationGap", parent_id, f"{parent_id}/scl/{chr(97 + k)}"))
+
+    check_duplicate_siblings("constitution", ast["articles"], key_field="article")
+    check_duplicate_siblings("constitution", ast["parts"], key_field="id")
+    check_duplicate_siblings("constitution", ast["schedules"], key_field="id")
+
+    art_nums: list[tuple[int, dict]] = []
+    for a in ast["articles"]:
+        m = re.match(r"^(\d+)$", a.get("article", ""))
+        if m:
+            art_nums.append((int(m.group(1)), a))
+    art_nums.sort(key=lambda x: x[0])
+    for i in range(len(art_nums) - 1):
+        n1, a1 = art_nums[i]
+        n2, a2 = art_nums[i + 1]
+        if n2 - n1 > 1:
+            if is_omission_marked(a1.get("operative_text", ""), a1.get("own_footnotes", [])) or is_omission_marked(a2.get("operative_text", ""), a2.get("own_footnotes", [])):
+                continue
+            for k in range(n1 + 1, n2):
+                recomputed.add(("designationGap", "constitution", f"art/{k}"))
+
+    for a in ast["articles"]:
+        aid = a["id"]
+        if a["status"] in ("omitted", "repealed"):
             continue
-        fk = re.search(r"faultKind := \.(\w+)", line).group(1)
-        src_m = re.search(r'\.(?:danglingTarget|inactiveTarget|missingSubdiv|levelMismatch)\s+"([^"]+)"\s+"([^"]+)"(?:\s+"([^"]+)")?', line)
-        if src_m:
-            src = src_m.group(1)
-            # For missingSubdiv, arg2 is parent and arg3 is missing_child
-            if "missingSubdiv" in line:
-                tgt = src_m.group(3)
-            else:
-                tgt = src_m.group(2)
-            lean_triples.add((fk, src, tgt))
+        cls = a["subdivisions"]["clauses"]
+        check_duplicate_siblings(aid, cls)
+        check_duplicate_siblings(aid, a["subdivisions"]["sub_clauses"])
+        check_subclause_gaps(aid, a.get("operative_text", ""), a.get("own_footnotes", []), a["subdivisions"]["sub_clauses"])
+
+        cl_nums: list[tuple[int, dict]] = []
+        for cl in cls:
+            check_duplicate_siblings(cl["id"], cl["sub_clauses"])
+            check_duplicate_siblings(cl["id"], cl.get("items", []))
+            check_subclause_gaps(cl["id"], cl.get("text", ""), cl.get("footnotes", []), cl["sub_clauses"])
+            for scl in cl["sub_clauses"]:
+                check_duplicate_siblings(scl["id"], scl.get("items", []))
+            m = re.match(r"^\((\d+)\)$", (cl.get("label") or "").strip())
+            if m:
+                cl_nums.append((int(m.group(1)), cl))
+
+        if cl_nums:
+            if cl_nums[0][0] > 1:
+                first_cl = cl_nums[0][1]
+                for k in range(1, cl_nums[0][0]):
+                    if k == 1 and has_unlabelled_first_clause(a):
+                        continue
+                    if is_omission_marked(a.get("operative_text", ""), a.get("own_footnotes", [])) or is_omission_marked(first_cl.get("text", ""), first_cl.get("footnotes", [])):
+                        continue
+                    recomputed.add(("designationGap", aid, f"{aid}/cl/{k}"))
+            for i in range(len(cl_nums) - 1):
+                n1, c1 = cl_nums[i]
+                n2, c2 = cl_nums[i + 1]
+                if n2 - n1 > 1:
+                    if is_omission_marked(a.get("operative_text", ""), a.get("own_footnotes", [])) or is_omission_marked(c1.get("text", ""), c1.get("footnotes", [])) or is_omission_marked(c2.get("text", ""), c2.get("footnotes", [])):
+                        continue
+                    for k in range(n1 + 1, n2):
+                        recomputed.add(("designationGap", aid, f"{aid}/cl/{k}"))
+
+    # 3. Parse ProvedFaults.lean directly to compare against Lean's kernel-proved list
+    lean_triples = parse_lean_faults(PROVED_FAULTS_LEAN.read_text())
 
     matched = len(lean_triples & recomputed)
     only_lean = sorted(lean_triples - recomputed)
     only_cleanroom = sorted(recomputed - lean_triples)
     agreement_pct = round(100.0 * matched / len(lean_triples), 2) if lean_triples else 100.0
 
+    all_kinds = sorted({k for k, _, _ in lean_triples} | {k for k, _, _ in recomputed})
+    counts_by_kind = {
+        kind: {
+            "lean": sum(1 for k, _, _ in lean_triples if k == kind),
+            "cleanroom": sum(1 for k, _, _ in recomputed if k == kind),
+            "matched": sum(1 for k, _, _ in (lean_triples & recomputed) if k == kind),
+        }
+        for kind in all_kinds
+    }
+
     report = {
         "lean_kernel_faults_count": len(lean_triples),
         "cleanroom_recomputed_count": len(recomputed),
         "exact_matches": matched,
         "agreement_pct": agreement_pct,
+        "counts_by_kind": counts_by_kind,
         "only_in_lean": only_lean,
         "only_in_cleanroom": only_cleanroom,
-        "gate_passed": agreement_pct >= 99.0 and len(only_lean) == 0 and len(only_cleanroom) == 0,
+        "gate_passed": len(only_lean) == 0 and len(only_cleanroom) == 0,
     }
     (NORM_DIR / "recheck_faults_report.json").write_text(json.dumps(report, indent=2))
     print("Clean-room Proved Faults Re-Check:", json.dumps(report, indent=2))
-    assert report["gate_passed"], "Clean-room recheck discrepancy detected!"
+    if not report["gate_passed"]:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

@@ -3,6 +3,23 @@
   "cleanroom_recomputed_count": 15,
   "exact_matches": 15,
   "agreement_pct": 100.0,
+  "counts_by_kind": {
+    "inactiveRef": {
+      "lean": 12,
+      "cleanroom": 12,
+      "matched": 12
+    },
+    "levelSlip": {
+      "lean": 2,
+      "cleanroom": 2,
+      "matched": 2
+    },
+    "missingSubdivision": {
+      "lean": 1,
+      "cleanroom": 1,
+      "matched": 1
+    }
+  },
   "only_in_lean": [],
   "only_in_cleanroom": [],
   "gate_passed": true
