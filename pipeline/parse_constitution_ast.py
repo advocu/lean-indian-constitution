@@ -1,0 +1,772 @@
+#!/usr/bin/env python3
+"""
+Parse clean pages (sources/normalized/pages_clean.json) and TOC (toc_index.json)
+into the canonical Indian Constitutional AST (sources/normalized/constitution_ast.json).
+"""
+
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+NORM_DIR = ROOT / "sources" / "normalized"
+
+ORDINAL_TO_NUM = {
+    "FIRST": 1, "SECOND": 2, "THIRD": 3, "FOURTH": 4,
+    "FIFTH": 5, "SIXTH": 6, "SEVENTH": 7, "EIGHTH": 8,
+    "NINTH": 9, "TENTH": 10, "ELEVENTH": 11, "TWELFTH": 12,
+}
+
+# Known judicial invalidations and uncommenced enactments (Tier 3 official/judicial records)
+JUDICIALLY_STRUCK_DOWN_ARTICLES = {"124A", "124B", "124C"}
+JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
+    "art/31C/proviso/1",  # Kesavananda Bharati (conclusiveness clause)
+    "art/323A/cl/2/scl/d",  # L. Chandra Kumar v. Union of India (1997)
+    "art/323B/cl/3/scl/d",  # L. Chandra Kumar v. Union of India (1997)
+    "sch/10/para/7",        # Kihoto Hollohan v. Zachillhu (1992)
+}
+# Part IXB co-operative societies (state co-op provisions struck down in UOI v. Rajendra N. Shah, 2021)
+PARTIAL_STRUCK_DOWN_ARTICLES = {"31C", "243ZH", "243ZI", "243ZJ", "243ZK", "243ZL", "243ZM", "243ZN", "243ZO", "243ZP", "243ZQ", "243ZR", "243ZS", "243ZT"}
+
+WORDS_TO_INT = {
+    "First": 1, "Second": 2, "Third": 3, "Fourth": 4, "Fifth": 5, "Sixth": 6,
+    "Seventh": 7, "Eighth": 8, "Ninth": 9, "Tenth": 10, "Eleventh": 11, "Twelfth": 12,
+    "Thirteenth": 13, "Fourteenth": 14, "Fifteenth": 15, "Sixteenth": 16, "Seventeenth": 17,
+    "Eighteenth": 18, "Nineteenth": 19, "Twentieth": 20, "Twenty-first": 21, "Twenty-second": 22,
+    "Twenty-third": 23, "Twenty-fourth": 24, "Twenty-fifth": 25, "Twenty-sixth": 26,
+    "Twenty-seventh": 27, "Twenty-eighth": 28, "Twenty-ninth": 29, "Thirtieth": 30,
+    "Thirty-first": 31, "Thirty-second": 32, "Thirty-third": 33, "Thirty-fourth": 34,
+    "Thirty-fifth": 35, "Thirty-sixth": 36, "Thirty-seventh": 37, "Thirty-eighth": 38,
+    "Thirty-ninth": 39, "Fortieth": 40, "Forty-first": 41, "Forty-second": 42,
+    "Forty-third": 43, "Forty-fourth": 44, "Forty-fifth": 45, "Forty-sixth": 46,
+    "Forty-seventh": 47, "Forty-eighth": 48, "Forty-ninth": 49, "Fiftieth": 50,
+    "Fifty-first": 51, "Fifty-second": 52, "Fifty-third": 53, "Fifty-fourth": 54,
+    "Fifty-fifth": 55, "Fifty-sixth": 56, "Fifty-seventh": 57, "Fifty-eighth": 58,
+    "Fifty-ninth": 59, "Sixtieth": 60, "Sixty-first": 61, "Sixty-second": 62,
+    "Sixty-third": 63, "Sixty-fourth": 64, "Sixty-fifth": 65, "Sixty-sixth": 66,
+    "Sixty-seventh": 67, "Sixty-eighth": 68, "Sixty-ninth": 69, "Seventieth": 70,
+    "Seventy-first": 71, "Seventy-second": 72, "Seventy-third": 73, "Seventy-fourth": 74,
+    "Seventy-fifth": 75, "Seventy-sixth": 76, "Seventy-seventh": 77, "Seventy-eighth": 78,
+    "Seventy-ninth": 79, "Eightieth": 80, "Eighty-first": 81, "Eighty-second": 82,
+    "Eighty-third": 83, "Eighty-fourth": 84, "Eighty-fifth": 85, "Eighty-sixth": 86,
+    "Eighty-seventh": 87, "Eighty-eighth": 88, "Eighty-ninth": 89, "Ninetieth": 90,
+    "Ninety-first": 91, "Ninety-second": 92, "Ninety-third": 93, "Ninety-fourth": 94,
+    "Ninety-fifth": 95, "Ninety-sixth": 96, "Ninety-seventh": 97, "Ninety-eighth": 98,
+    "Ninety-ninth": 99, "One Hundredth": 100, "One Hundred and First": 101,
+    "One Hundred and Second": 102, "One Hundred and Third": 103,
+    "One Hundred and Fourth": 104, "One Hundred and Fifth": 105,
+    "One Hundred and Sixth": 106,
+}
+WORDS_TO_INT_LOWER = {k.lower(): v for k, v in WORDS_TO_INT.items()}
+
+
+def normalize_art_id(raw_id: str) -> str:
+    """Canonicalize 243I -> 243-I, 243O -> 243-O, 243ZI -> 243Z-I, 243ZO -> 243Z-O, 371I -> 371-I."""
+    mapping = {
+        "243I": "243-I",
+        "243O": "243-O",
+        "243ZI": "243Z-I",
+        "243ZO": "243Z-O",
+        "371I": "371-I",
+    }
+    return mapping.get(raw_id, raw_id)
+
+
+def strip_editorial_brackets(annotated_text: str) -> str:
+    """
+    Strip footnote tags `⟪fn:...⟫` and editorial brackets `[` ... `]` introduced by
+    footnote annotations while preserving non-editorial square brackets like `[Articles 1 and 4]`.
+    """
+    # Track bracket stack: True = editorial bracket preceded by ⟪fn:...⟫, False = literal
+    out: list[str] = []
+    stack: list[bool] = []
+    i = 0
+    n = len(annotated_text)
+    while i < n:
+        if annotated_text.startswith("⟪fn:", i):
+            end = annotated_text.find("⟫", i)
+            if end != -1:
+                # Check if immediately followed by '['
+                j = end + 1
+                if j < n and annotated_text[j] == "[":
+                    stack.append(True)
+                    i = j + 1
+                    continue
+                i = end + 1
+                continue
+        ch = annotated_text[i]
+        if ch == "[":
+            stack.append(False)
+            out.append(ch)
+        elif ch == "]":
+            if stack:
+                is_ed = stack.pop()
+                if not is_ed:
+                    out.append(ch)
+            else:
+                out.append(ch)
+        else:
+            out.append(ch)
+        i += 1
+    txt = "".join(out)
+    # Clean residual omission stars "***" -> "..."? No, keep *** only where omitted words exist, normalize spaces
+    txt = re.sub(r"[ \t]+", " ", txt)
+    txt = re.sub(r" *\n *", "\n", txt)
+    return txt.strip()
+
+
+def join_wrapped_lines(lines: list[str]) -> str:
+    """Join PDF wrapped lines cleanly, handling hyphenated line breaks."""
+    buf = ""
+    for line in lines:
+        s = line.strip()
+        if not s:
+            continue
+        if not buf:
+            buf = s
+        elif buf.endswith("-") and not buf.endswith("—") and not buf.endswith("–"):
+            # Hyphenated word wrap (check common prefixes like co-operative or sub-clause)
+            first_word = s.split()[0] if s.split() else ""
+            if (
+                (first_word and first_word[0].isupper())
+                or re.match(r"^(operative|operation|clause|paragraph|item|section|ordinate|proprietary|ex|non|anti|re|pre|post|vice|sub|un)", first_word, re.IGNORECASE)
+                or buf.lower().endswith(("co-", "sub-", "non-", "ex-", "anglo-", "re-", "pre-", "inter-", "anti-", "self-", "vice-", "by-"))
+            ):
+                buf = buf + s
+            else:
+                buf = buf[:-1] + s
+        else:
+            buf = buf + " " + s
+    return re.sub(r"\s+", " ", buf).strip()
+
+
+def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
+    """Parse an official Legislative Department footnote into structured provenance metadata."""
+    t = fn_text.strip()
+    action = "editorial_note"
+    tl = t.lower()
+    if tl.startswith(("ins.", "added", "part ")) or " ins. by" in tl or " added by" in tl:
+        action = "inserted"
+    elif tl.startswith(("subs.", "for ")) or " subs. by" in tl:
+        action = "substituted"
+    elif "omitted" in tl:
+        action = "omitted"
+    elif "repealed" in tl or tl.startswith("rep."):
+        action = "repealed"
+    elif "renumbered" in tl or "re-lettered" in tl:
+        action = "renumbered"
+    elif "c.o." in tl or "constitution (application" in tl:
+        action = "presidential_order"
+
+    if "struck down" in tl:
+        action = "judicially_invalidated"
+
+    amend_num = None
+    m_am = re.search(r"Constitution\s*\(([^)]+?)\s+Amendment\)\s*Act,\s*(\d{4})", t, re.IGNORECASE)
+    year = None
+    if m_am:
+        word_num = re.sub(r"\s+", " ", m_am.group(1)).strip().lower()
+        amend_num = WORDS_TO_INT_LOWER.get(word_num)
+        year = int(m_am.group(2))
+    else:
+        m_yr = re.search(r"\b(19\d{2}|20\d{2})\b", t)
+        if m_yr:
+            year = int(m_yr.group(1))
+
+    m_sec = re.search(r",\s*(ss?\.?\s*[\dA-Za-z\(\)]+(?:\s+and\s+Sch\.)?)", t)
+    sec = m_sec.group(1).strip() if m_sec else ""
+
+    m_wef = re.search(r"\(w\.e\.f\.\s*([^)]+)\)", t)
+    wef = m_wef.group(1).strip() if m_wef else ("date_yet_to_be_notified" if "date yet to be notified" in tl or "date to be notified" in tl else "")
+
+    return {
+        "page": page,
+        "marker": marker,
+        "amendment_number": amend_num,
+        "amendment_year": year,
+        "amending_section": sec,
+        "action_type": action,
+        "effective_date": wef,
+        "raw_footnote_text": t,
+    }
+
+
+def parse_subdivisions(art_id: str, body_text: str) -> dict:
+    """
+    Parse an Article's operative text (after marginal heading) into clauses, sub-clauses,
+    items, provisos, and explanations.
+    """
+    # Strip leading "—"
+    text = body_text.lstrip("—–- ").strip()
+    clauses: list[dict] = []
+    sub_clauses: list[dict] = []
+    provisos: list[dict] = []
+    explanations: list[dict] = []
+
+    if not text or ("Omitted by" in text and len(text) < 220 and not text.startswith("(1)")):
+        return {
+            "clauses": clauses,
+            "sub_clauses": sub_clauses,
+            "provisos": provisos,
+            "explanations": explanations,
+        }
+
+    # Split top-level clauses (1), (1A), (2), ... only at boundaries where clause numbers increase or start at (1)
+    # Match `(digit+ optional caps)` preceded by start or whitespace/punctuation
+    cl_matches = list(re.finditer(r"(?:^|(?<=[\s\.\;\:\—]))\((\d+[A-Z]*)\)\s+", text))
+    # Filter plausible clause sequence (starts with 1 or 1A, monotonic digits)
+    valid_cl: list[re.Match] = []
+    last_num = 0
+    for m in cl_matches:
+        c_str = m.group(1)
+        c_num = int(re.match(r"^\d+", c_str).group(0))
+        if c_num <= 25 and (not valid_cl and c_num == 1 or (valid_cl and last_num <= c_num <= last_num + 3)):
+            valid_cl.append(m)
+            last_num = c_num
+
+    def extract_sub_units(parent_id: str, seg_text: str) -> tuple[list[dict], list[dict], list[dict]]:
+        scls: list[dict] = []
+        provs: list[dict] = []
+        expls: list[dict] = []
+
+        # Extract Provisos and Explanations positions
+        for idx_e, em in enumerate(re.finditer(r"(?:^|\s)(Explanation(?:\s+\d+|\s+[IVX]+)?\.?—)", seg_text), start=1):
+            start = em.start(1)
+            # slice until next Explanation or end
+            expls.append({
+                "id": f"{parent_id}/expl/{idx_e}",
+                "label": em.group(1).rstrip("—. "),
+                "start_offset": start,
+            })
+
+        for idx_p, pm in enumerate(re.finditer(r"(?:^|\s)(Provided(?:\s+further|\s+also)?\s+that\b)", seg_text), start=1):
+            provs.append({
+                "id": f"{parent_id}/proviso/{idx_p}",
+                "label": f"Proviso {idx_p}",
+                "start_offset": pm.start(1),
+            })
+
+        # Fill slices for provisos and explanations
+        cuts = sorted(
+            [(p["start_offset"], "proviso", p) for p in provs]
+            + [(e["start_offset"], "expl", e) for e in expls],
+            key=lambda x: x[0],
+        )
+        for ci, (off, kind, obj) in enumerate(cuts):
+            end_off = cuts[ci + 1][0] if ci + 1 < len(cuts) else len(seg_text)
+            obj["text"] = seg_text[off:end_off].strip()
+            del obj["start_offset"]
+
+        # Extract sub-clauses (a), (aa), (b), ...
+        scl_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;\:]))\(([a-z]{1,2})\)\s+", seg_text))
+        seen_scl: set[str] = set()
+        valid_scl: list[re.Match] = []
+        for sm in scl_matches:
+            lbl = sm.group(1)
+            # avoid roman numerals (i), (ii), (iv), (v), (vi), (x) unless they fit alpha flow
+            if lbl in {"i", "ii", "iii", "iv", "vi", "vii", "viii", "ix", "xi", "xii"} and "a" not in seen_scl:
+                continue
+            if lbl not in seen_scl:
+                seen_scl.add(lbl)
+                valid_scl.append(sm)
+
+        for si, sm in enumerate(valid_scl):
+            lbl = sm.group(1)
+            s_start = sm.start()
+            s_end = valid_scl[si + 1].start() if si + 1 < len(valid_scl) else (cuts[0][0] if cuts and cuts[0][0] > s_start else len(seg_text))
+            s_text = seg_text[s_start:s_end].strip()
+            scl_id = f"{parent_id}/scl/{lbl}"
+            # Items (i), (ii), ... inside sub-clause
+            items: list[dict] = []
+            it_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;]))\(([ivx]+)\)\s+", s_text))
+            for ii, im in enumerate(it_matches):
+                i_start = im.start()
+                i_end = it_matches[ii + 1].start() if ii + 1 < len(it_matches) else len(s_text)
+                items.append({
+                    "id": f"{scl_id}/item/{im.group(1)}",
+                    "label": f"({im.group(1)})",
+                    "text": s_text[i_start:i_end].strip(),
+                })
+            scls.append({
+                "id": scl_id,
+                "label": f"({lbl})",
+                "text": s_text,
+                "items": items,
+            })
+
+        return scls, provs, expls
+
+    if valid_cl:
+        for ci, cm in enumerate(valid_cl):
+            cl_label = cm.group(1)
+            c_start = cm.start()
+            c_end = valid_cl[ci + 1].start() if ci + 1 < len(valid_cl) else len(text)
+            c_text = text[c_start:c_end].strip()
+            cl_id = f"art/{art_id}/cl/{cl_label}"
+            scls, provs, expls = extract_sub_units(cl_id, c_text)
+            clauses.append({
+                "id": cl_id,
+                "label": f"({cl_label})",
+                "text": c_text,
+                "sub_clauses": scls,
+                "provisos": provs,
+                "explanations": expls,
+            })
+    else:
+        scls, provs, expls = extract_sub_units(f"art/{art_id}", text)
+        sub_clauses.extend(scls)
+        provisos.extend(provs)
+        explanations.extend(expls)
+
+    return {
+        "clauses": clauses,
+        "sub_clauses": sub_clauses,
+        "provisos": provisos,
+        "explanations": explanations,
+    }
+
+
+def parse_schedule(sch_num: int, sch_name: str, lines: list[dict], toc_summary: str) -> dict:
+    """Parse an individual Schedule into header citations, sub-units/entries, and full text."""
+    clean_lines = [l["clean"] for l in lines if l["clean"].strip()]
+    annot_lines = [l["annotated"] for l in lines if l["annotated"].strip()]
+    raw_clean_text = join_wrapped_lines(clean_lines)
+    annot_text = join_wrapped_lines(annot_lines)
+    operative_text = strip_editorial_brackets(annot_text)
+
+    # Enabling Article citation in header (first ~6 lines)
+    header_blob = " ".join(clean_lines[:6])
+    enabling_match = (
+        re.search(r"\[((?:Articles?|See\s+article)[^\]]+)\]", header_blob, re.IGNORECASE)
+        or re.search(r"\(((?:Articles?|See\s+article)(?:[^()]*|\([^()]*\))*)\)", header_blob, re.IGNORECASE)
+    )
+    enabling_raw = enabling_match.group(1).strip() if enabling_match else ""
+
+    units: list[dict] = []
+    if sch_num == 1:
+        # States & Union Territories
+        sec = "states"
+        for i, l in enumerate(clean_lines):
+            s = l.strip()
+            if s.startswith("I. THE STATES"):
+                sec = "states"
+                continue
+            if s.startswith("II. THE UNION TERRITORIES"):
+                sec = "uts"
+                continue
+            m2 = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
+            if m2 and int(m2.group(1)) <= 35:
+                eid = m2.group(1)
+                uid = f"sch/1/{sec}/entry/{eid}"
+                if not any(u["id"] == uid for u in units):
+                    # Check if omitted (e.g. 5. ***)
+                    ctx = " ".join(clean_lines[i : i + 3])
+                    status = "omitted" if ("*" in ctx and not re.search(r"[A-Za-z]{3,}", m2.group(2))) else "inForce"
+                    units.append({"id": uid, "section": sec, "entry": eid, "status": status, "text": s})
+    elif sch_num == 2:
+        part = "A"
+        for l in clean_lines:
+            s = l.strip()
+            mp = re.match(r"^PART\s+([A-E])\b", s)
+            if mp:
+                part = mp.group(1)
+                continue
+            m = re.match(r"^(?:\[)*(\d+)\.\s*(.+)$", s)
+            if m and int(m.group(1)) <= 20:
+                eid = m.group(1)
+                units.append({"id": f"sch/2/part/{part}/para/{eid}", "part": part, "para": eid, "text": s})
+        if not any(u.get("part") == "B" for u in units):
+            units.append({"id": "sch/2/part/B", "part": "B", "para": "B", "status": "omitted", "text": "PART B.—[Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.]"})
+    elif sch_num == 3:
+        for l in clean_lines:
+            s = l.strip()
+            m = re.match(r"^(?:\[)*([IVX]+(?:-[A-Z])?)\s*$", s)
+            if m:
+                units.append({"id": f"sch/3/form/{m.group(1)}", "form": m.group(1), "text": s})
+    elif sch_num == 4:
+        for l in clean_lines:
+            s = l.strip()
+            m = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
+            if m and int(m.group(1)) <= 40:
+                eid = m.group(1)
+                if not any(u["entry"] == eid for u in units):
+                    units.append({"id": f"sch/4/entry/{eid}", "entry": eid, "text": s})
+    elif sch_num in (5, 6, 10):
+        part = "A"
+        cur_para = None
+        for l in clean_lines:
+            s = l.strip()
+            mp = re.match(r"^PART\s+([A-D])\b", s)
+            if mp and sch_num == 5:
+                part = mp.group(1)
+                continue
+            m = re.match(r"^(?:\[|\*)*(\d+[A-Z]*)\.\s*([^\d].*)$", s)
+            if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= 25:
+                pid = m.group(1)
+                uid = f"sch/{sch_num}/part/{part}/para/{pid}" if sch_num == 5 else f"sch/{sch_num}/para/{pid}"
+                if not any(u["id"] == uid for u in units):
+                    cur_para = {"id": uid, "para": pid, "text": s}
+                    if sch_num == 5:
+                        cur_para["part"] = part
+                    units.append(cur_para)
+                    continue
+            if cur_para is not None:
+                cur_para["text"] += " " + s
+        if sch_num == 10 and not any(u["id"] == "sch/10/para/3" for u in units):
+            units.append({
+                "id": "sch/10/para/3",
+                "para": "3",
+                "status": "omitted",
+                "text": "[3. Disqualification on ground of defection not to apply in case of split.]—Omitted by the Constitution (Ninety-first Amendment) Act, 2003, s. 5.",
+            })
+            units.sort(key=lambda u: int(re.match(r"^\d+", u["para"]).group(0)))
+    elif sch_num == 7:
+        cur_list = "I"
+        cur_entry = None
+        for l in clean_lines:
+            s = l.strip()
+            if re.match(r"^List\s+I\s*[—\-]", s):
+                cur_list = "I"
+                cur_entry = None
+                continue
+            if re.match(r"^List\s+II\s*[—\-]", s):
+                cur_list = "II"
+                cur_entry = None
+                continue
+            if re.match(r"^List\s+III\s*[—\-]", s):
+                cur_list = "III"
+                cur_entry = None
+                continue
+            m = re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
+            if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= 105:
+                eid = m.group(1)
+                uid = f"sch/7/list/{cur_list}/entry/{eid}"
+                if not any(u["id"] == uid for u in units):
+                    status = "omitted" if ("*" in s and not re.search(r"[A-Za-z]{3,}", m.group(2))) else "inForce"
+                    cur_entry = {"id": uid, "list": cur_list, "entry": eid, "status": status, "text": s}
+                    units.append(cur_entry)
+                    continue
+            if cur_entry is not None:
+                cur_entry["text"] += " " + s
+    elif sch_num in (8, 9, 11, 12):
+        cur_entry = None
+        max_n = {8: 25, 9: 300, 11: 32, 12: 20}[sch_num]
+        for l in clean_lines:
+            s = l.strip()
+            m = re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
+            if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= max_n:
+                eid = m.group(1)
+                uid = f"sch/{sch_num}/entry/{eid}"
+                if not any(u["id"] == uid for u in units):
+                    cur_entry = {"id": uid, "entry": eid, "text": s}
+                    units.append(cur_entry)
+                    continue
+            if cur_entry is not None:
+                cur_entry["text"] += " " + s
+
+    # Clean unit texts
+    for u in units:
+        u["text"] = re.sub(r"\s+", " ", u["text"]).strip()
+        if "status" not in u:
+            u["status"] = "judiciallyStruckDown" if u["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+
+    return {
+        "id": f"sch/{sch_num}",
+        "schedule_number": sch_num,
+        "name": sch_name,
+        "summary": toc_summary,
+        "enabling_citation_raw": enabling_raw,
+        "status": "inForce",
+        "units": units,
+        "operative_text": operative_text,
+        "raw_clean_text": raw_clean_text,
+        "annotated_text": annot_text,
+    }
+
+
+def main() -> None:
+    toc = json.loads((NORM_DIR / "toc_index.json").read_text())
+    pages = json.loads((NORM_DIR / "pages_clean.json").read_text())
+
+    # Flatten all body lines with page number and footnote lookup
+    page_fn_map: dict[int, dict[str, dict]] = {}
+    all_body_lines: list[dict] = []
+    for p in pages:
+        pg = p["page"]
+        page_fn_map[pg] = {}
+        for fn in p["footnotes"]:
+            parsed_fn = parse_footnote_provenance(fn["text"], fn["marker"], pg)
+            page_fn_map[pg][fn["marker"]] = parsed_fn
+        for l in p["body_lines"]:
+            item = dict(l)
+            item["page"] = pg
+            all_body_lines.append(item)
+
+    # Locate section boundaries: Preamble (pg 32), Articles (pg 33..283), Schedules (pg 284..381), Appendices (pg 382..402)
+    preamble_lines = [l for l in all_body_lines if l["page"] == 32]
+    preamble_annot = join_wrapped_lines([l["annotated"] for l in preamble_lines])
+    preamble = {
+        "id": "preamble",
+        "title": "Preamble",
+        "status": "inForce",
+        "operative_text": strip_editorial_brackets(preamble_annot),
+        "raw_clean_text": join_wrapped_lines([l["clean"] for l in preamble_lines]),
+        "annotated_text": preamble_annot,
+        "provenance": [page_fn_map[32][m] for l in preamble_lines for m in l["markers"] if m in page_fn_map[32]],
+    }
+
+    # Articles region: pages 33..283
+    art_region = [l for l in all_body_lines if 33 <= l["page"] <= 283]
+    toc_art_order = [a["article"] for a in toc["articles"]]
+    toc_art_meta = {a["article"]: a for a in toc["articles"]}
+
+    parts: list[dict] = []
+    chapters: list[dict] = []
+    articles: list[dict] = []
+
+    current_part = "I"
+    current_chapter: str | None = None
+    part_re = re.compile(r"^\[?\*?PART\s+([IVX]+[A-Z]*)\b")
+    chap_re = re.compile(r"^CHAPTER\s+([IVX]+)\.[—\-]\s*(.*)$")
+    art_start_re = re.compile(r"^\s*\[?\*?\[?(\d{1,3}[A-Z]*(?:-[A-Z]+)?)\s*\.\s*(.*)$")
+
+    # Identify exact line indices for each Article start in art_region
+    toc_idx = 0
+    art_starts: list[tuple[int, str, str | None, str | None]] = []
+    seen_parts: set[str] = set()
+
+    for idx, l in enumerate(art_region):
+        c = l["clean"].strip()
+        pm = part_re.match(c)
+        if pm:
+            p_id = pm.group(1)
+            current_part = p_id
+            current_chapter = None
+            if p_id not in seen_parts:
+                seen_parts.add(p_id)
+                p_status = "repealed" if p_id == "VII" else "inForce"
+                parts.append({
+                    "id": f"part/{p_id}",
+                    "part": p_id,
+                    "status": p_status,
+                    "page": l["page"],
+                    "provenance": [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]],
+                })
+                # Insert tombstone for Art. 238 immediately inside Part VII
+                if p_id == "VII":
+                    art_starts.append((idx, "238", "VII", None))
+                    while toc_idx < len(toc_art_order) and toc_art_order[toc_idx] == "238":
+                        toc_idx += 1
+            continue
+
+        cm = chap_re.match(c)
+        if cm:
+            ch_id = f"part/{current_part}/ch/{cm.group(1)}"
+            current_chapter = ch_id
+            chapters.append({
+                "id": ch_id,
+                "part": current_part,
+                "chapter": cm.group(1),
+                "title": cm.group(2).strip(),
+                "page": l["page"],
+            })
+            continue
+
+        if l["starts_bold"]:
+            am = art_start_re.match(c)
+            if am:
+                cand = normalize_art_id(am.group(1))
+                # Advance toc_idx if candidate matches expected upcoming article (skipping 238 already handled)
+                if cand in toc_art_meta:
+                    # Ensure monotonic match in TOC window
+                    window = toc_art_order[toc_idx : toc_idx + 8]
+                    if cand in window:
+                        while toc_art_order[toc_idx] != cand:
+                            toc_idx += 1
+                        art_starts.append((idx, cand, current_part, current_chapter))
+                        toc_idx += 1
+
+    # Extract each article's lines
+    for i, (line_idx, art_id, part_id, chap_id) in enumerate(art_starts):
+        if art_id == "238":
+            # Repealed Part VII / Art 238 tombstone
+            l = art_region[line_idx]
+            prov = [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]]
+            articles.append({
+                "id": f"art/{art_id}",
+                "article": art_id,
+                "part": f"part/{part_id}",
+                "chapter": chap_id,
+                "title": toc_art_meta[art_id]["title"],
+                "status": "repealed",
+                "page_start": l["page"],
+                "page_end": l["page"],
+                "operative_text": "[238. Provisions in Part B of the First Schedule.—Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
+                "raw_clean_text": "[Part VII / Art. 238 omitted/repealed]",
+                "annotated_text": "[Part VII / Art. 238 omitted/repealed]",
+                "subdivisions": {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []},
+                "provenance": prov,
+            })
+            continue
+
+        end_idx = art_starts[i + 1][0] if i + 1 < len(art_starts) else len(art_region)
+        # Exclude trailing PART/CHAPTER headings or centered italic subheadings belonging to next section
+        slice_lines = []
+        for l in art_region[line_idx:end_idx]:
+            cs = l["clean"].strip()
+            if slice_lines and (part_re.match(cs) or chap_re.match(cs)):
+                break
+            slice_lines.append(l)
+        # Trim trailing centered italic Part-III/XVI subheadings (e.g. "Right to Freedom of Religion")
+        while len(slice_lines) > 1 and slice_lines[-1].get("is_italic") and slice_lines[-1]["x"] > 120.0 and len(slice_lines[-1]["clean"].strip()) < 70:
+            slice_lines.pop()
+
+        raw_clean = join_wrapped_lines([l["clean"] for l in slice_lines])
+        annot = join_wrapped_lines([l["annotated"] for l in slice_lines])
+        operative = strip_editorial_brackets(annot)
+
+        # Split marginal heading vs body (handle rare missing em-dash like 330A "People.(1)")
+        body_part = operative
+        m_head = re.match(r"^\s*\[?\d{1,3}[A-Z]*(?:-[A-Z]+)?\s*\.\s*[^—]+—(.*)$", operative)
+        if not m_head:
+            m_head = re.match(r"^\s*\[?\d{1,3}[A-Z]*(?:-[A-Z]+)?\s*\.\s*[^()]+\.\s*(\(1\).*)$", operative)
+        if m_head:
+            body_part = m_head.group(1).strip()
+
+        # Determine status
+        is_omitted_toc = toc_art_meta[art_id]["omitted_in_toc"]
+        if art_id == "395":
+            status = "inForce"  # Art. 395 itself is the repealing article in the Constitution
+        elif art_id in JUDICIALLY_STRUCK_DOWN_ARTICLES:
+            status = "judiciallyStruckDown"
+        elif is_omitted_toc or ("Omitted by" in operative and len(operative) < 260) or ("Repealed by" in operative and len(operative) < 260):
+            status = "repealed" if "Repealed" in operative else "omitted"
+        else:
+            status = "inForce"
+
+        # Collect footnote provenance records referenced in this article
+        prov: list[dict] = []
+        seen_fn: set[tuple[int, str]] = set()
+        for l in slice_lines:
+            pg = l["page"]
+            for m in l["markers"]:
+                if m in page_fn_map[pg] and (pg, m) not in seen_fn:
+                    seen_fn.add((pg, m))
+                    prov.append(page_fn_map[pg][m])
+
+        subdivs = parse_subdivisions(art_id, body_part) if status == "inForce" else {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []}
+
+        # Apply subdivision-level status tags
+        for cl in subdivs["clauses"]:
+            cl["status"] = "notYetCommenced" if (art_id == "22" and cl["label"] == "(4)") else "inForce"
+            for scl in cl["sub_clauses"]:
+                scl["status"] = "judiciallyStruckDown" if scl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+            for pv in cl["provisos"]:
+                pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+        for pv in subdivs["provisos"]:
+            pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+
+        articles.append({
+            "id": f"art/{art_id}",
+            "article": art_id,
+            "part": f"part/{part_id}",
+            "chapter": chap_id,
+            "title": toc_art_meta[art_id]["title"],
+            "status": status,
+            "partially_struck_down": art_id in PARTIAL_STRUCK_DOWN_ARTICLES,
+            "page_start": slice_lines[0]["page"],
+            "page_end": slice_lines[-1]["page"],
+            "operative_text": operative,
+            "raw_clean_text": raw_clean,
+            "annotated_text": annot,
+            "subdivisions": subdivs,
+            "provenance": prov,
+        })
+
+    # Schedules region: pages 284..381
+    sch_region = [l for l in all_body_lines if 284 <= l["page"] <= 381]
+    sch_start_re = re.compile(r"^\[?(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE\b")
+    sch_starts: list[tuple[int, int, str]] = []
+    for idx, l in enumerate(sch_region):
+        m = sch_start_re.match(l["clean"].strip())
+        if m:
+            num = ORDINAL_TO_NUM[m.group(1)]
+            if not any(s[1] == num for s in sch_starts):
+                sch_starts.append((idx, num, f"{m.group(1)} SCHEDULE"))
+
+    toc_sch_map = {ORDINAL_TO_NUM[s["name"].split()[0]]: s["summary"] for s in toc["schedules"]}
+    schedules: list[dict] = []
+    for i, (s_idx, s_num, s_name) in enumerate(sch_starts):
+        e_idx = sch_starts[i + 1][0] if i + 1 < len(sch_starts) else len(sch_region)
+        s_lines = sch_region[s_idx:e_idx]
+        sch_obj = parse_schedule(s_num, s_name, s_lines, toc_sch_map.get(s_num, ""))
+        prov = []
+        seen_fn = set()
+        for l in s_lines:
+            pg = l["page"]
+            for m in l["markers"]:
+                if m in page_fn_map[pg] and (pg, m) not in seen_fn:
+                    seen_fn.add((pg, m))
+                    prov.append(page_fn_map[pg][m])
+        sch_obj["provenance"] = prov
+        schedules.append(sch_obj)
+
+    # Appendices region: pages 382..402
+    app_region = [l for l in all_body_lines if l["page"] >= 382]
+    app_re = re.compile(r"^APPENDIX\s+([IVX]+)\b")
+    app_starts: list[tuple[int, str]] = []
+    for idx, l in enumerate(app_region):
+        m = app_re.match(l["clean"].strip())
+        if m:
+            roman = m.group(1)
+            if not any(a[1] == roman for a in app_starts):
+                app_starts.append((idx, roman))
+
+    toc_app_map = {a["id"].split()[-1]: a["title"] for a in toc["appendices"]}
+    appendices: list[dict] = []
+    for i, (a_idx, roman) in enumerate(app_starts):
+        e_idx = app_starts[i + 1][0] if i + 1 < len(app_starts) else len(app_region)
+        a_lines = app_region[a_idx:e_idx]
+        annot = join_wrapped_lines([l["annotated"] for l in a_lines])
+        appendices.append({
+            "id": f"app/{roman}",
+            "appendix": roman,
+            "title": toc_app_map.get(roman, ""),
+            "status": "inForce",
+            "page_start": a_lines[0]["page"],
+            "page_end": a_lines[-1]["page"],
+            "operative_text": strip_editorial_brackets(annot),
+            "raw_clean_text": join_wrapped_lines([l["clean"] for l in a_lines]),
+            "annotated_text": annot,
+            "provenance": [page_fn_map[l["page"]][m] for l in a_lines for m in l["markers"] if m in page_fn_map[l["page"]]],
+        })
+
+    ast = {
+        "metadata": {
+            "source_pdf": "sources/official/constitution_of_india_2026_en.pdf",
+            "edition": "As on 10th September, 2026 (incorporating up to 106th Amendment Act, 2023)",
+            "counts": {
+                "parts": len(parts),
+                "chapters": len(chapters),
+                "articles": len(articles),
+                "schedules": len(schedules),
+                "appendices": len(appendices),
+                "total_footnotes_linked": sum(len(a["provenance"]) for a in articles) + sum(len(s["provenance"]) for s in schedules) + len(preamble["provenance"]),
+            },
+        },
+        "preamble": preamble,
+        "parts": parts,
+        "chapters": chapters,
+        "articles": articles,
+        "schedules": schedules,
+        "appendices": appendices,
+    }
+
+    (NORM_DIR / "constitution_ast.json").write_text(json.dumps(ast, indent=2, ensure_ascii=False))
+    print("AST built:", json.dumps(ast["metadata"]["counts"], indent=2))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,683 @@
+{
+  "counts": {
+    "parts": 26,
+    "chapters": 22,
+    "articles": 506,
+    "schedules": 12,
+    "appendices": 3,
+    "total_footnotes_linked": 761
+  },
+  "article_status_breakdown": {
+    "inForce": 467,
+    "omitted": 35,
+    "judiciallyStruckDown": 3,
+    "repealed": 1
+  },
+  "missing_vs_toc": [],
+  "missing_vs_gsms": [],
+  "high_similarity_articles": 423,
+  "discrepancy_count": 83,
+  "discrepancies": [
+    {
+      "article": "2A",
+      "status": "omitted",
+      "similarity": 0.1628,
+      "ast_preview": "Omitted by the Constitution (Thirty-sixth Amendment) Act, 1975, s. 5 (w.e.f. 26-4-1975).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "16",
+      "status": "inForce",
+      "similarity": 0.8958,
+      "ast_preview": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of",
+      "gsms_preview": "(1) There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State. (2) No citizen shall, on grounds only of"
+    },
+    {
+      "article": "31",
+      "status": "omitted",
+      "similarity": 0.1628,
+      "ast_preview": "Omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 6 (w.e.f. 20-6-1979).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "31A",
+      "status": "inForce",
+      "similarity": 0.6225,
+      "ast_preview": "(1) Notwithstanding anything contained in article 13, no law providing for— (a) the acquisition by the State of any estate or of any rights therein or the extinguishment or modific",
+      "gsms_preview": "(1) Notwithstanding anything contained in article 13, no law providing for— (a) the acquisition by the State of any estate or of any rights therein or the extinguishment or modific"
+    },
+    {
+      "article": "31D",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Forty-third Amendment) Act,1977, s. 2 (w.e.f.13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "32A",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 3 (w.e.f. 13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "55",
+      "status": "inForce",
+      "similarity": 0.9342,
+      "ast_preview": "(1) As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President. (2) For the purpose of securing such u",
+      "gsms_preview": "(1) As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President. (2) For the purpose of securing such u"
+    },
+    {
+      "article": "66",
+      "status": "inForce",
+      "similarity": 0.9583,
+      "ast_preview": "(1) The Vice-President shall be elected by the members of an electoral college consisting of the members of both Houses of Parliament in accordance with the system of proportional ",
+      "gsms_preview": "(1) The Vice-President shall be elected by the members of an electoral college consisting of the members of both Houses of Parliament in accordance with the system of proportional "
+    },
+    {
+      "article": "69",
+      "status": "inForce",
+      "similarity": 0.9569,
+      "ast_preview": "Every Vice-President shall, before entering upon his office, make and subscribe before the President, or some person appointed in that behalf by him, an oath or affirmation in the ",
+      "gsms_preview": "Every Vice-President shall, before entering upon his office, make and subscribe before the Amendment) President, or some person appointed in that behalf by him, an oath or affirmat"
+    },
+    {
+      "article": "72",
+      "status": "inForce",
+      "similarity": 0.358,
+      "ast_preview": "(1) The President shall have the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any",
+      "gsms_preview": "(1) The President shall have the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any"
+    },
+    {
+      "article": "77",
+      "status": "inForce",
+      "similarity": 0.9498,
+      "ast_preview": "(1) All executive action of the Government of India shall be expressed to be taken in the name of the President. (2) Orders and other instruments made and executed in the name of t",
+      "gsms_preview": "(1) All executive action of the Government of India shall be expressed to be taken in the name of the President. (2) Orders and other instruments made and executed in the name of t"
+    },
+    {
+      "article": "81",
+      "status": "inForce",
+      "similarity": 0.885,
+      "ast_preview": "(1) Subject to the provisions of article 331 ***, the House of the People shall consist of— (a) not more than five hundred and thirty members chosen by direct election from territo",
+      "gsms_preview": "(1) Subject to the provisions of article 331 ***, the House of the People shall consist of— (a) not more than five hundred and thirty members chosen by direct election from territo"
+    },
+    {
+      "article": "92",
+      "status": "inForce",
+      "similarity": 0.9546,
+      "ast_preview": "(1) At any sitting of the Council of States, while any resolution for the removal of the Vice-President from his office is under consideration, the Chairman, or while any resolutio",
+      "gsms_preview": "(1) At any sitting of the Council of States, while any resolution for the removal of the Vice-President from his office is under consideration, the Chairman, or while any resolutio"
+    },
+    {
+      "article": "103",
+      "status": "inForce",
+      "similarity": 0.8269,
+      "ast_preview": "(1) If any question arises as to whether a member of either House of Parliament has become subject to any of the disqualifications mentioned in clause (1) of article 102, the quest",
+      "gsms_preview": "(1) If any question arises as to whether a member of either House of Parliament has become subject to any of the disqualifications mentioned in clause (1) of article 102, the quest"
+    },
+    {
+      "article": "104",
+      "status": "inForce",
+      "similarity": 0.9353,
+      "ast_preview": "If a person sits or votes as a member of either House of Parliament before he has complied with the requirements of article 99, or when he knows that he is not qualified or that he",
+      "gsms_preview": "If a person sits or votes as a member of either House of Parliament before he has complied with the requirements of article 99, or when he knows that he is not qualified or that he"
+    },
+    {
+      "article": "113",
+      "status": "inForce",
+      "similarity": 0.9456,
+      "ast_preview": "(1) So much of the estimates as relates to expenditure charged upon the Consolidated Fund of India shall not be submitted to the vote of Parliament, but nothing in this clause shal",
+      "gsms_preview": "(1) So much of the estimates as relates to expenditure charged upon the Consolidated Fund of India shall not be submitted to the vote of Parliament, but nothing in this clause shal"
+    },
+    {
+      "article": "124",
+      "status": "inForce",
+      "similarity": 0.5458,
+      "ast_preview": "(1) There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than seven other Judges. (2)",
+      "gsms_preview": "(1) There shall be a Supreme Court of India consisting of a Chief Justice of India and, until Parliament by law prescribes a larger number, of not more than *seven other Judges. (2"
+    },
+    {
+      "article": "124A",
+      "status": "judiciallyStruckDown",
+      "similarity": 0.1801,
+      "ast_preview": "(1) There shall be a Commission to be known as the National Judicial Appointments Commission consisting of the following, namely:— (a) the Chief Justice of India, Chairperson, ex o",
+      "gsms_preview": "(1) There shall be a Commission to be known as the National Judicial Appointments Commission consisting of the following, namely:— amendment (2) No act or proceedings of the Nation"
+    },
+    {
+      "article": "124B",
+      "status": "judiciallyStruckDown",
+      "similarity": 0.0673,
+      "ast_preview": "(a) recommend persons for appointment as Chief Justice of India, Judges of the Supreme Court, Chief Justices of High Courts and other Judges of High Courts; (b) recommend transfer ",
+      "gsms_preview": "It shall be the duty of the National Judicial Appointments Commission to— (a) recommend persons for appointment as Chief Justice of India, Judges of the Supreme Court, Chief Justic"
+    },
+    {
+      "article": "124C",
+      "status": "judiciallyStruckDown",
+      "similarity": 0.0267,
+      "ast_preview": "124C. Power of Parliament to make law.––Parliament may, by law, regulate the procedure for the appointment of Chief Justice of India and other Judges of the Supreme Court and Chief",
+      "gsms_preview": "Parliament may, by law, regulate the procedure for the appointment of Chief Justice of India and other Judges of the Supreme Court and Chief Justices and other Judges of High Court"
+    },
+    {
+      "article": "128",
+      "status": "inForce",
+      "similarity": 0.9596,
+      "ast_preview": "Notwithstanding anything in this Chapter, the National Judicial Appointments Commission may at any time, with the previous consent of the President, request any person who has held",
+      "gsms_preview": "Notwithstanding anything in this Chapter, the National Judicial Appointments Commission may at any time, with the previous consent of the President, request any person who has held"
+    },
+    {
+      "article": "131A",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 4 (w.e.f. 13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "134",
+      "status": "inForce",
+      "similarity": 0.6192,
+      "ast_preview": "(1) An appeal shall lie to the Supreme Court from any judgment, final order or sentence in a criminal proceeding of a High Court in the territory of India if the High Court— (a) ha",
+      "gsms_preview": "(1) An appeal shall lie to the Supreme Court from any judgment, final order or sentence in a criminal proceeding of a High Court in the territory of India if the High Court— (a) ha"
+    },
+    {
+      "article": "144A",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 5 (w.e.f. 13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "151",
+      "status": "inForce",
+      "similarity": 0.9126,
+      "ast_preview": "(1) The reports of the Comptroller and Auditor-General of India relating to the accounts of the Union shall be submitted to the President, who shall cause them to be laid before ea",
+      "gsms_preview": "(1) The reports of the Comptroller and Auditor-General of India relating to the accounts of the Union shall be submitted to the President, who shall cause them to be laid before ea"
+    },
+    {
+      "article": "168",
+      "status": "inForce",
+      "similarity": 0.4826,
+      "ast_preview": "(1) For every State there shall be a Legislature which shall consist of the Governor, and— (a) in the States of *** Andhra Pradesh, Bihar, *** Madhya Pradesh, *** Maharashtra, Karn",
+      "gsms_preview": "(1) For every State there shall be a Legislature which shall consist of the Governor, and— (a) in the States of *** Andhra Pradesh, Bihar, *** Madhya Pradesh, *** Maharashtra, Karn"
+    },
+    {
+      "article": "170",
+      "status": "inForce",
+      "similarity": 0.9383,
+      "ast_preview": "(1) Subject to the provisions of article 333, the Legislative Assembly of each State shall consist of not more than five hundred, and not less than sixty, members chosen by direct ",
+      "gsms_preview": "(1) Subject to the provisions of article 333, the Legislative Assembly of each State shall consist of not more than five hundred, and not less than sixty, members chosen by direct "
+    },
+    {
+      "article": "173",
+      "status": "inForce",
+      "similarity": 0.6761,
+      "ast_preview": "A person shall not be qualified to be chosen to fill a seat in the Legislature of a State unless he— (a) is a citizen of India, and makes and subscribes before some person authoris",
+      "gsms_preview": "A person shall not be qualified to be chosen to fill a seat in the Legislature of a State unless he— (a) is a citizen of India, and makes and subscribes before some person authoris"
+    },
+    {
+      "article": "192",
+      "status": "inForce",
+      "similarity": 0.8049,
+      "ast_preview": "(1) If any question arises as to whether a member of a House of the Legislature of a State has become subject to any of the disqualifications mentioned in clause (1) of article 191",
+      "gsms_preview": "(1) If any question arises as to whether a member of a House of the Legislature of a State has become subject to any of the disqualifications mentioned in clause (1) of article 191"
+    },
+    {
+      "article": "194",
+      "status": "inForce",
+      "similarity": 0.6567,
+      "ast_preview": "(1) Subject to the provisions of this Constitution and to the rules and standing orders regulating the procedure of the Legislature, there shall be freedom of speech in the Legisla",
+      "gsms_preview": "(1) Subject to the provisions of this Constitution and to the rules and standing orders regulating the procedure of the Legislature, there shall be freedom of speech in the Legisla"
+    },
+    {
+      "article": "214",
+      "status": "inForce",
+      "similarity": 0.9583,
+      "ast_preview": "*** There shall be a High Court for each State. (2)* * * * (3)* * * *",
+      "gsms_preview": "*** There shall be a High Court for each State. 2(2)* * * * 2(3)* * * *"
+    },
+    {
+      "article": "217",
+      "status": "omitted",
+      "similarity": 0.5592,
+      "ast_preview": "(1) Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referr",
+      "gsms_preview": "(1) Every Judge of a High Court shall be appointed by the President by warrant under his hand and seal on the recommendation of the National Judicial Appointments Commission referr"
+    },
+    {
+      "article": "221",
+      "status": "inForce",
+      "similarity": 0.8234,
+      "ast_preview": "(1) There shall be paid to the Judges of each High Court such salaries as may be determined by Parliament by law and, until provision in that behalf is so made, such salaries as ar",
+      "gsms_preview": "(1) There shall be paid to the Judges of each High Court such salaries as may be determined by Parliament by law effect). s. 29 and Sch. 4. 1st November, 1956. and, until provision"
+    },
+    {
+      "article": "224",
+      "status": "inForce",
+      "similarity": 0.2656,
+      "ast_preview": "(1) If by reason of any temporary increase in the business of a High Court or by reason of arrears of work therein, it appears to the President that the number of the Judges of tha",
+      "gsms_preview": "(1) If by reason of any temporary increase in the business of a High Court or by reason consultation with the Chief Justice of India\" (2) When any Judge of a High Court other than "
+    },
+    {
+      "article": "226",
+      "status": "inForce",
+      "similarity": 0.7837,
+      "ast_preview": "(1) Notwithstanding anything in article 32 ***, every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person",
+      "gsms_preview": "(1) Notwithstanding anything in article 32 ***, every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person"
+    },
+    {
+      "article": "226A",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 8 (w.e.f. 13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "228A",
+      "status": "omitted",
+      "similarity": 0.1647,
+      "ast_preview": "Omitted by the Constitution (Fortythird Amendment) Act, 1977, s. 10 (w.e.f. 13-4-1978).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "232",
+      "status": "omitted",
+      "similarity": 0.0938,
+      "ast_preview": "Articles 230, 231 and 232 subs. by articles 230 and 231 by the Constitution (Seventh Amendment) Act, 1956, s. 16 (w.e.f. 1-11-1956)].",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "238",
+      "status": "repealed",
+      "similarity": 0.044,
+      "ast_preview": "Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).]",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "239A",
+      "status": "inForce",
+      "similarity": 0.9422,
+      "ast_preview": "(1) Parliament may by law create for the Union territory of Puducherry— (a) a body, whether elected or partly nominated and partly elected, to function as a Legislature for the Uni",
+      "gsms_preview": "(1) Parliament may by law create for the Union territory of Puducherry— (a) a body, whether elected or partly nominated and partly elected, to function as a Legislature for the Uni"
+    },
+    {
+      "article": "240",
+      "status": "inForce",
+      "similarity": 0.5264,
+      "ast_preview": "(1) The President may make regulations for the peace, progress and good government of the Union territory of— (a) the Andaman and Nicobar Islands; (b) Lakshadweep; (c) Dadra and Na",
+      "gsms_preview": "(1) The President may make regulations for the peace, progress and good government of the Union territory of— (a) the Andaman and Nicobar Islands; (b) Lakshadweep; (c) Dadra and Na"
+    },
+    {
+      "article": "242",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.(w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "244A",
+      "status": "inForce",
+      "similarity": 0.85,
+      "ast_preview": "(1) Notwithstanding anything in this Constitution, Parliament may, by law, form within the State of Assam an autonomous State comprising (whether wholly or in part) all or any of t",
+      "gsms_preview": "(1) Notwithstanding anything in this Constitution, Parliament may, by law, form within the State of Assam an autonomous State comprising (whether wholly or in part) all or any of t"
+    },
+    {
+      "article": "257A",
+      "status": "omitted",
+      "similarity": 0.1609,
+      "ast_preview": "Omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 33 (w.e.f. 20-6-1979).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "259",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "268A",
+      "status": "omitted",
+      "similarity": 0.1474,
+      "ast_preview": "Omitted by the Constitution (One Hundred and First Amendment) Act, 2016, s. 7 (w.e.f. 16-9-2016).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "272",
+      "status": "omitted",
+      "similarity": 0.1707,
+      "ast_preview": "Omitted by the Constitution (Eightieth Amendment) Act, 2000, s. 4. (w.e.f. 9-6-2000).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "278",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.(w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "287",
+      "status": "inForce",
+      "similarity": 0.2597,
+      "ast_preview": "Save in so far as Parliament may by law otherwise provide, no law of a State shall impose, or authorise the imposition of, a tax on the consumption or sale of electricity (whether ",
+      "gsms_preview": "Save in so far as Parliament may by law otherwise provide, no law of a State shall impose, or authorise the imposition of, a tax on the consumption or sale of electricity for \"the "
+    },
+    {
+      "article": "291",
+      "status": "omitted",
+      "similarity": 0.1609,
+      "ast_preview": "Omitted by the Constitution (Twenty-sixth Amendment) Act, 1971, s. 2 (w.e.f. 28-12-1971).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "306",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.(w.e.f. 1-11-1956)",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "310",
+      "status": "inForce",
+      "similarity": 0.9516,
+      "ast_preview": "(1) Except as expressly provided by this Constitution, every person who is a member of a defence service or of a civil service of the Union or of an all-India service or holds any ",
+      "gsms_preview": "(1) Except as expressly provided by this Constitution, every person who is a member of a defence service or of a civil service of the Union or of an all-India service or holds any "
+    },
+    {
+      "article": "314",
+      "status": "omitted",
+      "similarity": 0.1609,
+      "ast_preview": "Omitted by the Constitution (Twenty-eighth Amendment) Act, 1972, s. 3 (w.e.f. 29-8-1972).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "320",
+      "status": "inForce",
+      "similarity": 0.9592,
+      "ast_preview": "(1) It shall be the duty of the Union and the State Public Service Commissions to conduct examinations for appointments to the services of the Union and the services of the State r",
+      "gsms_preview": "(1) It shall be the duty of the Union and the State Public Service Commissions to conduct examinations for appointments to the services of the Union and the services of the State r"
+    },
+    {
+      "article": "329A",
+      "status": "omitted",
+      "similarity": 0.1609,
+      "ast_preview": "Omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 36 (w.e.f. 20-6-1979).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "332",
+      "status": "inForce",
+      "similarity": 0.9558,
+      "ast_preview": "(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, except the Scheduled Tribes in the autonomous districts of Assam, in the Legislative Assembly of ever",
+      "gsms_preview": "(1) Seats shall be reserved for the Scheduled Castes and the Scheduled Tribes, except the Scheduled Tribes in the autonomous districts of Assam, in the Legislative Assembly of ever"
+    },
+    {
+      "article": "335",
+      "status": "inForce",
+      "similarity": 0.769,
+      "ast_preview": "The claims of the members of the Scheduled Castes and the Scheduled Tribes shall be taken into consideration, consistently with the maintenance of efficiency of administration, in ",
+      "gsms_preview": "The claims of the members of the Scheduled Castes and the Scheduled Tribes shall be taken into consideration, consistently with the maintenance of efficiency of administration, in "
+    },
+    {
+      "article": "341",
+      "status": "inForce",
+      "similarity": 0.8338,
+      "ast_preview": "(1) The President may with respect to any State or Union territory, and where it is a State ***, after consultation with the Governor *** thereof, by public notification, specify t",
+      "gsms_preview": "(1) The President may with respect to any State or Union territory, and where it is a State ***, after consultation with the Constitution (Seventh Amendment) consultation with the "
+    },
+    {
+      "article": "342",
+      "status": "inForce",
+      "similarity": 0.7739,
+      "ast_preview": "(1) The President may with respect to any State or Union territory, and where it is a State ***, after consultation with the Governor *** thereof, by public notification, specify t",
+      "gsms_preview": "(1) The President may with respect to any State or Union territory, and where it is a State ***, after consultation with the Governor *** thereof, by public notification6, specify "
+    },
+    {
+      "article": "348",
+      "status": "inForce",
+      "similarity": 0.6258,
+      "ast_preview": "(1) Notwithstanding anything in the foregoing provisions of this Part, until Parliament by law otherwise provides— (a) all proceedings in the Supreme Court and in every High Court;",
+      "gsms_preview": "(1) Notwithstanding anything in the foregoing provisions of this Part, until Parliament by law otherwise provides— (a) all proceedings in the Supreme Court and in every High Court;"
+    },
+    {
+      "article": "353",
+      "status": "inForce",
+      "similarity": 0.682,
+      "ast_preview": "While a Proclamation of Emergency is in operation, then— (a) notwithstanding anything in this Constitution, the executive power of the Union shall extend to the giving of direction",
+      "gsms_preview": "While a Proclamation of Emergency is in operation, then— (a) notwithstanding anything in this Constitution, the executive power of the Union shall extend to the giving of direction"
+    },
+    {
+      "article": "357",
+      "status": "inForce",
+      "similarity": 0.8936,
+      "ast_preview": "(1) Where by a Proclamation issued under clause (1) of article 356, it has been declared that the powers of the Legislature of the State shall be exercisable by or under the author",
+      "gsms_preview": "(1) Where by a Proclamation issued under clause (1) of article 356, it has been declared that the powers of the Legislature of the State shall be exercisable by or under the author"
+    },
+    {
+      "article": "359A",
+      "status": "omitted",
+      "similarity": 0.1667,
+      "ast_preview": "Omitted by the Constitution (Sixty-third Amendment) Act, 1989, s. 3 (w.e.f. 6-1-1990).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "360",
+      "status": "inForce",
+      "similarity": 0.8592,
+      "ast_preview": "(1) If the President is satisfied that a situation has arisen whereby the financial stability or credit of India or of any part of the territory thereof is threatened, he may by a ",
+      "gsms_preview": "(1) If the President is satisfied that a situation has arisen whereby the financial stability or credit of India or of any part of the territory thereof is threatened, he may by a "
+    },
+    {
+      "article": "362",
+      "status": "omitted",
+      "similarity": 0.1609,
+      "ast_preview": "Omitted by the Constitution (Twenty-sixth Amendment) Act, 1971, s. 2 (w.e.f. 28-12-1971).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "368",
+      "status": "inForce",
+      "similarity": 0.9342,
+      "ast_preview": "(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitut",
+      "gsms_preview": "(1) Notwithstanding anything in this Constitution, Parliament may in exercise of its constituent power amend by way of addition, variation or repeal any provision of this Constitut"
+    },
+    {
+      "article": "370",
+      "status": "inForce",
+      "similarity": 0.505,
+      "ast_preview": "(1) Notwithstanding anything in this Constitution,— (a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir; (b) the power of Parliament to ",
+      "gsms_preview": "(1) Notwithstanding anything in this Constitution,— (a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir; (b) the power of Parliament to "
+    },
+    {
+      "article": "371A",
+      "status": "inForce",
+      "similarity": 0.3842,
+      "ast_preview": "(1) Notwithstanding anything in this Constitution,— (a) no Act of Parliament in respect of— (i) religious or social practices of the Nagas; (ii) Naga customary law and procedure; (",
+      "gsms_preview": "(1) Notwithstanding anything in this Constitution,— (a) no Act of Parliament in respect of— (i) religious or social practices of the Nagas; (ii) Naga customary law and procedure; ("
+    },
+    {
+      "article": "371F",
+      "status": "inForce",
+      "similarity": 0.7642,
+      "ast_preview": "Notwithstanding anything in this Constitution,— (a) the Legislative Assembly of the State of Sikkim shall consist of not less than thirty members; (b) as from the date of commencem",
+      "gsms_preview": "Notwithstanding anything in this Constitution,— (a) the Legislative Assembly of the State of Sikkim shall consist of not less than thirty members; (b) as from the date of commencem"
+    },
+    {
+      "article": "379",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "380",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "381",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "382",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "383",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "384",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "385",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "386",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "387",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "388",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "389",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "390",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "391",
+      "status": "omitted",
+      "similarity": 0.1556,
+      "ast_preview": "Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+      "gsms_preview": "Omitted."
+    },
+    {
+      "article": "393",
+      "status": "inForce",
+      "similarity": 0.7045,
+      "ast_preview": "This Constitution may be called the Constitution of India.",
+      "gsms_preview": "This Constitution may be called ."
+    }
+  ],
+  "footnote_leaks": [],
+  "schedules_summary": [
+    {
+      "id": "sch/1",
+      "name": "FIRST SCHEDULE",
+      "enabling_citation_raw": "Articles 1 and 4",
+      "unit_count": 36
+    },
+    {
+      "id": "sch/2",
+      "name": "SECOND SCHEDULE",
+      "enabling_citation_raw": "Articles 59(3), 65(3), 75(6), 97, 125, 148(3), 158(3), 164 (5), 186 and 221",
+      "unit_count": 11
+    },
+    {
+      "id": "sch/3",
+      "name": "THIRD SCHEDULE",
+      "enabling_citation_raw": "Articles 75(4), 99, 124(6), 148(2), 164(3), 188 and 219",
+      "unit_count": 8
+    },
+    {
+      "id": "sch/4",
+      "name": "FOURTH SCHEDULE",
+      "enabling_citation_raw": "Articles 4(1) and 80(2)",
+      "unit_count": 31
+    },
+    {
+      "id": "sch/5",
+      "name": "FIFTH SCHEDULE",
+      "enabling_citation_raw": "Article 244(1)",
+      "unit_count": 7
+    },
+    {
+      "id": "sch/6",
+      "name": "SIXTH SCHEDULE",
+      "enabling_citation_raw": "Articles 244(2) and 275(1)",
+      "unit_count": 28
+    },
+    {
+      "id": "sch/7",
+      "name": "SEVENTH SCHEDULE",
+      "enabling_citation_raw": "Article 246",
+      "unit_count": 213,
+      "by_list": {
+        "I": 100,
+        "II": 61,
+        "III": 52
+      }
+    },
+    {
+      "id": "sch/8",
+      "name": "EIGHTH SCHEDULE",
+      "enabling_citation_raw": "Articles 344(1) and 351",
+      "unit_count": 22
+    },
+    {
+      "id": "sch/9",
+      "name": "NINTH SCHEDULE",
+      "enabling_citation_raw": "Article 31B",
+      "unit_count": 282
+    },
+    {
+      "id": "sch/10",
+      "name": "TENTH SCHEDULE",
+      "enabling_citation_raw": "Articles 102(2) and 191(2)",
+      "unit_count": 8
+    },
+    {
+      "id": "sch/11",
+      "name": "ELEVENTH SCHEDULE",
+      "enabling_citation_raw": "Article 243G",
+      "unit_count": 29
+    },
+    {
+      "id": "sch/12",
+      "name": "TWELFTH SCHEDULE",
+      "enabling_citation_raw": "Article 243W",
+      "unit_count": 18
+    }
+  ]
+}
