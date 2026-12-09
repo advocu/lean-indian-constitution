@@ -1,7 +1,7 @@
 {
-  "total_rules": 1765,
-  "exact_verbatim_matches": 1759,
-  "verbatim_match_pct": 99.6601,
+  "total_rules": 1752,
+  "exact_verbatim_matches": 1746,
+  "verbatim_match_pct": 99.6575,
   "placeholders": 0,
   "mismatches_count": 6,
   "mismatches": [
@@ -42,7 +42,7 @@
       "source_preview": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh"
     }
   ],
-  "lean_quotes_checked": 1765,
+  "lean_quotes_checked": 1752,
   "lean_mismatches": 0,
   "gate_passed": false
 }

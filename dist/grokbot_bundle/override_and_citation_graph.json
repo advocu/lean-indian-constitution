@@ -1,7 +1,7 @@
 {
   "nodes_count": 547,
   "citation_edges_count": 417,
-  "override_edges_count": 317,
+  "override_edges_count": 316,
   "nodes": [
     {
       "id": "art/1",
@@ -8191,12 +8191,6 @@
       "source_rule": "R-1713",
       "kind": "subjectTo",
       "target_scope": "such disqualification"
-    },
-    {
-      "source": "sch/10",
-      "source_rule": "R-1714",
-      "kind": "nonObstante",
-      "target_scope": "this Constitution"
     },
     {
       "source": "sch/10",

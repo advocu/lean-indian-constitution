@@ -1,6 +1,6 @@
 /-
   IndConst/Proofs/RulesCoverage.lean
-  Master kernel-checked theorem verifying all 1758 TypedRules
+  Master kernel-checked theorem verifying all 1752 TypedRules
   resolve to canonical nodes in constitutionIndex and carry non-empty verbatim quotes.
 -/
 import IndConst.Rules.RulesBatch01
@@ -45,7 +45,7 @@ namespace IndConst.Proofs
 def totalTypedRuleCount : Nat :=
   IndConst.Rules.RulesBatch01.rules.length + IndConst.Rules.RulesBatch02.rules.length + IndConst.Rules.RulesBatch03.rules.length + IndConst.Rules.RulesBatch04.rules.length + IndConst.Rules.RulesBatch05.rules.length + IndConst.Rules.RulesBatch06.rules.length + IndConst.Rules.RulesBatch07.rules.length + IndConst.Rules.RulesBatch08.rules.length + IndConst.Rules.RulesBatch09.rules.length + IndConst.Rules.RulesBatch10.rules.length + IndConst.Rules.RulesBatch11.rules.length + IndConst.Rules.RulesBatch12.rules.length + IndConst.Rules.RulesBatch13.rules.length + IndConst.Rules.RulesBatch14.rules.length + IndConst.Rules.RulesBatch15.rules.length + IndConst.Rules.RulesBatch16.rules.length + IndConst.Rules.RulesBatch17.rules.length + IndConst.Rules.RulesBatch18.rules.length + IndConst.Rules.RulesBatch19.rules.length + IndConst.Rules.RulesBatch20.rules.length + IndConst.Rules.RulesBatch21.rules.length + IndConst.Rules.RulesBatch22.rules.length + IndConst.Rules.RulesBatch23.rules.length + IndConst.Rules.RulesBatch24.rules.length + IndConst.Rules.RulesBatch25.rules.length + IndConst.Rules.RulesBatch26.rules.length + IndConst.Rules.RulesBatch27.rules.length + IndConst.Rules.RulesBatch28.rules.length + IndConst.Rules.RulesBatch29.rules.length + IndConst.Rules.RulesBatch30.rules.length + IndConst.Rules.RulesBatch31.rules.length + IndConst.Rules.RulesBatch32.rules.length + IndConst.Rules.RulesBatch33.rules.length + IndConst.Rules.RulesBatch34.rules.length + IndConst.Rules.RulesBatch35.rules.length + IndConst.Rules.RulesBatch36.rules.length
 
-theorem totalTypedRuleCount_eq : totalTypedRuleCount = 1758 := by rfl
+theorem totalTypedRuleCount_eq : totalTypedRuleCount = 1752 := by rfl
 
 def allRulesValidHold : Bool :=
   IndConst.Rules.RulesBatch01.rulesValid constitutionIndex IndConst.Rules.RulesBatch01.rules &&

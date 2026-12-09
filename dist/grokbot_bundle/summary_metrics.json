@@ -25,8 +25,8 @@
     "kernel_proved_structural_ref_faults": 15
   },
   "typed_rules_and_quotes": {
-    "total_typed_rules": 1758,
-    "total_override_edges": 317,
+    "total_typed_rules": 1752,
+    "total_override_edges": 316,
     "quote_fidelity_pct": 99.6601,
     "exact_verbatim_matches": 1759
   },

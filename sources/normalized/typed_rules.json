@@ -1,12 +1,12 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1758,
+    "total_typed_rules": 1752,
     "by_modality": {
       "definition": 671,
-      "mandatoryDuty": 436,
-      "discretionaryPower": 222,
-      "prohibition": 205,
+      "mandatoryDuty": 433,
+      "discretionaryPower": 221,
+      "prohibition": 203,
       "procedure": 84,
       "exception": 55,
       "fundamentalRight": 9,
@@ -17,16 +17,16 @@
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 693,
+      "otherActor": 691,
       "unionOfIndia": 35,
-      "parliament": 156,
+      "parliament": 155,
       "president": 184,
       "state": 84,
       "person": 20,
       "cooperativeSociety": 10,
       "highCourt": 50,
       "tribunal": 6,
-      "supremeCourt": 90,
+      "supremeCourt": 87,
       "panchayat": 14,
       "vicePresident": 18,
       "speaker": 42,
@@ -52,7 +52,7 @@
       "statePsc": 14,
       "upsc": 6
     },
-    "total_override_edges": 317
+    "total_override_edges": 316
   },
   "rules": [
     {
@@ -4543,54 +4543,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "(7) No person who has held office as a Judge of the Supreme Court shall plead or act in any court or before any authority within the territory of India."
-    },
-    {
-      "rule_id": "R-0286",
-      "source_provision": "art/124A",
-      "actor": "supremeCourt",
-      "modality": "prohibition",
-      "action_summary": "124A. National Judicial Appointments Commission.—(1) There shall be a Commission to be known as the National Judicial Appointments Commissio",
-      "condition": "Provided that one of the eminent person shall be nominated from amongst the persons belonging to the Scheduled Castes, the Scheduled T",
-      "temporal_bound": "for a period of three years",
-      "numeric_parameters": [
-        {
-          "param_kind": "duration",
-          "value": 3,
-          "unit": "year"
-        }
-      ],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "124A. National Judicial Appointments Commission.—(1) There shall be a Commission to be known as the National Judicial Appointments Commission consisting of the following, namely:— (a) the Chief Justice of India, Chairperson, ex officio; (b) two other senior Judges of the Supreme Court next to the Chief Justice of India"
-    },
-    {
-      "rule_id": "R-0287",
-      "source_provision": "art/124B",
-      "actor": "supremeCourt",
-      "modality": "mandatoryDuty",
-      "action_summary": "124B. Functions of Commission.––It shall be the duty of the National Judicial Appointments Commission to— (a) recommend persons for appointm",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "124B. Functions of Commission.––It shall be the duty of the National Judicial Appointments Commission to— (a) recommend persons for appointment as Chief Justice of India, Judges of the Supreme Court, Chief Justices of High Courts and other Judges of High Courts; (b) recommend transfer of Chief Justices and other Judges"
-    },
-    {
-      "rule_id": "R-0288",
-      "source_provision": "art/124C",
-      "actor": "supremeCourt",
-      "modality": "discretionaryPower",
-      "action_summary": "124C. Power of Parliament to make law.––Parliament may, by law, regulate the procedure for the appointment of Chief Justice of India and oth",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "124C. Power of Parliament to make law.––Parliament may, by law, regulate the procedure for the appointment of Chief Justice of India and other Judges of the Supreme Court and Chief Justices and other Judges of High Courts and empower the Commission to lay down by regulations the procedure for the discharge of its funct"
     },
     {
       "rule_id": "R-0289",
@@ -16299,34 +16251,6 @@
       "verbatim_quote": "(3) Nothing in article 13 shall apply to any amendment made under this article."
     },
     {
-      "rule_id": "R-1017",
-      "source_provision": "art/368/cl/4",
-      "actor": "otherActor",
-      "modality": "mandatoryDuty",
-      "action_summary": "(4) No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article [whethe",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(4) No amendment of this Constitution (including the provisions of Part III) made or purporting to have been made under this article [whether before or after the commencement of section 55 of the Constitution (Forty-second Amendment) Act, 1976] shall be called in question in any court on any ground."
-    },
-    {
-      "rule_id": "R-1018",
-      "source_provision": "art/368/cl/5",
-      "actor": "parliament",
-      "modality": "mandatoryDuty",
-      "action_summary": "(5) For the removal of doubts, it is hereby declared that there shall be no limitation whatever on the constituent power of Parliament to am",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(5) For the removal of doubts, it is hereby declared that there shall be no limitation whatever on the constituent power of Parliament to amend by way of addition, variation or repeal the provisions of this Constitution under this article."
-    },
-    {
       "rule_id": "R-1019",
       "source_provision": "art/369",
       "actor": "supremeCourt",
@@ -26591,25 +26515,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "6. Decision on questions as to disqualification on ground of defection.—(1) If any question arises as to whether a member of a House has become subject to disqualification under this Schedule, the question shall be referred for the decision of the Chairman or, as the case may be, the Speaker of such House and his decis"
-    },
-    {
-      "rule_id": "R-1714",
-      "source_provision": "sch/10/para/7",
-      "actor": "otherActor",
-      "modality": "prohibition",
-      "action_summary": "*7. Bar of jurisdiction of courts.—Notwithstanding anything in this Constitution, no court shall have any jurisdiction in respect of any mat",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [
-        {
-          "kind": "nonObstante",
-          "target": "this Constitution"
-        }
-      ],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "*7. Bar of jurisdiction of courts.—Notwithstanding anything in this Constitution, no court shall have any jurisdiction in respect of any matter connected with the disqualification of a member of a House under this Schedule."
     },
     {
       "rule_id": "R-1715",

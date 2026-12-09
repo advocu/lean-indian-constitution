@@ -225,18 +225,22 @@ def main() -> None:
     # Preamble
     rules.append(make_rule(next_id(), "preamble", ast["preamble"]["operative_text"], None))
 
-    # Every operative Article (and judiciallyStruckDown printed articles)
-    # Keep established rule ID slots and merged star-only quotes unchanged,
-    # while never emitting a rule for a unit whose status is omitted, repealed, or ceasedToOperate.
+    # Policy: typed rules are generated only for inForce sources; omitted, ceasedToOperate and judiciallyStruckDown sources get none.
+    # Keep established rule ID slots and merged star-only quotes unchanged.
     # PDF p262 / printed p231, C.O. 273: Art. 370 clauses are ceasedToOperate; consume their IDs without emitting rules.
+    # PDF p89-90 / printed p58-59 (art/124A-C), p260 / printed p229 (art/368(4),(5)), p379 / printed p348 (sch/10 para 7): judiciallyStruckDown.
+    id_slot_articles = {"art/124A", "art/124B", "art/124C"}
     id_slot_clauses = {
         "art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4",
+        "art/368/cl/4", "art/368/cl/5",
         "art/370/cl/1", "art/370/cl/2", "art/370/cl/3",
     }
-    inactive_statuses = ("omitted", "repealed", "ceasedToOperate")
+    inactive_statuses = ("omitted", "repealed", "ceasedToOperate", "judiciallyStruckDown")
     preserved_article_level = {"371"}
     for a in ast["articles"]:
         if a["status"] in inactive_statuses:
+            if a["id"] in id_slot_articles:
+                next_id()
             continue
         cls = [] if a["article"] in preserved_article_level else a["subdivisions"]["clauses"]
         kept_cls: list[dict] = []
@@ -256,13 +260,13 @@ def main() -> None:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 
     # Every Schedule unit (or schedule body if no units)
-    # Consume established rule ID slots for omitted units without emitting rules.
-    id_slot_omitted_units = {"sch/6/para/18"}
+    # Consume established rule ID slots for inactive units without emitting rules.
+    id_slot_inactive_units = {"sch/6/para/18", "sch/10/para/7"}
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
                 if u.get("status") in inactive_statuses:
-                    if u["id"] in id_slot_omitted_units:
+                    if u["id"] in id_slot_inactive_units:
                         next_id()
                     continue
                 rules.append(make_rule(next_id(), u["id"], u["text"], None))
