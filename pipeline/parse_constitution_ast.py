@@ -698,10 +698,9 @@ def main() -> None:
         subdivs = parse_subdivisions(art_id, body_part) if status == "inForce" else {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []}
 
         # Apply subdivision-level status tags
+        # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
         for cl in subdivs["clauses"]:
-            if art_id == "22" and cl["label"] == "(4)":
-                cl["status"] = "notYetCommenced"
-            elif cl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
+            if cl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
                 cl["status"] = "judiciallyStruckDown"
             else:
                 cl["status"] = "inForce"

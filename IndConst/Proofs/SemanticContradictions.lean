@@ -125,4 +125,14 @@ theorem sch2_header_pinpoint_targets_inForce :
     sch2HeaderArticles.all (fun pid => constitutionIndex.lookupStatus pid == some .inForce) = true := by
   decide
 
+/-- 6. Article 22(4) and 22(7) original text in force (PDF p43-44 / printed p12-13):
+    The printed clause (4) of Article 22 is the original 1950 clause in force; only its
+    substitution by s. 3 of the Constitution (Forty-fourth Amendment) Act, 1978 has not
+    been notified. Similarly, clause (7) and sub-clause (7)(a) remain in force as printed. -/
+theorem art22_cl4_original_inForce :
+    constitutionIndex.lookupStatus "art/22/cl/4" = some .inForce ∧
+    constitutionIndex.lookupStatus "art/22/cl/7" = some .inForce ∧
+    constitutionIndex.lookupStatus "art/22/cl/7/scl/a" = some .inForce := by
+  decide
+
 end IndConst.Proofs

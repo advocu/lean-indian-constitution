@@ -409,7 +409,7 @@ def run_module11_deadlines_passed() -> dict:
         {"provision": "art/349", "window": "15 years from commencement", "expired_date": "1965-01-26", "status": "inForce (spent)", "summary": "Special Presidential sanction requirement for language Bills during first 15 years."},
         {"provision": "art/371A/cl/2", "window": "10 years from formation of Nagaland (1 Dec 1963)", "expired_date": "1973-12-01", "status": "inForce (spent)", "summary": "Special regional council and Governor administration for Tuensang district for 10 years."},
         {"provision": "art/334/cl/b", "window": "70 years from commencement (104th Amendment 2019)", "expired_date": "2020-01-25", "status": "inForce (expired sunset)", "summary": "Anglo-Indian representation in Lok Sabha (art. 331) and State Assemblies (art. 333) ceased after 70 years."},
-        {"provision": "art/22/cl/4", "window": "44th Amendment s. 3 (enacted 1978, unnotified)", "expired_date": "uncommenced (48 years)", "status": "notYetCommenced", "summary": "2-month Advisory Board preventive detention cap enacted in 1978 but never brought into force."},
+        {"provision": "art/22/cl/4", "window": "44th Amendment s. 3 substitution (enacted 1978, unnotified)", "expired_date": "uncommenced (48 years)", "status": "inForce (original 1950 text; 44th Amdt s.3 substitution unnotified)", "summary": "Original 3-month Advisory Board preventive detention cap remains inForce; 2-month 44th Amendment s. 3 substitution enacted in 1978 has never been notified."},
     ]
     return {"deadlines_count": len(deadlines), "chronological_deadlines": deadlines}
 

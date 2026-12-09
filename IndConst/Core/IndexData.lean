@@ -837,7 +837,7 @@ def constitutionIndex : IndexTree :=
                       (.leaf)))
                   (.node "art/22/cl/4/scl/a" .inForce .subClause
                     (.node "art/22/cl/4/proviso/1" .inForce .proviso
-                      (.node "art/22/cl/4" .notYetCommenced .clause .leaf .leaf)
+                      (.node "art/22/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf))
                     (.node "art/22/cl/5" .inForce .clause
                       (.node "art/22/cl/4/scl/b" .inForce .subClause .leaf .leaf)

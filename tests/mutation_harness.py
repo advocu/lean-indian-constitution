@@ -178,7 +178,7 @@ def main() -> None:
         ("inactiveTarget", '.inactiveTarget "art/1" "art/21" .omitted "bad: target inForce"', "inactiveTarget pointing to inForce art/21"),
         ("inactiveTarget", '.inactiveTarget "art/370/cl/1" "art/238" .omitted "wrong status"', "inactiveTarget wrong status omitted vs repealed"),
         ("inactiveTarget", '.inactiveTarget "art/124/cl/2" "art/124A" .repealed "wrong status"', "inactiveTarget wrong status repealed vs judiciallyStruckDown"),
-        ("inactiveTarget", '.inactiveTarget "art/22/cl/7" "art/22/cl/4" .omitted "wrong status"', "inactiveTarget wrong status omitted vs notYetCommenced"),
+        ("inactiveTarget", '.inactiveTarget "art/372/cl/3" "art/382" .notYetCommenced "wrong status"', "inactiveTarget wrong status notYetCommenced vs omitted"),
         ("missingSubdiv", '.missingSubdiv "art/19/cl/2" "art/19" "art/19/cl/1/scl/a" "bad: child exists"', "missingSubdiv pointing to existing child"),
         ("missingSubdiv", '.missingSubdiv "art/1" "art/999" "art/999/cl/1" "bad: parent missing"', "missingSubdiv with missing parent"),
         ("duplicateDesig", '.duplicateDesig "art/1" "(1)" "art/1/cl/1" "art/1/cl/1" ', "duplicateDesig with identical IDs id1==id2"),

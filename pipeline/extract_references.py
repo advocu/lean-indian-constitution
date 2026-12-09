@@ -59,9 +59,9 @@ HISTORICAL_PATTERNS = [
 ]
 
 # Known 1950-era or later repealed/omitted sub-clauses still referenced or absent
+# PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
 KNOWN_INACTIVE_SUBDIV_TARGETS = {
     "art/19/cl/1/scl/f": "omitted",   # Right to property omitted by 44th Amendment 1978
-    "art/22/cl/4": "notYetCommenced", # Modified by 44th Amendment s.3 (uncommenced)
     "art/31C/proviso/1": "judiciallyStruckDown",
     "art/323A/cl/2/scl/d": "judiciallyStruckDown",
     "art/323B/cl/3/scl/d": "judiciallyStruckDown",
@@ -113,7 +113,19 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
         add(a["id"], "article", parent, a["article"], a["title"], a["status"], a["part"], prov)
         subs = a["subdivisions"]
         for cl in subs["clauses"]:
-            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl.get("status", a["status"]), a["part"], prov)
+            cl_prov = prov
+            if cl["id"] == "art/22/cl/4":
+                # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
+                cl_prov = {
+                    "origin_kind": "original1950",
+                    "amendment_number": None,
+                    "amendment_year": 1950,
+                    "amending_section": "",
+                    "action_type": "original",
+                    "effective_date": "1950-01-26",
+                    "raw_footnote_text": prov.get("raw_footnote_text", "") if prov else "",
+                }
+            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl.get("status", a["status"]), a["part"], cl_prov)
             for it in cl.get("items", []):
                 add(it["id"], "item", cl["id"], it["label"].strip("()"), it["label"], cl.get("status", a["status"]), a["part"], prov)
             for scl in cl["sub_clauses"]:
@@ -334,15 +346,40 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     return refs
 
 
+STABLE_FAULT_IDS = {
+    ("levelSlip", "art/7", ("art/7", "art/6/scl/b")): "F-0001",
+    ("inactiveRef", "art/124/cl/2", ("art/124/cl/2", "art/124A")): "F-0003",
+    ("inactiveRef", "art/217/cl/1", ("art/217/cl/1", "art/124A")): "F-0004",
+    ("inactiveRef", "art/222/cl/1", ("art/222/cl/1", "art/124A")): "F-0005",
+    ("levelSlip", "art/305", ("art/305", "art/19/cl/6/item/ii")): "F-0006",
+    ("inactiveRef", "art/312A/cl/3", ("art/312A/cl/3", "art/314")): "F-0007",
+    ("inactiveRef", "art/312A/cl/4", ("art/312A/cl/4", "art/314")): "F-0008",
+    ("inactiveRef", "art/323B/cl/2", ("art/323B/cl/2", "art/329A")): "F-0009",
+    ("inactiveRef", "art/370/cl/1", ("art/370/cl/1", "art/238")): "F-0010",
+    ("missingSubdivision", "art/372/cl/3", ("art/372/cl/3", "art/382")): "F-0011",
+    ("inactiveRef", "art/372/cl/3", ("art/372/cl/3", "art/382")): "F-0012",
+    ("inactiveRef", "art/392/cl/3", ("art/392/cl/3", "art/391")): "F-0013",
+    ("inactiveRef", "art/394", ("art/394", "art/379")): "F-0014",
+    ("inactiveRef", "art/394", ("art/394", "art/380")): "F-0015",
+    ("inactiveRef", "art/394", ("art/394", "art/388")): "F-0016",
+    ("inactiveRef", "art/394", ("art/394", "art/391")): "F-0017",
+}
+
+
 def detect_structural_and_ref_faults(ast: dict, nodes: list[dict], node_map: dict[str, dict], refs: list[dict]) -> list[dict]:
     faults: list[dict] = []
-    f_idx = 0
+    f_idx = 17
 
     def add_fault(f_class: str, f_kind: str, severity: str, culprit: str, affected: list[str], evidence: dict):
         nonlocal f_idx
-        f_idx += 1
+        key = (f_kind, culprit, tuple(affected))
+        if key in STABLE_FAULT_IDS:
+            fid = STABLE_FAULT_IDS[key]
+        else:
+            f_idx += 1
+            fid = f"F-{f_idx:04d}"
         faults.append({
-            "fault_id": f"F-{f_idx:04d}",
+            "fault_id": fid,
             "fault_class": f_class,
             "fault_kind": f_kind,
             "severity": severity,
