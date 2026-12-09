@@ -286,9 +286,16 @@ def main() -> None:
     # Every Schedule unit (or schedule body if no units)
     # Consume established rule ID slots for inactive or removed units without emitting rules.
     id_slot_inactive_units = {"sch/6/para/18", "sch/10/para/7"}
+    # Newly recovered sch/6 units (para 14, 15, 21) are deferred to the end after R-1766 so existing IDs stay stable.
+    deferred_sch_units = {"sch/6/para/14", "sch/6/para/15", "sch/6/para/21"}
+    deferred_units: list[dict] = []
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
+                if u["id"] in deferred_sch_units:
+                    if u.get("status") not in inactive_statuses:
+                        deferred_units.append(u)
+                    continue
                 if u.get("status") in inactive_statuses:
                     if u["id"] in id_slot_inactive_units:
                         next_id()
@@ -296,7 +303,13 @@ def main() -> None:
                 rules.append(make_rule(next_id(), u["id"], u["text"], None))
                 # R-1170 was assigned to sch/6/para/3B (footnote-only Assam-application insertion,
                 # removed from sch/6 units); consume its slot so R-1171..R-1766 stay stable.
-                if u["id"] == "sch/6/para/23":
+                if u["id"] == "sch/6/para/3":
+                    next_id()
+                # R-1188..R-1190 were assigned to bogus table-item nodes (previously sch/6/para/1..3);
+                # consume their 3 slots so R-1191..R-1766 stay stable.
+                if u["id"] == "sch/6/para/20":
+                    next_id()
+                    next_id()
                     next_id()
         else:
             rules.append(make_rule(next_id(), s["id"], s["operative_text"], None))
@@ -324,6 +337,9 @@ def main() -> None:
             notes="C.O. 273 (2019), declaration under art 370(3); PDF p262/printed p231",
         )
     )
+
+    for u in deferred_units:
+        rules.append(make_rule(next_id(), u["id"], u["text"], None))
 
     by_mod: dict[str, int] = {}
     by_actor: dict[str, int] = {}

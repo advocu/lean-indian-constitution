@@ -3,9 +3,9 @@
   "stats": {
     "total_typed_rules": 1752,
     "by_modality": {
-      "definition": 663,
-      "mandatoryDuty": 434,
-      "discretionaryPower": 222,
+      "definition": 660,
+      "mandatoryDuty": 435,
+      "discretionaryPower": 224,
       "prohibition": 203,
       "procedure": 90,
       "exception": 55,
@@ -17,9 +17,9 @@
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 681,
+      "otherActor": 678,
       "unionOfIndia": 37,
-      "parliament": 155,
+      "parliament": 156,
       "president": 182,
       "state": 89,
       "person": 20,
@@ -32,7 +32,7 @@
       "speaker": 42,
       "chairman": 18,
       "armedForces": 3,
-      "governor": 65,
+      "governor": 66,
       "primeMinister": 5,
       "councilOfMinistersState": 8,
       "attorneyGeneral": 4,
@@ -42,7 +42,7 @@
       "comptrollerAuditorGeneral": 14,
       "chiefMinister": 7,
       "legislativeAssembly": 33,
-      "stateLegislature": 63,
+      "stateLegislature": 64,
       "advocateGeneral": 3,
       "legislativeCouncil": 4,
       "councilOfMinistersUnion": 2,
@@ -18559,10 +18559,10 @@
     },
     {
       "rule_id": "R-1167",
-      "source_provision": "sch/6/para/21",
+      "source_provision": "sch/6/para/1",
       "actor": "governor",
       "modality": "prohibition",
-      "action_summary": "21. Autonomous districts and autonomous regions.—(1) Subject to the provisions of this paragraph, the tribal areas in each item of [[Parts I",
+      "action_summary": "1. Autonomous districts and autonomous regions.—(1) Subject to the provisions of this paragraph, the tribal areas in each item of [[Parts I,",
       "condition": "If there are different Scheduled Tribes in an autonomous district",
       "temporal_bound": null,
       "numeric_parameters": [],
@@ -18574,14 +18574,14 @@
       ],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "21. Autonomous districts and autonomous regions.—(1) Subject to the provisions of this paragraph, the tribal areas in each item of [[Parts I, II and IIA] and in Part III] of the table appended to paragraph 20 of this Schedule shall be an autonomous district. (2) If there are different Scheduled Tribes in an autonomous"
+      "verbatim_quote": "1. Autonomous districts and autonomous regions.—(1) Subject to the provisions of this paragraph, the tribal areas in each item of [[Parts I, II and IIA] and in Part III] of the table appended to paragraph 20 of this Schedule shall be an autonomous district. (2) If there are different Scheduled Tribes in an autonomous"
     },
     {
       "rule_id": "R-1168",
-      "source_provision": "sch/6/para/22",
+      "source_provision": "sch/6/para/2",
       "actor": "governor",
       "modality": "qualification",
-      "action_summary": "22. Constitution of District Councils and Regional Councils.— [(1) There shall be a District Council for each autonomous district consisting",
+      "action_summary": "2. Constitution of District Councils and Regional Councils.— [(1) There shall be a District Council for each autonomous district consisting ",
       "condition": "Provided that the said period of five years may, while a Proclamation of Emergency is in operation or if circumstances exist which, in",
       "temporal_bound": null,
       "numeric_parameters": [
@@ -18609,21 +18609,21 @@
       ],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "22. Constitution of District Councils and Regional Councils.— [(1) There shall be a District Council for each autonomous district consisting of not more than thirty members, of whom not more than four persons shall be nominated by the Governor and the rest shall be elected on the basis of adult suffrage.] (2) There"
+      "verbatim_quote": "2. Constitution of District Councils and Regional Councils.— [(1) There shall be a District Council for each autonomous district consisting of not more than thirty members, of whom not more than four persons shall be nominated by the Governor and the rest shall be elected on the basis of adult suffrage.] (2) There"
     },
     {
       "rule_id": "R-1169",
-      "source_provision": "sch/6/para/23",
+      "source_provision": "sch/6/para/3",
       "actor": "governor",
       "modality": "mandatoryDuty",
-      "action_summary": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all ",
+      "action_summary": "3. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all a",
       "condition": "Provided that nothing in such laws shall prevent the compulsory acquisition of any land, whether occupied or unoccupied, for public pu",
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": "reserved forest",
       "definition_scope": "clause",
-      "verbatim_quote": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all areas within such region and the District Council for an autonomous district in respect of all areas within the district except those which are under the authority of Regional"
+      "verbatim_quote": "3. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all areas within such region and the District Council for an autonomous district in respect of all areas within the district except those which are under the authority of Regional"
     },
     {
       "rule_id": "R-1171",
@@ -18854,10 +18854,10 @@
     {
       "rule_id": "R-1182",
       "source_provision": "sch/6/para/13",
-      "actor": "governor",
-      "modality": "discretionaryPower",
+      "actor": "stateLegislature",
+      "modality": "mandatoryDuty",
       "action_summary": "13. Estimated receipts and expenditure pertaining to autonomous districts to be shown separately in the annual financial statement.—The esti",
-      "condition": "If at any time the Governor is satisfied that an act or resolution of a District or a Regional Council is likely to endange",
+      "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
@@ -18941,48 +18941,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "[20. Tribal areas.—(1) The areas specified in Parts I, II [, IIA] and III of the table below shall respectively be the tribal areas within the State of Assam, the State of Meghalaya [, the State of Tripura] and the [State] of Mizoram. (2) [Any reference in Part I, Part II or Part III of the table below] to any district"
-    },
-    {
-      "rule_id": "R-1188",
-      "source_provision": "sch/6/para/1",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "1. The North Cachar Hills District.",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "1. The North Cachar Hills District."
-    },
-    {
-      "rule_id": "R-1189",
-      "source_provision": "sch/6/para/2",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "2. [The Karbi Anglong District.]",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "2. [The Karbi Anglong District.]"
-    },
-    {
-      "rule_id": "R-1190",
-      "source_provision": "sch/6/para/3",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "[3.The Bodoland Territorial Areas District.] PART II [1. Khasi Hills District. 2. Jaintia Hills District.] 3. The Garo Hills District. [PART",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "[3.The Bodoland Territorial Areas District.] PART II [1. Khasi Hills District. 2. Jaintia Hills District.] 3. The Garo Hills District. [PART IIA] Tripura Tribal Areas District] Part III * * * [1. The Chakma District. [2. The Mara District. 3. The Lai District.]]"
     },
     {
       "rule_id": "R-1191",
@@ -27239,6 +27197,48 @@
       "definition_scope": null,
       "verbatim_quote": "370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir notwithstanding anything contrary contained in article 152 or article 308 or any other article of this Constitution or any other provision of the Constitution of",
       "notes": "C.O. 273 (2019), declaration under art 370(3); PDF p262/printed p231"
+    },
+    {
+      "rule_id": "R-1767",
+      "source_provision": "sch/6/para/14",
+      "actor": "governor",
+      "modality": "discretionaryPower",
+      "action_summary": "14. Appointment of Commission to inquire into and report on the administration of autonomous districts and autonomous regions.— (1) The Gove",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "14. Appointment of Commission to inquire into and report on the administration of autonomous districts and autonomous regions.— (1) The Governor may at any time appoint a Commission to examine and report on any matter specified by him relating to the administration of the autonomous districts and autonomous regions in"
+    },
+    {
+      "rule_id": "R-1768",
+      "source_provision": "sch/6/para/15",
+      "actor": "governor",
+      "modality": "discretionaryPower",
+      "action_summary": "15. Annulment or suspension of acts and resolutions of District and Regional Councils.—(1) If at any time the Governor is satisfied that an ",
+      "condition": "If at any time the Governor is satisfied that an act or resolution of a District or a Regional Council is likely to endange",
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "15. Annulment or suspension of acts and resolutions of District and Regional Councils.—(1) If at any time the Governor is satisfied that an act or resolution of a District or a Regional Council is likely to endanger the safety of India [or is likely to be prejudicial to public order], he may annul or suspend such act"
+    },
+    {
+      "rule_id": "R-1769",
+      "source_provision": "sch/6/para/21",
+      "actor": "parliament",
+      "modality": "discretionaryPower",
+      "action_summary": "21. Amendment of the Schedule.—(1) Parliament may from time to time by law amend by way of addition, variation or repeal any of the provisio",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "21. Amendment of the Schedule.—(1) Parliament may from time to time by law amend by way of addition, variation or repeal any of the provisions of this Schedule and, when the Schedule is so amended, any reference to this Schedule in this Constitution shall be construed as a reference to such Schedule as so amended. (2)"
     }
   ]
 }

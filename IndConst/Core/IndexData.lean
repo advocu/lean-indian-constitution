@@ -3370,7 +3370,7 @@ def constitutionIndex : IndexTree :=
                     (.node "sch/6" .inForce .schedule
                       (.node "sch/5/part/D/para/7" .inForce .schedulePara .leaf .leaf)
                       (.leaf)))))
-              (.node "sch/6/para/20" .inForce .schedulePara
+              (.node "sch/6/para/19" .inForce .schedulePara
                 (.node "sch/6/para/13" .inForce .schedulePara
                   (.node "sch/6/para/12A" .inForce .schedulePara
                     (.node "sch/6/para/11" .inForce .schedulePara
@@ -3379,24 +3379,24 @@ def constitutionIndex : IndexTree :=
                     (.node "sch/6/para/12B" .inForce .schedulePara
                       (.node "sch/6/para/12AA" .inForce .schedulePara .leaf .leaf)
                       (.leaf)))
-                  (.node "sch/6/para/18" .omitted .schedulePara
-                    (.node "sch/6/para/17" .inForce .schedulePara
-                      (.node "sch/6/para/16" .inForce .schedulePara .leaf .leaf)
+                  (.node "sch/6/para/16" .inForce .schedulePara
+                    (.node "sch/6/para/15" .inForce .schedulePara
+                      (.node "sch/6/para/14" .inForce .schedulePara .leaf .leaf)
                       (.leaf))
-                    (.node "sch/6/para/2" .inForce .schedulePara
-                      (.node "sch/6/para/19" .inForce .schedulePara .leaf .leaf)
+                    (.node "sch/6/para/18" .omitted .schedulePara
+                      (.node "sch/6/para/17" .inForce .schedulePara .leaf .leaf)
                       (.leaf))))
-                (.node "sch/6/para/21" .inForce .schedulePara
-                  (.node "sch/6/para/20BA" .inForce .schedulePara
-                    (.node "sch/6/para/20B" .inForce .schedulePara
-                      (.node "sch/6/para/20A" .inForce .schedulePara .leaf .leaf)
+                (.node "sch/6/para/20BB" .inForce .schedulePara
+                  (.node "sch/6/para/20A" .inForce .schedulePara
+                    (.node "sch/6/para/20" .inForce .schedulePara
+                      (.node "sch/6/para/2" .inForce .schedulePara .leaf .leaf)
                       (.leaf))
-                    (.node "sch/6/para/20C" .inForce .schedulePara
-                      (.node "sch/6/para/20BB" .inForce .schedulePara .leaf .leaf)
+                    (.node "sch/6/para/20BA" .inForce .schedulePara
+                      (.node "sch/6/para/20B" .inForce .schedulePara .leaf .leaf)
                       (.leaf)))
                   (.node "sch/6/para/3" .inForce .schedulePara
-                    (.node "sch/6/para/23" .inForce .schedulePara
-                      (.node "sch/6/para/22" .inForce .schedulePara .leaf .leaf)
+                    (.node "sch/6/para/21" .inForce .schedulePara
+                      (.node "sch/6/para/20C" .inForce .schedulePara .leaf .leaf)
                       (.leaf))
                     (.node "sch/6/para/5" .inForce .schedulePara
                       (.node "sch/6/para/4" .inForce .schedulePara .leaf .leaf)

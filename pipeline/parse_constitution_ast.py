@@ -734,24 +734,60 @@ def parse_schedule(
     elif sch_num in (5, 6, 10):
         part = "A"
         cur_para = None
-        for i, l in enumerate(clean_lines):
-            s = l.strip()
+        prev_num = 0
+        in_table = False
+        for i, l_obj in enumerate(nonempty_lines):
+            s = l_obj["clean"].strip()
+            pg = l_obj["page"]
             mp = re.match(r"^PART\s+([A-D])\b", s)
             if mp and sch_num == 5:
                 part = mp.group(1)
                 cur_para = None
+                in_table = False
                 continue
+            if cur_para is not None and re.match(r"^TABLE\b", s):
+                in_table = True
+                cur_para["text"] += " " + s
+                line_owner[i] = cur_para
+                continue
+            glued_fn = None
+            pg_fns = page_fn_map.get(pg, {}) if page_fn_map else {}
+            m_br = re.match(r"^(\d+)(\[(?:\d+[A-Z]*)\.\s*[^\d].*)$", s)
+            if m_br and (not page_fn_map or m_br.group(1) in pg_fns):
+                mk = m_br.group(1)
+                glued_fn = pg_fns.get(mk)
+                s = m_br.group(2)
             m = re.match(r"^(?:\[|\*)*(\d+[A-Z]*)\.\s*([^\d].*)$", s)
-            if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= 25:
+            if m:
                 pid = m.group(1)
-                uid = f"sch/{sch_num}/part/{part}/para/{pid}" if sch_num == 5 else f"sch/{sch_num}/para/{pid}"
-                if not any(u["id"] == uid for u in units):
-                    cur_para = {"id": uid, "para": pid, "text": s}
-                    if sch_num == 5:
-                        cur_para["part"] = part
-                    units.append(cur_para)
-                    line_owner[i] = cur_para
-                    continue
+                n = int(re.match(r"^\d+", pid).group(0))
+                if not in_table and n > prev_num + 1:
+                    for k in (1, 2):
+                        if len(pid) > k:
+                            mk = pid[:k]
+                            real_pid = pid[k:]
+                            real_n = int(re.match(r"^\d+", real_pid).group(0))
+                            if prev_num < real_n <= prev_num + 2 and s.startswith(mk) and (not page_fn_map or mk in pg_fns):
+                                glued_fn = pg_fns.get(mk)
+                                pid = real_pid
+                                n = real_n
+                                s = s[len(mk):].lstrip()
+                                break
+                if n <= 25:
+                    is_forward = cur_para is None or _parse_unit_num_key(pid) > _parse_unit_num_key(cur_para["para"])
+                    if is_forward:
+                        in_table = False
+                        uid = f"sch/{sch_num}/part/{part}/para/{pid}" if sch_num == 5 else f"sch/{sch_num}/para/{pid}"
+                        if not any(u["id"] == uid for u in units):
+                            cur_para = {"id": uid, "para": pid, "text": s}
+                            if glued_fn is not None:
+                                cur_para["_glued_fns"] = [glued_fn]
+                            if sch_num == 5:
+                                cur_para["part"] = part
+                            prev_num = n
+                            units.append(cur_para)
+                            line_owner[i] = cur_para
+                            continue
             if cur_para is not None:
                 cur_para["text"] += " " + s
             line_owner[i] = cur_para
@@ -815,7 +851,7 @@ def parse_schedule(
     # Attach footnotes by line/unit ownership (SW-051: star-only lines; SW-054: multi-unit brackets)
     own_footnotes: list[dict] = []
     for u in units:
-        u["footnotes"] = []
+        u["footnotes"] = list(u.pop("_glued_fns", []))
     unit_first_line: dict[int, dict] = {}
     seen_unit_ids: set[int] = set()
     for i, owner in enumerate(line_owner):
