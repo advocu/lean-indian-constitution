@@ -1,7 +1,7 @@
 {
   "project": "lean-indian-constitution",
-  "phase": 5,
-  "phase_name": "12-Module Mechanical Test Suite & 200+ Mutant Gate",
+  "phase": 6,
+  "phase_name": "Deep Indian Extensions & BillLint Walkthroughs",
   "status": "completed",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "gates_passed": [
@@ -10,7 +10,8 @@
     "phase_2_lean_structural_and_ref_proofs",
     "phase_3_typed_rules_and_quote_fidelity",
     "phase_4_five_class_audit_and_pass2",
-    "phase_5_12_module_suite_and_mutants"
+    "phase_5_12_module_suite_and_mutants",
+    "phase_6_extensions_and_billlint"
   ],
   "corpus_counts": {
     "parts": 26,
@@ -35,7 +36,8 @@
     "amendments_scored": 106,
     "mutants_total": 240,
     "mutant_rejection_rate_pct": 100.0,
-    "cleanroom_fault_agreement_pct": 100.0
+    "cleanroom_fault_agreement_pct": 100.0,
+    "lean_jobs_built": 95
   },
-  "last_updated": "2026-12-09T19:45:00+05:30"
+  "last_updated": "2026-12-09T19:55:00+05:30"
 }
