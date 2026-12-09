@@ -1,0 +1,11 @@
+{
+  "total_rules": 1764,
+  "exact_verbatim_matches": 1764,
+  "verbatim_match_pct": 100.0,
+  "placeholders": 0,
+  "mismatches_count": 0,
+  "mismatches": [],
+  "lean_quotes_checked": 1764,
+  "lean_mismatches": 0,
+  "gate_passed": true
+}

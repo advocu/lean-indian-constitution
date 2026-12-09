@@ -1,13 +1,14 @@
 {
   "project": "lean-indian-constitution",
-  "phase": 2,
-  "phase_name": "Lean 4 Structural Model & Kernel Reference Proofs",
+  "phase": 3,
+  "phase_name": "100% Typed Semantic Rules Layer & Quote Fidelity",
   "status": "completed",
   "lean_toolchain": "leanprover/lean4:v4.33.0",
   "gates_passed": [
     "phase_0_lake_build_types",
     "phase_1_corpus_reconciliation",
-    "phase_2_lean_structural_and_ref_proofs"
+    "phase_2_lean_structural_and_ref_proofs",
+    "phase_3_typed_rules_and_quote_fidelity"
   ],
   "corpus_counts": {
     "parts": 26,
@@ -24,7 +25,9 @@
     "lean_provision_nodes": 3128,
     "extracted_refs_total": 1188,
     "internal_refs": 757,
-    "proved_faults_kernel": 17
+    "proved_faults_kernel": 17,
+    "typed_rules_total": 1764,
+    "quote_fidelity_pct": 100.0
   },
-  "last_updated": "2026-12-09T19:05:00+05:30"
+  "last_updated": "2026-12-09T19:15:00+05:30"
 }

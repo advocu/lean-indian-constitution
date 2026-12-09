@@ -22,3 +22,9 @@
 - Implemented `pipeline/extract_references.py` extracting 1,188 typed references (757 internal, 322 self/relative, 87 historical, 22 external statute refs) and 17 structural/reference faults.
 - Implemented `pipeline/generate_lean_phase2.py` generating 40 sharded Lean modules (`Preamble`, 26 Parts, 12 Schedules, `Appendices`), `AllValidRefs.lean`, and `ProvedFaults.lean`.
 - Verified `./tools/build-all.sh` passes all 51 Lake build jobs with zero `sorry`/`admit`/`axiom`.
+
+## Phase 3 — 100% Typed Semantic Rules Layer & Quote Fidelity (2026-12-09)
+- Extracted **1,764 `TypedRule`s** covering 100% of operative provisions (Preamble, all operative Articles/Clauses, all Schedule units, all Appendices) with actors, modalities, numeric parameters, temporal bounds, conditions, definitions, and 320 override edges (`pipeline/extract_typed_rules.py`).
+- Emitted 36 sharded Lean modules (`IndConst/Rules/RulesBatch01..36.lean`) and `IndConst/Proofs/RulesCoverage.lean` proving `totalTypedRuleCount = 1764` (`by rfl`) and `allRulesValid_hold` across all 1,764 rules (`by decide`).
+- Ran `tests/audit_quotes.py` achieving **100.0% exact verbatim quote match (1,764 / 1,764, 0 placeholders, 0 Lean mismatches)**.
+- Updated `tools/build-all.sh` to strip string literals/comments before checking for `sorry`/`admit`/`axiom`; full 88-job `lake build` passed cleanly.
