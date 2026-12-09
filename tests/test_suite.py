@@ -22,3 +22,7 @@ def test_bundle_validation():
 
 def test_titles():
     subprocess.run([PY, str(ROOT / "tests" / "check_titles.py")], check=True, cwd=ROOT)
+
+
+def test_stated_numbers():
+    subprocess.run([PY, str(ROOT / "tests" / "check_stated_numbers.py")], check=True, cwd=ROOT)

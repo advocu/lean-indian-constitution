@@ -6,9 +6,9 @@
    - The official PDF (`As on 10th September, 2026`, `constitution_of_india_2026_en.pdf`) incorporates the **Kerala (Alteration of Name) Act, 2026 (18 of 2026)** changing `"Kerala"` to `"Keralam"` in Art. 31A(2)(a)(i) and First Schedule Entry 5 / Fourth Schedule Entry 15.
    - It records the **Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026)** raising the footnote statutory bench cap to `"thirty-seven"` (w.e.f. 16-5-2026), while bare Art. 124(1) still prints `"seven"`.
    - It reflects the **16-4-2026 commencement notification** for the 106th Amendment Act, 2023—leaving a real editorial artifact on pp. 223–224 where `(w.e.f. 16-4-2026).` was pasted inside `(date yet to be notified).`.
-2. **Double English Drafting Slips Confirmed Against Authoritative Hindi (Art. 394A):**
-   - `art/335` Proviso (82nd Amendment, 2000) prints `"shall prevent in making of"` and `"matters or promotion"`, whereas the facing Diglot Hindi text (`p. 449`) cleanly reads `"आरक्षण के मामलों में"`.
-   - `art/243ZH(b)` (97th Amendment, 2011) prints `"to which ... is entrusted to;"`, whereas Diglot Hindi (`p. 335`) has no doubled postposition.
+2. **English Drafting Slips in Arts. 335 and 243ZH(b) (Hindi text not examined; English edition only):**
+   - `art/335` Proviso (82nd Amendment, 2000) prints `"shall prevent in making of"` and `"matters or promotion"`.
+   - `art/243ZH(b)` (97th Amendment, 2011) prints `"to which ... is entrusted to;"`.
 3. **Missing Footnote for Struck-Down Tenth Schedule Para 7 (`*7.`):**
    - On p. 379 of the September 2026 PDF, Paragraph 7 is marked `*7.`, yet the footnote block on p. 379 is empty (`footnotes: []`), leaving readers with an orphaned asterisk.
 4. **TOC vs. Body Article ID Hyphenation Split:**
@@ -19,7 +19,7 @@
 
 ## 2. Lean 4 Engineering Extensions Implemented
 
-- **Pre-Balanced `IndexTree` (`IndConst/Core/Structure.lean` & `IndexData.lean`):** Encoding all **3,109** `ProvisionNode`s as a balanced binary search tree reduced kernel check times across all 40 sharded modules and 36 `RulesBatch` files to seconds.
+- **Pre-Balanced `IndexTree` (`IndConst/Core/Structure.lean` & `IndexData.lean`):** Encoding all **3,123** `ProvisionNode`s as a balanced binary search tree reduced kernel check times across all 40 sharded modules and 36 `RulesBatch` files to seconds.
 - **Direct Kernel Proofs for Semantic & Temporal Contradictions (`IndConst/Proofs/SemanticContradictions.lean`):** Encodes kernel-checked theorems covering the Art. 152/308 vs. First Schedule UT Entry 8 Jammu & Kashmir contradiction (`T2`), the Art. 171(1) numeric threshold (`T1`, `COI-025`), and the 8 spent transitional provisions (`T2`). Independent audit grading of the 50 cataloged entries: **1 `T1`**, **22 `T2`**, **10 `T3`**, **4 `T4`**, and **13 `Withdrawn`**.
 - **`O(log N)` Tree Mutation Operators (`IndConst/Core/MutationHelpers.lean`):** `setStatus` and `treeWithout` allowed our 304-run mutation harness (`tests/mutation_harness.py`) to test status flips and subdivision drops directly inside Lean's kernel in 19.39 seconds across 16 cores (240/240 rejected).
 - **String/Comment-Aware `sorry` Guard (`tools/build-all.sh`):** Because Article 2 literally uses the English word `"admit"` (`"Parliament may by law admit into the Union..."`), naive `grep` flagged Article 2's `verbatimQuote`! A Lean lexer-aware comment/string stripper enforces zero `sorry`/`admit`/`axiom` cleanly without false positives.

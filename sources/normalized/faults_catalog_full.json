@@ -874,7 +874,7 @@
   {
     "fault_id": "COI-036",
     "fault_class": "textual",
-    "subtype": "Punctuation/typesetting slip in Art. 330A (missing em-dash & space)",
+    "subtype": "Punctuation/typesetting slip in Art. 330A (hyphen-minus instead of em-dash)",
     "severity": "Slip",
     "verification_tier": "T2 — proved over the encoded data; claim rests on a reading",
     "audit_tier": "T2",
@@ -888,11 +888,11 @@
     "origin_instrument": "Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 2 (2026 Official Edition)",
     "introducing_amendment_number": 106,
     "failure_mode": "wrong_at_birth",
-    "broken_vs_intact_boundary": "Missing '.— ' separator between marginal heading and clause (1) in art. 330A in the official 2026 PDF.",
+    "broken_vs_intact_boundary": "In art. 330A (official 2026 PDF p. 221 / printed p. 190), the heading ends 'People.-' with a hyphen-minus where the edition uses an em-dash ('.—').",
     "bilingual_art394a_note": "Not assessed: this analysis uses the official English edition only.",
-    "verbatim_quote": "330A. Reservation of seats for women in the House of the People.(1) Seats shall be reserved",
-    "plain_english_explanation": "In the official September 2026 PDF, Article 330A omits the standard '.— ' marginal-heading separator, running 'People.(1)' together.",
-    "minimal_remedial_patch": "Insert '— ' after 'People.' in article 330A."
+    "verbatim_quote": "330A. Reservation of seats for women in the House of the People.- (1) Seats shall be reserved",
+    "plain_english_explanation": "In the official September 2026 PDF (pdf p. 221 / printed p. 190), the heading ends 'People.-' with a hyphen-minus where the edition uses an em-dash ('.—').",
+    "minimal_remedial_patch": "Replace the hyphen-minus after 'People.' with an em-dash."
   },
   {
     "fault_id": "COI-037",

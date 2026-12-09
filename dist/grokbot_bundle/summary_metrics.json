@@ -10,9 +10,26 @@
     "provisos": 177,
     "explanations": 38,
     "schedules": 12,
-    "schedule_units": 703,
+    "schedule_units": 705,
     "appendices": 3,
     "total_lean_provision_nodes": 3123,
+    "nodes_by_level": {
+      "preamble": 1,
+      "part": 26,
+      "chapter": 22,
+      "article": 506,
+      "clause": 868,
+      "subClause": 670,
+      "proviso": 177,
+      "explanation": 38,
+      "item": 95,
+      "schedule": 12,
+      "scheduleEntry": 640,
+      "schedulePara": 53,
+      "scheduleSection": 4,
+      "scheduleForm": 8,
+      "appendix": 3
+    },
     "footnotes_parsed": 782
   },
   "cross_reference_counts": {
@@ -21,14 +38,43 @@
     "self_or_relative_refs": 321,
     "external_statute_refs": 53,
     "historical_refs": 114,
-    "valid_internal_refs_proved_in_lean": 734,
-    "kernel_proved_structural_ref_faults": 15
+    "valid_internal_refs_proved_in_lean": 731,
+    "valid_refs_total_in_lean": 1219,
+    "kernel_proved_structural_ref_faults": 15,
+    "proved_faults_by_kind": {
+      "levelSlip": 2,
+      "inactiveRef": 12,
+      "missingSubdivision": 1
+    }
   },
   "typed_rules_and_quotes": {
     "total_typed_rules": 1752,
     "total_override_edges": 310,
-    "quote_fidelity_pct": 99.6601,
-    "exact_verbatim_matches": 1759
+    "quote_audit_source": "sources/normalized/quote_audit_report.json",
+    "pdf_quote_strict_verbatim_L0": 1448,
+    "pdf_quote_words_in_order_L1_to_L5": 296,
+    "pdf_quote_total_matched": 1744,
+    "pdf_quote_not_found_count": 8,
+    "pdf_quote_not_found_ids": [
+      "R-0481",
+      "R-0619",
+      "R-0912",
+      "R-0914",
+      "R-0961",
+      "R-1089",
+      "R-1090",
+      "R-1765"
+    ],
+    "pdf_quote_level_counts": {
+      "L0": 1448,
+      "L1": 0,
+      "L2": 55,
+      "L3": 177,
+      "L4": 43,
+      "L5": 21,
+      "not_found": 8
+    },
+    "pdf_quote_gate_passed": false
   },
   "fault_summary": {
     "total_confirmed_faults": 50,
@@ -51,16 +97,25 @@
       "T1 — statement proved in Lean matches the claim": 1,
       "T4 — model-based reading": 4
     },
+    "by_tier_short": {
+      "Withdrawn": 13,
+      "T2": 22,
+      "T3": 10,
+      "T1": 1,
+      "T4": 4
+    },
     "pass2_rejected_candidates": 14
   },
   "verification_gates": {
+    "lean_theorems_count": 217,
+    "amendments_scored": 106,
+    "zero_sorry_zero_axiom": true,
     "mutants_total": 240,
     "mutants_rejected": 240,
     "mutant_kill_rate_pct": 100.0,
     "controls_passed": "32/32",
     "neutral_edits_passed": "32/32",
     "cleanroom_fault_agreement_pct": 100.0,
-    "amendments_scored": 106,
-    "zero_sorry_zero_axiom": true
+    "cleanroom_faults_matched": "15/15"
   }
 }

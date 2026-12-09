@@ -508,15 +508,15 @@ def main() -> None:
     )
 
     add_fault(
-        "COI-036", "textual", "Punctuation/typesetting slip in Art. 330A (missing em-dash & space)", "Slip",
+        "COI-036", "textual", "Punctuation/typesetting slip in Art. 330A (hyphen-minus instead of em-dash)", "Slip",
         None,
         "art/330A", ["art/330A"],
         "Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 2 (2026 Official Edition)", 106, "wrong_at_birth",
-        "Missing '.— ' separator between marginal heading and clause (1) in art. 330A in the official 2026 PDF.",
-        "English official 2026 PDF (p.220) prints 'House of the People.(1)'.",
-        "art/330A", "330A. Reservation of seats for women in the House of the People.(1) Seats shall be reserved",
-        "In the official September 2026 PDF, Article 330A omits the standard '.— ' marginal-heading separator, running 'People.(1)' together.",
-        "Insert '— ' after 'People.' in article 330A."
+        "In art. 330A (official 2026 PDF p. 221 / printed p. 190), the heading ends 'People.-' with a hyphen-minus where the edition uses an em-dash ('.—').",
+        "Official Sept 2026 English PDF (pdf p221 / printed p190) prints 'House of the People.- (1)'.",
+        "art/330A", "330A. Reservation of seats for women in the House of the People.- (1) Seats shall be reserved",
+        "In the official September 2026 PDF (pdf p. 221 / printed p. 190), the heading ends 'People.-' with a hyphen-minus where the edition uses an em-dash ('.—').",
+        "Replace the hyphen-minus after 'People.' with an em-dash."
     )
 
     add_fault(

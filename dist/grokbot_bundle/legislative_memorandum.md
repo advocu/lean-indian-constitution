@@ -442,14 +442,14 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 - **Art. 394A Bilingual Note:** Not assessed: this analysis uses the official English edition only.
 - **Minimal Remedial Patch:** Amend the marginal heading of article 334A to 'Reservation of seats for women to take effect' and replace 'foregoing provision' with 'foregoing provisions'.
 
-#### COI-036 — Punctuation/typesetting slip in Art. 330A (missing em-dash & space) (`textual` | `Slip`)
+#### COI-036 — Punctuation/typesetting slip in Art. 330A (hyphen-minus instead of em-dash) (`textual` | `Slip`)
 - **Primary Responsible Provision:** `art/330A` (Affected: `art/330A`)
 - **Verification:** T2 — proved over the encoded data; claim rests on a reading · Lean symbol: None
 - **Origin & Mode:** Constitution (One Hundred and Sixth Amendment) Act, 2023, s. 2 (2026 Official Edition) (`wrong_at_birth`)
-- **Verbatim Quote:** `"330A. Reservation of seats for women in the House of the People.(1) Seats shall be reserved"`
-- **Finding & Boundary:** In the official September 2026 PDF, Article 330A omits the standard '.— ' marginal-heading separator, running 'People.(1)' together. Missing '.— ' separator between marginal heading and clause (1) in art. 330A in the official 2026 PDF.
+- **Verbatim Quote:** `"330A. Reservation of seats for women in the House of the People.- (1) Seats shall be reserved"`
+- **Finding & Boundary:** In the official September 2026 PDF (pdf p. 221 / printed p. 190), the heading ends 'People.-' with a hyphen-minus where the edition uses an em-dash ('.—').
 - **Art. 394A Bilingual Note:** Not assessed: this analysis uses the official English edition only.
-- **Minimal Remedial Patch:** Insert '— ' after 'People.' in article 330A.
+- **Minimal Remedial Patch:** Replace the hyphen-minus after 'People.' with an em-dash.
 
 #### COI-037 — Garbled 2026 official PDF footnote on Arts. 330A & 334A (`textual` | `Slip`)
 - **Primary Responsible Provision:** `art/334A` (Affected: `art/330A`, `art/334A`)

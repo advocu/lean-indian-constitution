@@ -1,31 +1,33 @@
 # Formal Verification of the Constitution of India in Lean 4
 
-*An exhaustive, mechanically checked structural and logical audit of the Constitution of India—converting 100% of its September 2026 official text into typed Lean 4 values, checking cross-references, grading 50 cataloged entries under independent audit tiers (1 T1, 22 T2, 10 T3, 4 T4, 13 Withdrawn), and rejecting 240/240 proof mutations.*
+*A mechanically checked structural and logical audit of the Constitution of India—converting its September 2026 official English text into typed Lean 4 values, checking cross-references, grading 50 cataloged entries under independent audit tiers (1 T1, 22 T2, 10 T3, 4 T4, 13 Withdrawn), and rejecting 240/240 proof mutations.*
 
 ---
 
 ## Executive Summary
 
-Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**703 Schedule units**), and **3 Appendices**.
+Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**705 Schedule units**), and **3 Appendices**.
 
-We converted **100% of the official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,109 canonical typed nodes** and **1,765 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, compiled across **96 Lake build jobs** with **zero `sorry` placeholders and zero unchecked axioms**.
+We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,123 canonical typed nodes** and **1,752 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **217** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders or unchecked axioms**.
 
 ### Headline Verification Metrics
 
 | Metric | Verified Result |
 | :--- | :--- |
-| Official Corpus Coverage | **100%** (Preamble, 26 Parts, 22 Chapters, 506 Articles, 856 Clauses, 667 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 703 units, 3 Appendices) |
-| Canonical Lean 4 `ProvisionNode`s | **3,109** (indexed in `IndConst.constitutionIndex`, balanced BST) |
-| Official Footnotes Parsed | **780** unique bottom-of-page provenance notes separated with **0** leaks |
-| Extracted Cross-References | **1,188** (**757** internal, **322** self/relative, **87** historical baselines, **22** typed `ExternalStatuteRef`) |
-| Typed Semantic Rules (`TypedRule`) | **1,765** across 36 sharded Lean modules (**320** override edges) |
-| Verbatim Quote Fidelity Audit | **100.0%** (**1,765 / 1,765** exact substring matches against the official 2026 PDF) |
+| Corpus Structure (`references_and_nodes.json`) | Preamble, 26 Parts, 22 Chapters, 506 Articles, 868 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 705 schedule units (`scheduleEntry` 640, `schedulePara` 53, `scheduleForm` 8, `scheduleSection` 4), 3 Appendices |
+| Canonical Lean 4 `ProvisionNode`s | **3,123** (indexed in `IndConst.constitutionIndex`, balanced BST) |
+| Official Footnotes Parsed | **782** bottom-of-page provenance notes |
+| Extracted Cross-References | **1,238** (**750** internal, **321** self/relative, **114** historical baselines, **53** typed `ExternalStatuteRef`) |
+| Lean Valid Refs & Proved Ref-Graph Faults | **731** valid internal refs in `AllValidRefs` (**1,219** total valid refs); **15** proved reference-graph faults in `ProvedFaults.lean` (12 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) |
+| Typed Semantic Rules (`TypedRule`) | **1,752** across 36 sharded Lean modules (**310** override edges) |
+| PDF Quote Check (`quote_audit_report.json`) | **1,448 of 1,752** strict verbatim (`L0`); **296** words-in-order (`L1`: 0, `L2`: 55, `L3`: 177, `L4`: 43, `L5`: 21; **1,744** total matched); **8** `not_found` (open: `R-0481`, `R-0619`, `R-0912`, `R-0914`, `R-0961`, `R-1089`, `R-1090`, `R-1765`) |
 | Cataloged Entries (Independent Audit) | **50** total (**37** active T1–T4: **1** T1, **22** T2, **10** T3, **4** T4; **13** Withdrawn) |
 | Audit Tier Breakdown | **1** `T1 — statement proved in Lean matches the claim` (`COI-025`), **22** `T2 — proved over the encoded data; claim rests on a reading`, **10** `T3 — official note or judicial record`, **4** `T4 — model-based reading`, **13** `Withdrawn` |
 | Severity Breakdown | **16** Substantive / Loophole, **22** Structural, **12** Slip |
 | Adversarial Pass 2 Refuted Candidates | **14** false alarms disproved and archived in `rejected_candidates_audit.json` |
-| Proof Mutation Kill Rate | **100.0%** (**240 / 240** mutants rejected in **19.39s**; **32 / 32** controls passed; **32 / 32** neutral edits passed) |
-| Clean-Room Fault Re-Check Agreement | **100.0%** (**17 / 17** exact match with `IndConst/Proofs/ProvedFaults.lean`) |
+| Proof Mutation Kill Rate | **240 / 240** mutants rejected in **19.39s**; **32 / 32** controls passed; **32 / 32** neutral edits passed |
+| Clean-Room Fault Re-Check Agreement | **15 / 15** exact match with `IndConst/Proofs/ProvedFaults.lean` |
+| Lean `theorem` Declarations | **217** under `IndConst/` (`zero_sorry_zero_axiom`: true) |
 
 ---
 
@@ -34,7 +36,7 @@ We converted **100% of the official English text of the Constitution of India (a
 Inspired by formal-verification-of-law work such as Lexifina's *lean-us-law*, this study was architected natively for Indian parliamentary drafting conventions (`Part`, `Chapter`, `Article`, `Clause`, `Sub-clause`, `Item`, `Proviso`, `Explanation`, `Schedule`, `Entry`, `Appendix`).
 
 1. **Strict Single-Instrument Boundary:** Only the Constitution of India is verified. Citations to external statutes (e.g., *Government of India Act, 1935*; *Indian Independence Act, 1947*; *General Clauses Act, 1897*; *States Reorganisation Act, 1956*; *Representation of the People Act*) are explicitly typed as `ExternalStatuteRef` so they are never miscounted as internal dangling pointers.
-2. **Forensic PDF Separation:** Official Legislative Department pocket editions interleave bracketed amendment insertions (`1[...]`) and numbered footnotes on the same page. Using PyMuPDF visual-row clustering (preventing right-column superscript footnote markers from reordering left-column text on the same baseline) and horizontal-rule geometry (`sources/official/constitution_of_india_2026_en.pdf`), our extractor separated operative wording from **780** bottom-of-page footnotes with **zero** footnote leakage into operative Article text, and cross-checked high-severity defects against the **2026 Diglot Hindi-English edition** (`Article 394A`).
+2. **Forensic PDF Separation:** Official Legislative Department pocket editions interleave bracketed amendment insertions (`1[...]`) and numbered footnotes on the same page. Using PyMuPDF visual-row clustering (preventing right-column superscript footnote markers from reordering left-column text on the same baseline) and horizontal-rule geometry (`sources/official/constitution_of_india_2026_en.pdf`), our extractor separated operative wording from **782** bottom-of-page footnotes with **zero** footnote leakage into operative Article text (Hindi text not examined; English edition only).
 3. **India-Specific Five-State Lifecycle (`ProvisionStatus`):** Every node in Lean 4 carries one of five states: `inForce`, `omitted`, `repealed`, `notYetCommenced`, or `judiciallyStruckDown`.
 4. **Independent Audit Tiers & Adversarial Pass 2:** Every cataloged entry is graded under the independent audit tiers: `T1 — statement proved in Lean matches the claim`, `T2 — proved over the encoded data; claim rests on a reading`, `T3 — official note or judicial record`, `T4 — model-based reading`, or `Withdrawn`. Any Pass 1 candidate resolved by a proviso, Explanation, Art. 366/367 definition, preceding single-clause antecedent, or `ExternalStatuteRef` filter is archived in `rejected_candidates_audit.json` (14 refuted candidates).
 
@@ -70,9 +72,9 @@ Live Articles pointing into omitted or struck-down targets (with `COI-007`, `COI
 
 ### C. Textual Slips at Amendment Seams (`5` Confirmed Faults)
 
-- **`art/243ZH(b)` (`COI-033`, 97th Amendment, 2011):** `"to which the direction and control of the management of the affairs of a society is entrusted to;"`—a doubled preposition `"to"` absent in the Diglot Hindi translation (`जिसको ... सौंपा गया है`).
-- **`art/335` Proviso (`COI-034`, 82nd Amendment, 2000):** `"shall prevent in making of any provision ... for reservation in matters or promotion"`—two English drafting slips (`"prevent in making of"` and `"matters or promotion"` for `"of"`), confirmed against Diglot Hindi `"आरक्षण के मामलों में"`.
-- **`art/334A` & `art/330A` (`COI-035`–`COI-037`, 106th Amendment, 2023):** Marginal heading `"Reservation of seats for women take effect."` (subject-verb error / missing `"to"`), singular `"foregoing provision of this Part"` for multiple Articles, missing `.— ` separator (`"People.(1)"`), and garbled 2026 PDF footnotes on pp. 223–224 (`"(date yet (w.e.f. 16-4-2026). to be notified)."`).
+- **`art/243ZH(b)` (`COI-033`, 97th Amendment, 2011):** `"to which the direction and control of the management of the affairs of a society is entrusted to;"`—a doubled preposition `"to"` (Hindi text not examined; English edition only).
+- **`art/335` Proviso (`COI-034`, 82nd Amendment, 2000):** `"shall prevent in making of any provision ... for reservation in matters or promotion"`—two English drafting slips (`"prevent in making of"` and `"matters or promotion"` for `"of"`; Hindi text not examined; English edition only).
+- **`art/334A` & `art/330A` (`COI-035`–`COI-037`, 106th Amendment, 2023):** Marginal heading `"Reservation of seats for women take effect."` (subject-verb error / missing `"to"`), singular `"foregoing provision of this Part"` for multiple Articles, hyphen-minus instead of em-dash in `art/330A` (`"People.- (1)"` on p. 221 / printed p. 190 where the edition uses `".—"`), and garbled 2026 PDF footnotes on pp. 223–224 (`"(date yet (w.e.f. 16-4-2026). to be notified)."`).
 
 ### D. Temporal Deadlines & Uncommenced Limbo
 
@@ -122,6 +124,6 @@ Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospe
 
 ## 6. Verification Rigor & Limitations
 
-Every structural claim above is backed by `tools/build-all.sh` (96 Lean 4.33.0 jobs, zero `sorry`), **240/240 proof mutants rejected** in 19.39 seconds (`tests/mutation_harness.py`), **100.0% quote fidelity** (`1,765/1,765` in `tests/audit_quotes.py`), **100.0% clean-room fault agreement** (`17/17` in `tests/recheck_faults.py`), and `tests/validate_bundle.py`.
+Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **217** `theorem` declarations, zero `sorry`), **240/240 proof mutants rejected** in 19.39 seconds (`tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,448 of 1,752** strict verbatim `L0`, **296** words-in-order `L1`–`L5`, **1,744** matched, **8** `not_found` open), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
 
 **Limitations:** Formal verification proves consistency against the typed structural and state-machine model encoded in Lean 4—it does not adjudicate open questions of substantive constitutional interpretation (such as Basic Structure boundaries or the pending 7-judge reference on Art. 110 Money Bills), which remain the province of the Supreme Court of India and Parliament.

@@ -7,9 +7,15 @@ into dist/grokbot_bundle/ for Grokbot deployment.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+
+from compute_metrics import compute_metrics  # noqa: E402
+
 NORM_DIR = ROOT / "sources" / "normalized"
 DIST_DIR = ROOT / "dist" / "grokbot_bundle"
 SCHEMA_DIR = DIST_DIR / "schemas"
@@ -21,77 +27,13 @@ def main() -> None:
     refs_data = json.loads((NORM_DIR / "references_and_nodes.json").read_text())
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())
     faults = json.loads((DIST_DIR / "faults_catalog.json").read_text())
-    rejected = json.loads((DIST_DIR / "rejected_candidates_audit.json").read_text())
-    mech = json.loads((DIST_DIR / "mechanical_tests.json").read_text())
-    scorecard = json.loads((DIST_DIR / "amendment_hygiene_scorecard.json").read_text())
 
-    pages_clean = json.loads((NORM_DIR / "pages_clean.json").read_text())
-    total_footnotes_parsed = sum(len(p.get("footnotes", [])) for p in pages_clean)
-    # 1. summary_metrics.json
-    by_class: dict[str, int] = {}
-    by_sev: dict[str, int] = {}
-    by_tier: dict[str, int] = {}
-    for f in faults:
-        by_class[f["fault_class"]] = by_class.get(f["fault_class"], 0) + 1
-        by_sev[f["severity"]] = by_sev.get(f["severity"], 0) + 1
-        by_tier[f["verification_tier"]] = by_tier.get(f["verification_tier"], 0) + 1
-
-    m1 = mech["module_01_proof_mutations"]["summary"]
-    m2 = mech["module_02_proved_faults_recheck"]
-    m3 = mech["module_03_structure_rederivation"]["ast_verified_counts"]
-    m4 = mech["module_04_quote_fidelity"]
-
-    summary_metrics = {
-        "edition": ast["metadata"]["edition"],
-        "lean_toolchain": "leanprover/lean4:v4.33.0",
-        "structural_counts": {
-            "parts": m3["parts"],
-            "chapters": m3["chapters"],
-            "articles": m3["articles"],
-            "clauses": m3["clauses"],
-            "sub_clauses": m3["sub_clauses"],
-            "provisos": m3["provisos"],
-            "explanations": m3["explanations"],
-            "schedules": m3["schedules"],
-            "schedule_units": m3["schedule_units"],
-            "appendices": m3["appendices"],
-            "total_lean_provision_nodes": refs_data["stats"]["total_nodes"],
-            "footnotes_parsed": total_footnotes_parsed,
-        },
-        "cross_reference_counts": {
-            "total_extracted_refs": refs_data["stats"]["total_refs"],
-            "internal_refs": refs_data["stats"]["refs_by_kind"]["internal"],
-            "self_or_relative_refs": refs_data["stats"]["refs_by_kind"]["selfOrRelative"],
-            "external_statute_refs": refs_data["stats"]["refs_by_kind"]["externalStatute"],
-            "historical_refs": refs_data["stats"]["refs_by_kind"]["historical"],
-            "valid_internal_refs_proved_in_lean": refs_data["stats"]["refs_by_kind"]["internal"] - 16,
-            "kernel_proved_structural_ref_faults": m2["lean_kernel_faults_count"],
-        },
-        "typed_rules_and_quotes": {
-            "total_typed_rules": rules_data["stats"]["total_typed_rules"],
-            "total_override_edges": rules_data["stats"]["total_override_edges"],
-            "quote_fidelity_pct": m4["verbatim_match_pct"],
-            "exact_verbatim_matches": m4["exact_verbatim_matches"],
-        },
-        "fault_summary": {
-            "total_confirmed_faults": len(faults),
-            "by_class": by_class,
-            "by_severity": by_sev,
-            "by_verification_tier": by_tier,
-            "pass2_rejected_candidates": rejected["total_rejected"],
-        },
-        "verification_gates": {
-            "mutants_total": m1["mutants_total"],
-            "mutants_rejected": m1["mutants_rejected"],
-            "mutant_kill_rate_pct": m1["mutant_rejection_rate_pct"],
-            "controls_passed": f"{m1['controls_passed']}/{m1['controls_total']}",
-            "neutral_edits_passed": f"{m1['neutral_edits_passed']}/{m1['neutral_edits_total']}",
-            "cleanroom_fault_agreement_pct": m2["agreement_pct"],
-            "amendments_scored": scorecard["total_amendments_audited"],
-            "zero_sorry_zero_axiom": True,
-        },
-    }
-    (DIST_DIR / "summary_metrics.json").write_text(json.dumps(summary_metrics, indent=2, ensure_ascii=False))
+    # 1. summary_metrics.json (delegated to tools/compute_metrics.py)
+    summary_metrics = compute_metrics()
+    (DIST_DIR / "summary_metrics.json").write_text(
+        json.dumps(summary_metrics, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
 
     # 2. override_and_citation_graph.json
     graph_nodes = {}
@@ -312,17 +254,18 @@ def main() -> None:
     manifest = {
         "project": "lean-indian-constitution",
         "title": "Formal Verification of the Constitution of India in Lean 4",
-        "subtitle": "An exhaustive, kernel-checked structural and logical audit of all 506 Articles, 12 Schedules, and 3 Appendices",
+        "subtitle": "A structural and logical audit of 506 Articles, 12 Schedules, and 3 Appendices in Lean 4",
         "version": "1.0.0",
         "generated_at": "2026-12-09T21:30:00+05:30",
         "seo": {
             "title": "Debugging the Constitution of India in Lean 4 | Formal Legal Verification",
             "description": (
-                f"100% of the Constitution of India (2026 edition) formalized in Lean 4: "
+                f"Formal model of the Constitution of India (2026 edition) in Lean 4: "
                 f"{summary_metrics['structural_counts']['total_lean_provision_nodes']:,} provision nodes, "
                 f"{summary_metrics['typed_rules_and_quotes']['total_typed_rules']:,} typed rules, "
                 f"{summary_metrics['verification_gates']['mutants_rejected']}/{summary_metrics['verification_gates']['mutants_total']} proof mutants rejected, "
-                f"and {summary_metrics['fault_summary']['total_confirmed_faults']} verified constitutional defects."
+                f"{summary_metrics['cross_reference_counts']['kernel_proved_structural_ref_faults']} Lean-proved reference-graph faults, "
+                f"and {summary_metrics['fault_summary']['total_confirmed_faults']} cataloged entries across audit tiers."
             ),
             "keywords": ["Constitution of India", "Lean 4", "Formal Verification", "Computational Law", "Indian Constitutional Law"],
         },
@@ -342,7 +285,7 @@ def main() -> None:
             {"tab": 1, "key": "module_01_proof_mutations", "label": "Proof Mutations (240 Mutants)"},
             {"tab": 2, "key": "module_02_proved_faults_recheck", "label": "Clean-Room Fault Recheck"},
             {"tab": 3, "key": "module_03_structure_rederivation", "label": "Structure Re-Derivation"},
-            {"tab": 4, "key": "module_04_quote_fidelity", "label": "Quote Fidelity (100%)"},
+            {"tab": 4, "key": "module_04_quote_fidelity", "label": "Quote Fidelity (PDF Audit)"},
             {"tab": 5, "key": "module_05_broken_refs_clustering", "label": "Broken Refs & Clustering"},
             {"tab": 6, "key": "module_06_missing_authority", "label": "Schedule Enabling Authority"},
             {"tab": 7, "key": "module_07_cycles_and_chains", "label": "Cycles & Dependency Chains"},
