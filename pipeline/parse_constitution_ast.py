@@ -76,6 +76,85 @@ def normalize_art_id(raw_id: str) -> str:
     return mapping.get(raw_id, raw_id)
 
 
+def _parse_unit_num_key(raw: str) -> tuple[int, int, str]:
+    """Parse a unit number ('20', '20A', '12AA', 'ba') into a comparable sort key."""
+    s = raw.strip().strip("()").upper()
+    m = re.match(r"^(\d+)([A-Z]*)$", s)
+    if m:
+        return (0, int(m.group(1)), m.group(2))
+    return (1, 0, s)
+
+
+def _extract_fn_unit_constraints(fn_text: str) -> dict[str, list[tuple]]:
+    """
+    Extract explicit unit-range or unit-list constraints from a footnote's text
+    for unit kinds ('entry', 'para', 'cl', 'scl').
+    """
+    constraints: dict[str, list[tuple]] = {}
+    kind_pats = [
+        ("entry", r"\b(?:entries|entry)\b"),
+        ("para", r"\b(?:paragraphs?|paras?\.)"),
+        ("scl", r"\b(?:sub-clauses?|sub-cls?\.)"),
+        ("cl", r"(?<!sub-)\b(?:clauses?|cls?\.)"),
+    ]
+    num_tok = r"\(?(\d+[A-Za-z]*|[a-z]{1,3})\)?"
+    for kind, kpat in kind_pats:
+        rules: list[tuple] = []
+        pat = re.compile(
+            kpat + r"\s+" + num_tok + r"(?:\s*(?:to|-|–|,|and)\s*" + num_tok + r")+",
+            re.I,
+        )
+        sing_pat = re.compile(
+            kpat + r"\s+" + num_tok + r"\s+(?:ins\.|omitted|added|subs\.|renumbered|were)",
+            re.I,
+        )
+        for m in pat.finditer(fn_text):
+            seg = m.group(0)
+            m_to = re.search(num_tok + r"\s+to\s+" + num_tok, seg, re.I)
+            if m_to:
+                lo = _parse_unit_num_key(m_to.group(1))
+                hi = _parse_unit_num_key(m_to.group(2))
+                rules.append(("range", min(lo, hi), max(lo, hi)))
+            else:
+                after_kw = seg[seg.find(" "):]
+                toks = [_parse_unit_num_key(t) for t in re.findall(num_tok, after_kw)]
+                if toks:
+                    rules.append(("set", set(toks)))
+        if not rules:
+            for m in sing_pat.finditer(fn_text):
+                rules.append(("set", {_parse_unit_num_key(m.group(1))}))
+        if rules:
+            constraints[kind] = rules
+    return constraints
+
+
+def _footnote_allows_unit_range(fn_text: str, unit_id: str) -> bool:
+    """
+    SW-056 safety-net range clamp: if a footnote names an explicit range or list
+    of the same unit kind ('Entries X to Y', 'paragraphs X and Y', 'cls. (x) and (y)',
+    'sub-cls. ...', or singular 'Paragraph X ins.'), never attach it via bracket
+    sharing to a unit of that kind whose number lies outside the named range.
+    """
+    parts = unit_id.split("/")
+    if len(parts) < 2:
+        return True
+    kind = parts[-2]
+    if kind not in ("entry", "para", "cl", "scl"):
+        return True
+    constraints = _extract_fn_unit_constraints(fn_text)
+    if kind not in constraints:
+        return True
+    num_key = _parse_unit_num_key(parts[-1])
+    for rule in constraints[kind]:
+        if rule[0] == "range":
+            if rule[1] <= num_key <= rule[2]:
+                return True
+        elif rule[0] == "set":
+            if num_key in rule[1]:
+                return True
+    return False
+
+
 def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, list[tuple[int, str, int | None]]]:
     """
     Strip footnote tags `⟪fn:...⟫` and editorial brackets `[` ... `]` introduced by
@@ -739,6 +818,8 @@ def parse_schedule(
                             "line_idx": i,
                             "is_star_line": is_star_line,
                             "end_line_idx": None,
+                            "end_char_idx": None,
+                            "ambiguous": False,
                         }
                         sch_markers.append(m_rec)
                         j = end + 1
@@ -751,10 +832,18 @@ def parse_schedule(
                 ch = ann[k]
                 if ch == "[":
                     bstack.append((False, None))
-                elif ch == "]" and bstack:
-                    is_ed, m_rec = bstack.pop()
-                    if is_ed and m_rec is not None:
-                        m_rec["end_line_idx"] = i
+                elif ch == "]":
+                    if bstack:
+                        is_ed, m_rec = bstack.pop()
+                        if is_ed and m_rec is not None:
+                            m_rec["end_line_idx"] = i
+                            m_rec["end_char_idx"] = k
+                    else:
+                        # An unmatched ']' means brackets in this region are unbalanced;
+                        # mark any marker closed earlier on this same line as ambiguous.
+                        for prev_m in sch_markers:
+                            if prev_m["end_line_idx"] == i:
+                                prev_m["ambiguous"] = True
                 k += 1
 
         for m_rec in sch_markers:
@@ -798,12 +887,21 @@ def parse_schedule(
                 if fn not in own_footnotes:
                     own_footnotes.append(fn)
 
-            # SW-054: if marker opens '[' that closes on a later line, every unit starting inside it gets fn
+            # SW-054 / SW-056: if marker opens '[' that closes unambiguously on a later line,
+            # every unit starting inside it (within any explicit unit-range clamp) gets fn.
             end_i = m_rec["end_line_idx"]
-            if end_i is not None and end_i > i:
+            end_c = m_rec["end_char_idx"]
+            if end_i is not None and end_i > i and not m_rec["ambiguous"]:
                 for li in range(i + 1, end_i + 1):
+                    if li == end_i and end_c is not None:
+                        # Do not attach to a unit starting on end_i if ']' precedes its text.
+                        prefix = strip_editorial_brackets(nonempty_lines[end_i]["annotated"][:end_c])
+                        if not re.search(r"[A-Za-z0-9]", prefix):
+                            continue
                     u2 = unit_first_line.get(li)
                     if u2 is not None and u2 is not owner:
+                        if not _footnote_allows_unit_range(fn["raw_footnote_text"], u2["id"]):
+                            continue
                         if fn not in u2["footnotes"]:
                             u2["footnotes"].append(fn)
 
@@ -1088,14 +1186,16 @@ def main() -> None:
                 if best is not None:
                     if fn not in best["footnotes"]:
                         best["footnotes"].append(fn)
-                    # SW-054: when marker opens '[' closing after the first unit, every unit
-                    # whose span starts inside that bracket also gets the footnote.
+                    # SW-054 / SW-056: when marker opens '[' closing after the first unit, every unit
+                    # whose span starts inside that bracket (within any explicit range clamp) gets fn.
                     if bracket_end is not None and bracket_end > best["_span"][1]:
                         for sn in sub_nodes:
                             if sn is best:
                                 continue
                             s, _ = sn["_span"]
                             if pos <= s < bracket_end:
+                                if not _footnote_allows_unit_range(fn["raw_footnote_text"], sn["id"]):
+                                    continue
                                 if fn not in sn["footnotes"]:
                                     sn["footnotes"].append(fn)
                 else:
