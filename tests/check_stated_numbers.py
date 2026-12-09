@@ -57,7 +57,7 @@ def check_text_file(path: Path, sm: dict) -> list[str]:
         "l1_l5": tq["pdf_quote_words_in_order_L1_to_L5"],
         "quote_matched": tq["pdf_quote_total_matched"],
         "quote_not_found": tq["pdf_quote_not_found_count"],
-        "total_faults": fs["total_confirmed_faults"],
+        "total_faults": fs["catalogued_findings_total"],
     }
 
     lines = path.read_text(encoding="utf-8").splitlines()
@@ -196,7 +196,7 @@ def check_progress_state(sm: dict) -> list[str]:
         ("pdf_quote_words_in_order_L1_to_L5", tq["pdf_quote_words_in_order_L1_to_L5"]),
         ("pdf_quote_total_matched", tq["pdf_quote_total_matched"]),
         ("pdf_quote_not_found_count", tq["pdf_quote_not_found_count"]),
-        ("cataloged_entries_total", fs["total_confirmed_faults"]),
+        ("cataloged_entries_total", fs["catalogued_findings_total"]),
         ("pass2_rejected_candidates", fs["pass2_rejected_candidates"]),
         ("amendments_scored", vg["amendments_scored"]),
     ]

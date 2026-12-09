@@ -274,7 +274,7 @@ def main() -> None:
         }
 
     t_start = time.perf_counter()
-    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=int(os.environ.get("MUTATION_WORKERS", "16"))) as ex:
         results = list(ex.map(exec_job, jobs))
     total_sec = round(time.perf_counter() - t_start, 2)
 

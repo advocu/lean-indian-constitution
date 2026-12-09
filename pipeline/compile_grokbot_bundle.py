@@ -265,7 +265,7 @@ def main() -> None:
                 f"{summary_metrics['typed_rules_and_quotes']['total_typed_rules']:,} typed rules, "
                 f"{summary_metrics['verification_gates']['mutants_rejected']}/{summary_metrics['verification_gates']['mutants_total']} proof mutants rejected, "
                 f"{summary_metrics['cross_reference_counts']['kernel_proved_structural_ref_faults']} Lean-proved reference-graph faults, "
-                f"and {summary_metrics['fault_summary']['total_confirmed_faults']} cataloged entries across audit tiers."
+                f"and {summary_metrics['fault_summary']['catalogued_findings_total']} cataloged entries across audit tiers."
             ),
             "keywords": ["Constitution of India", "Lean 4", "Formal Verification", "Computational Law", "Indian Constitutional Law"],
         },

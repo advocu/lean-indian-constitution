@@ -189,6 +189,8 @@ def compute_metrics() -> dict:
             "quote_audit_source": "sources/normalized/quote_audit_report.json",
             "pdf_quote_strict_verbatim_L0": pdf_check["strict_verbatim_L0"],
             "pdf_quote_words_in_order_L1_to_L5": pdf_check["words_in_order_L1_to_L5"],
+            "pdf_quote_short_whole_unit_count": pdf_check["short_whole_unit_count"],
+            "pdf_quote_flagged_unverifiable_count": pdf_check["flagged_unverifiable_count"],
             "pdf_quote_total_matched": pdf_check["total_matched"],
             "pdf_quote_not_found_count": pdf_check["not_found_count"],
             "pdf_quote_not_found_ids": not_found_ids,
@@ -196,7 +198,7 @@ def compute_metrics() -> dict:
             "pdf_quote_gate_passed": quote_audit["gate_passed"],
         },
         "fault_summary": {
-            "total_confirmed_faults": len(faults),
+            "catalogued_findings_total": len(faults),
             "by_class": by_class,
             "by_severity": by_sev,
             "by_verification_tier": by_tier,

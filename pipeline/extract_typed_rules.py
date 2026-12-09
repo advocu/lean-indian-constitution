@@ -4,6 +4,9 @@ Phase 3: Extract 100% TypedRule coverage across every operative provision
 (Preamble, all operative Articles/Clauses, all Schedule units, all Appendices)
 from sources/normalized/constitution_ast.json.
 Writes sources/normalized/typed_rules.json and generates IndConst/Parts/*Rules.lean.
+Rules whose source provision has no text beyond stars or a numeral emit no
+quote text beyond what exists and are marked `"quote_unverifiable": true`
+in `typed_rules.json`.
 """
 
 from __future__ import annotations
@@ -186,6 +189,12 @@ def extract_definition_info(text: str) -> tuple[str | None, str | None]:
     return term, scope
 
 
+def _has_no_substantive_text(text: str) -> bool:
+    """Return True if text has no alphabetic content beyond an optional leading numeral/label and stars."""
+    stripped = re.sub(r"^\s*[\[\(]*(?:\d+[A-Z]*|[IVX]+(?:-[A-Z])?)[\]\)\.\s]*", "", text)
+    return not re.search(r"[A-Za-z]", stripped)
+
+
 def make_rule(
     rule_id: str,
     source_prov: str,
@@ -217,6 +226,8 @@ def make_rule(
     }
     if notes is not None:
         rule["notes"] = notes
+    if _has_no_substantive_text(clean_text):
+        rule["quote_unverifiable"] = True
     return rule
 
 

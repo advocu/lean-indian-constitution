@@ -717,6 +717,8 @@ def parse_schedule(
             if m:
                 cur_unit = {"id": f"sch/3/form/{m.group(1)}", "form": m.group(1), "text": s}
                 units.append(cur_unit)
+            elif cur_unit is not None:
+                cur_unit["text"] += " " + s
             line_owner[i] = cur_unit
     elif sch_num == 4:
         cur_unit = None

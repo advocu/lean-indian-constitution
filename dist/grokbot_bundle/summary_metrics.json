@@ -51,33 +51,29 @@
     "total_typed_rules": 1752,
     "total_override_edges": 310,
     "quote_audit_source": "sources/normalized/quote_audit_report.json",
-    "pdf_quote_strict_verbatim_L0": 1448,
-    "pdf_quote_words_in_order_L1_to_L5": 296,
-    "pdf_quote_total_matched": 1744,
-    "pdf_quote_not_found_count": 8,
-    "pdf_quote_not_found_ids": [
-      "R-0481",
-      "R-0619",
-      "R-0912",
-      "R-0914",
-      "R-0961",
-      "R-1089",
-      "R-1090",
-      "R-1765"
-    ],
+    "pdf_quote_strict_verbatim_L0": 1436,
+    "pdf_quote_words_in_order_L1_to_L5": 308,
+    "pdf_quote_short_whole_unit_count": 7,
+    "pdf_quote_flagged_unverifiable_count": 1,
+    "pdf_quote_total_matched": 1751,
+    "pdf_quote_not_found_count": 0,
+    "pdf_quote_not_found_ids": [],
     "pdf_quote_level_counts": {
-      "L0": 1448,
+      "L0": 1436,
       "L1": 0,
       "L2": 55,
-      "L3": 177,
-      "L4": 43,
-      "L5": 21,
-      "not_found": 8
+      "L3": 180,
+      "L4": 73,
+      "L5": 0,
+      "short_whole_unit": 7,
+      "flagged_unverifiable": 1,
+      "unverifiable_short": 0,
+      "not_found": 0
     },
-    "pdf_quote_gate_passed": false
+    "pdf_quote_gate_passed": true
   },
   "fault_summary": {
-    "total_confirmed_faults": 50,
+    "catalogued_findings_total": 50,
     "by_class": {
       "designation": 7,
       "temporal": 9,

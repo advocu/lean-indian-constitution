@@ -225,7 +225,7 @@ def main() -> None:
     mech = loaded["mechanical_tests.json"]
     health = loaded["articles_health_index.json"]
     sc = loaded["amendment_hygiene_scorecard.json"]
-    assert sm["fault_summary"]["total_confirmed_faults"] == len(faults)
+    assert sm["fault_summary"]["catalogued_findings_total"] == len(faults)
     assert sm["structural_counts"]["articles"] == health["total_articles"] == 506
     assert sm["verification_gates"]["mutants_total"] == mech["module_01_proof_mutations"]["summary"]["mutants_total"] == 240
     assert sm["verification_gates"]["mutants_rejected"] == mech["module_01_proof_mutations"]["summary"]["mutants_rejected"] == 240
