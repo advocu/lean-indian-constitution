@@ -132,13 +132,25 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
             overlap = min(ry1, l["bbox"][3]) - max(ry0, l["bbox"][1])
             min_h = min(ry1 - ry0, l["bbox"][3] - l["bbox"][1])
             if (min_h > 0 and overlap / min_h >= 0.45) or abs(yb - ryb) <= 3.0:
+                x_overlap = l["bbox"][1] >= y_cut - 1.5 and any(
+                    min(x["bbox"][2] - x["bbox"][0], l["bbox"][2] - l["bbox"][0]) > 100.0
+                    and (min(x["bbox"][2], l["bbox"][2]) - max(x["bbox"][0], l["bbox"][0]))
+                    > 0.5 * min(x["bbox"][2] - x["bbox"][0], l["bbox"][2] - l["bbox"][0])
+                    for x in row
+                )
+                if x_overlap:
+                    continue
                 row.append(l)
                 placed = True
                 break
         if not placed:
             visual_rows.append([l])
 
-    visual_rows.sort(key=lambda r: min(x["bbox"][1] for x in r))
+    def _row_sort_y(row: list[dict]) -> float:
+        widest = max(row, key=lambda x: x["bbox"][2] - x["bbox"][0])
+        return (widest["bbox"][1] + widest["bbox"][3]) / 2.0
+
+    visual_rows.sort(key=_row_sort_y)
     all_lines = []
     for row in visual_rows:
         row.sort(key=lambda x: x["bbox"][0])

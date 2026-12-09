@@ -306,7 +306,11 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
         for si, sm in enumerate(valid_scl):
             lbl = sm.group(1)
             s_start = sm.start()
-            s_end = valid_scl[si + 1].start() if si + 1 < len(valid_scl) else (cuts[0][0] if cuts and cuts[0][0] > s_start else len(seg_text))
+            next_expl = min((off for off, kind, _ in cuts if kind == "expl" and off > s_start), default=len(seg_text))
+            if si + 1 < len(valid_scl):
+                s_end = min(valid_scl[si + 1].start(), next_expl)
+            else:
+                s_end = cuts[0][0] if cuts and cuts[0][0] > s_start else len(seg_text)
             s_text = seg_text[s_start:s_end].strip()
             scl_id = f"{parent_id}/scl/{lbl}"
             # Items (i), (ii), ... inside sub-clause

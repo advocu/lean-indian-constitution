@@ -10016,8 +10016,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10035,8 +10035,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10054,8 +10054,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10073,8 +10073,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10092,8 +10092,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10111,8 +10111,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10130,8 +10130,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10140,7 +10140,7 @@
       "parent_id": "art/123",
       "designation": "4",
       "title": "(4)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/V",
       "provenance": {
         "page": 88,
@@ -10149,8 +10149,8 @@
         "amendment_year": 1975,
         "amending_section": "s. 2",
         "action_type": "inserted",
-        "effective_date": "",
-        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979)."
       }
     },
     {
@@ -10164,12 +10164,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10183,12 +10183,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10202,12 +10202,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10221,12 +10221,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10240,12 +10240,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10259,12 +10259,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10278,12 +10278,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10297,12 +10297,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10316,12 +10316,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10335,12 +10335,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10354,12 +10354,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10373,12 +10373,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10392,12 +10392,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10411,12 +10411,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10430,12 +10430,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10449,12 +10449,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -10468,12 +10468,12 @@
       "provenance": {
         "page": 88,
         "marker": "*",
-        "amendment_number": 44,
-        "amendment_year": 1978,
-        "amending_section": "s. 16",
-        "action_type": "omitted",
-        "effective_date": "20-6-1979",
-        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 16 (w.e.f. 20-6-1979). s. 2 (w.e.f. 16-5-2026)."
+        "amendment_number": null,
+        "amendment_year": 2026,
+        "amending_section": "s. 2",
+        "action_type": "editorial_note",
+        "effective_date": "16-5-2026",
+        "raw_footnote_text": "Now “thirty-seven” vide the Supreme Court (Number of Judges) Amendment Act, 2026 (14 of 2026), s. 2 (w.e.f. 16-5-2026)."
       }
     },
     {
@@ -17085,7 +17085,7 @@
       "parent_id": "art/217/cl/2",
       "designation": "c",
       "title": "(c)",
-      "status": "inForce",
+      "status": "omitted",
       "part_id": "part/VI",
       "provenance": {
         "page": 130,
