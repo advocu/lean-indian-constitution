@@ -1,12 +1,12 @@
 {
   "stats": {
-    "total_nodes": 3124,
-    "total_refs": 1188,
+    "total_nodes": 3123,
+    "total_refs": 1238,
     "refs_by_kind": {
-      "internal": 753,
-      "selfOrRelative": 322,
-      "externalStatute": 22,
-      "historical": 91
+      "internal": 750,
+      "selfOrRelative": 321,
+      "externalStatute": 53,
+      "historical": 114
     },
     "candidate_faults_count": 15,
     "faults_by_kind": {
@@ -48874,6 +48874,76 @@
           "action_type": "substituted",
           "effective_date": "1-11-1956",
           "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 2, for the First Sch. (w.e.f. 1-11-1956)."
+        },
+        {
+          "page": 289,
+          "marker": "1",
+          "amendment_number": null,
+          "amendment_year": 2019,
+          "amending_section": "s. 6",
+          "action_type": "editorial_note",
+          "effective_date": "31-10-2019",
+          "raw_footnote_text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
+        },
+        {
+          "page": 289,
+          "marker": "2",
+          "amendment_number": null,
+          "amendment_year": 1960,
+          "amending_section": "s. 4",
+          "action_type": "renumbered",
+          "effective_date": "1-5-1960",
+          "raw_footnote_text": "Entries 8 to 14 renumbered as 9 to 15 by the Bombay Reorganisation Act, 1960 (11 of 1960), s. 4 (w.e.f. 1-5-1960)."
+        },
+        {
+          "page": 291,
+          "marker": "7",
+          "amendment_number": null,
+          "amendment_year": 1970,
+          "amending_section": "s. 4",
+          "action_type": "omitted",
+          "effective_date": "25-1-1971",
+          "raw_footnote_text": "Entry 2 relating to “Himachal Pradesh” omitted and entries 3 to 10 renumbered as entries 2 to 9 respectively by the State of Himachal Pradesh Act, 1970 (53 of 1970), s. 4 (w.e.f. 25-1-1971) and subsequently entries relating to Manipur and Tripura (i.e. entries 2 and 3) omitted by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971) s. 9 (w.e.f. 21-1-1972)."
+        },
+        {
+          "page": 292,
+          "marker": "4",
+          "amendment_number": null,
+          "amendment_year": 1987,
+          "amending_section": "s. 5",
+          "action_type": "substituted",
+          "effective_date": "30-5-1987",
+          "raw_footnote_text": "Subs. by the Goa, Daman and Diu (Reorganisation) Act, 1987 (18 of 1987), s. 5, for entry 5 (w.e.f. 30-5-1987)."
+        },
+        {
+          "page": 292,
+          "marker": "1",
+          "amendment_number": null,
+          "amendment_year": 1971,
+          "amending_section": "s. 9",
+          "action_type": "renumbered",
+          "effective_date": "21-1-1972",
+          "raw_footnote_text": "Entries 4 to 9 renumbered as entries 2 to 7 (respectively) by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), s. 9 (w.e.f. 21-1-1972)."
+        },
+        {
+          "page": 292,
+          "marker": "3",
+          "amendment_number": 10,
+          "amendment_year": 1961,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "11-8-1961",
+          "raw_footnote_text": "Entry 4 relating to Dadra and Nagar Haveli was ins. by the Constitution (Tenth Amendment) Act, 1961, s. 2 (w.e.f. 11-8-1961). And subsequently subs. by the Dadra and Nagar Haveli Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019), s. 5 for entries 4 and 5 (w.e.f. 19-12-2019)."
+        },
+        {
+          "page": 293,
+          "marker": "1",
+          "amendment_number": null,
+          "amendment_year": 1986,
+          "amending_section": "s. 4",
+          "action_type": "omitted",
+          "effective_date": "20-2-1987",
+          "raw_footnote_text": "Entry 8 relating to Mizoram omitted and entry 9 relating to Arunachal Pradesh renumbered as entry 8 by the State of Mizoram Act, 1986 (34 of 1986), s. 4 (w.e.f. 20-2-1987) and entry 8 relating to Arunachal Pradesh omitted by the State of Arunachal Pradesh Act, 1986 (69 of 1986) s. 4 (w.e.f. 15-4-1987)."
         }
       ]
     },
@@ -49618,26 +49688,6 @@
           "action_type": "inserted",
           "effective_date": "31-7-2015",
           "raw_footnote_text": "Added by the Constitution (One Hundredth Amendment) Act, 2015, s. 3 (w.e.f. 31-7-2015). For the text of the Act, see Appendix I."
-        },
-        {
-          "page": 289,
-          "marker": "1",
-          "amendment_number": null,
-          "amendment_year": 2019,
-          "amending_section": "s. 6",
-          "action_type": "editorial_note",
-          "effective_date": "31-10-2019",
-          "raw_footnote_text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
-        },
-        {
-          "page": 289,
-          "marker": "2",
-          "amendment_number": null,
-          "amendment_year": 1960,
-          "amending_section": "s. 4",
-          "action_type": "renumbered",
-          "effective_date": "1-5-1960",
-          "raw_footnote_text": "Entries 8 to 14 renumbered as 9 to 15 by the Bombay Reorganisation Act, 1960 (11 of 1960), s. 4 (w.e.f. 1-5-1960)."
         }
       ]
     },
@@ -50304,27 +50354,15 @@
       "status": "inForce",
       "part_id": null,
       "provenance": {
-        "page": 291,
-        "marker": "7",
+        "origin_kind": "noOwnFootnote",
         "amendment_number": null,
-        "amendment_year": 1970,
-        "amending_section": "s. 4",
-        "action_type": "omitted",
-        "effective_date": "25-1-1971",
-        "raw_footnote_text": "Entry 2 relating to “Himachal Pradesh” omitted and entries 3 to 10 renumbered as entries 2 to 9 respectively by the State of Himachal Pradesh Act, 1970 (53 of 1970), s. 4 (w.e.f. 25-1-1971) and subsequently entries relating to Manipur and Tripura (i.e. entries 2 and 3) omitted by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971) s. 9 (w.e.f. 21-1-1972)."
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
-      "footnotes": [
-        {
-          "page": 291,
-          "marker": "7",
-          "amendment_number": null,
-          "amendment_year": 1970,
-          "amending_section": "s. 4",
-          "action_type": "omitted",
-          "effective_date": "25-1-1971",
-          "raw_footnote_text": "Entry 2 relating to “Himachal Pradesh” omitted and entries 3 to 10 renumbered as entries 2 to 9 respectively by the State of Himachal Pradesh Act, 1970 (53 of 1970), s. 4 (w.e.f. 25-1-1971) and subsequently entries relating to Manipur and Tripura (i.e. entries 2 and 3) omitted by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971) s. 9 (w.e.f. 21-1-1972)."
-        }
-      ]
+      "footnotes": []
     },
     {
       "id": "sch/1/uts/entry/2",
@@ -50436,16 +50474,6 @@
           "action_type": "renumbered",
           "effective_date": "21-1-1972",
           "raw_footnote_text": "Entries 4 to 9 renumbered as entries 2 to 7 (respectively) by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), s. 9 (w.e.f. 21-1-1972)."
-        },
-        {
-          "page": 292,
-          "marker": "4",
-          "amendment_number": null,
-          "amendment_year": 1987,
-          "amending_section": "s. 5",
-          "action_type": "substituted",
-          "effective_date": "30-5-1987",
-          "raw_footnote_text": "Subs. by the Goa, Daman and Diu (Reorganisation) Act, 1987 (18 of 1987), s. 5, for entry 5 (w.e.f. 30-5-1987)."
         }
       ]
     },
@@ -50538,16 +50566,6 @@
           "action_type": "renumbered",
           "effective_date": "21-1-1972",
           "raw_footnote_text": "Entries 4 to 9 renumbered as entries 2 to 7 (respectively) by the North-Eastern Areas (Reorganisation) Act, 1971 (81 of 1971), s. 9 (w.e.f. 21-1-1972)."
-        },
-        {
-          "page": 293,
-          "marker": "1",
-          "amendment_number": null,
-          "amendment_year": 1986,
-          "amending_section": "s. 4",
-          "action_type": "omitted",
-          "effective_date": "20-2-1987",
-          "raw_footnote_text": "Entry 8 relating to Mizoram omitted and entry 9 relating to Arunachal Pradesh renumbered as entry 8 by the State of Mizoram Act, 1986 (34 of 1986), s. 4 (w.e.f. 20-2-1987) and entry 8 relating to Arunachal Pradesh omitted by the State of Arunachal Pradesh Act, 1986 (69 of 1986) s. 4 (w.e.f. 15-4-1987)."
         }
       ]
     },
@@ -53425,25 +53443,6 @@
       "parent_id": "sch/6",
       "designation": "23",
       "title": "sch/6/para/23",
-      "status": "inForce",
-      "part_id": null,
-      "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
-      },
-      "footnotes": []
-    },
-    {
-      "id": "sch/6/para/3B",
-      "level": "schedulePara",
-      "parent_id": "sch/6",
-      "designation": "3B",
-      "title": "sch/6/para/3B",
       "status": "inForce",
       "part_id": null,
       "provenance": {
@@ -79358,6 +79357,518 @@
       "cited_level": "article"
     },
     {
+      "ref_id": "sch/1/states/entry/1::ref_1",
+      "source_provision": "sch/1/states/entry/1",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/1::ref_2",
+      "source_provision": "sch/1/states/entry/1",
+      "target_provision": "ext/andhra_pradesh_reorganisation_act_2014",
+      "raw_text": "Andhra Pradesh Reorganisation Act, 2014",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/1::ref_3",
+      "source_provision": "sch/1/states/entry/1",
+      "target_provision": "ext/andhra_state_act_1953",
+      "raw_text": "Andhra State Act, 1953",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/2::ref_1",
+      "source_provision": "sch/1/states/entry/2",
+      "target_provision": "ext/state_of_nagaland_act_1962",
+      "raw_text": "State of Nagaland Act, 1962",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/2::ref_2",
+      "source_provision": "sch/1/states/entry/2",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/2::ref_3",
+      "source_provision": "sch/1/states/entry/2",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/2::ref_4",
+      "source_provision": "sch/1/states/entry/2",
+      "target_provision": "sch/2",
+      "raw_text": "Second Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/3::ref_1",
+      "source_provision": "sch/1/states/entry/3",
+      "target_provision": "ext/bihar_reorganisation_act_2000",
+      "raw_text": "Bihar Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/3::ref_2",
+      "source_provision": "sch/1/states/entry/3",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/3::ref_3",
+      "source_provision": "sch/1/states/entry/3",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/4::ref_1",
+      "source_provision": "sch/1/states/entry/4",
+      "target_provision": "ext/bombay_reorganisation_act_1960",
+      "raw_text": "Bombay Reorganisation Act, 1960",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/5::ref_1",
+      "source_provision": "sch/1/states/entry/5",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/6::ref_1",
+      "source_provision": "sch/1/states/entry/6",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/6::ref_2",
+      "source_provision": "sch/1/states/entry/6",
+      "target_provision": "ext/madhya_pradesh_reorganisation_act_2000",
+      "raw_text": "Madhya Pradesh Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/6::ref_3",
+      "source_provision": "sch/1/states/entry/6",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_1",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_2",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "ext/andhra_state_act_1953",
+      "raw_text": "Andhra State Act, 1953",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_3",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_4",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_5",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "sch/2",
+      "raw_text": "Second Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/8::ref_1",
+      "source_provision": "sch/1/states/entry/8",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/8::ref_2",
+      "source_provision": "sch/1/states/entry/8",
+      "target_provision": "ext/bombay_reorganisation_act_1960",
+      "raw_text": "Bombay Reorganisation Act, 1960",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/9::ref_1",
+      "source_provision": "sch/1/states/entry/9",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/10::ref_1",
+      "source_provision": "sch/1/states/entry/10",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/10::ref_2",
+      "source_provision": "sch/1/states/entry/10",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/11::ref_1",
+      "source_provision": "sch/1/states/entry/11",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/11::ref_2",
+      "source_provision": "sch/1/states/entry/11",
+      "target_provision": "ext/punjab_reorganisation_act_1966",
+      "raw_text": "Punjab Reorganisation Act, 1966",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/11::ref_3",
+      "source_provision": "sch/1/states/entry/11",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/12::ref_1",
+      "source_provision": "sch/1/states/entry/12",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/12::ref_2",
+      "source_provision": "sch/1/states/entry/12",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/13::ref_1",
+      "source_provision": "sch/1/states/entry/13",
+      "target_provision": "ext/uttar_pradesh_reorganisation_act_2000",
+      "raw_text": "Uttar Pradesh Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/13::ref_2",
+      "source_provision": "sch/1/states/entry/13",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/13::ref_3",
+      "source_provision": "sch/1/states/entry/13",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/14::ref_1",
+      "source_provision": "sch/1/states/entry/14",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/14::ref_2",
+      "source_provision": "sch/1/states/entry/14",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/14::ref_3",
+      "source_provision": "sch/1/states/entry/14",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/14::ref_4",
+      "source_provision": "sch/1/states/entry/14",
+      "target_provision": "sch/2",
+      "raw_text": "Second Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/15::ref_1",
+      "source_provision": "sch/1/states/entry/15",
+      "target_provision": "ext/state_of_nagaland_act_1962",
+      "raw_text": "State of Nagaland Act, 1962",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/16::ref_1",
+      "source_provision": "sch/1/states/entry/16",
+      "target_provision": "ext/punjab_reorganisation_act_1966",
+      "raw_text": "Punjab Reorganisation Act, 1966",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/17::ref_1",
+      "source_provision": "sch/1/states/entry/17",
+      "target_provision": "ext/punjab_reorganisation_act_1966",
+      "raw_text": "Punjab Reorganisation Act, 1966",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/17::ref_2",
+      "source_provision": "sch/1/states/entry/17",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/17::ref_3",
+      "source_provision": "sch/1/states/entry/17",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/18::ref_1",
+      "source_provision": "sch/1/states/entry/18",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/18::ref_2",
+      "source_provision": "sch/1/states/entry/18",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/19::ref_1",
+      "source_provision": "sch/1/states/entry/19",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/19::ref_2",
+      "source_provision": "sch/1/states/entry/19",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/19::ref_3",
+      "source_provision": "sch/1/states/entry/19",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/20::ref_1",
+      "source_provision": "sch/1/states/entry/20",
+      "target_provision": "sch/1",
+      "raw_text": "First Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/20::ref_2",
+      "source_provision": "sch/1/states/entry/20",
+      "target_provision": "sch/2",
+      "raw_text": "Second Schedule",
+      "ref_kind": "internal",
+      "cited_level": "schedule"
+    },
+    {
+      "ref_id": "sch/1/states/entry/21::ref_1",
+      "source_provision": "sch/1/states/entry/21",
+      "target_provision": "hist/commencement_of_the_constitution_thirty_sixth_am",
+      "raw_text": "commencement of the Constitution (Thirty-sixth Amendment) Act, 1975",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/24::ref_1",
+      "source_provision": "sch/1/states/entry/24",
+      "target_provision": "ext/daman_and_diu_reorganisation_act_1987",
+      "raw_text": "Daman and Diu Reorganisation Act, 1987",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/25::ref_1",
+      "source_provision": "sch/1/states/entry/25",
+      "target_provision": "ext/madhya_pradesh_reorganisation_act_2000",
+      "raw_text": "Madhya Pradesh Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/26::ref_1",
+      "source_provision": "sch/1/states/entry/26",
+      "target_provision": "ext/uttar_pradesh_reorganisation_act_2000",
+      "raw_text": "Uttar Pradesh Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/27::ref_1",
+      "source_provision": "sch/1/states/entry/27",
+      "target_provision": "ext/bihar_reorganisation_act_2000",
+      "raw_text": "Bihar Reorganisation Act, 2000",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/28::ref_1",
+      "source_provision": "sch/1/states/entry/28",
+      "target_provision": "ext/andhra_pradesh_reorganisation_act_2014",
+      "raw_text": "Andhra Pradesh Reorganisation Act, 2014",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/1::ref_1",
+      "source_provision": "sch/1/uts/entry/1",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/1::ref_2",
+      "source_provision": "sch/1/uts/entry/1",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/2::ref_1",
+      "source_provision": "sch/1/uts/entry/2",
+      "target_provision": "hist/immediately_before_the_commencement_of_this_cons",
+      "raw_text": "immediately before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/2::ref_2",
+      "source_provision": "sch/1/uts/entry/2",
+      "target_provision": "hist/before_the_commencement_of_this_constitution",
+      "raw_text": "before the commencement of this Constitution",
+      "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/3::ref_1",
+      "source_provision": "sch/1/uts/entry/3",
+      "target_provision": "ext/states_reorganisation_act_1956",
+      "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/4::ref_1",
+      "source_provision": "sch/1/uts/entry/4",
+      "target_provision": "ext/daman_and_diu_reorganisation_act_1987",
+      "raw_text": "Daman and Diu Reorganisation Act, 1987",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/7::ref_1",
+      "source_provision": "sch/1/uts/entry/7",
+      "target_provision": "ext/punjab_reorganisation_act_1966",
+      "raw_text": "Punjab Reorganisation Act, 1966",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/8::ref_1",
+      "source_provision": "sch/1/uts/entry/8",
+      "target_provision": "ext/jammu_and_kashmir_reorganisation_act_2019",
+      "raw_text": "Jammu and Kashmir Reorganisation Act, 2019",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/uts/entry/9::ref_1",
+      "source_provision": "sch/1/uts/entry/9",
+      "target_provision": "ext/jammu_and_kashmir_reorganisation_act_2019",
+      "raw_text": "Jammu and Kashmir Reorganisation Act, 2019",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
       "ref_id": "sch/2::ref_1",
       "source_provision": "sch/2",
       "target_provision": "art/59",
@@ -79652,118 +80163,6 @@
       "raw_text": "this paragraph",
       "ref_kind": "selfOrRelative",
       "cited_level": null
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_2",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/7",
-      "raw_text": "Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_3",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/6",
-      "raw_text": "Sixth Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_4",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/7/list/I/entry/56",
-      "raw_text": "entry 56 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_5",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/7/list/I/entry/60",
-      "raw_text": "entry 60 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_6",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/7/list/I",
-      "raw_text": "List I of the Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "scheduleSection"
-    },
-    {
-      "ref_id": "sch/6/para/23::ref_7",
-      "source_provision": "sch/6/para/23",
-      "target_provision": "sch/7/list/III",
-      "raw_text": "List III of the Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "scheduleSection"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_1",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "rel/this_paragraph",
-      "raw_text": "this paragraph",
-      "ref_kind": "selfOrRelative",
-      "cited_level": null
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_2",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7",
-      "raw_text": "Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_3",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/I/entry/84",
-      "raw_text": "entry 84 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_4",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/I/entry/40",
-      "raw_text": "entry 40 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_5",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/I/entry/60",
-      "raw_text": "entry 60 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_6",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/I/entry/50",
-      "raw_text": "entry 50 of List I",
-      "ref_kind": "internal",
-      "cited_level": "scheduleEntry"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_7",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/I",
-      "raw_text": "List I of the Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "scheduleSection"
-    },
-    {
-      "ref_id": "sch/6/para/3B::ref_8",
-      "source_provision": "sch/6/para/3B",
-      "target_provision": "sch/7/list/III",
-      "raw_text": "List III of the Seventh Schedule",
-      "ref_kind": "internal",
-      "cited_level": "scheduleSection"
     },
     {
       "ref_id": "sch/6/para/4::ref_1",

@@ -107,6 +107,80 @@ def parse_footnotes_block(fn_lines: list[str]) -> list[dict]:
     return entries
 
 
+def _process_spans(spans: list[dict]) -> tuple[str, str, list[str], bool, bool]:
+    """Extract clean text, annotated text, footnote markers, and style flags from spans."""
+    clean_parts: list[str] = []
+    annot_parts: list[str] = []
+    inline_markers: list[str] = []
+    starts_bold = False
+    saw_substantive_span = False
+    non_empty_fonts = [
+        s["font"] for s in spans
+        if s["text"].strip() and s["size"] > 11.0
+    ]
+    is_italic_line = bool(non_empty_fonts) and all("Italic" in f and "Bold" not in f for f in non_empty_fonts)
+
+    for s in spans:
+        t = s["text"]
+        sz = s["size"]
+        font = s["font"]
+        stripped = t.strip()
+
+        is_symbol_star = (font == "SymbolMT" and "\uf02a" in t)
+        is_small_digit_marker = (
+            sz <= 11.0
+            and bool(stripped)
+            and bool(re.match(r"^[\d\*]+$", stripped))
+            # Ensure it's not a standalone table cell number on an empty line
+            and (len(spans) > 1 or sz <= 10.5)
+        )
+
+        if is_symbol_star:
+            mark = "*" * t.count("\uf02a")
+            inline_markers.append(mark)
+            annot_parts.append(f"⟪fn:{mark}⟫")
+            if t.endswith(" "):
+                clean_parts.append(" ")
+        elif is_small_digit_marker:
+            inline_markers.append(stripped)
+            annot_parts.append(f"⟪fn:{stripped}⟫")
+        else:
+            if not saw_substantive_span and stripped and stripped not in {"[", "*[", "("}:
+                starts_bold = "Bold" in font
+                saw_substantive_span = True
+            clean_parts.append(t)
+            annot_parts.append(t)
+
+    clean_line = "".join(clean_parts)
+    annot_line = "".join(annot_parts)
+    annot_line_clean_stars = re.sub(r"⟪fn:(\d+)⟫\*\[", r"⟪fn:\1*⟫[", annot_line)
+    if re.search(r"⟪fn:\d+⟫\*\[", annot_line):
+        clean_line = re.sub(r"(^|\s)\*\[", r"\1[", clean_line)
+
+    return clean_line, annot_line_clean_stars, inline_markers, starts_bold, is_italic_line
+
+
+def _is_full_page_footnote(all_lines: list[dict], page_num: int) -> bool:
+    """Detect pages with no horizontal rule that are entirely footnote continuations."""
+    sizes: list[float] = []
+    first_text = ""
+    for l in all_lines:
+        y0 = l["bbox"][1]
+        raw_text = "".join(s["text"] for s in l["spans"])
+        if is_header_or_footer(y0, raw_text, page_num):
+            continue
+        if not first_text and raw_text.strip():
+            first_text = raw_text.strip()
+        for s in l["spans"]:
+            if s["text"].strip() and s["size"] > 8.0:
+                sizes.append(s["size"])
+    if first_text.startswith("(Foot-note Continue)"):
+        return True
+    if sizes and (sum(sizes) / len(sizes)) <= 12.0:
+        return True
+    return False
+
+
 def extract_page(page: pymupdf.Page, page_num: int) -> dict:
     y_cut = find_footnote_cut_y(page)
     raw_dict = page.get_text("dict")
@@ -183,6 +257,9 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
                 "spans": merged_spans,
             })
 
+    if y_cut >= 9000 and _is_full_page_footnote(all_lines, page_num):
+        y_cut = 0.0
+
     for l in all_lines:
         y0 = l["bbox"][1]
         raw_text = "".join(s["text"] for s in l["spans"])
@@ -196,59 +273,8 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
             fn_lines.append(raw_text)
             continue
 
-        # Body line: distinguish footnote markers from real body spans
-        clean_parts: list[str] = []
-        annot_parts: list[str] = []
-        inline_markers: list[str] = []
-        starts_bold = False
-        saw_substantive_span = False
-        non_empty_fonts = [
-            s["font"] for s in l["spans"]
-            if s["text"].strip() and s["size"] > 11.0
-        ]
-        is_italic_line = bool(non_empty_fonts) and all("Italic" in f and "Bold" not in f for f in non_empty_fonts)
-
-        for idx, s in enumerate(l["spans"]):
-            t = s["text"]
-            sz = s["size"]
-            font = s["font"]
-            stripped = t.strip()
-
-            is_symbol_star = (font == "SymbolMT" and "\uf02a" in t)
-            is_small_digit_marker = (
-                sz <= 11.0
-                and bool(stripped)
-                and bool(re.match(r"^[\d\*]+$", stripped))
-                # Ensure it's not a standalone table cell number on an empty line
-                and (len(l["spans"]) > 1 or sz <= 10.5)
-            )
-
-            if is_symbol_star:
-                mark = "*" * t.count("\uf02a")
-                inline_markers.append(mark)
-                annot_parts.append(f"⟪fn:{mark}⟫")
-                # preserve trailing whitespace if any
-                if t.endswith(" "):
-                    clean_parts.append(" ")
-            elif is_small_digit_marker:
-                inline_markers.append(stripped)
-                annot_parts.append(f"⟪fn:{stripped}⟫")
-            else:
-                if not saw_substantive_span and stripped and stripped not in {"[", "*[", "("}:
-                    starts_bold = "Bold" in font
-                    saw_substantive_span = True
-                clean_parts.append(t)
-                annot_parts.append(t)
-
-        clean_line = "".join(clean_parts)
-        annot_line = "".join(annot_parts)
-        # Handle "*[" or "***" right after a stripped marker:
-        # e.g. ⟪fn:3⟫*[239A. -> strip leading * if it came from footnote marker "*["
-        annot_line_clean_stars = re.sub(r"⟪fn:(\d+)⟫\*\[", r"⟪fn:\1*⟫[", annot_line)
-        if re.search(r"⟪fn:\d+⟫\*\[", annot_line):
-            clean_line = re.sub(r"(^|\s)\*\[", r"\1[", clean_line)
-
-        body_lines.append({
+        clean_line, annot_line_clean_stars, inline_markers, starts_bold, is_italic_line = _process_spans(l["spans"])
+        entry: dict = {
             "y": round(y0, 1),
             "x": round(l["bbox"][0], 1),
             "starts_bold": starts_bold,
@@ -256,7 +282,16 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
             "clean": clean_line.rstrip(),
             "annotated": annot_line_clean_stars.rstrip(),
             "markers": inline_markers,
-        })
+        }
+        if 284 <= page_num <= 293:
+            left_spans = [s for s in l["spans"] if s["bbox"][0] < 186.0]
+            right_spans = [s for s in l["spans"] if s["bbox"][0] >= 186.0]
+            left_clean = _process_spans(left_spans)[0].strip()
+            right_clean = _process_spans(right_spans)[0].strip()
+            entry["col_left"] = re.sub(r"\s+", " ", left_clean)
+            entry["col_right"] = re.sub(r"\s+", " ", right_clean)
+
+        body_lines.append(entry)
 
     return {
         "page": page_num,

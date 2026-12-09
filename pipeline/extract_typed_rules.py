@@ -271,7 +271,7 @@ def main() -> None:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 
     # Every Schedule unit (or schedule body if no units)
-    # Consume established rule ID slots for inactive units without emitting rules.
+    # Consume established rule ID slots for inactive or removed units without emitting rules.
     id_slot_inactive_units = {"sch/6/para/18", "sch/10/para/7"}
     for s in ast["schedules"]:
         if s["units"]:
@@ -281,6 +281,10 @@ def main() -> None:
                         next_id()
                     continue
                 rules.append(make_rule(next_id(), u["id"], u["text"], None))
+                # R-1170 was assigned to sch/6/para/3B (footnote-only Assam-application insertion,
+                # removed from sch/6 units); consume its slot so R-1171..R-1766 stay stable.
+                if u["id"] == "sch/6/para/23":
+                    next_id()
         else:
             rules.append(make_rule(next_id(), s["id"], s["operative_text"], None))
 

@@ -542,11 +542,11 @@ def parse_schedule(
     line_owner: list[dict | None] = [None] * len(nonempty_lines)
     section_footnotes: dict[str, list[dict]] = {}
     if sch_num == 1:
-        # States & Union Territories
+        # States & Union Territories (two-column table: Name | Territories)
         sec = "states"
         cur_unit = None
-        for i, l in enumerate(clean_lines):
-            s = l.strip()
+        for i, l_obj in enumerate(nonempty_lines):
+            s = l_obj["clean"].strip()
             if s.startswith("I. THE STATES"):
                 sec = "states"
                 cur_unit = None
@@ -555,17 +555,39 @@ def parse_schedule(
                 sec = "uts"
                 cur_unit = None
                 continue
-            m2 = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
+            if s in ("Name Territories", "Name", "Territories"):
+                continue
+            # Skip omitted-entry asterisk rows (* * * * *)
+            if not re.search(r"[A-Za-z0-9]", s):
+                continue
+            col_left = l_obj.get("col_left", s).strip()
+            col_right = l_obj.get("col_right", "").strip()
+            m2 = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", col_left)
             if m2 and int(m2.group(1)) <= 35:
                 eid = m2.group(1)
                 uid = f"sch/1/{sec}/entry/{eid}"
                 if not any(u["id"] == uid for u in units):
-                    # Check if omitted (e.g. 5. ***)
                     ctx = " ".join(clean_lines[i : i + 3])
                     status = "omitted" if ("*" in ctx and not re.search(r"[A-Za-z]{3,}", m2.group(2))) else "inForce"
-                    cur_unit = {"id": uid, "section": sec, "entry": eid, "status": status, "text": s}
+                    cur_unit = {
+                        "id": uid,
+                        "section": sec,
+                        "entry": eid,
+                        "status": status,
+                        "_left": [col_left] if col_left else [],
+                        "_right": [col_right] if col_right else [],
+                    }
                     units.append(cur_unit)
+            elif cur_unit is not None:
+                if col_left:
+                    cur_unit["_left"].append(col_left)
+                if col_right:
+                    cur_unit["_right"].append(col_right)
             line_owner[i] = cur_unit
+        for u in units:
+            left_str = join_wrapped_lines(u.pop("_left", []))
+            right_str = join_wrapped_lines(u.pop("_right", []))
+            u["text"] = re.sub(r"\s+", " ", f"{left_str} {right_str}").strip()
     elif sch_num == 2:
         part = "A"
         cur_unit = None

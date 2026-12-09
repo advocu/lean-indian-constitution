@@ -1,27 +1,27 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1753,
+    "total_typed_rules": 1752,
     "by_modality": {
       "definition": 671,
-      "mandatoryDuty": 433,
-      "discretionaryPower": 221,
+      "mandatoryDuty": 434,
+      "discretionaryPower": 220,
       "prohibition": 203,
       "procedure": 84,
       "exception": 55,
       "fundamentalRight": 9,
       "qualification": 8,
-      "immunity": 13,
+      "immunity": 12,
       "disqualification": 8,
       "transitional": 48
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 691,
+      "otherActor": 689,
       "unionOfIndia": 35,
       "parliament": 155,
-      "president": 184,
-      "state": 85,
+      "president": 182,
+      "state": 87,
       "person": 20,
       "cooperativeSociety": 10,
       "highCourt": 50,
@@ -32,7 +32,7 @@
       "speaker": 42,
       "chairman": 18,
       "armedForces": 3,
-      "governor": 64,
+      "governor": 65,
       "primeMinister": 5,
       "councilOfMinistersState": 8,
       "attorneyGeneral": 4,
@@ -52,7 +52,7 @@
       "statePsc": 14,
       "upsc": 6
     },
-    "total_override_edges": 316
+    "total_override_edges": 310
   },
   "rules": [
     {
@@ -17234,504 +17234,519 @@
       "source_provision": "sch/1/states/entry/1",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "1. Andhra [The territories specified in sub-section (1) of section 3 of",
+      "action_summary": "1. Andhra Pradesh [The territories specified in sub-section (1) of section 3 of the Andhra State Act, 1953, sub-section (1) of section 3 of ",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "1. Andhra [The territories specified in sub-section (1) of section 3 of"
+      "verbatim_quote": "1. Andhra Pradesh [The territories specified in sub-section (1) of section 3 of the Andhra State Act, 1953, sub-section (1) of section 3 of the States Reorganisation Act, 1956, the First Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959, and the Schedule to the Andhra Pradesh and Mysore (Tr"
     },
     {
       "rule_id": "R-1076",
       "source_provision": "sch/1/states/entry/2",
-      "actor": "otherActor",
+      "actor": "state",
       "modality": "definition",
-      "action_summary": "2. Assam The territories which immediately before the",
+      "action_summary": "2. Assam The territories which immediately before the commencement of this Constitution were comprised in the Province of Assam, the Khasi S",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
-      "override_edges": [],
+      "override_edges": [
+        {
+          "kind": "nonObstante",
+          "target": "clause (a) of section 3 of the Constitution (Ninth Amendment) Act"
+        }
+      ],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "2. Assam The territories which immediately before the"
+      "verbatim_quote": "2. Assam The territories which immediately before the commencement of this Constitution were comprised in the Province of Assam, the Khasi States and the Assam Tribal Areas, but excluding the territories specified in the Schedule to the Assam (Alteration of Boundaries) Act, 1951 [and the territories specified in sub-se"
     },
     {
       "rule_id": "R-1077",
       "source_provision": "sch/1/states/entry/3",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "3. Bihar [The territories which immediately before the",
+      "action_summary": "3. Bihar [The territories which immediately before the commencement of this Constitution were either comprised in the Province of Bihar or w",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "3. Bihar [The territories which immediately before the"
+      "verbatim_quote": "3. Bihar [The territories which immediately before the commencement of this Constitution were either comprised in the Province of Bihar or were being administered as if they formed part of that Province and the territories specified in clause (a) of sub-section (1) of section 3 of the Bihar and Uttar Pradesh (Alteratio"
     },
     {
       "rule_id": "R-1078",
       "source_provision": "sch/1/states/entry/4",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[4. Gujarat The territories referred to in sub-section (1) of section 3",
+      "action_summary": "[4. Gujarat The territories referred to in sub-section (1) of section 3 of the Bombay Reorganisation Act, 1960.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[4. Gujarat The territories referred to in sub-section (1) of section 3"
+      "verbatim_quote": "[4. Gujarat The territories referred to in sub-section (1) of section 3 of the Bombay Reorganisation Act, 1960.]"
     },
     {
       "rule_id": "R-1079",
       "source_provision": "sch/1/states/entry/5",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "5. [Keralam] The territories specified in sub-section (1) of section 5",
+      "action_summary": "5. [Keralam] The territories specified in sub-section (1) of section 5 of the States Reorganisation Act, 1956.",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "5. [Keralam] The territories specified in sub-section (1) of section 5"
+      "verbatim_quote": "5. [Keralam] The territories specified in sub-section (1) of section 5 of the States Reorganisation Act, 1956."
     },
     {
       "rule_id": "R-1080",
       "source_provision": "sch/1/states/entry/6",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "6. Madhya The territories specified in sub-section (1) of section 9 of",
+      "action_summary": "6. Madhya Pradesh The territories specified in sub-section (1) of section 9 of the States Reorganisation Act, 1956 [and the First Schedule t",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "6. Madhya The territories specified in sub-section (1) of section 9 of"
+      "verbatim_quote": "6. Madhya Pradesh The territories specified in sub-section (1) of section 9 of the States Reorganisation Act, 1956 [and the First Schedule to the Rajasthan and Madhya Pradesh (Transfer of Territories) Act, 1959], [but excluding the territories specified in section 3 of the Madhya Pradesh Reorganisation Act, 2000]."
     },
     {
       "rule_id": "R-1081",
       "source_provision": "sch/1/states/entry/7",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[7. Tamil Nadu] The territories which immediately before the",
+      "action_summary": "[7. Tamil Nadu] The territories which immediately before the commencement of this Constitution were either comprised in the Province of Madr",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[7. Tamil Nadu] The territories which immediately before the"
+      "verbatim_quote": "[7. Tamil Nadu] The territories which immediately before the commencement of this Constitution were either comprised in the Province of Madras or were being administered as if they formed part of that Province and the territories specified in section 4 of the States Reorganisation Act, 1956, [and the Second Schedule to"
     },
     {
       "rule_id": "R-1082",
       "source_provision": "sch/1/states/entry/8",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[8. Maharashtra The territories specified in sub-section (1) of section 8",
+      "action_summary": "[8. Maharashtra The territories specified in sub-section (1) of section 8 of the States Reorganisation Act, 1956, but excluding the territor",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[8. Maharashtra The territories specified in sub-section (1) of section 8"
+      "verbatim_quote": "[8. Maharashtra The territories specified in sub-section (1) of section 8 of the States Reorganisation Act, 1956, but excluding the territories referred to in sub-section (1) of section 3 of the Bombay Reorganisation Act, 1960.]"
     },
     {
       "rule_id": "R-1083",
       "source_provision": "sch/1/states/entry/9",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[9.] The territories specified in sub-section (1) of section 7",
+      "action_summary": "[[9.] Karnataka] The territories specified in sub-section (1) of section 7 of the States Reorganisation Act, 1956 [but excluding the territo",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[9.] The territories specified in sub-section (1) of section 7"
+      "verbatim_quote": "[[9.] Karnataka] The territories specified in sub-section (1) of section 7 of the States Reorganisation Act, 1956 [but excluding the territory specified in the Schedule to the Andhra Pradesh and Mysore (Transfer of Territory) Act, 1968.]"
     },
     {
       "rule_id": "R-1084",
       "source_provision": "sch/1/states/entry/10",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[10.] [Odisha] The territories which immediately before the",
+      "action_summary": "[10.] [Odisha] The territories which immediately before the commencement of this Constitution were either comprised in the Province of Oriss",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[10.] [Odisha] The territories which immediately before the"
+      "verbatim_quote": "[10.] [Odisha] The territories which immediately before the commencement of this Constitution were either comprised in the Province of Orissa or were being administered as if they formed part of that Province."
     },
     {
       "rule_id": "R-1085",
       "source_provision": "sch/1/states/entry/11",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[11.] Punjab The territories specified in section 11 of the States",
+      "action_summary": "[11.] Punjab The territories specified in section 11 of the States Reorganisation Act, 1956 [and the territories referred to in Part II of t",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[11.] Punjab The territories specified in section 11 of the States"
+      "verbatim_quote": "[11.] Punjab The territories specified in section 11 of the States Reorganisation Act, 1956 [and the territories referred to in Part II of the First Schedule to the Acquired Territories (Merger) Act, 1960] [but excluding the territories referred to in Part II of the First Schedule to the Constitution (Ninth Amendment) "
     },
     {
       "rule_id": "R-1086",
       "source_provision": "sch/1/states/entry/12",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[12.] The territories specified in section 10 of the States",
+      "action_summary": "[12.] Rajasthan The territories specified in section 10 of the States Reorganisation Act, 1956 [but excluding the territories specified in t",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[12.] The territories specified in section 10 of the States"
+      "verbatim_quote": "[12.] Rajasthan The territories specified in section 10 of the States Reorganisation Act, 1956 [but excluding the territories specified in the First Schedule to the Rajasthan and Madhya Pradesh (Transfer of Territories) Act, 1959]."
     },
     {
       "rule_id": "R-1087",
       "source_provision": "sch/1/states/entry/13",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[13.] Uttar [The territories which immediately before the",
+      "action_summary": "[13.] Uttar Pradesh [The territories which immediately before the commencement of this Constitution were either comprised in the Province kn",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[13.] Uttar [The territories which immediately before the"
+      "verbatim_quote": "[13.] Uttar Pradesh [The territories which immediately before the commencement of this Constitution were either comprised in the Province known as the United Provinces or were being administered as if they formed part of that Province, the territories specified in clause (b) of sub-section (1) of section 3 of the Bihar"
     },
     {
       "rule_id": "R-1088",
       "source_provision": "sch/1/states/entry/14",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[14.] West The territories which immediately before the",
+      "action_summary": "[14.] West Bengal The territories which immediately before the commencement of this Constitution were either comprised in the Province of We",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
-      "override_edges": [],
+      "override_edges": [
+        {
+          "kind": "nonObstante",
+          "target": "clause (c) of section 3 of the Constitution (Ninth Amendment) Act"
+        }
+      ],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[14.] West The territories which immediately before the"
+      "verbatim_quote": "[14.] West Bengal The territories which immediately before the commencement of this Constitution were either comprised in the Province of West Bengal or were being administered as if they formed part of that Province and the territory of Chandernagore as defined in clause (c) of section 2 of the Chandernagore (Merger) "
     },
     {
       "rule_id": "R-1089",
       "source_provision": "sch/1/states/entry/15",
-      "actor": "otherActor",
+      "actor": "state",
       "modality": "definition",
-      "action_summary": "[[15.] The territories specified in sub-section (1) of section 3",
+      "action_summary": "[[15.] Nagaland The territories specified in sub-section (1) of section 3 of the State of Nagaland Act, 1962.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[15.] The territories specified in sub-section (1) of section 3"
+      "verbatim_quote": "[[15.] Nagaland The territories specified in sub-section (1) of section 3 of the State of Nagaland Act, 1962.]"
     },
     {
       "rule_id": "R-1090",
       "source_provision": "sch/1/states/entry/16",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[16.] [The territories specified in sub-section (1) of section 3",
+      "action_summary": "[[16.] Haryana [The territories specified in sub-section (1) of section 3 of the Punjab Reorganisation Act, 1966 and the territories specifi",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[16.] [The territories specified in sub-section (1) of section 3"
+      "verbatim_quote": "[[16.] Haryana [The territories specified in sub-section (1) of section 3 of the Punjab Reorganisation Act, 1966 and the territories specified in clause (a) of sub-section (1) of section 4 of the Haryana and Uttar Pradesh (Alteration of Boundaries) Act, 1979, but excluding the territories specified in clause (v) of sub"
     },
     {
       "rule_id": "R-1091",
       "source_provision": "sch/1/states/entry/17",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[17.] The territories which immediately before the",
+      "action_summary": "[[17.] Himachal Pradesh The territories which immediately before the commencement of this Constitution were being administered as if they we",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[17.] The territories which immediately before the"
+      "verbatim_quote": "[[17.] Himachal Pradesh The territories which immediately before the commencement of this Constitution were being administered as if they were Chief Commissioners’ Provinces under the names of Himachal Pradesh and Bilaspur and the territories specified in sub-section (1) of section 5 of the Punjab Reorganisation Act, 1"
     },
     {
       "rule_id": "R-1092",
       "source_provision": "sch/1/states/entry/18",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[18.] The territory which immediately before the",
+      "action_summary": "[[18.] Manipur The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Com",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[18.] The territory which immediately before the"
+      "verbatim_quote": "[[18.] Manipur The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Commissioner’s Province under the name of Manipur.]"
     },
     {
       "rule_id": "R-1093",
       "source_provision": "sch/1/states/entry/19",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[19.] Tripura The territory which immediately before the",
+      "action_summary": "[19.] Tripura The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Comm",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
-      "override_edges": [],
+      "override_edges": [
+        {
+          "kind": "nonObstante",
+          "target": "clause (d) of section 3 of the Constitution (Ninth Amendment) Act"
+        }
+      ],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[19.] Tripura The territory which immediately before the"
+      "verbatim_quote": "[19.] Tripura The territory which immediately before the commencement of this Constitution was being administered as if it were a Chief Commissioner’s Province under the name of Tripura [and the territories referred to in Part II of the First Schedule to the Constitution (One Hundredth Amendment) Act, 2015, notwithstan"
     },
     {
       "rule_id": "R-1094",
       "source_provision": "sch/1/states/entry/20",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[20.] Meghalaya The territories specified in section 5 of the North-Eastern",
+      "action_summary": "[20.] Meghalaya The territories specified in section 5 of the North-Eastern Areas (Reorganisation) Act, 1971] [and the territories referred ",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[20.] Meghalaya The territories specified in section 5 of the North-Eastern"
+      "verbatim_quote": "[20.] Meghalaya The territories specified in section 5 of the North-Eastern Areas (Reorganisation) Act, 1971] [and the territories referred to in Part I of the First Schedule but excluding the territories referred to in Part II of the Second Schedule to the Constitution (One Hundredth Amendment) Act, 2015.]"
     },
     {
       "rule_id": "R-1095",
       "source_provision": "sch/1/states/entry/21",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[21.] Sikkim The territories which immediately before the commencement",
+      "action_summary": "[[21.] Sikkim The territories which immediately before the commencement of the Constitution (Thirty-sixth Amendment) Act, 1975, were compris",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[21.] Sikkim The territories which immediately before the commencement"
+      "verbatim_quote": "[[21.] Sikkim The territories which immediately before the commencement of the Constitution (Thirty-sixth Amendment) Act, 1975, were comprised in Sikkim.]"
     },
     {
       "rule_id": "R-1096",
       "source_provision": "sch/1/states/entry/22",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[22.] Mizoram The territories specified in section 6 of the North-Eastern",
+      "action_summary": "[[22.] Mizoram The territories specified in section 6 of the North-Eastern Areas (Reorganisation) Act, 1971.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[22.] Mizoram The territories specified in section 6 of the North-Eastern"
+      "verbatim_quote": "[[22.] Mizoram The territories specified in section 6 of the North-Eastern Areas (Reorganisation) Act, 1971.]"
     },
     {
       "rule_id": "R-1097",
       "source_provision": "sch/1/states/entry/23",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[23.] Arunachal The territories specified in section 7 of the North-Eastern",
+      "action_summary": "[[23.] Arunachal Pradesh The territories specified in section 7 of the North-Eastern Areas (Reorganisation) Act, 1971.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[23.] Arunachal The territories specified in section 7 of the North-Eastern"
+      "verbatim_quote": "[[23.] Arunachal Pradesh The territories specified in section 7 of the North-Eastern Areas (Reorganisation) Act, 1971.]"
     },
     {
       "rule_id": "R-1098",
       "source_provision": "sch/1/states/entry/24",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[24.] Goa The territories specified in section 3 of the Goa, Daman and",
+      "action_summary": "[[24.] Goa The territories specified in section 3 of the Goa, Daman and Diu Reorganisation Act, 1987.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[24.] Goa The territories specified in section 3 of the Goa, Daman and"
+      "verbatim_quote": "[[24.] Goa The territories specified in section 3 of the Goa, Daman and Diu Reorganisation Act, 1987.]"
     },
     {
       "rule_id": "R-1099",
       "source_provision": "sch/1/states/entry/25",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[25.] Chhattisgarh The territories specified in section 3 of the Madhya",
+      "action_summary": "[[25.] Chhattisgarh The territories specified in section 3 of the Madhya Pradesh Reorganisation Act, 2000.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[25.] Chhattisgarh The territories specified in section 3 of the Madhya"
+      "verbatim_quote": "[[25.] Chhattisgarh The territories specified in section 3 of the Madhya Pradesh Reorganisation Act, 2000.]"
     },
     {
       "rule_id": "R-1100",
       "source_provision": "sch/1/states/entry/26",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[26.] [Uttarakhand] The territories specified in section 3 of the Uttar Pradesh",
+      "action_summary": "[[26.] [Uttarakhand] The territories specified in section 3 of the Uttar Pradesh Reorganisation Act, 2000.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[26.] [Uttarakhand] The territories specified in section 3 of the Uttar Pradesh"
+      "verbatim_quote": "[[26.] [Uttarakhand] The territories specified in section 3 of the Uttar Pradesh Reorganisation Act, 2000.]"
     },
     {
       "rule_id": "R-1101",
       "source_provision": "sch/1/states/entry/27",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[27.] Jharkhand The territories specified in section 3 of the Bihar",
+      "action_summary": "[[27.] Jharkhand The territories specified in section 3 of the Bihar Reorganisation Act, 2000.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[27.] Jharkhand The territories specified in section 3 of the Bihar"
+      "verbatim_quote": "[[27.] Jharkhand The territories specified in section 3 of the Bihar Reorganisation Act, 2000.]"
     },
     {
       "rule_id": "R-1102",
       "source_provision": "sch/1/states/entry/28",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[28.] Telangana The territories specified in section 3 of the Andhra",
+      "action_summary": "[[28.] Telangana The territories specified in section 3 of the Andhra Pradesh Reorganisation Act, 2014.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[28.] Telangana The territories specified in section 3 of the Andhra"
+      "verbatim_quote": "[[28.] Telangana The territories specified in section 3 of the Andhra Pradesh Reorganisation Act, 2014.]"
     },
     {
       "rule_id": "R-1103",
       "source_provision": "sch/1/uts/entry/1",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "1. Delhi The territory which immediately before the",
+      "action_summary": "1. Delhi The territory which immediately before the commencement of this Constitution was comprised in the Chief Commissioner’s Province of ",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "1. Delhi The territory which immediately before the"
+      "verbatim_quote": "1. Delhi The territory which immediately before the commencement of this Constitution was comprised in the Chief Commissioner’s Province of Delhi."
     },
     {
       "rule_id": "R-1104",
       "source_provision": "sch/1/uts/entry/2",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[2.] The Andaman The territory which immediately before the",
+      "action_summary": "[2.] The Andaman and Nicobar Islands The territory which immediately before the commencement of this Constitution was comprised in the Chief",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[2.] The Andaman The territory which immediately before the"
+      "verbatim_quote": "[2.] The Andaman and Nicobar Islands The territory which immediately before the commencement of this Constitution was comprised in the Chief Commissioner’s Province of the Andaman and Nicobar Islands."
     },
     {
       "rule_id": "R-1105",
       "source_provision": "sch/1/uts/entry/3",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[3.] [Lakshadweep] The territory specified in section 6 of the States",
+      "action_summary": "[3.] [Lakshadweep] The territory specified in section 6 of the States Reorganisation Act, 1956.",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[3.] [Lakshadweep] The territory specified in section 6 of the States"
+      "verbatim_quote": "[3.] [Lakshadweep] The territory specified in section 6 of the States Reorganisation Act, 1956."
     },
     {
       "rule_id": "R-1106",
       "source_provision": "sch/1/uts/entry/4",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[4.] Dadra and The territory which immediately before the",
+      "action_summary": "[[4.] Dadra and Nagar Haveli and Daman and Diu The territory which immediately before the eleventh day of August, 1961 was comprised in Free",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[4.] Dadra and The territory which immediately before the"
+      "verbatim_quote": "[[4.] Dadra and Nagar Haveli and Daman and Diu The territory which immediately before the eleventh day of August, 1961 was comprised in Free Dadra and Nagar Haveli and the territories specified in section 4 of the Goa, Daman and Diu Reorganisation Act, 1987.]"
     },
     {
       "rule_id": "R-1107",
       "source_provision": "sch/1/uts/entry/6",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[6.] [Puducherry] The territories which immediately before the",
+      "action_summary": "[[6.] [Puducherry] The territories which immediately before the sixteenth day of August, 1962, were comprised in the French Establishments i",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[6.] [Puducherry] The territories which immediately before the"
+      "verbatim_quote": "[[6.] [Puducherry] The territories which immediately before the sixteenth day of August, 1962, were comprised in the French Establishments in India known as Pondicherry, Karikal, Mahe and Yanam.]"
     },
     {
       "rule_id": "R-1108",
       "source_provision": "sch/1/uts/entry/7",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[[7.] Chandigarh The territories specified in section 4 of the Punjab",
+      "action_summary": "[[7.] Chandigarh The territories specified in section 4 of the Punjab Reorganisation Act, 1966.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[[7.] Chandigarh The territories specified in section 4 of the Punjab"
+      "verbatim_quote": "[[7.] Chandigarh The territories specified in section 4 of the Punjab Reorganisation Act, 1966.]"
     },
     {
       "rule_id": "R-1109",
       "source_provision": "sch/1/uts/entry/8",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "[8. Jammu and The territories specified in section 4 of the Jammu",
+      "action_summary": "[8. Jammu and Kashmir The territories specified in section 4 of the Jammu and Kashmir Reorganisation Act, 2019.",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "[8. Jammu and The territories specified in section 4 of the Jammu"
+      "verbatim_quote": "[8. Jammu and Kashmir The territories specified in section 4 of the Jammu and Kashmir Reorganisation Act, 2019."
     },
     {
       "rule_id": "R-1110",
       "source_provision": "sch/1/uts/entry/9",
       "actor": "otherActor",
       "modality": "definition",
-      "action_summary": "9. Ladakh The territories specified in section 3 of the Jammu",
+      "action_summary": "9. Ladakh The territories specified in section 3 of the Jammu and Kashmir Reorganisation Act, 2019.]",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "9. Ladakh The territories specified in section 3 of the Jammu"
+      "verbatim_quote": "9. Ladakh The territories specified in section 3 of the Jammu and Kashmir Reorganisation Act, 2019.]"
     },
     {
       "rule_id": "R-1111",
@@ -18598,80 +18613,16 @@
     {
       "rule_id": "R-1169",
       "source_provision": "sch/6/para/23",
-      "actor": "president",
-      "modality": "discretionaryPower",
-      "action_summary": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in (Foot-note Cont",
-      "condition": "Provided that the President may direct the Governor to return the law to the North Cachar Hills Autonomous Council or the Karbi Anglon",
-      "temporal_bound": "within a period of six months",
-      "numeric_parameters": [
-        {
-          "param_kind": "duration",
-          "value": 6,
-          "unit": "month"
-        }
-      ],
-      "override_edges": [
-        {
-          "kind": "subjectTo",
-          "target": "entry 56 of List I of the Seventh Schedule"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "entry 60 of List I of the Seventh Schedule"
-        }
-      ],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in (Foot-note Continue),— (g) water, that is to say, water supplies, irrigation and canals, drainage and embankments, water storage and water power subject to the provisions of entry 56 of List I of"
-    },
-    {
-      "rule_id": "R-1170",
-      "source_provision": "sch/6/para/3B",
-      "actor": "president",
-      "modality": "immunity",
-      "action_summary": "3B. Additional powers of the Bodoland Territorial Council to make laws.—(1) Without prejudice to the provisions of paragraph 3, the Bodoland",
-      "condition": "Provided that nothing in such laws shall— (a) extinguish or modify the existing rights and privileges of any citizen in respect of his",
-      "temporal_bound": "within a period of six months",
-      "numeric_parameters": [
-        {
-          "param_kind": "duration",
-          "value": 6,
-          "unit": "month"
-        }
-      ],
-      "override_edges": [
-        {
-          "kind": "subjectTo",
-          "target": "entry 84 of List I of the Seventh Schedule"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "entry 40 of List I of the Seventh Schedule)"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "entry 60 of List I of the Seventh Schedule)"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "entries 7 and 52 of List I of the Seventh Schedule"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "the provision of List I and List III of the Seventh Schedule with regard to such waterways"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "entry 50 of List I of the Seventh Schedule"
-        },
-        {
-          "kind": "withoutPrejudiceTo",
-          "target": "paragraph 3"
-        }
-      ],
+      "actor": "governor",
+      "modality": "mandatoryDuty",
+      "action_summary": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all ",
+      "condition": "Provided that nothing in such laws shall prevent the compulsory acquisition of any land, whether occupied or unoccupied, for public pu",
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
       "definition_term": "reserved forest",
       "definition_scope": "clause",
-      "verbatim_quote": "3B. Additional powers of the Bodoland Territorial Council to make laws.—(1) Without prejudice to the provisions of paragraph 3, the Bodoland Territorial Council within its areas shall have power to make laws with respect to:— (i) agriculture, including agricultural education and research, protection against pests and p"
+      "verbatim_quote": "23. Powers of the District Councils and Regional Councils to make laws.—(1) The Regional Council for an autonomous region in respect of all areas within such region and the District Council for an autonomous district in respect of all areas within the district except those which are under the authority of Regional Coun"
     },
     {
       "rule_id": "R-1171",

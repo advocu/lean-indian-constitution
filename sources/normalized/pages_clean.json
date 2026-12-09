@@ -74616,7 +74616,9 @@
         "annotated": "⟪fn:1⟫[FIRST SCHEDULE",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "[FIRST SCHEDULE"
       },
       {
         "y": 145.9,
@@ -74625,7 +74627,9 @@
         "is_italic": false,
         "clean": "[Articles 1 and 4]",
         "annotated": "[Articles 1 and 4]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "[Articles 1 and 4]"
       },
       {
         "y": 162.8,
@@ -74634,7 +74638,9 @@
         "is_italic": false,
         "clean": "I. THE STATES",
         "annotated": "I. THE STATES",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "I. THE STATES"
       },
       {
         "y": 193.0,
@@ -74643,7 +74649,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 216.1,
@@ -74654,7 +74662,9 @@
         "annotated": "1. Andhra ⟪fn:2⟫[The territories specified in sub-section (1) of section 3 of",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "1. Andhra",
+        "col_right": "[The territories specified in sub-section (1) of section 3 of"
       },
       {
         "y": 230.6,
@@ -74663,7 +74673,9 @@
         "is_italic": false,
         "clean": "Pradesh the Andhra State Act, 1953, sub-section (1) of section 3 of",
         "annotated": "Pradesh the Andhra State Act, 1953, sub-section (1) of section 3 of",
-        "markers": []
+        "markers": [],
+        "col_left": "Pradesh",
+        "col_right": "the Andhra State Act, 1953, sub-section (1) of section 3 of"
       },
       {
         "y": 244.8,
@@ -74672,7 +74684,9 @@
         "is_italic": false,
         "clean": "the States Reorganisation Act, 1956, the First Schedule to",
         "annotated": "the States Reorganisation Act, 1956, the First Schedule to",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the States Reorganisation Act, 1956, the First Schedule to"
       },
       {
         "y": 258.6,
@@ -74681,7 +74695,9 @@
         "is_italic": false,
         "clean": "the Andhra Pradesh and Madras (Alteration of Boundaries)",
         "annotated": "the Andhra Pradesh and Madras (Alteration of Boundaries)",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Andhra Pradesh and Madras (Alteration of Boundaries)"
       },
       {
         "y": 272.4,
@@ -74690,7 +74706,9 @@
         "is_italic": false,
         "clean": "Act, 1959, and the Schedule to the Andhra Pradesh and",
         "annotated": "Act, 1959, and the Schedule to the Andhra Pradesh and",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Act, 1959, and the Schedule to the Andhra Pradesh and"
       },
       {
         "y": 286.2,
@@ -74699,7 +74717,9 @@
         "is_italic": false,
         "clean": "Mysore (Transfer of Territory) Act, 1968, but excluding",
         "annotated": "Mysore (Transfer of Territory) Act, 1968, but excluding",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Mysore (Transfer of Territory) Act, 1968, but excluding"
       },
       {
         "y": 300.0,
@@ -74708,7 +74728,9 @@
         "is_italic": false,
         "clean": "the territories specified in the Second Schedule to the",
         "annotated": "the territories specified in the Second Schedule to the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territories specified in the Second Schedule to the"
       },
       {
         "y": 313.8,
@@ -74717,7 +74739,9 @@
         "is_italic": false,
         "clean": "Andhra Pradesh and Madras (Alteration of Boundaries)",
         "annotated": "Andhra Pradesh and Madras (Alteration of Boundaries)",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Andhra Pradesh and Madras (Alteration of Boundaries)"
       },
       {
         "y": 326.9,
@@ -74728,7 +74752,9 @@
         "annotated": "Act, 1959] ⟪fn:3⟫[and the territories specified in section 3 of",
         "markers": [
           "3"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Act, 1959] [and the territories specified in section 3 of"
       },
       {
         "y": 343.7,
@@ -74737,7 +74763,9 @@
         "is_italic": false,
         "clean": "the Andhra Pradesh Reorganisation Act, 2014].",
         "annotated": "the Andhra Pradesh Reorganisation Act, 2014].",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Andhra Pradesh Reorganisation Act, 2014]."
       },
       {
         "y": 363.1,
@@ -74746,7 +74774,9 @@
         "is_italic": false,
         "clean": "2. Assam The territories which immediately before the",
         "annotated": "2. Assam The territories which immediately before the",
-        "markers": []
+        "markers": [],
+        "col_left": "2. Assam",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 376.6,
@@ -74755,7 +74785,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution were comprised in the",
         "annotated": "commencement of this Constitution were comprised in the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution were comprised in the"
       },
       {
         "y": 389.9,
@@ -74764,7 +74796,9 @@
         "is_italic": false,
         "clean": "Province of Assam, the Khasi States and the Assam Tribal",
         "annotated": "Province of Assam, the Khasi States and the Assam Tribal",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Province of Assam, the Khasi States and the Assam Tribal"
       },
       {
         "y": 403.2,
@@ -74773,7 +74807,9 @@
         "is_italic": false,
         "clean": "Areas,   but   excluding   the   territories",
         "annotated": "Areas,   but   excluding   the   territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Areas, but excluding the territories"
       },
       {
         "y": 416.7,
@@ -74782,7 +74818,9 @@
         "is_italic": false,
         "clean": "specified  in  the  Schedule  to  the  Assam",
         "annotated": "specified  in  the  Schedule  to  the  Assam",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in the Schedule to the Assam"
       },
       {
         "y": 429.5,
@@ -74793,7 +74831,9 @@
         "annotated": "(Alteration of Boundaries) Act, 1951 ⟪fn:4⟫[and the territories",
         "markers": [
           "4"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "(Alteration of Boundaries) Act, 1951 [and the territories"
       },
       {
         "y": 443.3,
@@ -74802,7 +74842,9 @@
         "is_italic": false,
         "clean": "specified in sub-section (1) of section 3 of the State of",
         "annotated": "specified in sub-section (1) of section 3 of the State of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in sub-section (1) of section 3 of the State of"
       },
       {
         "y": 456.1,
@@ -74813,7 +74855,9 @@
         "annotated": "Nagaland Act, 1962] ⟪fn:5⟫[and the territories specified in",
         "markers": [
           "5"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Nagaland Act, 1962] [and the territories specified in"
       },
       {
         "y": 470.1,
@@ -74822,7 +74866,9 @@
         "is_italic": false,
         "clean": "sections 5, 6 and 7 of the North-Eastern Areas",
         "annotated": "sections 5, 6 and 7 of the North-Eastern Areas",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "sections 5, 6 and 7 of the North-Eastern Areas"
       },
       {
         "y": 482.9,
@@ -74833,7 +74879,9 @@
         "annotated": "(Reorganisation) Act, 1971] ⟪fn:6⟫[and the territories referred",
         "markers": [
           "6"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "(Reorganisation) Act, 1971] [and the territories referred"
       },
       {
         "y": 496.7,
@@ -74842,7 +74890,9 @@
         "is_italic": false,
         "clean": "to in Part I of the Second Schedule to the Constitution",
         "annotated": "to in Part I of the Second Schedule to the Constitution",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "to in Part I of the Second Schedule to the Constitution"
       },
       {
         "y": 510.0,
@@ -74851,7 +74901,9 @@
         "is_italic": false,
         "clean": "(One Hundredth Amendment) Act, 2015,",
         "annotated": "(One Hundredth Amendment) Act, 2015,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(One Hundredth Amendment) Act, 2015,"
       },
       {
         "y": 523.5,
@@ -74860,7 +74912,9 @@
         "is_italic": false,
         "clean": "notwithstanding anything contained",
         "annotated": "notwithstanding anything contained",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "notwithstanding anything contained"
       },
       {
         "y": 536.8,
@@ -74869,7 +74923,9 @@
         "is_italic": false,
         "clean": "in clause (a) of section 3 of the Constitution",
         "annotated": "in clause (a) of section 3 of the Constitution",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in clause (a) of section 3 of the Constitution"
       },
       {
         "y": 550.1,
@@ -74878,7 +74934,9 @@
         "is_italic": false,
         "clean": "(Ninth Amendment) Act, 1960, so far as it relates to the",
         "annotated": "(Ninth Amendment) Act, 1960, so far as it relates to the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(Ninth Amendment) Act, 1960, so far as it relates to the"
       },
       {
         "y": 563.4,
@@ -74887,7 +74945,9 @@
         "is_italic": false,
         "clean": "territories referred to in Part I of the Second Schedule to",
         "annotated": "territories referred to in Part I of the Second Schedule to",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "territories referred to in Part I of the Second Schedule to"
       },
       {
         "y": 576.9,
@@ -74896,7 +74956,9 @@
         "is_italic": false,
         "clean": "the Constitution (One Hundredth Amendment) Act,",
         "annotated": "the Constitution (One Hundredth Amendment) Act,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Constitution (One Hundredth Amendment) Act,"
       },
       {
         "y": 590.2,
@@ -74905,7 +74967,9 @@
         "is_italic": false,
         "clean": "2015.]",
         "annotated": "2015.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "2015.]"
       }
     ],
     "footnotes": [
@@ -74946,7 +75010,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 161.1,
@@ -74957,7 +75023,9 @@
         "annotated": "3. Bihar ⟪fn:1⟫[The territories which immediately before the",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "3. Bihar",
+        "col_right": "[The territories which immediately before the"
       },
       {
         "y": 178.9,
@@ -74966,7 +75034,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution were either",
         "annotated": "commencement of this Constitution were either",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution were either"
       },
       {
         "y": 196.1,
@@ -74975,7 +75045,9 @@
         "is_italic": false,
         "clean": "comprised in the Province of Bihar or were being",
         "annotated": "comprised in the Province of Bihar or were being",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "comprised in the Province of Bihar or were being"
       },
       {
         "y": 213.2,
@@ -74984,7 +75056,9 @@
         "is_italic": false,
         "clean": "administered as if they formed part of that Province",
         "annotated": "administered as if they formed part of that Province",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "administered as if they formed part of that Province"
       },
       {
         "y": 230.4,
@@ -74993,7 +75067,9 @@
         "is_italic": false,
         "clean": "and the territories specified  in clause (a)  of",
         "annotated": "and the territories specified  in clause (a)  of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "and the territories specified in clause (a) of"
       },
       {
         "y": 247.6,
@@ -75002,7 +75078,9 @@
         "is_italic": false,
         "clean": "sub-section (1) of section 3 of the Bihar and Uttar",
         "annotated": "sub-section (1) of section 3 of the Bihar and Uttar",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "sub-section (1) of section 3 of the Bihar and Uttar"
       },
       {
         "y": 264.7,
@@ -75011,7 +75089,9 @@
         "is_italic": false,
         "clean": "Pradesh (Alteration of Boundaries) Act, 1968, but",
         "annotated": "Pradesh (Alteration of Boundaries) Act, 1968, but",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Pradesh (Alteration of Boundaries) Act, 1968, but"
       },
       {
         "y": 281.9,
@@ -75020,7 +75100,9 @@
         "is_italic": false,
         "clean": "excluding the territories specified in sub-section (1) of",
         "annotated": "excluding the territories specified in sub-section (1) of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "excluding the territories specified in sub-section (1) of"
       },
       {
         "y": 299.1,
@@ -75029,7 +75111,9 @@
         "is_italic": false,
         "clean": "section  3  of  the  Bihar  and  West  Bengal",
         "annotated": "section  3  of  the  Bihar  and  West  Bengal",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section 3 of the Bihar and West Bengal"
       },
       {
         "y": 316.2,
@@ -75038,7 +75122,9 @@
         "is_italic": false,
         "clean": "(Transfer of Territories) Act, 1956, and the territories",
         "annotated": "(Transfer of Territories) Act, 1956, and the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(Transfer of Territories) Act, 1956, and the territories"
       },
       {
         "y": 333.4,
@@ -75047,7 +75133,9 @@
         "is_italic": false,
         "clean": "specified in clause (b) of    sub-section (1) of section",
         "annotated": "specified in clause (b) of    sub-section (1) of section",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in clause (b) of sub-section (1) of section"
       },
       {
         "y": 350.7,
@@ -75058,7 +75146,9 @@
         "annotated": "3 of the first mentioned Act ⟪fn:2⟫[and the territories",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "3 of the first mentioned Act [and the territories"
       },
       {
         "y": 368.5,
@@ -75067,7 +75157,9 @@
         "is_italic": false,
         "clean": "specified in section 3 of the Bihar Reorganisation Act,",
         "annotated": "specified in section 3 of the Bihar Reorganisation Act,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in section 3 of the Bihar Reorganisation Act,"
       },
       {
         "y": 385.9,
@@ -75076,7 +75168,9 @@
         "is_italic": false,
         "clean": "2000].]",
         "annotated": "2000].]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "2000].]"
       },
       {
         "y": 405.4,
@@ -75087,7 +75181,9 @@
         "annotated": "⟪fn:3⟫[4. Gujarat    The territories referred to in sub-section (1) of section 3",
         "markers": [
           "3"
-        ]
+        ],
+        "col_left": "[4. Gujarat",
+        "col_right": "The territories referred to in sub-section (1) of section 3"
       },
       {
         "y": 423.6,
@@ -75096,7 +75192,9 @@
         "is_italic": false,
         "clean": "of the Bombay Reorganisation Act, 1960.]",
         "annotated": "of the Bombay Reorganisation Act, 1960.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of the Bombay Reorganisation Act, 1960.]"
       },
       {
         "y": 443.5,
@@ -75107,7 +75205,9 @@
         "annotated": "5. ⟪fn:4⟫[Keralam] The territories specified in sub-section (1) of section 5",
         "markers": [
           "4"
-        ]
+        ],
+        "col_left": "5. [Keralam]",
+        "col_right": "The territories specified in sub-section (1) of section 5"
       },
       {
         "y": 461.3,
@@ -75116,7 +75216,9 @@
         "is_italic": false,
         "clean": "of the States Reorganisation Act, 1956.",
         "annotated": "of the States Reorganisation Act, 1956.",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of the States Reorganisation Act, 1956."
       },
       {
         "y": 481.5,
@@ -75125,7 +75227,9 @@
         "is_italic": false,
         "clean": "6. Madhya The territories specified in sub-section (1) of section 9 of",
         "annotated": "6. Madhya The territories specified in sub-section (1) of section 9 of",
-        "markers": []
+        "markers": [],
+        "col_left": "6. Madhya",
+        "col_right": "The territories specified in sub-section (1) of section 9 of"
       },
       {
         "y": 498.2,
@@ -75136,7 +75240,9 @@
         "annotated": "Pradesh the States Reorganisation Act, 1956 ⟪fn:5⟫[and the First",
         "markers": [
           "5"
-        ]
+        ],
+        "col_left": "Pradesh",
+        "col_right": "the States Reorganisation Act, 1956 [and the First"
       },
       {
         "y": 515.9,
@@ -75145,7 +75251,9 @@
         "is_italic": false,
         "clean": "Schedule to the Rajasthan and Madhya Pradesh (Transfer",
         "annotated": "Schedule to the Rajasthan and Madhya Pradesh (Transfer",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Schedule to the Rajasthan and Madhya Pradesh (Transfer"
       },
       {
         "y": 532.5,
@@ -75156,7 +75264,9 @@
         "annotated": "of Territories) Act, 1959], ⟪fn:6⟫[but excluding the territories",
         "markers": [
           "6"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "of Territories) Act, 1959], [but excluding the territories"
       },
       {
         "y": 550.2,
@@ -75165,7 +75275,9 @@
         "is_italic": false,
         "clean": "specified in section 3 of the Madhya Pradesh",
         "annotated": "specified in section 3 of the Madhya Pradesh",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in section 3 of the Madhya Pradesh"
       },
       {
         "y": 567.4,
@@ -75174,7 +75286,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 2000].",
         "annotated": "Reorganisation Act, 2000].",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 2000]."
       }
     ],
     "footnotes": [
@@ -75215,7 +75329,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 159.4,
@@ -75226,7 +75342,9 @@
         "annotated": "⟪fn:1⟫[7. Tamil Nadu] The territories which immediately before the",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[7. Tamil Nadu]",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 174.5,
@@ -75235,7 +75353,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution were either",
         "annotated": "commencement of this Constitution were either",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution were either"
       },
       {
         "y": 189.4,
@@ -75244,7 +75364,9 @@
         "is_italic": false,
         "clean": "comprised in the Province of Madras or were being",
         "annotated": "comprised in the Province of Madras or were being",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "comprised in the Province of Madras or were being"
       },
       {
         "y": 204.4,
@@ -75253,7 +75375,9 @@
         "is_italic": false,
         "clean": "administered as if they formed part of that Province and",
         "annotated": "administered as if they formed part of that Province and",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "administered as if they formed part of that Province and"
       },
       {
         "y": 219.2,
@@ -75262,7 +75386,9 @@
         "is_italic": false,
         "clean": "the territories specified in section 4 of the States",
         "annotated": "the territories specified in section 4 of the States",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territories specified in section 4 of the States"
       },
       {
         "y": 233.7,
@@ -75273,7 +75399,9 @@
         "annotated": "Reorganisation Act, 1956, ⟪fn:2⟫[and the Second Schedule to",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1956, [and the Second Schedule to"
       },
       {
         "y": 249.3,
@@ -75282,7 +75410,9 @@
         "is_italic": false,
         "clean": "the Andhra Pradesh and Madras (Alteration of",
         "annotated": "the Andhra Pradesh and Madras (Alteration of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Andhra Pradesh and Madras (Alteration of"
       },
       {
         "y": 264.1,
@@ -75291,7 +75421,9 @@
         "is_italic": false,
         "clean": "Boundaries) Act, 1959], but excluding the territories",
         "annotated": "Boundaries) Act, 1959], but excluding the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Boundaries) Act, 1959], but excluding the territories"
       },
       {
         "y": 279.1,
@@ -75300,7 +75432,9 @@
         "is_italic": false,
         "clean": "specified  in  sub-section  (1)  of  section  3  and",
         "annotated": "specified  in  sub-section  (1)  of  section  3  and",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in sub-section (1) of section 3 and"
       },
       {
         "y": 294.1,
@@ -75309,7 +75443,9 @@
         "is_italic": false,
         "clean": "sub-section (1) of section 4 of the Andhra State Act, 1953",
         "annotated": "sub-section (1) of section 4 of the Andhra State Act, 1953",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "sub-section (1) of section 4 of the Andhra State Act, 1953"
       },
       {
         "y": 308.5,
@@ -75320,7 +75456,9 @@
         "annotated": "and ⟪fn:3⟫[the territories specified in clause (b) of sub-section",
         "markers": [
           "3"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "and [the territories specified in clause (b) of sub-section"
       },
       {
         "y": 323.2,
@@ -75329,7 +75467,9 @@
         "is_italic": false,
         "clean": "(1) of section 5, section 6 and clause (d) of sub-section",
         "annotated": "(1) of section 5, section 6 and clause (d) of sub-section",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(1) of section 5, section 6 and clause (d) of sub-section"
       },
       {
         "y": 338.4,
@@ -75338,7 +75478,9 @@
         "is_italic": false,
         "clean": "(1) of section 7 of the States Reorganisation Act, 1956",
         "annotated": "(1) of section 7 of the States Reorganisation Act, 1956",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(1) of section 7 of the States Reorganisation Act, 1956"
       },
       {
         "y": 353.5,
@@ -75347,7 +75489,9 @@
         "is_italic": false,
         "clean": "and   the   territories   specified   in   the",
         "annotated": "and   the   territories   specified   in   the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "and the territories specified in the"
       },
       {
         "y": 368.5,
@@ -75356,7 +75500,9 @@
         "is_italic": false,
         "clean": "First Schedule to the Andhra Pradesh and Madras",
         "annotated": "First Schedule to the Andhra Pradesh and Madras",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "First Schedule to the Andhra Pradesh and Madras"
       },
       {
         "y": 383.7,
@@ -75365,7 +75511,9 @@
         "is_italic": false,
         "clean": "(Alteration of Boundaries) Act, 1959.]",
         "annotated": "(Alteration of Boundaries) Act, 1959.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(Alteration of Boundaries) Act, 1959.]"
       },
       {
         "y": 401.3,
@@ -75376,7 +75524,9 @@
         "annotated": "⟪fn:4⟫[8. Maharashtra  The territories specified in sub-section (1) of section 8",
         "markers": [
           "4"
-        ]
+        ],
+        "col_left": "[8. Maharashtra",
+        "col_right": "The territories specified in sub-section (1) of section 8"
       },
       {
         "y": 416.3,
@@ -75385,7 +75535,9 @@
         "is_italic": false,
         "clean": "of the States Reorganisation Act, 1956, but excluding",
         "annotated": "of the States Reorganisation Act, 1956, but excluding",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of the States Reorganisation Act, 1956, but excluding"
       },
       {
         "y": 431.2,
@@ -75394,7 +75546,9 @@
         "is_italic": false,
         "clean": "the territories referred to in sub-section (1) of section 3",
         "annotated": "the territories referred to in sub-section (1) of section 3",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territories referred to in sub-section (1) of section 3"
       },
       {
         "y": 446.2,
@@ -75403,7 +75557,9 @@
         "is_italic": false,
         "clean": "of the Bombay Reorganisation Act, 1960.]",
         "annotated": "of the Bombay Reorganisation Act, 1960.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of the Bombay Reorganisation Act, 1960.]"
       },
       {
         "y": 464.2,
@@ -75415,7 +75571,9 @@
         "markers": [
           "5",
           "6"
-        ]
+        ],
+        "col_left": "[[9.]",
+        "col_right": "The territories specified in sub-section (1) of section 7"
       },
       {
         "y": 478.7,
@@ -75426,7 +75584,9 @@
         "annotated": "Karnataka] of the States Reorganisation Act, 1956 ⟪fn:7⟫[but excluding",
         "markers": [
           "7"
-        ]
+        ],
+        "col_left": "Karnataka]",
+        "col_right": "of the States Reorganisation Act, 1956 [but excluding"
       },
       {
         "y": 494.2,
@@ -75435,7 +75595,9 @@
         "is_italic": false,
         "clean": "the territory specified in the Schedule to the Andhra",
         "annotated": "the territory specified in the Schedule to the Andhra",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territory specified in the Schedule to the Andhra"
       },
       {
         "y": 509.1,
@@ -75444,7 +75606,9 @@
         "is_italic": false,
         "clean": "Pradesh and Mysore (Transfer of Territory) Act, 1968.]",
         "annotated": "Pradesh and Mysore (Transfer of Territory) Act, 1968.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Pradesh and Mysore (Transfer of Territory) Act, 1968.]"
       }
     ],
     "footnotes": [
@@ -75489,7 +75653,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 163.9,
@@ -75501,7 +75667,9 @@
         "markers": [
           "1",
           "2"
-        ]
+        ],
+        "col_left": "[10.] [Odisha]",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 184.2,
@@ -75510,7 +75678,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution were either comprised",
         "annotated": "commencement of this Constitution were either comprised",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution were either comprised"
       },
       {
         "y": 204.5,
@@ -75519,7 +75689,9 @@
         "is_italic": false,
         "clean": "in the Province of Orissa or were being administered as if",
         "annotated": "in the Province of Orissa or were being administered as if",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in the Province of Orissa or were being administered as if"
       },
       {
         "y": 224.8,
@@ -75528,7 +75700,9 @@
         "is_italic": false,
         "clean": "they formed part of that Province.",
         "annotated": "they formed part of that Province.",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "they formed part of that Province."
       },
       {
         "y": 250.7,
@@ -75539,7 +75713,9 @@
         "annotated": "⟪fn:1⟫[11.] Punjab The territories specified in section 11 of the States",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[11.] Punjab The territories specified in section 11 of the States",
+        "col_right": ""
       },
       {
         "y": 271.6,
@@ -75550,7 +75726,9 @@
         "annotated": "Reorganisation Act, 1956 ⟪fn:3⟫[and the territories referred",
         "markers": [
           "3"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1956 [and the territories referred"
       },
       {
         "y": 292.6,
@@ -75559,7 +75737,9 @@
         "is_italic": false,
         "clean": "to in Part II of the First Schedule to the Acquired",
         "annotated": "to in Part II of the First Schedule to the Acquired",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "to in Part II of the First Schedule to the Acquired"
       },
       {
         "y": 312.4,
@@ -75570,7 +75750,9 @@
         "annotated": "Territories (Merger) Act, 1960] ⟪fn:4⟫[but excluding the",
         "markers": [
           "4"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Territories (Merger) Act, 1960] [but excluding the"
       },
       {
         "y": 333.3,
@@ -75579,7 +75761,9 @@
         "is_italic": false,
         "clean": "territories referred to in Part II of the First Schedule to",
         "annotated": "territories referred to in Part II of the First Schedule to",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "territories referred to in Part II of the First Schedule to"
       },
       {
         "y": 353.1,
@@ -75590,7 +75774,9 @@
         "annotated": "the Constitution (Ninth Amendment) Act, 1960] ⟪fn:5⟫[and",
         "markers": [
           "5"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "the Constitution (Ninth Amendment) Act, 1960] [and"
       },
       {
         "y": 374.1,
@@ -75599,7 +75785,9 @@
         "is_italic": false,
         "clean": "the territories specified in sub-section (1) of section 3,",
         "annotated": "the territories specified in sub-section (1) of section 3,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territories specified in sub-section (1) of section 3,"
       },
       {
         "y": 394.5,
@@ -75608,7 +75796,9 @@
         "is_italic": false,
         "clean": "section 4 and sub-section (1) of section 5 of the Punjab",
         "annotated": "section 4 and sub-section (1) of section 5 of the Punjab",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section 4 and sub-section (1) of section 5 of the Punjab"
       },
       {
         "y": 414.9,
@@ -75617,7 +75807,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 1966.]",
         "annotated": "Reorganisation Act, 1966.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1966.]"
       },
       {
         "y": 439.2,
@@ -75628,7 +75820,9 @@
         "annotated": "⟪fn:1⟫[12.] The territories specified in section 10 of the States",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[12.]",
+        "col_right": "The territories specified in section 10 of the States"
       },
       {
         "y": 459.0,
@@ -75639,7 +75833,9 @@
         "annotated": "Rajasthan Reorganisation Act, 1956 ⟪fn:6⟫[but excluding the territories",
         "markers": [
           "6"
-        ]
+        ],
+        "col_left": "Rajasthan",
+        "col_right": "Reorganisation Act, 1956 [but excluding the territories"
       },
       {
         "y": 482.1,
@@ -75648,7 +75844,9 @@
         "is_italic": false,
         "clean": "specified in the First Schedule to the Rajasthan and",
         "annotated": "specified in the First Schedule to the Rajasthan and",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in the First Schedule to the Rajasthan and"
       },
       {
         "y": 502.5,
@@ -75657,7 +75855,9 @@
         "is_italic": false,
         "clean": "Madhya Pradesh (Transfer of Territories) Act, 1959].",
         "annotated": "Madhya Pradesh (Transfer of Territories) Act, 1959].",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Madhya Pradesh (Transfer of Territories) Act, 1959]."
       }
     ],
     "footnotes": [
@@ -75698,7 +75898,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 158.5,
@@ -75710,7 +75912,9 @@
         "markers": [
           "1",
           "2"
-        ]
+        ],
+        "col_left": "[13.] Uttar",
+        "col_right": "[The territories which immediately before the"
       },
       {
         "y": 172.4,
@@ -75719,7 +75923,9 @@
         "is_italic": false,
         "clean": "Pradesh commencement of this Constitution were either comprised",
         "annotated": "Pradesh commencement of this Constitution were either comprised",
-        "markers": []
+        "markers": [],
+        "col_left": "Pradesh",
+        "col_right": "commencement of this Constitution were either comprised"
       },
       {
         "y": 185.8,
@@ -75728,7 +75934,9 @@
         "is_italic": false,
         "clean": " in the Province known as the United Provinces or were",
         "annotated": " in the Province known as the United Provinces or were",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in the Province known as the United Provinces or were"
       },
       {
         "y": 199.1,
@@ -75737,7 +75945,9 @@
         "is_italic": false,
         "clean": " being administered as if they formed part of that Province,",
         "annotated": " being administered as if they formed part of that Province,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "being administered as if they formed part of that Province,"
       },
       {
         "y": 212.3,
@@ -75746,7 +75956,9 @@
         "is_italic": false,
         "clean": " the territories specified in   clause (b) of sub-section (1)",
         "annotated": " the territories specified in   clause (b) of sub-section (1)",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the territories specified in clause (b) of sub-section (1)"
       },
       {
         "y": 225.6,
@@ -75755,7 +75967,9 @@
         "is_italic": false,
         "clean": " of section 3 of the Bihar and Uttar Pradesh (Alteration of Boundaries) Act, 1968, and the territories specified in",
         "annotated": " of section 3 of the Bihar and Uttar Pradesh (Alteration of Boundaries) Act, 1968, and the territories specified in",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of section 3 of the Bihar and Uttar Pradesh (Alteration of Boundaries) Act, 1968, and the territories specified in"
       },
       {
         "y": 246.9,
@@ -75764,7 +75978,9 @@
         "is_italic": false,
         "clean": " clause (b) of sub-section (1) of section 4 of the Haryana",
         "annotated": " clause (b) of sub-section (1) of section 4 of the Haryana",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "clause (b) of sub-section (1) of section 4 of the Haryana"
       },
       {
         "y": 261.9,
@@ -75773,7 +75989,9 @@
         "is_italic": false,
         "clean": " and Uttar Pradesh (Alteration of Boundaries) Act, 1979,",
         "annotated": " and Uttar Pradesh (Alteration of Boundaries) Act, 1979,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "and Uttar Pradesh (Alteration of Boundaries) Act, 1979,"
       },
       {
         "y": 276.9,
@@ -75782,7 +76000,9 @@
         "is_italic": false,
         "clean": " but excluding the territories specified in clause (a) of sub-",
         "annotated": " but excluding the territories specified in clause (a) of sub-",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "but excluding the territories specified in clause (a) of sub-"
       },
       {
         "y": 291.7,
@@ -75791,7 +76011,9 @@
         "is_italic": false,
         "clean": " section (1) of section 3 of the Bihar and Uttar Pradesh",
         "annotated": " section (1) of section 3 of the Bihar and Uttar Pradesh",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section (1) of section 3 of the Bihar and Uttar Pradesh"
       },
       {
         "y": 304.6,
@@ -75802,7 +76024,9 @@
         "annotated": " (Alteration of Boundaries) Act, 1968, ⟪fn:3⟫[and the territories",
         "markers": [
           "3"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "(Alteration of Boundaries) Act, 1968, [and the territories"
       },
       {
         "y": 318.5,
@@ -75811,7 +76035,9 @@
         "is_italic": false,
         "clean": " specified in section 3 of the Uttar Pradesh Reorganisation",
         "annotated": " specified in section 3 of the Uttar Pradesh Reorganisation",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in section 3 of the Uttar Pradesh Reorganisation"
       },
       {
         "y": 331.7,
@@ -75820,7 +76046,9 @@
         "is_italic": false,
         "clean": " Act, 2000] and the territories specified in clause (a) of sub-",
         "annotated": " Act, 2000] and the territories specified in clause (a) of sub-",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Act, 2000] and the territories specified in clause (a) of sub-"
       },
       {
         "y": 345.0,
@@ -75829,7 +76057,9 @@
         "is_italic": false,
         "clean": "section (1) of section 4 of the Haryana and Uttar Pradesh",
         "annotated": "section (1) of section 4 of the Haryana and Uttar Pradesh",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section (1) of section 4 of the Haryana and Uttar Pradesh"
       },
       {
         "y": 358.2,
@@ -75838,7 +76068,9 @@
         "is_italic": false,
         "clean": " (Alteration of Boundaries) Act, 1979.]",
         "annotated": " (Alteration of Boundaries) Act, 1979.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(Alteration of Boundaries) Act, 1979.]"
       },
       {
         "y": 372.1,
@@ -75849,7 +76081,9 @@
         "annotated": "⟪fn:1⟫[14.] West The territories which immediately before the",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[14.] West",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 385.3,
@@ -75858,7 +76092,9 @@
         "is_italic": false,
         "clean": "Bengal commencement of this Constitution were either comprised",
         "annotated": "Bengal commencement of this Constitution were either comprised",
-        "markers": []
+        "markers": [],
+        "col_left": "Bengal",
+        "col_right": "commencement of this Constitution were either comprised"
       },
       {
         "y": 398.7,
@@ -75867,7 +76103,9 @@
         "is_italic": false,
         "clean": "in the Province of West Bengal or were being administered",
         "annotated": "in the Province of West Bengal or were being administered",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in the Province of West Bengal or were being administered"
       },
       {
         "y": 411.9,
@@ -75876,7 +76114,9 @@
         "is_italic": false,
         "clean": "as if they formed part of that Province and the territory of",
         "annotated": "as if they formed part of that Province and the territory of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "as if they formed part of that Province and the territory of"
       },
       {
         "y": 425.2,
@@ -75885,7 +76125,9 @@
         "is_italic": false,
         "clean": "Chandernagore as defined in clause (c) of section 2 of",
         "annotated": "Chandernagore as defined in clause (c) of section 2 of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Chandernagore as defined in clause (c) of section 2 of"
       },
       {
         "y": 438.5,
@@ -75894,7 +76136,9 @@
         "is_italic": false,
         "clean": "the Chandernagore (Merger) Act, 1954 and also the",
         "annotated": "the Chandernagore (Merger) Act, 1954 and also the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Chandernagore (Merger) Act, 1954 and also the"
       },
       {
         "y": 451.7,
@@ -75903,7 +76147,9 @@
         "is_italic": false,
         "clean": "territories specified in sub-section (1) of section 3 of the",
         "annotated": "territories specified in sub-section (1) of section 3 of the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "territories specified in sub-section (1) of section 3 of the"
       },
       {
         "y": 465.0,
@@ -75912,7 +76158,9 @@
         "is_italic": false,
         "clean": "Bihar and West Bengal (Transfer of Territories) Act, 1956",
         "annotated": "Bihar and West Bengal (Transfer of Territories) Act, 1956",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Bihar and West Bengal (Transfer of Territories) Act, 1956"
       },
       {
         "y": 477.6,
@@ -75923,7 +76171,9 @@
         "annotated": "⟪fn:4⟫[and also the territories referred to in Part III of the First",
         "markers": [
           "4"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "[and also the territories referred to in Part III of the First"
       },
       {
         "y": 491.6,
@@ -75932,7 +76182,9 @@
         "is_italic": false,
         "clean": "Schedule but excluding the territories referred to in Part III of",
         "annotated": "Schedule but excluding the territories referred to in Part III of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Schedule but excluding the territories referred to in Part III of"
       },
       {
         "y": 504.8,
@@ -75941,7 +76193,9 @@
         "is_italic": false,
         "clean": "the Second Schedule to the Constitution (One Hundredth",
         "annotated": "the Second Schedule to the Constitution (One Hundredth",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the Second Schedule to the Constitution (One Hundredth"
       },
       {
         "y": 518.1,
@@ -75950,7 +76204,9 @@
         "is_italic": false,
         "clean": "Amendment) Act, 2015, notwithstanding anything contained",
         "annotated": "Amendment) Act, 2015, notwithstanding anything contained",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Amendment) Act, 2015, notwithstanding anything contained"
       },
       {
         "y": 531.4,
@@ -75959,7 +76215,9 @@
         "is_italic": false,
         "clean": "in clause (c) of section 3 of the Constitution (Ninth",
         "annotated": "in clause (c) of section 3 of the Constitution (Ninth",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in clause (c) of section 3 of the Constitution (Ninth"
       },
       {
         "y": 544.6,
@@ -75968,7 +76226,9 @@
         "is_italic": false,
         "clean": "Amendment) Act, 1960, so far as it relates to the territories",
         "annotated": "Amendment) Act, 1960, so far as it relates to the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Amendment) Act, 1960, so far as it relates to the territories"
       },
       {
         "y": 557.9,
@@ -75977,7 +76237,9 @@
         "is_italic": false,
         "clean": "referred to in Part III of the First Schedule and the territories",
         "annotated": "referred to in Part III of the First Schedule and the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "referred to in Part III of the First Schedule and the territories"
       },
       {
         "y": 571.1,
@@ -75986,7 +76248,9 @@
         "is_italic": false,
         "clean": "referred to in Part III of the Second Schedule to the",
         "annotated": "referred to in Part III of the Second Schedule to the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "referred to in Part III of the Second Schedule to the"
       },
       {
         "y": 584.4,
@@ -75995,7 +76259,9 @@
         "is_italic": false,
         "clean": "Constitution (One Hundredth Amendment) Act, 2015.]",
         "annotated": "Constitution (One Hundredth Amendment) Act, 2015.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Constitution (One Hundredth Amendment) Act, 2015.]"
       }
     ],
     "footnotes": [
@@ -76028,7 +76294,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 158.7,
@@ -76040,7 +76308,9 @@
         "markers": [
           "1",
           "2"
-        ]
+        ],
+        "col_left": "[[**",
+        "col_right": "* * *]]"
       },
       {
         "y": 175.9,
@@ -76052,7 +76322,9 @@
         "markers": [
           "3",
           "4"
-        ]
+        ],
+        "col_left": "[[15.]",
+        "col_right": "The territories specified in sub-section (1) of section 3"
       },
       {
         "y": 192.5,
@@ -76061,7 +76333,9 @@
         "is_italic": false,
         "clean": "Nagaland of the State of Nagaland Act, 1962.]",
         "annotated": "Nagaland of the State of Nagaland Act, 1962.]",
-        "markers": []
+        "markers": [],
+        "col_left": "Nagaland",
+        "col_right": "of the State of Nagaland Act, 1962.]"
       },
       {
         "y": 209.0,
@@ -76074,7 +76348,9 @@
           "3",
           "5",
           "6"
-        ]
+        ],
+        "col_left": "[[16.]",
+        "col_right": "[The territories specified in sub-section (1) of section 3"
       },
       {
         "y": 225.6,
@@ -76083,7 +76359,9 @@
         "is_italic": false,
         "clean": "Haryana of the Punjab Reorganisation Act, 1966 and the",
         "annotated": "Haryana of the Punjab Reorganisation Act, 1966 and the",
-        "markers": []
+        "markers": [],
+        "col_left": "Haryana",
+        "col_right": "of the Punjab Reorganisation Act, 1966 and the"
       },
       {
         "y": 240.6,
@@ -76092,7 +76370,9 @@
         "is_italic": false,
         "clean": " territories specified in clause (a) of sub-section (1) of",
         "annotated": " territories specified in clause (a) of sub-section (1) of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "territories specified in clause (a) of sub-section (1) of"
       },
       {
         "y": 255.5,
@@ -76101,7 +76381,9 @@
         "is_italic": false,
         "clean": " section 4 of the Haryana and Uttar Pradesh (Alteration",
         "annotated": " section 4 of the Haryana and Uttar Pradesh (Alteration",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section 4 of the Haryana and Uttar Pradesh (Alteration"
       },
       {
         "y": 270.5,
@@ -76110,7 +76392,9 @@
         "is_italic": false,
         "clean": " of Boundaries) Act, 1979, but excluding the territories",
         "annotated": " of Boundaries) Act, 1979, but excluding the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of Boundaries) Act, 1979, but excluding the territories"
       },
       {
         "y": 285.5,
@@ -76119,7 +76403,9 @@
         "is_italic": false,
         "clean": "specified in clause (v) of sub-section (1) of section 4 of",
         "annotated": "specified in clause (v) of sub-section (1) of section 4 of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "specified in clause (v) of sub-section (1) of section 4 of"
       },
       {
         "y": 300.4,
@@ -76128,7 +76414,9 @@
         "is_italic": false,
         "clean": " that Act.]]",
         "annotated": " that Act.]]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "that Act.]]"
       },
       {
         "y": 316.6,
@@ -76140,7 +76428,9 @@
         "markers": [
           "3",
           "7"
-        ]
+        ],
+        "col_left": "[[17.]",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 333.0,
@@ -76149,7 +76439,9 @@
         "is_italic": false,
         "clean": "Himachal commencement of this Constitution were being",
         "annotated": "Himachal commencement of this Constitution were being",
-        "markers": []
+        "markers": [],
+        "col_left": "Himachal",
+        "col_right": "commencement of this Constitution were being"
       },
       {
         "y": 348.0,
@@ -76158,7 +76450,9 @@
         "is_italic": false,
         "clean": "Pradesh administered as if they were Chief Commissioners’",
         "annotated": "Pradesh administered as if they were Chief Commissioners’",
-        "markers": []
+        "markers": [],
+        "col_left": "Pradesh",
+        "col_right": "administered as if they were Chief Commissioners’"
       },
       {
         "y": 362.9,
@@ -76167,7 +76461,9 @@
         "is_italic": false,
         "clean": " Provinces under the names of Himachal Pradesh and",
         "annotated": " Provinces under the names of Himachal Pradesh and",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Provinces under the names of Himachal Pradesh and"
       },
       {
         "y": 377.9,
@@ -76176,7 +76472,9 @@
         "is_italic": false,
         "clean": "Bilaspur and the territories specified in sub-section (1)",
         "annotated": "Bilaspur and the territories specified in sub-section (1)",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Bilaspur and the territories specified in sub-section (1)"
       },
       {
         "y": 392.9,
@@ -76185,7 +76483,9 @@
         "is_italic": false,
         "clean": " of section 5 of the Punjab Reorganisation Act, 1966.]",
         "annotated": " of section 5 of the Punjab Reorganisation Act, 1966.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of section 5 of the Punjab Reorganisation Act, 1966.]"
       },
       {
         "y": 409.2,
@@ -76197,7 +76497,9 @@
         "markers": [
           "3",
           "8"
-        ]
+        ],
+        "col_left": "[[18.]",
+        "col_right": "The territory which immediately before the"
       },
       {
         "y": 425.8,
@@ -76206,7 +76508,9 @@
         "is_italic": false,
         "clean": "Manipur commencement of this Constitution was being",
         "annotated": "Manipur commencement of this Constitution was being",
-        "markers": []
+        "markers": [],
+        "col_left": "Manipur",
+        "col_right": "commencement of this Constitution was being"
       },
       {
         "y": 440.7,
@@ -76215,7 +76519,9 @@
         "is_italic": false,
         "clean": "administered as if it were a Chief Commissioner’s",
         "annotated": "administered as if it were a Chief Commissioner’s",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "administered as if it were a Chief Commissioner’s"
       },
       {
         "y": 455.7,
@@ -76224,7 +76530,9 @@
         "is_italic": false,
         "clean": "Province under the name of Manipur.]",
         "annotated": "Province under the name of Manipur.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Province under the name of Manipur.]"
       }
     ],
     "footnotes": [
@@ -76273,7 +76581,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 159.1,
@@ -76284,7 +76594,9 @@
         "annotated": "⟪fn:1⟫[19.] Tripura The territory which immediately before the",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[19.] Tripura",
+        "col_right": "The territory which immediately before the"
       },
       {
         "y": 175.7,
@@ -76293,7 +76605,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution was being",
         "annotated": "commencement of this Constitution was being",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution was being"
       },
       {
         "y": 191.3,
@@ -76302,7 +76616,9 @@
         "is_italic": false,
         "clean": "administered as if it were a Chief Commissioner’s",
         "annotated": "administered as if it were a Chief Commissioner’s",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "administered as if it were a Chief Commissioner’s"
       },
       {
         "y": 206.3,
@@ -76313,7 +76629,9 @@
         "annotated": "Province under the name of Tripura ⟪fn:2⟫[and the territories",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Province under the name of Tripura [and the territories"
       },
       {
         "y": 222.4,
@@ -76322,7 +76640,9 @@
         "is_italic": false,
         "clean": "referred to in Part II of the First Schedule to the",
         "annotated": "referred to in Part II of the First Schedule to the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "referred to in Part II of the First Schedule to the"
       },
       {
         "y": 238.0,
@@ -76331,7 +76651,9 @@
         "is_italic": false,
         "clean": "Constitution (One Hundredth Amendment) Act, 2015,",
         "annotated": "Constitution (One Hundredth Amendment) Act, 2015,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Constitution (One Hundredth Amendment) Act, 2015,"
       },
       {
         "y": 253.6,
@@ -76340,7 +76662,9 @@
         "is_italic": false,
         "clean": "notwithstanding anything contained in clause (d) of",
         "annotated": "notwithstanding anything contained in clause (d) of",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "notwithstanding anything contained in clause (d) of"
       },
       {
         "y": 269.1,
@@ -76349,7 +76673,9 @@
         "is_italic": false,
         "clean": "section 3 of the Constitution (Ninth Amendment) Act,",
         "annotated": "section 3 of the Constitution (Ninth Amendment) Act,",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "section 3 of the Constitution (Ninth Amendment) Act,"
       },
       {
         "y": 284.7,
@@ -76358,7 +76684,9 @@
         "is_italic": false,
         "clean": "1960, so far as it relates to the territories referred to in",
         "annotated": "1960, so far as it relates to the territories referred to in",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "1960, so far as it relates to the territories referred to in"
       },
       {
         "y": 300.3,
@@ -76367,7 +76695,9 @@
         "is_italic": false,
         "clean": "Part II of the First Schedule to the Constitution (One",
         "annotated": "Part II of the First Schedule to the Constitution (One",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Part II of the First Schedule to the Constitution (One"
       },
       {
         "y": 315.7,
@@ -76376,7 +76706,9 @@
         "is_italic": false,
         "clean": "Hundredth Amendment) Act, 2015.]",
         "annotated": "Hundredth Amendment) Act, 2015.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Hundredth Amendment) Act, 2015.]"
       },
       {
         "y": 336.2,
@@ -76387,7 +76719,9 @@
         "annotated": "⟪fn:1⟫[20.] Meghalaya  The territories specified in section 5 of the North-Eastern",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[20.] Meghalaya The territories specified in section 5 of the North-Eastern",
+        "col_right": ""
       },
       {
         "y": 354.6,
@@ -76398,7 +76732,9 @@
         "annotated": "Areas (Reorganisation) Act, 1971] ⟪fn:2⟫[and the territories referred to",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "",
+        "col_right": "Areas (Reorganisation) Act, 1971] [and the territories referred to"
       },
       {
         "y": 370.1,
@@ -76407,7 +76743,9 @@
         "is_italic": false,
         "clean": "in Part I of the First Schedule but excluding the territories",
         "annotated": "in Part I of the First Schedule but excluding the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "in Part I of the First Schedule but excluding the territories"
       },
       {
         "y": 385.7,
@@ -76416,7 +76754,9 @@
         "is_italic": false,
         "clean": "referred to in Part II of the Second Schedule to the Constitution",
         "annotated": "referred to in Part II of the Second Schedule to the Constitution",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "referred to in Part II of the Second Schedule to the Constitution"
       },
       {
         "y": 401.1,
@@ -76425,7 +76765,9 @@
         "is_italic": false,
         "clean": "(One Hundredth Amendment) Act, 2015.]",
         "annotated": "(One Hundredth Amendment) Act, 2015.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "(One Hundredth Amendment) Act, 2015.]"
       },
       {
         "y": 419.1,
@@ -76437,7 +76779,9 @@
         "markers": [
           "1",
           "3"
-        ]
+        ],
+        "col_left": "[[21.] Sikkim",
+        "col_right": "The territories which immediately before the commencement"
       },
       {
         "y": 437.5,
@@ -76446,7 +76790,9 @@
         "is_italic": false,
         "clean": "of the Constitution (Thirty-sixth Amendment) Act, 1975, were",
         "annotated": "of the Constitution (Thirty-sixth Amendment) Act, 1975, were",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "of the Constitution (Thirty-sixth Amendment) Act, 1975, were"
       },
       {
         "y": 453.1,
@@ -76455,7 +76801,9 @@
         "is_italic": false,
         "clean": "comprised in Sikkim.]",
         "annotated": "comprised in Sikkim.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "comprised in Sikkim.]"
       },
       {
         "y": 471.1,
@@ -76467,7 +76815,9 @@
         "markers": [
           "1",
           "4"
-        ]
+        ],
+        "col_left": "[[22.] Mizoram The territories specified in section 6 of the North-Eastern",
+        "col_right": ""
       },
       {
         "y": 489.4,
@@ -76476,7 +76826,9 @@
         "is_italic": false,
         "clean": "Areas (Reorganisation) Act, 1971.]",
         "annotated": "Areas (Reorganisation) Act, 1971.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Areas (Reorganisation) Act, 1971.]"
       },
       {
         "y": 507.4,
@@ -76488,7 +76840,9 @@
         "markers": [
           "1",
           "5"
-        ]
+        ],
+        "col_left": "[[23.] Arunachal",
+        "col_right": "The territories specified in section 7 of the North-Eastern"
       },
       {
         "y": 525.1,
@@ -76497,7 +76851,9 @@
         "is_italic": false,
         "clean": "Pradesh Areas (Reorganisation) Act, 1971.]",
         "annotated": "Pradesh Areas (Reorganisation) Act, 1971.]",
-        "markers": []
+        "markers": [],
+        "col_left": "Pradesh",
+        "col_right": "Areas (Reorganisation) Act, 1971.]"
       },
       {
         "y": 543.5,
@@ -76509,7 +76865,9 @@
         "markers": [
           "1",
           "6"
-        ]
+        ],
+        "col_left": "[[24.] Goa",
+        "col_right": "The territories specified in section 3 of the Goa, Daman and"
       },
       {
         "y": 561.4,
@@ -76518,7 +76876,9 @@
         "is_italic": false,
         "clean": "Diu Reorganisation Act, 1987.]",
         "annotated": "Diu Reorganisation Act, 1987.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Diu Reorganisation Act, 1987.]"
       }
     ],
     "footnotes": [
@@ -76559,7 +76919,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 160.6,
@@ -76571,7 +76933,9 @@
         "markers": [
           "1",
           "2"
-        ]
+        ],
+        "col_left": "[[25.] Chhattisgarh",
+        "col_right": "The territories specified in section 3 of the Madhya"
       },
       {
         "y": 175.9,
@@ -76580,7 +76944,9 @@
         "is_italic": false,
         "clean": "Pradesh Reorganisation Act, 2000.]",
         "annotated": "Pradesh Reorganisation Act, 2000.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Pradesh Reorganisation Act, 2000.]"
       },
       {
         "y": 193.9,
@@ -76593,7 +76959,9 @@
           "1",
           "3",
           "4"
-        ]
+        ],
+        "col_left": "[[26.] [Uttarakhand]",
+        "col_right": "The territories specified in section 3 of the Uttar Pradesh"
       },
       {
         "y": 209.0,
@@ -76602,7 +76970,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 2000.]",
         "annotated": "Reorganisation Act, 2000.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 2000.]"
       },
       {
         "y": 226.6,
@@ -76614,7 +76984,9 @@
         "markers": [
           "1",
           "5"
-        ]
+        ],
+        "col_left": "[[27.] Jharkhand",
+        "col_right": "The territories specified in section 3 of the Bihar"
       },
       {
         "y": 241.9,
@@ -76623,7 +76995,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 2000.]",
         "annotated": "Reorganisation Act, 2000.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 2000.]"
       },
       {
         "y": 259.9,
@@ -76635,7 +77009,9 @@
         "markers": [
           "1",
           "6"
-        ]
+        ],
+        "col_left": "[[28.] Telangana",
+        "col_right": "The territories specified in section 3 of the Andhra"
       },
       {
         "y": 275.0,
@@ -76644,7 +77020,9 @@
         "is_italic": false,
         "clean": " Pradesh Reorganisation Act, 2014.]",
         "annotated": " Pradesh Reorganisation Act, 2014.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Pradesh Reorganisation Act, 2014.]"
       },
       {
         "y": 297.7,
@@ -76653,7 +77031,9 @@
         "is_italic": false,
         "clean": "II. THE UNION TERRITORIES",
         "annotated": "II. THE UNION TERRITORIES",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "II. THE UNION TERRITORIES"
       },
       {
         "y": 315.0,
@@ -76662,7 +77042,9 @@
         "is_italic": true,
         "clean": "Name Extent",
         "annotated": "Name Extent",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Extent"
       },
       {
         "y": 336.4,
@@ -76671,7 +77053,9 @@
         "is_italic": false,
         "clean": "1. Delhi The territory which immediately before the",
         "annotated": "1. Delhi The territory which immediately before the",
-        "markers": []
+        "markers": [],
+        "col_left": "1. Delhi",
+        "col_right": "The territory which immediately before the"
       },
       {
         "y": 351.4,
@@ -76680,7 +77064,9 @@
         "is_italic": false,
         "clean": "commencement of this Constitution was comprised in the",
         "annotated": "commencement of this Constitution was comprised in the",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "commencement of this Constitution was comprised in the"
       },
       {
         "y": 366.3,
@@ -76689,7 +77075,9 @@
         "is_italic": false,
         "clean": "Chief Commissioner’s Province of Delhi.",
         "annotated": "Chief Commissioner’s Province of Delhi.",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Chief Commissioner’s Province of Delhi."
       },
       {
         "y": 380.2,
@@ -76700,7 +77088,9 @@
         "annotated": "⟪fn:7⟫[* * * * *]",
         "markers": [
           "7"
-        ]
+        ],
+        "col_left": "[*",
+        "col_right": "* * * *]"
       },
       {
         "y": 397.9,
@@ -76711,7 +77101,9 @@
         "annotated": "⟪fn:8⟫[2.] The Andaman The territory which immediately before the",
         "markers": [
           "8"
-        ]
+        ],
+        "col_left": "[2.] The Andaman",
+        "col_right": "The territory which immediately before the"
       },
       {
         "y": 413.7,
@@ -76720,7 +77112,9 @@
         "is_italic": false,
         "clean": "and Nicobar commencement of this Constitution was comprised in",
         "annotated": "and Nicobar commencement of this Constitution was comprised in",
-        "markers": []
+        "markers": [],
+        "col_left": "and Nicobar",
+        "col_right": "commencement of this Constitution was comprised in"
       },
       {
         "y": 428.4,
@@ -76729,7 +77123,9 @@
         "is_italic": false,
         "clean": "Islands the Chief Commissioner’s Province of the",
         "annotated": "Islands the Chief Commissioner’s Province of the",
-        "markers": []
+        "markers": [],
+        "col_left": "Islands",
+        "col_right": "the Chief Commissioner’s Province of the"
       },
       {
         "y": 443.2,
@@ -76738,7 +77134,9 @@
         "is_italic": false,
         "clean": "Andaman and Nicobar Islands.",
         "annotated": "Andaman and Nicobar Islands.",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Andaman and Nicobar Islands."
       }
     ],
     "footnotes": [
@@ -76787,7 +77185,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 180.9,
@@ -76799,7 +77199,9 @@
         "markers": [
           "1",
           "2"
-        ]
+        ],
+        "col_left": "[3.] [Lakshadweep]",
+        "col_right": "The territory specified in section 6 of the States"
       },
       {
         "y": 197.6,
@@ -76808,7 +77210,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 1956.",
         "annotated": "Reorganisation Act, 1956.",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1956."
       },
       {
         "y": 221.2,
@@ -76820,7 +77224,9 @@
         "markers": [
           "3",
           "1"
-        ]
+        ],
+        "col_left": "[[4.] Dadra and",
+        "col_right": "The territory which immediately before the"
       },
       {
         "y": 236.9,
@@ -76829,7 +77235,9 @@
         "is_italic": false,
         "clean": "Nagar Haveli eleventh day of August, 1961 was comprised in",
         "annotated": "Nagar Haveli eleventh day of August, 1961 was comprised in",
-        "markers": []
+        "markers": [],
+        "col_left": "Nagar Haveli",
+        "col_right": "eleventh day of August, 1961 was comprised in"
       },
       {
         "y": 252.7,
@@ -76838,7 +77246,9 @@
         "is_italic": false,
         "clean": "and Daman Free Dadra and Nagar Haveli and the territories",
         "annotated": "and Daman Free Dadra and Nagar Haveli and the territories",
-        "markers": []
+        "markers": [],
+        "col_left": "and Daman",
+        "col_right": "Free Dadra and Nagar Haveli and the territories"
       },
       {
         "y": 268.5,
@@ -76847,7 +77257,9 @@
         "is_italic": false,
         "clean": "and Diu specified in section 4 of the Goa, Daman and Diu",
         "annotated": "and Diu specified in section 4 of the Goa, Daman and Diu",
-        "markers": []
+        "markers": [],
+        "col_left": "and Diu",
+        "col_right": "specified in section 4 of the Goa, Daman and Diu"
       },
       {
         "y": 284.2,
@@ -76856,7 +77268,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 1987.]",
         "annotated": "Reorganisation Act, 1987.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1987.]"
       },
       {
         "y": 307.0,
@@ -76869,7 +77283,9 @@
           "4",
           "1",
           "3"
-        ]
+        ],
+        "col_left": "[[*][",
+        "col_right": "* * * *]"
       },
       {
         "y": 330.2,
@@ -76882,7 +77298,9 @@
           "5",
           "1",
           "6"
-        ]
+        ],
+        "col_left": "[[6.] [Puducherry]",
+        "col_right": "The territories which immediately before the"
       },
       {
         "y": 347.1,
@@ -76891,7 +77309,9 @@
         "is_italic": false,
         "clean": "sixteenth day of August, 1962, were comprised in",
         "annotated": "sixteenth day of August, 1962, were comprised in",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "sixteenth day of August, 1962, were comprised in"
       },
       {
         "y": 362.8,
@@ -76900,7 +77320,9 @@
         "is_italic": false,
         "clean": "the French Establishments in India known as",
         "annotated": "the French Establishments in India known as",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "the French Establishments in India known as"
       },
       {
         "y": 378.5,
@@ -76909,7 +77331,9 @@
         "is_italic": false,
         "clean": "Pondicherry, Karikal, Mahe and Yanam.]",
         "annotated": "Pondicherry, Karikal, Mahe and Yanam.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Pondicherry, Karikal, Mahe and Yanam.]"
       },
       {
         "y": 401.2,
@@ -76921,7 +77345,9 @@
         "markers": [
           "7",
           "1"
-        ]
+        ],
+        "col_left": "[[7.] Chandigarh",
+        "col_right": "The territories specified in section 4 of the Punjab"
       },
       {
         "y": 417.6,
@@ -76930,7 +77356,9 @@
         "is_italic": false,
         "clean": "Reorganisation Act, 1966.]",
         "annotated": "Reorganisation Act, 1966.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "Reorganisation Act, 1966.]"
       }
     ],
     "footnotes": [
@@ -76975,7 +77403,9 @@
         "is_italic": true,
         "clean": "Name Territories",
         "annotated": "Name Territories",
-        "markers": []
+        "markers": [],
+        "col_left": "Name",
+        "col_right": "Territories"
       },
       {
         "y": 159.6,
@@ -76986,7 +77416,9 @@
         "annotated": "⟪fn:1⟫[* * * * *]",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[*",
+        "col_right": "* * * *]"
       },
       {
         "y": 178.4,
@@ -76997,7 +77429,9 @@
         "annotated": "⟪fn:1⟫[* * * * *]",
         "markers": [
           "1"
-        ]
+        ],
+        "col_left": "[*",
+        "col_right": "* * * *]"
       },
       {
         "y": 212.6,
@@ -77008,7 +77442,9 @@
         "annotated": "⟪fn:2⟫[8. Jammu and The territories specified in section 4 of the Jammu",
         "markers": [
           "2"
-        ]
+        ],
+        "col_left": "[8. Jammu and",
+        "col_right": "The territories specified in section 4 of the Jammu"
       },
       {
         "y": 229.4,
@@ -77017,7 +77453,9 @@
         "is_italic": false,
         "clean": "Kashmir and Kashmir Reorganisation Act, 2019.",
         "annotated": "Kashmir and Kashmir Reorganisation Act, 2019.",
-        "markers": []
+        "markers": [],
+        "col_left": "Kashmir",
+        "col_right": "and Kashmir Reorganisation Act, 2019."
       },
       {
         "y": 248.2,
@@ -77026,7 +77464,9 @@
         "is_italic": false,
         "clean": "9. Ladakh The territories specified in section 3 of the Jammu",
         "annotated": "9. Ladakh The territories specified in section 3 of the Jammu",
-        "markers": []
+        "markers": [],
+        "col_left": "9. Ladakh",
+        "col_right": "The territories specified in section 3 of the Jammu"
       },
       {
         "y": 264.1,
@@ -77035,7 +77475,9 @@
         "is_italic": false,
         "clean": "and Kashmir Reorganisation Act, 2019.]",
         "annotated": "and Kashmir Reorganisation Act, 2019.]",
-        "markers": []
+        "markers": [],
+        "col_left": "",
+        "col_right": "and Kashmir Reorganisation Act, 2019.]"
       }
     ],
     "footnotes": [
@@ -82369,809 +82811,25 @@
   },
   {
     "page": 316,
-    "y_cut": null,
-    "body_lines": [
+    "y_cut": 0.0,
+    "body_lines": [],
+    "footnotes": [
       {
-        "y": 137.2,
-        "x": 98.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(Foot-note Continue),—",
-        "annotated": "(Foot-note Continue),—",
-        "markers": []
-      },
-      {
-        "y": 151.4,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(g) water, that is to say, water supplies, irrigation and canals, drainage and",
-        "annotated": "(g) water, that is to say, water supplies, irrigation and canals, drainage and",
-        "markers": []
-      },
-      {
-        "y": 164.8,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "embankments, water storage and water power subject to the provisions of entry 56 of",
-        "annotated": "embankments, water storage and water power subject to the provisions of entry 56 of",
-        "markers": []
-      },
-      {
-        "y": 177.9,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "List I of the Seventh Schedule;",
-        "annotated": "List I of the Seventh Schedule;",
-        "markers": []
-      },
-      {
-        "y": 192.3,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(h) social security and social insurance; employment and unemployment;",
-        "annotated": "(h) social security and social insurance; employment and unemployment;",
-        "markers": []
-      },
-      {
-        "y": 206.7,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(i) flood control schemes for protection of villages, paddy fields, markets, towns, etc.",
-        "annotated": "(i) flood control schemes for protection of villages, paddy fields, markets, towns, etc.",
-        "markers": []
-      },
-      {
-        "y": 220.1,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(not of technical nature);",
-        "annotated": "(not of technical nature);",
-        "markers": []
-      },
-      {
-        "y": 234.2,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(j) theatre and dramatic performances, cinemas subject to the provisions of entry 60 of",
-        "annotated": "(j) theatre and dramatic performances, cinemas subject to the provisions of entry 60 of",
-        "markers": []
-      },
-      {
-        "y": 247.6,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "List I of the Seventh Schedule; sports, entertainments and amusements;",
-        "annotated": "List I of the Seventh Schedule; sports, entertainments and amusements;",
-        "markers": []
-      },
-      {
-        "y": 262.1,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(k) public health and sanitation, hospitals and dispensaries;",
-        "annotated": "(k) public health and sanitation, hospitals and dispensaries;",
-        "markers": []
-      },
-      {
-        "y": 276.7,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(l) minor irrigation;",
-        "annotated": "(l) minor irrigation;",
-        "markers": []
-      },
-      {
-        "y": 291.1,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(m) trade and commerce in, and the production supply and distribution of, food stuffs,",
-        "annotated": "(m) trade and commerce in, and the production supply and distribution of, food stuffs,",
-        "markers": []
-      },
-      {
-        "y": 304.5,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "cattle fodder, raw cotton and raw jute;",
-        "annotated": "cattle fodder, raw cotton and raw jute;",
-        "markers": []
-      },
-      {
-        "y": 319.0,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(n) libraries, museums and other similar institutions controlled or financed by the State;",
-        "annotated": "(n) libraries, museums and other similar institutions controlled or financed by the State;",
-        "markers": []
-      },
-      {
-        "y": 332.2,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "ancient and historical monuments and records other than those declared by or under",
-        "annotated": "ancient and historical monuments and records other than those declared by or under",
-        "markers": []
-      },
-      {
-        "y": 345.2,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "any law made by Parliament to be of national importance; and",
-        "annotated": "any law made by Parliament to be of national importance; and",
-        "markers": []
-      },
-      {
-        "y": 359.7,
-        "x": 132.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(o) alienation of land.",
-        "annotated": "(o) alienation of land.",
-        "markers": []
-      },
-      {
-        "y": 374.1,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(2) All laws made by the North Cachar Hills Autonomous Council and the Karbi Anglong",
-        "annotated": "(2) All laws made by the North Cachar Hills Autonomous Council and the Karbi Anglong",
-        "markers": []
-      },
-      {
-        "y": 387.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Autonomous Council under paragraph 3 or under this paragraph shall, in so far as they relate to",
-        "annotated": "Autonomous Council under paragraph 3 or under this paragraph shall, in so far as they relate to",
-        "markers": []
-      },
-      {
-        "y": 400.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "matters specified in List III of the Seventh Schedule, be submitted forthwith to the Governor",
-        "annotated": "matters specified in List III of the Seventh Schedule, be submitted forthwith to the Governor",
-        "markers": []
-      },
-      {
-        "y": 413.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "who shall reserve the same for the consideration of the President.",
-        "annotated": "who shall reserve the same for the consideration of the President.",
-        "markers": []
-      },
-      {
-        "y": 428.0,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(3) When a law is reserved for the consideration of the President, the President shall declare",
-        "annotated": "(3) When a law is reserved for the consideration of the President, the President shall declare",
-        "markers": []
-      },
-      {
-        "y": 441.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "either that he assents to the said law or that he withholds assent therefrom:",
-        "annotated": "either that he assents to the said law or that he withholds assent therefrom:",
-        "markers": []
-      },
-      {
-        "y": 455.6,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Provided that the President may direct the Governor to return the law to the North Cachar",
-        "annotated": "Provided that the President may direct the Governor to return the law to the North Cachar",
-        "markers": []
-      },
-      {
-        "y": 468.7,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Hills Autonomous Council or the Karbi Anglong Autonomous Council, as the case may be,",
-        "annotated": "Hills Autonomous Council or the Karbi Anglong Autonomous Council, as the case may be,",
-        "markers": []
-      },
-      {
-        "y": 481.9,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "together with a message requesting that the said Council will reconsider the law or any",
-        "annotated": "together with a message requesting that the said Council will reconsider the law or any",
-        "markers": []
-      },
-      {
-        "y": 495.0,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "specified provisions thereof and, in particular, will, consider the desirability of introducing any",
-        "annotated": "specified provisions thereof and, in particular, will, consider the desirability of introducing any",
-        "markers": []
-      },
-      {
-        "y": 508.0,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "such amendments as he may recommend in his message and, when the law is so returned, the",
-        "annotated": "such amendments as he may recommend in his message and, when the law is so returned, the",
-        "markers": []
-      },
-      {
-        "y": 521.2,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "said Council shall consider the law accordingly within a period of six months from the date of",
-        "annotated": "said Council shall consider the law accordingly within a period of six months from the date of",
-        "markers": []
-      },
-      {
-        "y": 534.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "receipt of such message and, if the law is again passed by the said Council with or without",
-        "annotated": "receipt of such message and, if the law is again passed by the said Council with or without",
-        "markers": []
-      },
-      {
-        "y": 547.4,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "amendment it shall be presented again to the President for his consideration.”.",
-        "annotated": "amendment it shall be presented again to the President for his consideration.”.",
-        "markers": []
-      },
-      {
-        "y": 561.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "After paragraph 3A, the following paragraph has been inserted in its application to the State of Assam",
-        "annotated": "After paragraph 3A, the following paragraph has been inserted in its application to the State of Assam",
-        "markers": []
-      },
-      {
-        "y": 574.3,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "by the Sixth Schedule to the Constitution (Amendment) Act, 2003 (44 of 2003), s. 2, (w.e.f. 7-9-",
-        "annotated": "by the Sixth Schedule to the Constitution (Amendment) Act, 2003 (44 of 2003), s. 2, (w.e.f. 7-9-",
-        "markers": []
-      },
-      {
-        "y": 587.4,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "2003), namely:—",
-        "annotated": "2003), namely:—",
-        "markers": []
-      },
-      {
-        "y": 602.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "3B. Additional powers of the Bodoland Territorial Council to make laws.—(1) Without",
-        "annotated": "3B. Additional powers of the Bodoland Territorial Council to make laws.—(1) Without",
-        "markers": []
-      },
-      {
-        "y": 615.9,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "prejudice to the provisions of paragraph 3, the Bodoland Territorial Council within its areas",
-        "annotated": "prejudice to the provisions of paragraph 3, the Bodoland Territorial Council within its areas",
-        "markers": []
-      },
-      {
-        "y": 629.4,
-        "x": 112.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "shall have power to make laws with respect to:—",
-        "annotated": "shall have power to make laws with respect to:—",
-        "markers": []
-      },
-      {
-        "y": 643.8,
-        "x": 164.5,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(i) agriculture, including agricultural education and research, protection against",
-        "annotated": "(i) agriculture, including agricultural education and research, protection against",
-        "markers": []
-      },
-      {
-        "y": 656.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "pests and prevention of plant diseases; (ii) animal husbandry and veterinary, that is to say,",
-        "annotated": "pests and prevention of plant diseases; (ii) animal husbandry and veterinary, that is to say,",
-        "markers": []
-      },
-      {
-        "y": 669.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "preservation, protection and improvement of stock and prevention of animal diseases,",
-        "annotated": "preservation, protection and improvement of stock and prevention of animal diseases,",
-        "markers": []
-      },
-      {
-        "y": 682.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "veterinary training and practice, cattle pounds; (iii) co-operation; (iv) cultural affairs; (v)",
-        "annotated": "veterinary training and practice, cattle pounds; (iii) co-operation; (iv) cultural affairs; (v)",
-        "markers": []
-      },
-      {
-        "y": 695.9,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "education, that is to say, primary education, higher secondary including vocational training,",
-        "annotated": "education, that is to say, primary education, higher secondary including vocational training,",
-        "markers": []
-      },
-      {
-        "y": 708.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "adult education, college education (general); (vi) fisheries; (vii) flood control for protection",
-        "annotated": "adult education, college education (general); (vi) fisheries; (vii) flood control for protection",
-        "markers": []
-      },
-      {
-        "y": 721.9,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "of village, paddy fields, markets and towns (not of technical nature); (viii) Food and civil",
-        "annotated": "of village, paddy fields, markets and towns (not of technical nature); (viii) Food and civil",
-        "markers": []
+        "marker": "?",
+        "text": "(Foot-note Continue),— (g) water, that is to say, water supplies, irrigation and canals, drainage and embankments, water storage and water power subject to the provisions of entry 56 of List I of the Seventh Schedule; (h) social security and social insurance; employment and unemployment; (i) flood control schemes for protection of villages, paddy fields, markets, towns, etc. (not of technical nature); (j) theatre and dramatic performances, cinemas subject to the provisions of entry 60 of List I of the Seventh Schedule; sports, entertainments and amusements; (k) public health and sanitation, hospitals and dispensaries; (l) minor irrigation; (m) trade and commerce in, and the production supply and distribution of, food stuffs, cattle fodder, raw cotton and raw jute; (n) libraries, museums and other similar institutions controlled or financed by the State; ancient and historical monuments and records other than those declared by or under any law made by Parliament to be of national importance; and (o) alienation of land. (2) All laws made by the North Cachar Hills Autonomous Council and the Karbi Anglong Autonomous Council under paragraph 3 or under this paragraph shall, in so far as they relate to matters specified in List III of the Seventh Schedule, be submitted forthwith to the Governor who shall reserve the same for the consideration of the President. (3) When a law is reserved for the consideration of the President, the President shall declare either that he assents to the said law or that he withholds assent therefrom: Provided that the President may direct the Governor to return the law to the North Cachar Hills Autonomous Council or the Karbi Anglong Autonomous Council, as the case may be, together with a message requesting that the said Council will reconsider the law or any specified provisions thereof and, in particular, will, consider the desirability of introducing any such amendments as he may recommend in his message and, when the law is so returned, the said Council shall consider the law accordingly within a period of six months from the date of receipt of such message and, if the law is again passed by the said Council with or without amendment it shall be presented again to the President for his consideration.”. After paragraph 3A, the following paragraph has been inserted in its application to the State of Assam by the Sixth Schedule to the Constitution (Amendment) Act, 2003 (44 of 2003), s. 2, (w.e.f. 7-9- 2003), namely:— 3B. Additional powers of the Bodoland Territorial Council to make laws.—(1) Without prejudice to the provisions of paragraph 3, the Bodoland Territorial Council within its areas shall have power to make laws with respect to:— (i) agriculture, including agricultural education and research, protection against pests and prevention of plant diseases; (ii) animal husbandry and veterinary, that is to say, preservation, protection and improvement of stock and prevention of animal diseases, veterinary training and practice, cattle pounds; (iii) co-operation; (iv) cultural affairs; (v) education, that is to say, primary education, higher secondary including vocational training, adult education, college education (general); (vi) fisheries; (vii) flood control for protection of village, paddy fields, markets and towns (not of technical nature); (viii) Food and civil"
       }
-    ],
-    "footnotes": []
+    ]
   },
   {
     "page": 317,
-    "y_cut": null,
-    "body_lines": [
+    "y_cut": 0.0,
+    "body_lines": [],
+    "footnotes": [
       {
-        "y": 151.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "supply; (ix) forests (other than reserved forests); (x) handloom and textile; (xi) health and",
-        "annotated": "supply; (ix) forests (other than reserved forests); (x) handloom and textile; (xi) health and",
-        "markers": []
-      },
-      {
-        "y": 164.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "family welfare, (xii) intoxicating liquors, opium and derivatives, subject to the provisions of",
-        "annotated": "family welfare, (xii) intoxicating liquors, opium and derivatives, subject to the provisions of",
-        "markers": []
-      },
-      {
-        "y": 177.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "entry 84 of List I of the Seventh Schedule; (xiii) irrigation; (xiv) labour and employment;",
-        "annotated": "entry 84 of List I of the Seventh Schedule; (xiii) irrigation; (xiv) labour and employment;",
-        "markers": []
-      },
-      {
-        "y": 190.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(xv) land and revenue; (xvi) library services (financed and controlled by the State",
-        "annotated": "(xv) land and revenue; (xvi) library services (financed and controlled by the State",
-        "markers": []
-      },
-      {
-        "y": 203.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Government); (xvii) lotteries (subject to the provisions of entry 40 of List I of the Seventh",
-        "annotated": "Government); (xvii) lotteries (subject to the provisions of entry 40 of List I of the Seventh",
-        "markers": []
-      },
-      {
-        "y": 216.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Schedule), theatres, dramatic performances and cinemas (subject to the provisions of entry",
-        "annotated": "Schedule), theatres, dramatic performances and cinemas (subject to the provisions of entry",
-        "markers": []
-      },
-      {
-        "y": 229.3,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "60 of List I of the Seventh Schedule); (xviii) markets and fairs; (xix) municipal corporation,",
-        "annotated": "60 of List I of the Seventh Schedule); (xviii) markets and fairs; (xix) municipal corporation,",
-        "markers": []
-      },
-      {
-        "y": 242.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "improvement trust, district boards and other local authorities; (xx) museum and",
-        "annotated": "improvement trust, district boards and other local authorities; (xx) museum and",
-        "markers": []
-      },
-      {
-        "y": 255.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "archaeology institutions controlled or financed by the State, ancient and historical",
-        "annotated": "archaeology institutions controlled or financed by the State, ancient and historical",
-        "markers": []
-      },
-      {
-        "y": 268.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "monuments and records other than those declared by or under any law made by Parliament",
-        "annotated": "monuments and records other than those declared by or under any law made by Parliament",
-        "markers": []
-      },
-      {
-        "y": 281.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "to be of national importance; (xxi) panchayat and rural development; (xxii) planning and",
-        "annotated": "to be of national importance; (xxi) panchayat and rural development; (xxii) planning and",
-        "markers": []
-      },
-      {
-        "y": 294.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "development; (xxiii) printing and stationery; (xxiv) public health engineering; (xxv) public",
-        "annotated": "development; (xxiii) printing and stationery; (xxiv) public health engineering; (xxv) public",
-        "markers": []
-      },
-      {
-        "y": 307.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "works department; (xxvi) publicity and public relations; (xxvii) registration of births and",
-        "annotated": "works department; (xxvi) publicity and public relations; (xxvii) registration of births and",
-        "markers": []
-      },
-      {
-        "y": 320.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "deaths; (xxviii) relief and rehabilitation; (xxix) sericulture; (xxx) small, cottage and rural",
-        "annotated": "deaths; (xxviii) relief and rehabilitation; (xxix) sericulture; (xxx) small, cottage and rural",
-        "markers": []
-      },
-      {
-        "y": 333.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "industry subject to the provisions of entries 7 and 52 of List I of the Seventh Schedule;",
-        "annotated": "industry subject to the provisions of entries 7 and 52 of List I of the Seventh Schedule;",
-        "markers": []
-      },
-      {
-        "y": 346.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(xxxi)  social Welfare;  (xxxii)  soil conservation; (xxxiii)  sports and youth welfare;",
-        "annotated": "(xxxi)  social Welfare;  (xxxii)  soil conservation; (xxxiii)  sports and youth welfare;",
-        "markers": []
-      },
-      {
-        "y": 359.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(xxxiv) statistics; (xxxv) tourism; (xxxvi) transport (roads, bridges, ferries and other means",
-        "annotated": "(xxxiv) statistics; (xxxv) tourism; (xxxvi) transport (roads, bridges, ferries and other means",
-        "markers": []
-      },
-      {
-        "y": 372.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "of communications not specified in List I of the Seventh Schedule, municipal tramways,",
-        "annotated": "of communications not specified in List I of the Seventh Schedule, municipal tramways,",
-        "markers": []
-      },
-      {
-        "y": 385.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "ropeways, inland waterways and traffic thereon subject to the provision of List I and List",
-        "annotated": "ropeways, inland waterways and traffic thereon subject to the provision of List I and List",
-        "markers": []
-      },
-      {
-        "y": 398.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "III of the Seventh Schedule with regard to such waterways, vehicles other than",
-        "annotated": "III of the Seventh Schedule with regard to such waterways, vehicles other than",
-        "markers": []
-      },
-      {
-        "y": 411.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "mechanically propelled vehicles); (xxxvii) tribal research institute controlled and financed",
-        "annotated": "mechanically propelled vehicles); (xxxvii) tribal research institute controlled and financed",
-        "markers": []
-      },
-      {
-        "y": 424.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "by the State Government; (xxxviii)  urban development—town and country planning;",
-        "annotated": "by the State Government; (xxxviii)  urban development—town and country planning;",
-        "markers": []
-      },
-      {
-        "y": 438.2,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(xxxix) weights and measures subject to the provisions of entry 50 of List I of the Seventh",
-        "annotated": "(xxxix) weights and measures subject to the provisions of entry 50 of List I of the Seventh",
-        "markers": []
-      },
-      {
-        "y": 451.2,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Schedule; and (xl) Welfare of plain tribes and backward classes:",
-        "annotated": "Schedule; and (xl) Welfare of plain tribes and backward classes:",
-        "markers": []
-      },
-      {
-        "y": 465.4,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Provided that nothing in such laws shall—",
-        "annotated": "Provided that nothing in such laws shall—",
-        "markers": []
-      },
-      {
-        "y": 480.0,
-        "x": 202.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(a) extinguish or modify the existing rights and privileges of any citizen",
-        "annotated": "(a) extinguish or modify the existing rights and privileges of any citizen",
-        "markers": []
-      },
-      {
-        "y": 493.4,
-        "x": 174.0,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "in respect of his land at the date of commencement of this Act; and",
-        "annotated": "in respect of his land at the date of commencement of this Act; and",
-        "markers": []
-      },
-      {
-        "y": 507.5,
-        "x": 204.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(b) disallow and citizen from acquiring land either by way of inheritance,",
-        "annotated": "(b) disallow and citizen from acquiring land either by way of inheritance,",
-        "markers": []
-      },
-      {
-        "y": 520.8,
-        "x": 174.0,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "allotment, settlement or by any other way of transfer if such citizen is otherwise",
-        "annotated": "allotment, settlement or by any other way of transfer if such citizen is otherwise",
-        "markers": []
-      },
-      {
-        "y": 533.7,
-        "x": 174.0,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "eligible for such acquisition of land within the Bodoland Territorial Areas",
-        "annotated": "eligible for such acquisition of land within the Bodoland Territorial Areas",
-        "markers": []
-      },
-      {
-        "y": 546.8,
-        "x": 174.0,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "District.",
-        "annotated": "District.",
-        "markers": []
-      },
-      {
-        "y": 561.0,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(2) All laws made under paragraph 3 or under this paragraph shall in so far as they",
-        "annotated": "(2) All laws made under paragraph 3 or under this paragraph shall in so far as they",
-        "markers": []
-      },
-      {
-        "y": 574.4,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "relate to matters specified in List III of the Seventh Schedule, be submitted forthwith to the",
-        "annotated": "relate to matters specified in List III of the Seventh Schedule, be submitted forthwith to the",
-        "markers": []
-      },
-      {
-        "y": 587.5,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Governor who shall reserve the same for the consideration of the President.",
-        "annotated": "Governor who shall reserve the same for the consideration of the President.",
-        "markers": []
-      },
-      {
-        "y": 601.6,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "(3) When a law is reserved for the consideration of the President, the President shall",
-        "annotated": "(3) When a law is reserved for the consideration of the President, the President shall",
-        "markers": []
-      },
-      {
-        "y": 615.0,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "declare either that he assents to the said law or that he withholds assent therefrom:",
-        "annotated": "declare either that he assents to the said law or that he withholds assent therefrom:",
-        "markers": []
-      },
-      {
-        "y": 629.7,
-        "x": 155.2,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Provided that the President may direct the Governor to return the law to the",
-        "annotated": "Provided that the President may direct the Governor to return the law to the",
-        "markers": []
-      },
-      {
-        "y": 642.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "Bodoland Territorial Council, together with the message requesting that the said Council",
-        "annotated": "Bodoland Territorial Council, together with the message requesting that the said Council",
-        "markers": []
-      },
-      {
-        "y": 655.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "will reconsider the law or any specified provisions thereof and, in particular, will consider",
-        "annotated": "will reconsider the law or any specified provisions thereof and, in particular, will consider",
-        "markers": []
-      },
-      {
-        "y": 668.7,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "the desirability of introducing any such amendments as he may recommend in his message",
-        "annotated": "the desirability of introducing any such amendments as he may recommend in his message",
-        "markers": []
-      },
-      {
-        "y": 681.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "and, when the law is so returned, the said Council shall consider the law accordingly within",
-        "annotated": "and, when the law is so returned, the said Council shall consider the law accordingly within",
-        "markers": []
-      },
-      {
-        "y": 694.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "a period of six months from the date of receipt of such message and, if the law is again",
-        "annotated": "a period of six months from the date of receipt of such message and, if the law is again",
-        "markers": []
-      },
-      {
-        "y": 707.9,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "passed by the said Council with or without amendments it shall be presented again to the",
-        "annotated": "passed by the said Council with or without amendments it shall be presented again to the",
-        "markers": []
-      },
-      {
-        "y": 720.8,
-        "x": 126.9,
-        "starts_bold": false,
-        "is_italic": false,
-        "clean": "President for his consideration.”.",
-        "annotated": "President for his consideration.”.",
-        "markers": []
+        "marker": "?",
+        "text": "supply; (ix) forests (other than reserved forests); (x) handloom and textile; (xi) health and family welfare, (xii) intoxicating liquors, opium and derivatives, subject to the provisions of entry 84 of List I of the Seventh Schedule; (xiii) irrigation; (xiv) labour and employment; (xv) land and revenue; (xvi) library services (financed and controlled by the State Government); (xvii) lotteries (subject to the provisions of entry 40 of List I of the Seventh Schedule), theatres, dramatic performances and cinemas (subject to the provisions of entry 60 of List I of the Seventh Schedule); (xviii) markets and fairs; (xix) municipal corporation, improvement trust, district boards and other local authorities; (xx) museum and archaeology institutions controlled or financed by the State, ancient and historical monuments and records other than those declared by or under any law made by Parliament to be of national importance; (xxi) panchayat and rural development; (xxii) planning and development; (xxiii) printing and stationery; (xxiv) public health engineering; (xxv) public works department; (xxvi) publicity and public relations; (xxvii) registration of births and deaths; (xxviii) relief and rehabilitation; (xxix) sericulture; (xxx) small, cottage and rural industry subject to the provisions of entries 7 and 52 of List I of the Seventh Schedule; (xxxi) social Welfare; (xxxii) soil conservation; (xxxiii) sports and youth welfare; (xxxiv) statistics; (xxxv) tourism; (xxxvi) transport (roads, bridges, ferries and other means of communications not specified in List I of the Seventh Schedule, municipal tramways, ropeways, inland waterways and traffic thereon subject to the provision of List I and List III of the Seventh Schedule with regard to such waterways, vehicles other than mechanically propelled vehicles); (xxxvii) tribal research institute controlled and financed by the State Government; (xxxviii) urban development—town and country planning; (xxxix) weights and measures subject to the provisions of entry 50 of List I of the Seventh Schedule; and (xl) Welfare of plain tribes and backward classes: Provided that nothing in such laws shall— (a) extinguish or modify the existing rights and privileges of any citizen in respect of his land at the date of commencement of this Act; and (b) disallow and citizen from acquiring land either by way of inheritance, allotment, settlement or by any other way of transfer if such citizen is otherwise eligible for such acquisition of land within the Bodoland Territorial Areas District. (2) All laws made under paragraph 3 or under this paragraph shall in so far as they relate to matters specified in List III of the Seventh Schedule, be submitted forthwith to the Governor who shall reserve the same for the consideration of the President. (3) When a law is reserved for the consideration of the President, the President shall declare either that he assents to the said law or that he withholds assent therefrom: Provided that the President may direct the Governor to return the law to the Bodoland Territorial Council, together with the message requesting that the said Council will reconsider the law or any specified provisions thereof and, in particular, will consider the desirability of introducing any such amendments as he may recommend in his message and, when the law is so returned, the said Council shall consider the law accordingly within a period of six months from the date of receipt of such message and, if the law is again passed by the said Council with or without amendments it shall be presented again to the President for his consideration.”."
       }
-    ],
-    "footnotes": []
+    ]
   },
   {
     "page": 318,

@@ -1,7 +1,7 @@
 {
   "nodes_count": 547,
   "citation_edges_count": 417,
-  "override_edges_count": 316,
+  "override_edges_count": 310,
   "nodes": [
     {
       "id": "art/1",
@@ -5989,6 +5989,12 @@
       "target_status": "inForce"
     },
     {
+      "source": "sch/1",
+      "target": "sch/2",
+      "kind": "citation",
+      "target_status": "inForce"
+    },
+    {
       "source": "sch/2",
       "target": "art/59",
       "kind": "citation",
@@ -6129,12 +6135,6 @@
     {
       "source": "sch/6",
       "target": "part/III",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "sch/6",
-      "target": "sch/7",
       "kind": "citation",
       "target_status": "inForce"
     },
@@ -7821,6 +7821,24 @@
       "target_scope": "such adaptations"
     },
     {
+      "source": "sch/1",
+      "source_rule": "R-1076",
+      "kind": "nonObstante",
+      "target_scope": "clause (a) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
+      "source": "sch/1",
+      "source_rule": "R-1088",
+      "kind": "nonObstante",
+      "target_scope": "clause (c) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
+      "source": "sch/1",
+      "source_rule": "R-1093",
+      "kind": "nonObstante",
+      "target_scope": "clause (d) of section 3 of the Constitution (Ninth Amendment) Act"
+    },
+    {
       "source": "sch/5",
       "source_rule": "R-1161",
       "kind": "subjectTo",
@@ -7855,60 +7873,6 @@
       "source_rule": "R-1168",
       "kind": "subjectTo",
       "target_scope": "this Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1169",
-      "kind": "subjectTo",
-      "target_scope": "entry 56 of List I of the Seventh Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1169",
-      "kind": "subjectTo",
-      "target_scope": "entry 60 of List I of the Seventh Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "entry 84 of List I of the Seventh Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "entry 40 of List I of the Seventh Schedule)"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "entry 60 of List I of the Seventh Schedule)"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "entries 7 and 52 of List I of the Seventh Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "the provision of List I and List III of the Seventh Schedule with regard to such waterways"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "subjectTo",
-      "target_scope": "entry 50 of List I of the Seventh Schedule"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1170",
-      "kind": "withoutPrejudiceTo",
-      "target_scope": "paragraph 3"
     },
     {
       "source": "sch/6",

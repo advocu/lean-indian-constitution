@@ -12,21 +12,21 @@
     "schedules": 12,
     "schedule_units": 703,
     "appendices": 3,
-    "total_lean_provision_nodes": 3124,
-    "footnotes_parsed": 780
+    "total_lean_provision_nodes": 3123,
+    "footnotes_parsed": 782
   },
   "cross_reference_counts": {
-    "total_extracted_refs": 1188,
-    "internal_refs": 753,
-    "self_or_relative_refs": 322,
-    "external_statute_refs": 22,
-    "historical_refs": 91,
-    "valid_internal_refs_proved_in_lean": 737,
+    "total_extracted_refs": 1238,
+    "internal_refs": 750,
+    "self_or_relative_refs": 321,
+    "external_statute_refs": 53,
+    "historical_refs": 114,
+    "valid_internal_refs_proved_in_lean": 734,
     "kernel_proved_structural_ref_faults": 15
   },
   "typed_rules_and_quotes": {
-    "total_typed_rules": 1753,
-    "total_override_edges": 316,
+    "total_typed_rules": 1752,
+    "total_override_edges": 310,
     "quote_fidelity_pct": 99.6601,
     "exact_verbatim_matches": 1759
   },
