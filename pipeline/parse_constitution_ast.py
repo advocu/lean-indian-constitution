@@ -76,38 +76,43 @@ def normalize_art_id(raw_id: str) -> str:
     return mapping.get(raw_id, raw_id)
 
 
-def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, list[tuple[int, str]]]:
+def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, list[tuple[int, str, int | None]]]:
     """
     Strip footnote tags `⟪fn:...⟫` and editorial brackets `[` ... `]` introduced by
     footnote annotations while preserving non-editorial square brackets like `[Articles 1 and 4]`.
-    Also returns a list of `(char_offset_in_output, marker_str)` for each `⟪fn:...⟫` tag.
+    Also returns a list of `(char_offset_in_output, marker_str, bracket_end_in_output)`
+    for each `⟪fn:...⟫` tag, where `bracket_end_in_output` is the closing `]` offset when
+    the tag is immediately followed by a closed editorial `[`, else `None`.
     """
-    # Track bracket stack: True = editorial bracket preceded by ⟪fn:...⟫, False = literal
+    # Track bracket stack: (True, marker_idx) = editorial bracket preceded by ⟪fn:...⟫, (False, None) = literal
     out: list[str] = []
-    raw_markers: list[tuple[int, str]] = []
-    stack: list[bool] = []
+    raw_markers: list[list] = []
+    stack: list[tuple[bool, int | None]] = []
     i = 0
     n = len(annotated_text)
     while i < n:
         if annotated_text.startswith("⟪fn:", i):
             end = annotated_text.find("⟫", i)
             if end != -1:
-                raw_markers.append((len(out), annotated_text[i + 4 : end]))
+                mk_idx = len(raw_markers)
+                raw_markers.append([len(out), None, annotated_text[i + 4 : end]])
                 # Check if immediately followed by '['
                 j = end + 1
                 if j < n and annotated_text[j] == "[":
-                    stack.append(True)
+                    stack.append((True, mk_idx))
                     i = j + 1
                     continue
                 i = end + 1
                 continue
         ch = annotated_text[i]
         if ch == "[":
-            stack.append(False)
+            stack.append((False, None))
             out.append(ch)
         elif ch == "]":
             if stack:
-                is_ed = stack.pop()
+                is_ed, mk_idx = stack.pop()
+                if is_ed and mk_idx is not None:
+                    raw_markers[mk_idx][1] = len(out)
                 if not is_ed:
                     out.append(ch)
             else:
@@ -117,10 +122,6 @@ def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, lis
         i += 1
 
     # Collapse [ \t]+ to " " and " *\n *" to "\n", remapping marker offsets
-    markers_by_idx: dict[int, list[str]] = {}
-    for pos, mk in raw_markers:
-        markers_by_idx.setdefault(pos, []).append(mk)
-
     collapsed: list[str] = []
     pos_map: dict[int, int] = {}
     idx = 0
@@ -161,13 +162,17 @@ def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, lis
     rtrim = len(s.rstrip())
     txt = s.strip()
 
-    mapped_markers: list[tuple[int, str]] = []
-    for pos, mk in raw_markers:
+    def _map_pos(pos: int) -> int:
         cpos = pos_map[pos]
-        final_pos = max(0, min(len(txt), cpos - ltrim))
+        fp = max(0, min(len(txt), cpos - ltrim))
         if rtrim < cpos:
-            final_pos = len(txt)
-        mapped_markers.append((final_pos, mk))
+            fp = len(txt)
+        return fp
+
+    mapped_markers: list[tuple[int, str, int | None]] = []
+    for pos, end_pos, mk in raw_markers:
+        mapped_end = _map_pos(end_pos) if end_pos is not None else None
+        mapped_markers.append((_map_pos(pos), mk, mapped_end))
 
     return txt, mapped_markers
 
@@ -680,25 +685,105 @@ def parse_schedule(
                 cur_entry["text"] += " " + s
             line_owner[i] = cur_entry
 
-    # Attach footnotes by line/unit ownership
+    # Attach footnotes by line/unit ownership (SW-051: star-only lines; SW-054: multi-unit brackets)
     own_footnotes: list[dict] = []
     for u in units:
         u["footnotes"] = []
+    unit_first_line: dict[int, dict] = {}
+    seen_unit_ids: set[int] = set()
+    for i, owner in enumerate(line_owner):
+        if owner is not None and id(owner) not in seen_unit_ids:
+            seen_unit_ids.add(id(owner))
+            unit_first_line[i] = owner
+
     if page_fn_map:
+        # Track editorial '[' ... ']' across nonempty_lines to find multi-unit bracket spans
+        sch_markers: list[dict] = []
+        bstack: list[tuple[bool, dict | None]] = []
         for i, l_obj in enumerate(nonempty_lines):
+            ann = l_obj["annotated"]
+            is_star_line = bool(re.match(r"^⟪fn:[^⟫]+⟫[\s\*]+$", ann.strip()))
             pg = l_obj["page"]
+            k = 0
+            ln = len(ann)
+            while k < ln:
+                if ann.startswith("⟪fn:", k):
+                    end = ann.find("⟫", k)
+                    if end != -1:
+                        mk = ann[k + 4 : end]
+                        m_rec = {
+                            "pg": pg,
+                            "mk": mk,
+                            "line_idx": i,
+                            "is_star_line": is_star_line,
+                            "end_line_idx": None,
+                        }
+                        sch_markers.append(m_rec)
+                        j = end + 1
+                        if j < ln and ann[j] == "[":
+                            bstack.append((True, m_rec))
+                            k = j + 1
+                            continue
+                        k = end + 1
+                        continue
+                ch = ann[k]
+                if ch == "[":
+                    bstack.append((False, None))
+                elif ch == "]" and bstack:
+                    is_ed, m_rec = bstack.pop()
+                    if is_ed and m_rec is not None:
+                        m_rec["end_line_idx"] = i
+                k += 1
+
+        for m_rec in sch_markers:
+            pg = m_rec["pg"]
+            mk = m_rec["mk"]
+            i = m_rec["line_idx"]
             pg_fns = page_fn_map.get(pg, {})
+            fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
+            if not fn:
+                continue
             owner = line_owner[i]
-            for mm in re.finditer(r"⟪fn:([^⟫]+)⟫", l_obj["annotated"]):
-                mk = mm.group(1)
-                fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
-                if fn:
-                    if owner is not None:
-                        if fn not in owner["footnotes"]:
-                            owner["footnotes"].append(fn)
-                    else:
-                        if fn not in own_footnotes:
-                            own_footnotes.append(fn)
+            if m_rec["is_star_line"]:
+                # SW-051: a standalone star-only line must not attach to the preceding unit
+                # unless it is an omitted proviso of that unit.
+                fn_low = fn["raw_footnote_text"].lower()
+                target_unit = None
+                mp = re.search(r"\bpart\s+([a-e])\b", fn_low)
+                if mp:
+                    pid = mp.group(1).upper()
+                    target_unit = next((u for u in units if u["id"].endswith(f"/part/{pid}")), None)
+                if target_unit is None:
+                    mpara = re.search(r"\bparagraph\s+(\d+[a-z]*)\b", fn_low)
+                    if mpara:
+                        pid = mpara.group(1).upper()
+                        target_unit = next((u for u in units if u.get("para") == pid), None)
+                if target_unit is not None:
+                    if fn not in target_unit["footnotes"]:
+                        target_unit["footnotes"].append(fn)
+                elif "proviso" in fn_low and owner is not None:
+                    if fn not in owner["footnotes"]:
+                        owner["footnotes"].append(fn)
+                else:
+                    if fn not in own_footnotes:
+                        own_footnotes.append(fn)
+                continue
+
+            if owner is not None:
+                if fn not in owner["footnotes"]:
+                    owner["footnotes"].append(fn)
+            else:
+                if fn not in own_footnotes:
+                    own_footnotes.append(fn)
+
+            # SW-054: if marker opens '[' that closes on a later line, every unit starting inside it gets fn
+            end_i = m_rec["end_line_idx"]
+            if end_i is not None and end_i > i:
+                for li in range(i + 1, end_i + 1):
+                    u2 = unit_first_line.get(li)
+                    if u2 is not None and u2 is not owner:
+                        if fn not in u2["footnotes"]:
+                            u2["footnotes"].append(fn)
 
     # Clean unit texts
     for u in units:
@@ -764,6 +849,7 @@ def main() -> None:
     toc_part_meta = {p["part"].replace("PART ", ""): p.get("title", "") for p in toc["parts"]}
 
     parts: list[dict] = []
+    part_by_id: dict[str, dict] = {}
     chapters: list[dict] = []
     articles: list[dict] = []
 
@@ -789,14 +875,16 @@ def main() -> None:
                 seen_parts.add(p_id)
                 # PDF p142 / printed p111: PART VII omitted by 7th Amendment Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)
                 p_status = "omitted" if p_id == "VII" else "inForce"
-                parts.append({
+                p_obj = {
                     "id": f"part/{p_id}",
                     "part": p_id,
                     "title": toc_part_meta.get(p_id) or f"Part {p_id}",
                     "status": p_status,
                     "page": l["page"],
                     "provenance": [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]],
-                })
+                }
+                parts.append(p_obj)
+                part_by_id[p_obj["id"]] = p_obj
                 # Insert tombstone for Art. 238 immediately inside Part VII
                 if p_id == "VII":
                     art_starts.append((idx, "238", "VII", None))
@@ -915,11 +1003,12 @@ def main() -> None:
         subdivs = parse_subdivisions(art_id, body_part, body_offset) if status == "inForce" else {"clauses": [], "sub_clauses": [], "items": [], "provisos": [], "explanations": []}
 
         # Attach each footnote marker to the smallest node whose own span contains it
-        line_markers: list[tuple[int, str]] = []
+        line_markers: list[tuple[int, str, bool]] = []
         for l in slice_lines:
             pg = l["page"]
+            is_star_line = bool(re.match(r"^⟪fn:[^⟫]+⟫[\s\*]+$", l["annotated"].strip()))
             for mm in re.finditer(r"⟪fn:([^⟫]+)⟫", l["annotated"]):
-                line_markers.append((pg, mm.group(1)))
+                line_markers.append((pg, mm.group(1), is_star_line))
 
         sub_nodes: list[dict] = []
         for cl in subdivs["clauses"]:
@@ -943,11 +1032,29 @@ def main() -> None:
         art_own_footnotes: list[dict] = []
         if len(line_markers) == len(marker_offsets):
             op_len = len(operative)
-            for (pos, _), (pg, mk) in zip(marker_offsets, line_markers):
+            for (pos, _, bracket_end), (pg, mk, is_star_line) in zip(marker_offsets, line_markers):
                 pg_fns = page_fn_map.get(pg, {})
                 fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
                 if not fn:
                     continue
+                if is_star_line:
+                    # SW-051: a standalone star-only line must not attach to the preceding unit.
+                    # - Omitted sub-heading (e.g. after Art 30) attaches to the enclosing Part node
+                    #   (Part nodes carry provenance in constitution_ast.json & extract_references.py;
+                    #   chapter nodes do not carry footnotes in the current schema).
+                    # - Omitted proviso attaches to the containing clause/article.
+                    # - Other omitted items (e.g. omitted sibling clause) attach to the enclosing article.
+                    fn_low = fn["raw_footnote_text"].lower()
+                    if "sub-heading" in fn_low:
+                        p_obj = part_by_id.get(f"part/{part_id}")
+                        if p_obj is not None:
+                            if fn not in p_obj["provenance"]:
+                                p_obj["provenance"].append(fn)
+                        continue
+                    if "proviso" not in fn_low:
+                        if fn not in art_own_footnotes:
+                            art_own_footnotes.append(fn)
+                        continue
                 best = None
                 best_len = op_len + 1
                 for sn in sub_nodes:
@@ -959,6 +1066,16 @@ def main() -> None:
                 if best is not None:
                     if fn not in best["footnotes"]:
                         best["footnotes"].append(fn)
+                    # SW-054: when marker opens '[' closing after the first unit, every unit
+                    # whose span starts inside that bracket also gets the footnote.
+                    if bracket_end is not None and bracket_end > best["_span"][1]:
+                        for sn in sub_nodes:
+                            if sn is best:
+                                continue
+                            s, _ = sn["_span"]
+                            if pos <= s < bracket_end:
+                                if fn not in sn["footnotes"]:
+                                    sn["footnotes"].append(fn)
                 else:
                     if fn not in art_own_footnotes:
                         art_own_footnotes.append(fn)
