@@ -116,7 +116,7 @@ Scoring all **106 Constitutional Amendments** (excluding `Withdrawn` entries) re
 
 Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospective and modern linting:
 1. **`HistoricalActLint.lean`:** On a hand-built 10-node slice with 7 hand-entered references modelled on the 7th Amendment Act, 1956, the engine computes **7 `INACTIVE_REF` findings** (`seventhAmendment_introduces_7_faults`); 4 of the 7 references come from Art. 394 and are commencement references; the fixed toy Bill deletes reference edges, not Bill text (`seventhAmendment_fixed_clean`).
-2. **`ModernBillLint.lean`:** On a hand-built 4-node slice for the 106th Amendment Act, 2023, the reference ops lint clean and the engine reports **1 finding**, an editorial note on the Art. 334A heading that was recorded by hand, not detected (`amendment106_actual_flags_2_issues` — the name is historical; it now states 1); the earlier 330A "punctuation slip" was dropped because the official PDF prints "People.-" (PDF p221 / printed p190).
+2. **`ModernBillLint.lean`:** On a hand-built 4-node slice for the 106th Amendment Act, 2023, the reference ops lint clean and the engine reports **1 finding**, an editorial note on the Art. 334A heading that was recorded by hand, not detected (`amendment106_actual_flags_1_issue`); the earlier 330A "punctuation slip" was dropped because the official PDF prints "People.-" (PDF p221 / printed p190).
 
 ---
 

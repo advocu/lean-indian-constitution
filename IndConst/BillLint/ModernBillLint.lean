@@ -39,7 +39,7 @@ def amendment106ActualOps : List PatchOp := [
 
 /-- Kernel proof that the engine reports the 1 hand-recorded note (`amendment106ActualOps`
     contains 1 `addTextIssue` entry and M1–M3 lint clean); the engine detects no text slip. -/
-theorem amendment106_actual_flags_2_issues :
+theorem amendment106_actual_flags_1_issue :
     (lintBill (applyBill pre2023State amendment106ActualOps)).length = 1 := by
   decide
 

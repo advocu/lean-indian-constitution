@@ -263,7 +263,7 @@ def main() -> None:
                 "file": "IndConst/BillLint/ModernBillLint.lean",
                 "subject": "Constitution (One Hundred and Sixth Amendment) Act, 2023 (128th Bill)",
                 "description": "Demonstration on a hand-built 4-node slice; reference ops M1-M3 lint clean and the 1 text issue is a hand-recorded editorial note on art/334A (recorded by hand, not detected by the engine).",
-                "unfixed_theorem": "IndConst.BillLint.Modern.amendment106_actual_flags_2_issues",
+                "unfixed_theorem": "IndConst.BillLint.Modern.amendment106_actual_flags_1_issue",
                 "fixed_theorem": "IndConst.BillLint.Modern.amendment106_fixed_clean",
                 "findings_before_fix": 1,
                 "findings_after_fix": 0,
