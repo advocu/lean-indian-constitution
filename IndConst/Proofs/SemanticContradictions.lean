@@ -93,7 +93,9 @@ theorem art170_min60_vs_part21_exception_gap :
 
 /-- 4. Expired fixed-window transitional provisions still marked `inForce` (COI-038..COI-045):
     Each of these provisions encodes a post-commencement or post-1956 duration (5, 10, 15, or 70 years)
-    whose expiry year precedes 2026, yet remains `inForce` in `constitutionIndex`. -/
+    whose expiry year precedes 2026, yet remains `inForce` in `constitutionIndex`.
+    In particular, Article 334(b) (`art/334/scl/b`, English PDF physical p223-224 / printed p192-193)
+    carries a 70-year window from commencement (1950 + 70 = 2020, expired 25-1-2020). -/
 def spentTransitionalProvisions : List (ProvisionId × Nat) := [
   ("art/369", 1955),
   ("art/344/cl/1", 1960),
@@ -102,12 +104,24 @@ def spentTransitionalProvisions : List (ProvisionId × Nat) := [
   ("art/378A", 1961),
   ("art/343/cl/2", 1965),
   ("art/349", 1965),
-  ("art/334", 2020)
+  ("art/334/scl/b", 2020)
 ]
 
+/-- Every provision in `spentTransitionalProvisions` (including Art. 334(b), 70 years,
+    expired 2020; PDF p223-224 / printed p192-193) remains `inForce` past its expiry year. -/
 theorem spent_transitional_windows_still_inForce :
     spentTransitionalProvisions.all (fun (pid, expYr) =>
       constitutionIndex.lookupStatus pid == some .inForce && expYr < 2026) = true := by
+  decide
+
+/-- Article 334(a) (`art/334/scl/a`, English PDF physical p223-224 / printed p192-193)
+    was extended to eighty years from commencement by the Constitution
+    (One Hundred and Fourth Amendment) Act, 2019, s. 2 (w.e.f. 25-1-2020),
+    so its window runs to 25-1-2030 and is not spent as of 2026. -/
+theorem art334a_window_runs_to_2030 :
+    constitutionIndex.lookupStatus "art/334/scl/a" = some .inForce ∧
+    1950 + 80 = 2030 ∧
+    2026 < 2030 := by
   decide
 
 /-- 5. Second Schedule enabling header pinpoint verification (COI-050):
