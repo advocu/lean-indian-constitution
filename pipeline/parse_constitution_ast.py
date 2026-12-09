@@ -761,6 +761,7 @@ def main() -> None:
     art_region = [l for l in all_body_lines if 33 <= l["page"] <= 283]
     toc_art_order = [a["article"] for a in toc["articles"]]
     toc_art_meta = {a["article"]: a for a in toc["articles"]}
+    toc_part_meta = {p["part"].replace("PART ", ""): p.get("title", "") for p in toc["parts"]}
 
     parts: list[dict] = []
     chapters: list[dict] = []
@@ -791,6 +792,7 @@ def main() -> None:
                 parts.append({
                     "id": f"part/{p_id}",
                     "part": p_id,
+                    "title": toc_part_meta.get(p_id) or f"Part {p_id}",
                     "status": p_status,
                     "page": l["page"],
                     "provenance": [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]],

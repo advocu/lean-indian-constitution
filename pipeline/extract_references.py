@@ -147,7 +147,7 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
     for p in ast["parts"]:
         p_fns = p.get("provenance", [])
         add(
-            p["id"], "part", None, p["part"], f"Part {p['part']}", p["status"], p["id"],
+            p["id"], "part", None, p["part"], p.get("title") or f"Part {p['part']}", p["status"], p["id"],
             select_provenance(p_fns, has_any_footnote_in_scope=True),
             p_fns,
         )

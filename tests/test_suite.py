@@ -18,3 +18,7 @@ def test_cleanroom_fault_recheck():
 
 def test_bundle_validation():
     subprocess.run([PY, str(ROOT / "tests" / "validate_bundle.py")], check=True, cwd=ROOT)
+
+
+def test_titles():
+    subprocess.run([PY, str(ROOT / "tests" / "check_titles.py")], check=True, cwd=ROOT)

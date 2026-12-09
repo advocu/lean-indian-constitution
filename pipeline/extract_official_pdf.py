@@ -266,20 +266,53 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
     }
 
 
+def _format_part_title(raw_heading: str) -> str:
+    """Convert an ALL-CAPS TOC part heading into clean title case."""
+    small = {"and", "of", "the", "in", "to", "its", "between", "within", "under", "relating"}
+    words = raw_heading.strip().split()
+    out: list[str] = []
+    for i, w in enumerate(words):
+        if "-" in w:
+            sub = w.split("-")
+            out.append("-".join(s.capitalize() if j == 0 else s.lower() for j, s in enumerate(sub)))
+        elif i > 0 and w.lower() in small:
+            out.append(w.lower())
+        else:
+            out.append(w.capitalize())
+    return " ".join(out)
+
+
 def extract_toc(doc: pymupdf.Document) -> dict:
-    """Parse Table of Contents (pages 4..31, 0-indexed 3..30)."""
-    toc_lines: list[str] = []
+    """Parse Table of Contents (pages 4..31, 0-indexed 3..30) using visual row order."""
+    skip_text = {"THE CONSTITUTION OF INDIA", "CONTENTS", "ARTICLES", "Contents", "SCHEDULES", "APPENDICES"}
+    rows_all: list[tuple[float, bool, str]] = []
     for pno in range(3, 31):
-        txt = doc[pno].get_text("text")
-        for line in txt.splitlines():
-            s = line.strip()
-            if not s:
+        d = doc[pno].get_text("dict")
+        raw: list[tuple[float, float, str, bool]] = []
+        for b in d["blocks"]:
+            if b["type"] != 0:
                 continue
-            if s in {"THE CONSTITUTION OF INDIA", "CONTENTS", "ARTICLES", "Contents", "SCHEDULES", "APPENDICES"}:
-                continue
-            if re.match(r"^\([ivxlcdm]+\)$", s, re.IGNORECASE):
-                continue
-            toc_lines.append(s)
+            for l in b["lines"]:
+                txt = "".join(s["text"] for s in l["spans"]).strip()
+                if not txt:
+                    continue
+                if txt in skip_text or re.match(r"^\([ivxlcdm]+\)$", txt, re.IGNORECASE):
+                    continue
+                all_ital = all(bool(s["flags"] & 2) for s in l["spans"] if s["text"].strip())
+                raw.append((l["bbox"][1], l["bbox"][0], txt, all_ital))
+        raw.sort()
+        clustered: list[list] = []
+        for y, x, txt, ital in raw:
+            if clustered and abs(y - clustered[-1][0]) <= 3.5:
+                clustered[-1][1].append((x, txt, ital))
+            else:
+                clustered.append([y, [(x, txt, ital)]])
+        for _y, row_items in clustered:
+            row_items.sort(key=lambda t: t[0])
+            x0 = row_items[0][0]
+            full = re.sub(r"\s+", " ", " ".join(t[1] for t in row_items)).strip()
+            is_ital = all(t[2] for t in row_items)
+            rows_all.append((x0, is_ital, full))
 
     parts = []
     articles = []
@@ -290,77 +323,103 @@ def extract_toc(doc: pymupdf.Document) -> dict:
     in_schedules = False
     in_appendices = False
 
-    # Pre-merge bare "APPENDIX" line with the next line
-    merged_raw: list[str] = []
-    i = 0
-    while i < len(toc_lines):
-        if toc_lines[i] == "APPENDIX" and i + 1 < len(toc_lines):
-            merged_raw.append("APPENDIX " + toc_lines[i + 1])
-            i += 2
-        else:
-            merged_raw.append(toc_lines[i])
-            i += 1
-
-    # Rejoin wrapped TOC entries
     art_start_re = re.compile(r"^(\[?)(\d{1,3}[A-Z]*(?:-[A-Z]+)?)\s*\.\s*(.*)$")
-    joined: list[str] = []
-    for line in merged_raw:
+    part_start_re = re.compile(r"^(\[?PART\s+[IVX]+[A-Z]*\b.*)$")
+    chap_start_re = re.compile(r"^CHAPTER\s+[IVX]+\.")
+    sched_start_re = re.compile(r"^(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE\b")
+    app_start_re = re.compile(r"^APPENDIX\s+[IVX]+\b")
+
+    def _is_real_art(line: str) -> bool:
         am = art_start_re.match(line)
-        is_real_art = False
-        if am:
-            num_part = int(re.match(r"^\d+", am.group(2)).group(0))
-            # Articles in the Constitution of India are 1..395; also reject wrapped date "1950."
-            if 1 <= num_part <= 395 and not line.startswith("1950."):
-                is_real_art = True
-        if (
-            re.match(r"^(PREAMBLE|PART\s+[IVX]+[A-Z]*|\[?PART\s+[IVX]+)", line)
-            or is_real_art
-            or re.match(r"^(FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE", line)
-            or re.match(r"^APPENDIX\s+[IVX]+", line)
-        ):
-            joined.append(line)
-        else:
-            if joined:
-                joined[-1] = joined[-1] + " " + line
-            else:
-                joined.append(line)
+        if not am:
+            return False
+        num_part = int(re.match(r"^\d+", am.group(2)).group(0))
+        # Articles in the Constitution of India are 1..395; also reject wrapped date "1950."
+        return 1 <= num_part <= 395 and not line.startswith("1950.")
 
-    for item in joined:
-        if item.startswith("FIRST SCHEDULE"):
-            in_schedules = True
-        if item.startswith("APPENDIX I"):
-            in_appendices = True
-            in_schedules = False
+    # Group visual rows into typed TOC items so headings/subheadings never bleed into articles or parts
+    typed_items: list[tuple[str, str]] = []
+    mode: str | None = None
+    in_sched_or_app = False
 
-        if in_appendices:
-            m = re.match(r"^(APPENDIX\s+[IVX]+)\.—\s*(.*)$", item)
-            if m:
-                appendices.append({"id": m.group(1), "title": m.group(2).strip()})
+    for x0, is_ital, full in rows_all:
+        if sched_start_re.match(full):
+            in_sched_or_app = True
+            mode = "SCHED"
+            typed_items.append(("SCHED", full))
+            continue
+        if full == "APPENDIX":
+            in_sched_or_app = True
+            mode = "APP_WAIT"
+            continue
+        if mode == "APP_WAIT":
+            mode = "APP"
+            typed_items.append(("APP", "APPENDIX " + full))
+            continue
+        if app_start_re.match(full):
+            in_sched_or_app = True
+            mode = "APP"
+            typed_items.append(("APP", full))
+            continue
+        if in_sched_or_app:
+            typed_items[-1] = (typed_items[-1][0], typed_items[-1][1] + " " + full)
             continue
 
-        if in_schedules:
+        if part_start_re.match(full):
+            mode = "PART"
+            typed_items.append(("PART", full))
+        elif chap_start_re.match(full):
+            mode = "CHAPTER"
+            typed_items.append(("CHAPTER", full))
+        elif _is_real_art(full):
+            mode = "ARTICLE"
+            typed_items.append(("ARTICLE", full))
+        elif is_ital and x0 > 165:
+            mode = "SUBHEAD"
+            typed_items.append(("SUBHEAD", full))
+        elif mode in ("PART", "CHAPTER", "ARTICLE", "SUBHEAD"):
+            typed_items[-1] = (mode, typed_items[-1][1] + " " + full)
+
+    for kind, item in typed_items:
+        if kind == "SCHED":
+            in_schedules = True
             m = re.match(r"^((?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIGHTH|NINTH|TENTH|ELEVENTH|TWELFTH)\s+SCHEDULE)[—\-\s]*(.*)$", item)
             if m:
                 schedules.append({"name": m.group(1), "summary": m.group(2).strip()})
             continue
 
-        pm = re.match(r"^(\[?PART\s+[IVX]+[A-Z]*\]?)\s*(.*)$", item)
-        if pm:
-            current_part = pm.group(1).strip("[]")
-            parts.append({"part": current_part, "raw": item})
+        if kind == "APP":
+            in_appendices = True
+            in_schedules = False
+            m = re.match(r"^(APPENDIX\s+[IVX]+)\.—\s*(.*)$", item)
+            if m:
+                appendices.append({"id": m.group(1), "title": m.group(2).strip()})
             continue
 
-        am = art_start_re.match(item)
-        if am:
-            num_part = int(re.match(r"^\d+", am.group(2)).group(0))
-            if 1 <= num_part <= 395:
-                omitted = bool(am.group(1)) or ("Omitted" in am.group(3) or "Repealed" in am.group(3))
-                articles.append({
-                    "article": am.group(2),
+        if kind == "PART":
+            pm = re.match(r"^\[?(PART\s+[IVX]+[A-Z]*)(?:\.—Omitted)?\]?\s*(.*)$", item)
+            if pm:
+                current_part = pm.group(1)
+                heading = pm.group(2).strip()
+                parts.append({
                     "part": current_part,
-                    "omitted_in_toc": omitted,
-                    "title": am.group(3).strip(),
+                    "title": _format_part_title(heading) if heading else current_part,
+                    "raw": item,
                 })
+            continue
+
+        if kind == "ARTICLE":
+            am = art_start_re.match(item)
+            if am:
+                num_part = int(re.match(r"^\d+", am.group(2)).group(0))
+                if 1 <= num_part <= 395:
+                    omitted = bool(am.group(1)) or ("Omitted" in am.group(3) or "Repealed" in am.group(3))
+                    articles.append({
+                        "article": am.group(2),
+                        "part": current_part,
+                        "omitted_in_toc": omitted,
+                        "title": am.group(3).strip(),
+                    })
 
     return {
         "parts": parts,

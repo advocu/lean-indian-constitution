@@ -2,106 +2,132 @@
   "parts": [
     {
       "part": "PART I",
+      "title": "The Union and its Territory",
       "raw": "PART I THE UNION AND ITS TERRITORY"
     },
     {
       "part": "PART II",
+      "title": "Citizenship",
       "raw": "PART II CITIZENSHIP"
     },
     {
       "part": "PART III",
-      "raw": "PART III FUNDAMENTAL RIGHTS General"
+      "title": "Fundamental Rights",
+      "raw": "PART III FUNDAMENTAL RIGHTS"
     },
     {
       "part": "PART IV",
+      "title": "Directive Principles of State Policy",
       "raw": "PART IV DIRECTIVE PRINCIPLES OF STATE POLICY"
     },
     {
       "part": "PART IVA",
+      "title": "Fundamental Duties",
       "raw": "PART IVA FUNDAMENTAL DUTIES"
     },
     {
       "part": "PART V",
-      "raw": "PART V THE UNION CHAPTER I.⎯THE EXECUTIVE The President and Vice-President"
+      "title": "The Union",
+      "raw": "PART V THE UNION"
     },
     {
       "part": "PART VI",
-      "raw": "PART VI THE STATES CHAPTER I.⎯ GENERAL"
+      "title": "The States",
+      "raw": "PART VI THE STATES"
     },
     {
       "part": "PART VII",
+      "title": "The States in Part B of the First Schedule",
       "raw": "[PART VII.—Omitted] THE STATES IN PART B OF THE FIRST SCHEDULE"
     },
     {
       "part": "PART VIII",
+      "title": "The Union Territories",
       "raw": "PART VIII THE UNION TERRITORIES"
     },
     {
       "part": "PART IX",
+      "title": "The Panchayats",
       "raw": "PART IX THE PANCHAYATS"
     },
     {
       "part": "PART IXA",
+      "title": "The Municipalities",
       "raw": "PART IXA THE MUNICIPALITIES"
     },
     {
       "part": "PART IXB",
+      "title": "The Co-operative Societies",
       "raw": "PART IXB THE CO-OPERATIVE SOCIETIES"
     },
     {
       "part": "PART X",
+      "title": "The Scheduled and Tribal Areas",
       "raw": "PART X THE SCHEDULED AND TRIBAL AREAS"
     },
     {
       "part": "PART XI",
-      "raw": "PART XI RELATIONS BETWEEN THE UNION AND THE STATES CHAPTER I.⎯LEGISLATIVE RELATIONS Distribution of Legislative Powers"
+      "title": "Relations between the Union and the States",
+      "raw": "PART XI RELATIONS BETWEEN THE UNION AND THE STATES"
     },
     {
       "part": "PART XII",
-      "raw": "PART XII FINANCE, PROPERTY, CONTRACTS AND SUITS CHAPTER I.⎯FINANCE General"
+      "title": "Finance, Property, Contracts and Suits",
+      "raw": "PART XII FINANCE, PROPERTY, CONTRACTS AND SUITS"
     },
     {
       "part": "PART XIII",
+      "title": "Trade, Commerce and Intercourse within the Territory of India",
       "raw": "PART XIII TRADE, COMMERCE AND INTERCOURSE WITHIN THE TERRITORY OF INDIA"
     },
     {
       "part": "PART XIV",
-      "raw": "PART XIV SERVICES UNDER THE UNION AND THE STATES CHAPTER I.⎯ SERVICES"
+      "title": "Services under the Union and the States",
+      "raw": "PART XIV SERVICES UNDER THE UNION AND THE STATES"
     },
     {
       "part": "PART XIVA",
+      "title": "Tribunals",
       "raw": "PART XIVA TRIBUNALS"
     },
     {
       "part": "PART XV",
+      "title": "Elections",
       "raw": "PART XV ELECTIONS"
     },
     {
       "part": "PART XVI",
+      "title": "Special Provisions relating to Certain Classes",
       "raw": "PART XVI SPECIAL PROVISIONS RELATING TO CERTAIN CLASSES"
     },
     {
       "part": "PART XVII",
-      "raw": "PART XVII OFFICIAL LANGUAGE CHAPTER I.—LANGUAGE OF THE UNION"
+      "title": "Official Language",
+      "raw": "PART XVII OFFICIAL LANGUAGE"
     },
     {
       "part": "PART XVIII",
+      "title": "Emergency Provisions",
       "raw": "PART XVIII EMERGENCY PROVISIONS"
     },
     {
       "part": "PART XIX",
+      "title": "Miscellaneous",
       "raw": "PART XIX MISCELLANEOUS"
     },
     {
       "part": "PART XX",
+      "title": "Amendment of the Constitution",
       "raw": "PART XX AMENDMENT OF THE CONSTITUTION"
     },
     {
       "part": "PART XXI",
+      "title": "Temporary, Transitional and Special Provisions",
       "raw": "PART XXI TEMPORARY, TRANSITIONAL AND SPECIAL PROVISIONS"
     },
     {
       "part": "PART XXII",
+      "title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
       "raw": "PART XXII SHORT TITLE, COMMENCEMENT, AUTHORITATIVE TEXT IN HINDI AND REPEALS"
     }
   ],
@@ -180,7 +206,7 @@
     },
     {
       "article": "12",
-      "part": "PART II",
+      "part": "PART III",
       "omitted_in_toc": false,
       "title": "Definition."
     },
@@ -188,7 +214,7 @@
       "article": "13",
       "part": "PART III",
       "omitted_in_toc": false,
-      "title": "Laws inconsistent with or in derogation of the fundamental rights. Right to Equality"
+      "title": "Laws inconsistent with or in derogation of the fundamental rights."
     },
     {
       "article": "14",
@@ -218,7 +244,7 @@
       "article": "18",
       "part": "PART III",
       "omitted_in_toc": false,
-      "title": "Abolition of titles. Right to Freedom"
+      "title": "Abolition of titles."
     },
     {
       "article": "19",
@@ -248,7 +274,7 @@
       "article": "22",
       "part": "PART III",
       "omitted_in_toc": false,
-      "title": "Protection against arrest and detention in certain cases. Right against Exploitation"
+      "title": "Protection against arrest and detention in certain cases."
     },
     {
       "article": "23",
@@ -260,7 +286,7 @@
       "article": "24",
       "part": "PART III",
       "omitted_in_toc": false,
-      "title": "Prohibition of employment of children in factories, etc. Right to Freedom of Religion"
+      "title": "Prohibition of employment of children in factories, etc."
     },
     {
       "article": "25",
@@ -284,7 +310,7 @@
       "article": "28",
       "part": "PART III",
       "omitted_in_toc": false,
-      "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions. Cultural and Educational Rights"
+      "title": "Freedom as to attendance at religious instruction or religious worship in certain educational institutions."
     },
     {
       "article": "29",
@@ -302,7 +328,7 @@
       "article": "31",
       "part": "PART III",
       "omitted_in_toc": true,
-      "title": "Compulsory acquisition of property —Omitted.] Saving of Certain Laws"
+      "title": "Compulsory acquisition of property —Omitted.]"
     },
     {
       "article": "31A",
@@ -326,7 +352,7 @@
       "article": "31D",
       "part": "PART III",
       "omitted_in_toc": true,
-      "title": "Saving of laws in respect of anti-national activities.—Omitted.] Right to Constitutional Remedies"
+      "title": "Saving of laws in respect of anti-national activities.—Omitted.]"
     },
     {
       "article": "32",
@@ -614,7 +640,7 @@
       "article": "73",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Extent of executive power of the Union. Council of Ministers"
+      "title": "Extent of executive power of the Union."
     },
     {
       "article": "74",
@@ -626,13 +652,13 @@
       "article": "75",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Other provisions as to Ministers. The Attorney-General for India"
+      "title": "Other provisions as to Ministers."
     },
     {
       "article": "76",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Attorney-General for India. Conduct of Government Business"
+      "title": "Attorney-General for India."
     },
     {
       "article": "77",
@@ -644,7 +670,7 @@
       "article": "78",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc. CHAPTER II.⎯PARLIAMENT General"
+      "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc."
     },
     {
       "article": "79",
@@ -704,7 +730,7 @@
       "article": "88",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Rights of Ministers and Attorney-General as respects Houses. Officers of Parliament"
+      "title": "Rights of Ministers and Attorney-General as respects Houses."
     },
     {
       "article": "89",
@@ -764,7 +790,7 @@
       "article": "98",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Secretariat of Parliament. Conduct of Business"
+      "title": "Secretariat of Parliament."
     },
     {
       "article": "99",
@@ -776,7 +802,7 @@
       "article": "100",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum. Disqualifications of Members"
+      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum."
     },
     {
       "article": "101",
@@ -800,7 +826,7 @@
       "article": "104",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Penalty for sitting and voting before making oath or affirmation under article 99 or when not qualified or when disqualified. Powers, Privileges and Immunities of Parliament and its Members"
+      "title": "Penalty for sitting and voting before making oath or affirmation under article 99 or when not qualified or when disqualified."
     },
     {
       "article": "105",
@@ -812,7 +838,7 @@
       "article": "106",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Salaries and allowances of members. Legislative Procedure"
+      "title": "Salaries and allowances of members."
     },
     {
       "article": "107",
@@ -842,7 +868,7 @@
       "article": "111",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Assent to Bills. Procedure in Financial Matters"
+      "title": "Assent to Bills."
     },
     {
       "article": "112",
@@ -878,7 +904,7 @@
       "article": "117",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Special provisions as to financial Bills. Procedure Generally"
+      "title": "Special provisions as to financial Bills."
     },
     {
       "article": "118",
@@ -908,13 +934,13 @@
       "article": "122",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Courts not to inquire into proceedings of Parliament. CHAPTER III.⎯LEGISLATIVE POWERS OF THE PRESIDENT"
+      "title": "Courts not to inquire into proceedings of Parliament."
     },
     {
       "article": "123",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Power of President to promulgate Ordinances during recess of Parliament. CHAPTER IV.⎯ THE UNION JUDICIARY"
+      "title": "Power of President to promulgate Ordinances during recess of Parliament."
     },
     {
       "article": "124",
@@ -1100,7 +1126,7 @@
       "article": "147",
       "part": "PART V",
       "omitted_in_toc": false,
-      "title": "Interpretation. CHAPTER V.⎯COMPTROLLER AND AUDITOR- GENERAL OF INDIA"
+      "title": "Interpretation."
     },
     {
       "article": "148",
@@ -1130,7 +1156,7 @@
       "article": "152",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Definition. CHAPTER II.⎯ THE EXECUTIVE The Governor"
+      "title": "Definition."
     },
     {
       "article": "153",
@@ -1190,7 +1216,7 @@
       "article": "162",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Extent of executive power of State. Council of Ministers"
+      "title": "Extent of executive power of State."
     },
     {
       "article": "163",
@@ -1202,13 +1228,13 @@
       "article": "164",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Other provisions as to Ministers. The Advocate-General for the State"
+      "title": "Other provisions as to Ministers."
     },
     {
       "article": "165",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Advocate-General for the State. Conduct of Government Business"
+      "title": "Advocate-General for the State."
     },
     {
       "article": "166",
@@ -1220,7 +1246,7 @@
       "article": "167",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc. CHAPTER III.⎯THE STATE LEGISLATURE General"
+      "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc."
     },
     {
       "article": "168",
@@ -1280,7 +1306,7 @@
       "article": "177",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Rights of Ministers and Advocate-General as respects the Houses. Officers of the State Legislature"
+      "title": "Rights of Ministers and Advocate-General as respects the Houses."
     },
     {
       "article": "178",
@@ -1340,7 +1366,7 @@
       "article": "187",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Secretariat of State Legislature. Conduct of Business"
+      "title": "Secretariat of State Legislature."
     },
     {
       "article": "188",
@@ -1352,7 +1378,7 @@
       "article": "189",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum. Disqualifications of Members"
+      "title": "Voting in Houses, power of Houses to act notwithstanding vacancies and quorum."
     },
     {
       "article": "190",
@@ -1376,7 +1402,7 @@
       "article": "193",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Penalty for sitting and voting before making oath or affirmation under article 188 or when not qualified or when disqualified. Powers, privileges and immunities of State Legislatures and their Members"
+      "title": "Penalty for sitting and voting before making oath or affirmation under article 188 or when not qualified or when disqualified."
     },
     {
       "article": "194",
@@ -1388,7 +1414,7 @@
       "article": "195",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Salaries and allowances of members. Legislative Procedure"
+      "title": "Salaries and allowances of members."
     },
     {
       "article": "196",
@@ -1424,7 +1450,7 @@
       "article": "201",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Bills reserved for consideration. Procedure in Financial Matters"
+      "title": "Bills reserved for consideration."
     },
     {
       "article": "202",
@@ -1460,7 +1486,7 @@
       "article": "207",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Special provisions as to financial Bills. Procedure Generally"
+      "title": "Special provisions as to financial Bills."
     },
     {
       "article": "208",
@@ -1490,13 +1516,13 @@
       "article": "212",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Courts not to inquire into proceedings of the Legislature. CHAPTER IV.⎯LEGISLATIVE POWER OF THE GOVERNOR"
+      "title": "Courts not to inquire into proceedings of the Legislature."
     },
     {
       "article": "213",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Power of Governor to promulgate Ordinances during recess of Legislature. CHAPTER V.⎯THE HIGH COURTS IN THE STATES"
+      "title": "Power of Governor to promulgate Ordinances during recess of Legislature."
     },
     {
       "article": "214",
@@ -1519,20 +1545,20 @@
     {
       "article": "217",
       "part": "PART VI",
-      "omitted_in_toc": true,
-      "title": "Appointment and conditions of the office of a Judge of a High Court. proceedings under article 226.⎯Omitted.] constitutional validity of State laws.⎯Omitted.]"
+      "omitted_in_toc": false,
+      "title": "Appointment and conditions of the office of a Judge of a High Court."
     },
     {
       "article": "218",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": ""
+      "title": "Application of certain provisions relating to Supreme Court to High Courts."
     },
     {
       "article": "219",
       "part": "PART VI",
       "omitted_in_toc": false,
-      "title": "Application of certain provisions relating to Supreme Court High Courts. Oath or affirmation by Judges of High Courts. to"
+      "title": "Oath or affirmation by Judges of High Courts."
     },
     {
       "article": "220",
@@ -1586,7 +1612,7 @@
       "article": "226A",
       "part": "PART VI",
       "omitted_in_toc": true,
-      "title": "Constitutional validity of Central laws not to be considered in"
+      "title": "Constitutional validity of Central laws not to be considered in proceedings under article 226.⎯Omitted.]"
     },
     {
       "article": "227",
@@ -1604,7 +1630,7 @@
       "article": "228A",
       "part": "PART VI",
       "omitted_in_toc": true,
-      "title": "Special provisions as  to  disposal  of questions  relating to"
+      "title": "Special provisions as to disposal of questions relating to constitutional validity of State laws.⎯Omitted.]"
     },
     {
       "article": "229",
@@ -1628,7 +1654,7 @@
       "article": "232",
       "part": "PART VI",
       "omitted_in_toc": true,
-      "title": "Articles 230, 231 and 232 substituted by articles 230 and 231]. CHAPTER VI.⎯SUBORDINATE COURTS"
+      "title": "Articles 230, 231 and 232 substituted by articles 230 and 231]."
     },
     {
       "article": "233",
@@ -1722,7 +1748,7 @@
     },
     {
       "article": "243",
-      "part": "PART VIII",
+      "part": "PART IX",
       "omitted_in_toc": false,
       "title": "Definitions."
     },
@@ -2084,7 +2110,7 @@
       "article": "255",
       "part": "PART XI",
       "omitted_in_toc": false,
-      "title": "Requirements as to recommendations and previous sanctions to be regarded as matters of procedure only. CHAPTER II.⎯ ADMINISTRATIVE RELATIONS General"
+      "title": "Requirements as to recommendations and previous sanctions to be regarded as matters of procedure only."
     },
     {
       "article": "256",
@@ -2132,13 +2158,13 @@
       "article": "261",
       "part": "PART XI",
       "omitted_in_toc": false,
-      "title": "Public acts, records and judicial proceedings. Disputes relating to Waters"
+      "title": "Public acts, records and judicial proceedings."
     },
     {
       "article": "262",
       "part": "PART XI",
       "omitted_in_toc": false,
-      "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys. Co-ordination between States"
+      "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys."
     },
     {
       "article": "263",
@@ -2168,7 +2194,7 @@
       "article": "267",
       "part": "PART XII",
       "omitted_in_toc": false,
-      "title": "Contingency Fund. Distribution of Revenues between the Union and the States"
+      "title": "Contingency Fund."
     },
     {
       "article": "268",
@@ -2270,7 +2296,7 @@
       "article": "281",
       "part": "PART XII",
       "omitted_in_toc": false,
-      "title": "Recommendations of the Finance Commission. Miscellaneous Financial Provisions"
+      "title": "Recommendations of the Finance Commission."
     },
     {
       "article": "282",
@@ -2336,7 +2362,7 @@
       "article": "291",
       "part": "PART XII",
       "omitted_in_toc": true,
-      "title": "Privy purse sums of Rulers.⎯Omitted.] CHAPTER II.⎯ BORROWING"
+      "title": "Privy purse sums of Rulers.⎯Omitted.]"
     },
     {
       "article": "292",
@@ -2348,7 +2374,7 @@
       "article": "293",
       "part": "PART XII",
       "omitted_in_toc": false,
-      "title": "Borrowing by States. CHAPTER III.⎯ PROPERTY, CONTRACTS, RIGHTS, LIABILITIES, OBLIGATIONS AND SUITS"
+      "title": "Borrowing by States."
     },
     {
       "article": "294",
@@ -2390,7 +2416,7 @@
       "article": "300",
       "part": "PART XII",
       "omitted_in_toc": false,
-      "title": "Suits and proceedings. CHAPTER IV.⎯ RIGHT TO PROPERTY"
+      "title": "Suits and proceedings."
     },
     {
       "article": "300A",
@@ -2408,13 +2434,13 @@
       "article": "302",
       "part": "PART XIII",
       "omitted_in_toc": false,
-      "title": "Power of Parliament to impose restrictions on trade, commerce"
+      "title": "Power of Parliament to impose restrictions on trade, commerce and intercourse."
     },
     {
       "article": "303",
       "part": "PART XIII",
       "omitted_in_toc": false,
-      "title": "and intercourse. Restrictions on the legislative powers of the Union and of the States with regard to trade and commerce."
+      "title": "Restrictions on the legislative powers of the Union and of the States with regard to trade and commerce."
     },
     {
       "article": "304",
@@ -2438,7 +2464,7 @@
       "article": "307",
       "part": "PART XIII",
       "omitted_in_toc": false,
-      "title": "Appointment of authority for carrying out the  purposes of articles 301 to 304."
+      "title": "Appointment of authority for carrying out the purposes of articles 301 to 304."
     },
     {
       "article": "308",
@@ -2486,7 +2512,7 @@
       "article": "314",
       "part": "PART XIV",
       "omitted_in_toc": true,
-      "title": "Provision for protection of existing officers of certain services.⎯ Omitted.] CHAPTER II.—PUBLIC SERVICE COMMISSIONS"
+      "title": "Provision for protection of existing officers of certain services.⎯ Omitted.]"
     },
     {
       "article": "315",
@@ -2600,13 +2626,13 @@
       "article": "330",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": ""
+      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People."
     },
     {
       "article": "330A",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the House of the People. Reservation of seats for women in the House of the People."
+      "title": "Reservation of seats for women in the House of the People."
     },
     {
       "article": "331",
@@ -2618,13 +2644,13 @@
       "article": "332",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": ""
+      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States."
     },
     {
       "article": "332A",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Legislative Assemblies of the States. Reservation of seats for women in the Legislative Assemblies of the States."
+      "title": "Reservation of seats for women in the Legislative Assemblies of the States."
     },
     {
       "article": "333",
@@ -2636,13 +2662,13 @@
       "article": "334",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": ""
+      "title": "Reservation of seats and special representation to cease after certain period."
     },
     {
       "article": "334A",
       "part": "PART XVI",
       "omitted_in_toc": false,
-      "title": "Reservation of seats and special representation to cease after certain period. Reservation of seats for women take effect."
+      "title": "Reservation of seats for women take effect."
     },
     {
       "article": "335",
@@ -2720,7 +2746,7 @@
       "article": "344",
       "part": "PART XVII",
       "omitted_in_toc": false,
-      "title": "Commission and Committee of Parliament on official language. CHAPTER II.⎯ REGIONAL LANGUAGES"
+      "title": "Commission and Committee of Parliament on official language."
     },
     {
       "article": "345",
@@ -2738,7 +2764,7 @@
       "article": "347",
       "part": "PART XVII",
       "omitted_in_toc": false,
-      "title": "Special provision relating to language spoken by a section of the population of a State. CHAPTER III.⎯LANGUAGE OF THE SUPREME COURT, HIGH COURTS, ETC."
+      "title": "Special provision relating to language spoken by a section of the population of a State."
     },
     {
       "article": "348",
@@ -2750,7 +2776,7 @@
       "article": "349",
       "part": "PART XVII",
       "omitted_in_toc": false,
-      "title": "Special procedure for enactment of certain laws relating to language. CHAPTER IV.⎯SPECIAL DIRECTIVES"
+      "title": "Special procedure for enactment of certain laws relating to language."
     },
     {
       "article": "350",

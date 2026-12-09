@@ -8,7 +8,7 @@ import IndConst.Core.Reference
 namespace IndConst.Parts.Part02
 
 def nodes : List ProvisionNode := [
-  { id := "part/II", level := .part, parentId := none, designation := "II", title := "Part II", status := .inForce, partId := some "part/II", provenance := { originKind := .noOwnFootnote, amendmentNumber := none, year := 0, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
+  { id := "part/II", level := .part, parentId := none, designation := "II", title := "Citizenship", status := .inForce, partId := some "part/II", provenance := { originKind := .noOwnFootnote, amendmentNumber := none, year := 0, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
   { id := "art/5", level := .article, parentId := some "part/II", designation := "5", title := "Citizenship at the commencement of the Constitution.", status := .inForce, partId := some "part/II", provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
   { id := "art/5/scl/a", level := .subClause, parentId := some "art/5", designation := "a", title := "(a)", status := .inForce, partId := some "part/II", provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
   { id := "art/5/scl/b", level := .subClause, parentId := some "art/5", designation := "b", title := "(b)", status := .inForce, partId := some "part/II", provenance := { originKind := .original1950, amendmentNumber := none, year := 1950, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" } },
