@@ -206,6 +206,12 @@ def make_rule(rule_id: str, source_prov: str, text: str, part_id: str | None) ->
     }
 
 
+def is_star_only_clause(text: str) -> bool:
+    t = re.sub(r"^\s*\(\d+[A-Z]*\)\s*", "", text).replace("[", "").replace("]", "")
+    t = re.sub(r"\s+", "", t)
+    return bool(t) and all(ch == "*" for ch in t)
+
+
 def main() -> None:
     ast = json.loads((NORM_DIR / "constitution_ast.json").read_text())
     rules: list[dict] = []
@@ -220,13 +226,23 @@ def main() -> None:
     rules.append(make_rule(next_id(), "preamble", ast["preamble"]["operative_text"], None))
 
     # Every operative Article (and judiciallyStruckDown printed articles)
+    # Preserve established rule IDs and quotes for units whose status/split was later corrected.
+    preserved_omitted_clauses = {"art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4"}
+    preserved_article_level = {"371"}
     for a in ast["articles"]:
         if a["status"] in ("omitted", "repealed"):
             continue
-        cls = a["subdivisions"]["clauses"]
-        if cls:
-            for cl in cls:
-                rules.append(make_rule(next_id(), cl["id"], cl["text"], a["part"]))
+        cls = [] if a["article"] in preserved_article_level else a["subdivisions"]["clauses"]
+        kept_cls: list[dict] = []
+        for cl in cls:
+            if (cl.get("status") in ("omitted", "repealed") or is_star_only_clause(cl["text"])) and cl["id"] not in preserved_omitted_clauses:
+                if kept_cls:
+                    kept_cls[-1]["_merged_text"] = kept_cls[-1].get("_merged_text", kept_cls[-1]["text"]) + " " + cl["text"]
+                continue
+            kept_cls.append(dict(cl))
+        if kept_cls:
+            for cl in kept_cls:
+                rules.append(make_rule(next_id(), cl["id"], cl.get("_merged_text", cl["text"]), a["part"]))
         else:
             rules.append(make_rule(next_id(), a["id"], a["operative_text"], a["part"]))
 

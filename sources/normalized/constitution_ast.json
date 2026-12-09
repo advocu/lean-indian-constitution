@@ -1523,9 +1523,16 @@
               {
                 "id": "art/19/cl/1/scl/e",
                 "label": "(e)",
-                "text": "(e) to reside and settle in any part of the territory of India; and (f)* * * * *",
+                "text": "(e) to reside and settle in any part of the territory of India; and",
                 "items": [],
                 "status": "inForce"
+              },
+              {
+                "id": "art/19/cl/1/scl/f",
+                "label": "(f)",
+                "text": "(f)* * * * *",
+                "items": [],
+                "status": "omitted"
               },
               {
                 "id": "art/19/cl/1/scl/g",
@@ -8188,7 +8195,17 @@
           {
             "id": "art/123/cl/3",
             "label": "(3)",
-            "text": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitution be competent to enact, it shall be void. (4)* * * * *",
+            "text": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitution be competent to enact, it shall be void.",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/123/cl/4",
+            "label": "(4)",
+            "text": "(4)* * * * *",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
@@ -8839,12 +8856,22 @@
           {
             "id": "art/132/cl/1",
             "label": "(1)",
-            "text": "(1) An appeal shall lie to the Supreme Court from any judgment, decree or final order of a High Court in the territory of India, whether in a civil, criminal or other proceeding, if the High Court certifies under article 134A that the case involves a substantial question of law as to the interpretation of this Constitution. (2)* * * * *",
+            "text": "(1) An appeal shall lie to the Supreme Court from any judgment, decree or final order of a High Court in the territory of India, whether in a civil, criminal or other proceeding, if the High Court certifies under article 134A that the case involves a substantial question of law as to the interpretation of this Constitution.",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/132/cl/2",
+            "label": "(2)",
+            "text": "(2)* * * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           },
           {
             "id": "art/132/cl/3",
@@ -10785,12 +10812,22 @@
           {
             "id": "art/166/cl/3",
             "label": "(3)",
-            "text": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, and for the allocation among Ministers of the said business in so far as it is not business with respect to which the Governor is by or under this Constitution required to act in his discretion. (4)* * * * *",
+            "text": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, and for the allocation among Ministers of the said business in so far as it is not business with respect to which the Governor is by or under this Constitution required to act in his discretion.",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/166/cl/4",
+            "label": "(4)",
+            "text": "(4)* * * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -13812,19 +13849,29 @@
           {
             "id": "art/213/cl/3",
             "label": "(3)",
-            "text": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the State assented to by the Governor, it shall be void: Provided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him. (4)* * * *",
+            "text": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the State assented to by the Governor, it shall be void: Provided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him.",
             "sub_clauses": [],
             "items": [],
             "provisos": [
               {
                 "id": "art/213/cl/3/proviso/1",
                 "label": "Proviso 1",
-                "text": "Provided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him. (4)* * * *",
+                "text": "Provided that, for the purposes of the provisions of this Constitution relating to the effect of an Act of the Legislature of a State which is repugnant to an Act of Parliament or an existing law with respect to a matter enumerated in the Concurrent List, an Ordinance promulgated under this article in pursuance of instructions from the President shall be deemed to be an Act of the Legislature of the State which has been reserved for the consideration of the President and assented to by him.",
                 "status": "inForce"
               }
             ],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/213/cl/4",
+            "label": "(4)",
+            "text": "(4)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -13859,7 +13906,28 @@
       "raw_clean_text": "214. High Courts for States.—*** There shall be a High Court for each State. (2)* * * * (3)* * * *",
       "annotated_text": "214. High Courts for States.—⟪fn:1⟫*** There shall be a High Court for each State. ⟪fn:2⟫(2)* * * * ⟪fn:2⟫(3)* * * *",
       "subdivisions": {
-        "clauses": [],
+        "clauses": [
+          {
+            "id": "art/214/cl/2",
+            "label": "(2)",
+            "text": "(2)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
+          },
+          {
+            "id": "art/214/cl/3",
+            "label": "(3)",
+            "text": "(3)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
+          }
+        ],
         "sub_clauses": [],
         "items": [],
         "provisos": [],
@@ -14012,7 +14080,14 @@
               {
                 "id": "art/217/cl/2/scl/b",
                 "label": "(b)",
-                "text": "(b) has for at least ten years been an advocate of a High Court *** or of two or more such Courts in succession. (c)* * * * * Explanation.—For the purposes of this clause— (a) in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law;",
+                "text": "(b) has for at least ten years been an advocate of a High Court *** or of two or more such Courts in succession.",
+                "items": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/217/cl/2/scl/c",
+                "label": "(c)",
+                "text": "(c)* * * * * Explanation.—For the purposes of this clause— (a) in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law;",
                 "items": [],
                 "status": "inForce"
               },
@@ -14818,12 +14893,22 @@
           {
             "id": "art/227/cl/4",
             "label": "(4)",
-            "text": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribunal constituted by or under any law relating to the Armed Forces. (5)* * * *",
+            "text": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribunal constituted by or under any law relating to the Armed Forces.",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/227/cl/5",
+            "label": "(5)",
+            "text": "(5)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -15119,6 +15204,13 @@
             "label": "(2)",
             "text": "(2) In relation to any such High Court,— (a)* * * * * (b) the reference in article 227 to the Governor shall, in relation to any rules, forms or tables for subordinate courts, be construed as a reference to the Governor of the State in which the subordinate courts are situate; and (c) the references in articles 219 and 229 to the State shall be construed as a reference to the State in which the High Court has its principal seat: Provided that if such principal seat is in a Union territory, the references in articles 219 and 229 to the Governor, Public Service Commission, Legislature and Consolidated Fund of the State shall be construed respectively as references to the President, Union Public Service Commission, Parliament and Consolidated Fund of India.]",
             "sub_clauses": [
+              {
+                "id": "art/231/cl/2/scl/a",
+                "label": "(a)",
+                "text": "(a)* * * * *",
+                "items": [],
+                "status": "omitted"
+              },
               {
                 "id": "art/231/cl/2/scl/b",
                 "label": "(b)",
@@ -15909,12 +16001,22 @@
           {
             "id": "art/239B/cl/3",
             "label": "(3)",
-            "text": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the Union territory made after complying with the provisions in that behalf contained in any such law as is referred to in clause (1) of article 239A, it shall be void. (4)* * * *",
+            "text": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act of the Legislature of the Union territory made after complying with the provisions in that behalf contained in any such law as is referred to in clause (1) of article 239A, it shall be void.",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/239B/cl/4",
+            "label": "(4)",
+            "text": "(4)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           }
         ],
         "sub_clauses": [],
@@ -29080,12 +29182,22 @@
           {
             "id": "art/366/cl/4",
             "label": "(4)",
-            "text": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly; (4A)* * * *",
+            "text": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly;",
             "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/4A",
+            "label": "(4A)",
+            "text": "(4A)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           },
           {
             "id": "art/366/cl/5",
@@ -29287,7 +29399,7 @@
           {
             "id": "art/366/cl/20",
             "label": "(20)",
-            "text": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wholly situate in one State and declared by Parliament by law not to be a railway; (21)* * * *",
+            "text": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wholly situate in one State and declared by Parliament by law not to be a railway;",
             "sub_clauses": [
               {
                 "id": "art/366/cl/20/scl/a",
@@ -29299,7 +29411,7 @@
               {
                 "id": "art/366/cl/20/scl/b",
                 "label": "(b)",
-                "text": "(b) any other line of communication wholly situate in one State and declared by Parliament by law not to be a railway; (21)* * * *",
+                "text": "(b) any other line of communication wholly situate in one State and declared by Parliament by law not to be a railway;",
                 "items": [],
                 "status": "inForce"
               }
@@ -29308,6 +29420,16 @@
             "provisos": [],
             "explanations": [],
             "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/21",
+            "label": "(21)",
+            "text": "(21)* * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           },
           {
             "id": "art/366/cl/22",
@@ -30025,27 +30147,51 @@
       "raw_clean_text": "[371. Special provision with respect to the States of *** Maharashtra and Gujarat.—[(1)* * * * *] (2) Notwithstanding anything in this Constitution, the President may by order made with respect to [the State of Maharashtra or Gujarat], provide for any special responsibility of the Governor for— (a) the establishment of separate development boards for Vidarbha, Marathwada, [and the rest of Maharashtra or, as the case may be], Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly; (b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and (c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.]",
       "annotated_text": "⟪fn:1⟫[371. Special provision with respect to the States of ⟪fn:2⟫*** Maharashtra and Gujarat.—⟪fn:3⟫[(1)* * * * *] (2) Notwithstanding anything in this Constitution, the President may by order made with respect to ⟪fn:4⟫[the State of Maharashtra or Gujarat], provide for any special responsibility of the Governor for— (a) the establishment of separate development boards for Vidarbha, Marathwada, ⟪fn:5⟫[and the rest of Maharashtra or, as the case may be], Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly; (b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and (c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.]",
       "subdivisions": {
-        "clauses": [],
-        "sub_clauses": [
+        "clauses": [
           {
-            "id": "art/371/scl/a",
-            "label": "(a)",
-            "text": "(a) the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly;",
-            "items": []
+            "id": "art/371/cl/1",
+            "label": "(1)",
+            "text": "(1)* * * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "omitted"
           },
           {
-            "id": "art/371/scl/b",
-            "label": "(b)",
-            "text": "(b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and",
-            "items": []
-          },
-          {
-            "id": "art/371/scl/c",
-            "label": "(c)",
-            "text": "(c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
-            "items": []
+            "id": "art/371/cl/2",
+            "label": "(2)",
+            "text": "(2) Notwithstanding anything in this Constitution, the President may by order made with respect to the State of Maharashtra or Gujarat, provide for any special responsibility of the Governor for— (a) the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly; (b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and (c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
+            "sub_clauses": [
+              {
+                "id": "art/371/cl/2/scl/a",
+                "label": "(a)",
+                "text": "(a) the establishment of separate development boards for Vidarbha, Marathwada, and the rest of Maharashtra or, as the case may be, Saurashtra, Kutch and the rest of Gujarat with the provision that a report on the working of each of these boards will be placed each year before the State Legislative Assembly;",
+                "items": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/371/cl/2/scl/b",
+                "label": "(b)",
+                "text": "(b) the equitable allocation of funds for developmental expenditure over the said areas, subject to the requirements of the State as a whole; and",
+                "items": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/371/cl/2/scl/c",
+                "label": "(c)",
+                "text": "(c) an equitable arrangement providing adequate facilities for technical education and vocational training, and adequate opportunities for employment in services under the control of the State Government, in respect of all the said areas, subject to the requirements of the State as a whole.",
+                "items": [],
+                "status": "inForce"
+              }
+            ],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "status": "inForce"
           }
         ],
+        "sub_clauses": [],
         "items": [],
         "provisos": [],
         "explanations": []

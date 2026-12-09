@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_nodes": 3109,
+    "total_nodes": 3124,
     "total_refs": 1188,
     "refs_by_kind": {
       "internal": 753,
@@ -8,11 +8,12 @@
       "externalStatute": 22,
       "historical": 91
     },
-    "candidate_faults_count": 15,
+    "candidate_faults_count": 16,
     "faults_by_kind": {
       "levelSlip": 2,
       "inactiveRef": 12,
-      "missingSubdivision": 1
+      "missingSubdivision": 1,
+      "designationGap": 1
     }
   },
   "nodes": [
@@ -2091,6 +2092,25 @@
       "designation": "e",
       "title": "(e)",
       "status": "inForce",
+      "part_id": "part/III",
+      "provenance": {
+        "page": 40,
+        "marker": "2",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "8-2-2012",
+        "raw_footnote_text": "Ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 2 (w.e.f. 8-2-2012)."
+      }
+    },
+    {
+      "id": "art/19/cl/1/scl/f",
+      "level": "subClause",
+      "parent_id": "art/19/cl/1",
+      "designation": "f",
+      "title": "(f)",
+      "status": "omitted",
       "part_id": "part/III",
       "provenance": {
         "page": 40,
@@ -10115,6 +10135,25 @@
       }
     },
     {
+      "id": "art/123/cl/4",
+      "level": "clause",
+      "parent_id": "art/123",
+      "designation": "4",
+      "title": "(4)",
+      "status": "inForce",
+      "part_id": "part/V",
+      "provenance": {
+        "page": 88,
+        "marker": "1",
+        "amendment_number": 38,
+        "amendment_year": 1975,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "",
+        "raw_footnote_text": "Ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 2 (with retrospective effect) and"
+      }
+    },
+    {
       "id": "art/124",
       "level": "article",
       "parent_id": "part/V/ch/IV",
@@ -10837,6 +10876,25 @@
       "designation": "1",
       "title": "(1)",
       "status": "inForce",
+      "part_id": "part/V",
+      "provenance": {
+        "page": 92,
+        "marker": "3",
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 17",
+        "action_type": "substituted",
+        "effective_date": "1-8-1979",
+        "raw_footnote_text": "Subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 17, for “if the High Court certifies” (w.e.f. 1-8-1979)."
+      }
+    },
+    {
+      "id": "art/132/cl/2",
+      "level": "clause",
+      "parent_id": "art/132",
+      "designation": "2",
+      "title": "(2)",
+      "status": "omitted",
       "part_id": "part/V",
       "provenance": {
         "page": 92,
@@ -13023,6 +13081,25 @@
       "designation": "3",
       "title": "(3)",
       "status": "inForce",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 106,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 28",
+        "action_type": "inserted",
+        "effective_date": "3-1-1977",
+        "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 28 (w.e.f. 3-1-1977) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 23 (w.e.f. 20-6-1979)."
+      }
+    },
+    {
+      "id": "art/166/cl/4",
+      "level": "clause",
+      "parent_id": "art/166",
+      "designation": "4",
+      "title": "(4)",
+      "status": "omitted",
       "part_id": "part/VI",
       "provenance": {
         "page": 106,
@@ -16723,12 +16800,69 @@
       }
     },
     {
+      "id": "art/213/cl/4",
+      "level": "clause",
+      "parent_id": "art/213",
+      "designation": "4",
+      "title": "(4)",
+      "status": "omitted",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 129,
+        "marker": "1",
+        "amendment_number": 38,
+        "amendment_year": 1975,
+        "amending_section": "s. 3",
+        "action_type": "inserted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Cl. (4) was ins. by the Constitution (Thirty-eighth Amendment) Act, 1975, s. 3 (with retrospective effect) and omitted by the Constitution (Forty-fourth Amendment) Act, 1978, s. 27 (w.e.f. 20-6-1979)."
+      }
+    },
+    {
       "id": "art/214",
       "level": "article",
       "parent_id": "part/VI/ch/V",
       "designation": "214",
       "title": "High Courts for States.",
       "status": "inForce",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 130,
+        "marker": "1",
+        "amendment_number": 7,
+        "amendment_year": 1956,
+        "amending_section": "s. 29 and Sch.",
+        "action_type": "omitted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "The bracket and figure “(1)” omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
+      }
+    },
+    {
+      "id": "art/214/cl/2",
+      "level": "clause",
+      "parent_id": "art/214",
+      "designation": "2",
+      "title": "(2)",
+      "status": "omitted",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 130,
+        "marker": "1",
+        "amendment_number": 7,
+        "amendment_year": 1956,
+        "amending_section": "s. 29 and Sch.",
+        "action_type": "omitted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "The bracket and figure “(1)” omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
+      }
+    },
+    {
+      "id": "art/214/cl/3",
+      "level": "clause",
+      "parent_id": "art/214",
+      "designation": "3",
+      "title": "(3)",
+      "status": "omitted",
       "part_id": "part/VI",
       "provenance": {
         "page": 130,
@@ -16932,6 +17066,25 @@
       "parent_id": "art/217/cl/2",
       "designation": "b",
       "title": "(b)",
+      "status": "inForce",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 130,
+        "marker": "4",
+        "amendment_number": 99,
+        "amendment_year": 2014,
+        "amending_section": "s. 6",
+        "action_type": "judicially_invalidated",
+        "effective_date": "13-4-2015",
+        "raw_footnote_text": "Subs. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 6, for “after consultation with the Chief Justice of India, the Governor of the State, and, in the case of appointment of a Judge other than the Chief Justice, the Chief Justice of the High Court” (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates-on-Record Association and Another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+      }
+    },
+    {
+      "id": "art/217/cl/2/scl/c",
+      "level": "subClause",
+      "parent_id": "art/217/cl/2",
+      "designation": "c",
+      "title": "(c)",
       "status": "inForce",
       "part_id": "part/VI",
       "provenance": {
@@ -17696,6 +17849,25 @@
       }
     },
     {
+      "id": "art/227/cl/5",
+      "level": "clause",
+      "parent_id": "art/227",
+      "designation": "5",
+      "title": "(5)",
+      "status": "omitted",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 136,
+        "marker": "4",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 40",
+        "action_type": "substituted",
+        "effective_date": "1-2-1977",
+        "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 40, for cl. (1) (w.e.f. 1-2-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 31, for cl. (1) (w.e.f. 20-6-1979)."
+      }
+    },
+    {
       "id": "art/228",
       "level": "article",
       "parent_id": "part/VI/ch/V",
@@ -18025,6 +18197,25 @@
       "designation": "2",
       "title": "(2)",
       "status": "inForce",
+      "part_id": "part/VI",
+      "provenance": {
+        "page": 139,
+        "marker": "1",
+        "amendment_number": 99,
+        "amendment_year": 2014,
+        "amending_section": "s. 10",
+        "action_type": "judicially_invalidated",
+        "effective_date": "13-4-2015",
+        "raw_footnote_text": "Sub-clause (a) was omitted by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 10 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court vide its order the 16-10-2015 in the case of Supreme Court Advocates-on-Record Association and Another vs. Union of India reported AIR 2016 SC 117. Before amendment, sub-clause (a) was as under:— “(a) the reference in article 217 to the Governor of the State shall be construed as reference to the Governors of all the States in relation to which the High Court exercises jurisdiction”."
+      }
+    },
+    {
+      "id": "art/231/cl/2/scl/a",
+      "level": "subClause",
+      "parent_id": "art/231/cl/2",
+      "designation": "a",
+      "title": "(a)",
+      "status": "omitted",
       "part_id": "part/VI",
       "provenance": {
         "page": 139,
@@ -19100,6 +19291,25 @@
       "designation": "3",
       "title": "(3)",
       "status": "inForce",
+      "part_id": "part/VIII",
+      "provenance": {
+        "page": 147,
+        "marker": "1",
+        "amendment_number": 27,
+        "amendment_year": 1971,
+        "amending_section": "s. 3",
+        "action_type": "inserted",
+        "effective_date": "30-12-1971",
+        "raw_footnote_text": "Ins. by the Constitution (Twenty-seventh Amendment) Act, 1971, s. 3 (w.e.f. 30-12-1971)."
+      }
+    },
+    {
+      "id": "art/239B/cl/4",
+      "level": "clause",
+      "parent_id": "art/239B",
+      "designation": "4",
+      "title": "(4)",
+      "status": "omitted",
       "part_id": "part/VIII",
       "provenance": {
         "page": 147,
@@ -35859,6 +36069,25 @@
       }
     },
     {
+      "id": "art/366/cl/4A",
+      "level": "clause",
+      "parent_id": "art/366",
+      "designation": "4A",
+      "title": "(4A)",
+      "status": "omitted",
+      "part_id": "part/XIX",
+      "provenance": {
+        "page": 254,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 54",
+        "action_type": "inserted",
+        "effective_date": "1-2-1977",
+        "raw_footnote_text": "Cl. (4A) was ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 54 (w.e.f. 1-2-1977) and subsequently omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 11 (w.e.f. 13-4-1978)."
+      }
+    },
+    {
       "id": "art/366/cl/5",
       "level": "clause",
       "parent_id": "art/366",
@@ -36302,6 +36531,25 @@
       "designation": "b",
       "title": "(b)",
       "status": "inForce",
+      "part_id": "part/XIX",
+      "provenance": {
+        "page": 254,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 54",
+        "action_type": "inserted",
+        "effective_date": "1-2-1977",
+        "raw_footnote_text": "Cl. (4A) was ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 54 (w.e.f. 1-2-1977) and subsequently omitted by the Constitution (Forty-third Amendment) Act, 1977, s. 11 (w.e.f. 13-4-1978)."
+      }
+    },
+    {
+      "id": "art/366/cl/21",
+      "level": "clause",
+      "parent_id": "art/366",
+      "designation": "21",
+      "title": "(21)",
+      "status": "omitted",
       "part_id": "part/XIX",
       "provenance": {
         "page": 254,
@@ -37212,9 +37460,47 @@
       }
     },
     {
-      "id": "art/371/scl/a",
-      "level": "subClause",
+      "id": "art/371/cl/1",
+      "level": "clause",
       "parent_id": "art/371",
+      "designation": "1",
+      "title": "(1)",
+      "status": "omitted",
+      "part_id": "part/XXI",
+      "provenance": {
+        "page": 264,
+        "marker": "1",
+        "amendment_number": 7,
+        "amendment_year": 1956,
+        "amending_section": "s. 22",
+        "action_type": "substituted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 22, for art. 371 (w.e.f. 1-11-1956)."
+      }
+    },
+    {
+      "id": "art/371/cl/2",
+      "level": "clause",
+      "parent_id": "art/371",
+      "designation": "2",
+      "title": "(2)",
+      "status": "inForce",
+      "part_id": "part/XXI",
+      "provenance": {
+        "page": 264,
+        "marker": "1",
+        "amendment_number": 7,
+        "amendment_year": 1956,
+        "amending_section": "s. 22",
+        "action_type": "substituted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 22, for art. 371 (w.e.f. 1-11-1956)."
+      }
+    },
+    {
+      "id": "art/371/cl/2/scl/a",
+      "level": "subClause",
+      "parent_id": "art/371/cl/2",
       "designation": "a",
       "title": "(a)",
       "status": "inForce",
@@ -37231,9 +37517,9 @@
       }
     },
     {
-      "id": "art/371/scl/b",
+      "id": "art/371/cl/2/scl/b",
       "level": "subClause",
-      "parent_id": "art/371",
+      "parent_id": "art/371/cl/2",
       "designation": "b",
       "title": "(b)",
       "status": "inForce",
@@ -37250,9 +37536,9 @@
       }
     },
     {
-      "id": "art/371/scl/c",
+      "id": "art/371/cl/2/scl/c",
       "level": "subClause",
-      "parent_id": "art/371",
+      "parent_id": "art/371/cl/2",
       "designation": "c",
       "title": "(c)",
       "status": "inForce",
@@ -60314,6 +60600,23 @@
         "target": "art/391",
         "actual_status": "omitted",
         "quote": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393"
+      }
+    },
+    {
+      "fault_id": "F-0018",
+      "fault_class": "designation",
+      "fault_kind": "designationGap",
+      "severity": "structural",
+      "primary_culprit": "art/214",
+      "affected": [
+        "art/214"
+      ],
+      "evidence": {
+        "kind": "gapDesig",
+        "parent_id": "art/214",
+        "prev_desig": "(0)",
+        "next_desig": "(2)",
+        "missing_id": "art/214/cl/1"
       }
     }
   ]

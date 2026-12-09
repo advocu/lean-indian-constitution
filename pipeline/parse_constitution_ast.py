@@ -216,7 +216,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
         }
 
     # Split top-level clauses (1), (1A), (2), ... only at genuine clause starts (never inline citations like "clause (1) of")
-    cl_matches = list(re.finditer(r"(?:^|(?<=[\s\.\;\:\—\]]))\((\d+[A-Z]*)\)(?:\s+|(?=\([a-z]+\)))", text))
+    cl_matches = list(re.finditer(r"(?:^|(?<=[\s\.\;\:\—\]]))\((\d+[A-Z]*)\)(?:\s+|(?=\([a-z]+\))|(?=\*))", text))
     # Filter plausible clause sequence (starts with 1 or 1A, strictly incremental digits, not inline citation)
     valid_cl: list[re.Match] = []
     last_num = 0
@@ -229,7 +229,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             continue
         c_str = m.group(1)
         c_num = int(re.match(r"^\d+", c_str).group(0))
-        if c_num <= 25 and ((not valid_cl and c_num == 1) or (valid_cl and last_num <= c_num <= last_num + 2)):
+        if c_num <= 25 and ((not valid_cl and (c_num == 1 or (c_num == 2 and text[m.end():].lstrip().startswith("*")))) or (valid_cl and last_num <= c_num <= last_num + 2)):
             valid_cl.append(m)
             last_num = c_num
 
@@ -267,7 +267,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             del obj["start_offset"]
 
         # Extract sub-clauses (a), (aa), (b), ...
-        scl_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;\:\]]))(?:\(([a-z]{1,2})\))(?:\s+|(?=\([ivx]+\)))", seg_text))
+        scl_matches = list(re.finditer(r"(?:^|(?<=[\s\—\;\:\]]))(?:\(([a-z]{1,2})\))(?:\s+|(?=\([ivx]+\))|(?=\*))", seg_text))
         seen_scl: set[str] = set()
         valid_scl: list[re.Match] = []
         for sm in scl_matches:
