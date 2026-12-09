@@ -14,6 +14,7 @@ from __future__ import annotations
 import csv
 import json
 import re
+import sys
 from pathlib import Path
 
 import jsonschema
@@ -25,19 +26,159 @@ IND_DIR = ROOT / "IndConst"
 OLEAN_DIR = ROOT / ".lake" / "build" / "lib" / "lean" / "IndConst"
 
 
-def collect_lean_declarations() -> set[str]:
-    """Collect fully qualified Lean theorem/def symbols declared across IndConst/."""
-    decls: set[str] = set()
+_DECL_RE = re.compile(
+    r"^\s*(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|partial)\s+)*"
+    r"(?:theorem|lemma|def|abbrev|structure|inductive|instance)\s+([A-Za-z_][A-Za-z0-9_.']*)"
+)
+_NS_RE = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_.']*)")
+_END_RE = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_.']*))?\b")
+
+_RE_QUALIFIED = re.compile(r"(?<![A-Za-z0-9_'])IndConst(?:\.[A-Za-z_][A-Za-z0-9_']*)+")
+_RE_FAULT_HOLDS = re.compile(r"(?<![A-Za-z0-9_'])fault_F_[0-9]+_holds(?![A-Za-z0-9_'])")
+_RE_BACKTICK = re.compile(r"(?<!`)`([^`\n]+)`(?!`)")
+_RE_MD_IDENT = re.compile(r"[a-z][A-Za-z0-9_']*_[A-Za-z0-9_']+")
+_RE_MD_CONTEXT = re.compile(r"\b(?:theorem|lean|proof|proved|lemma)\b", re.IGNORECASE)
+
+
+def collect_lean_declarations() -> tuple[set[str], set[str], set[str], set[str]]:
+    """Collect declared symbols, module names, and opened namespaces across IndConst."""
+    fqns: set[str] = set()
+    shorts: set[str] = set()
+    modules: set[str] = set()
+    namespaces: set[str] = set()
+    if (ROOT / "IndConst.lean").exists():
+        modules.add("IndConst")
     for p in IND_DIR.rglob("*.lean"):
-        txt = p.read_text()
-        ns_match = re.search(r"(?m)^namespace\s+([A-Za-z0-9_.]+)", txt)
-        ns = ns_match.group(1) if ns_match else ""
-        for m in re.finditer(r"(?m)^(?:theorem|def|abbrev|inductive|structure)\s+([A-Za-z0-9_']+)", txt):
-            sym = m.group(1)
-            if ns:
-                decls.add(f"{ns}.{sym}")
-            decls.add(sym)
-    return decls
+        modules.add(".".join(p.relative_to(ROOT).with_suffix("").parts))
+        ns_stack: list[str] = []
+        for line in p.read_text(encoding="utf-8").splitlines():
+            ns_m = _NS_RE.match(line)
+            if ns_m:
+                ns_stack.extend(ns_m.group(1).split("."))
+                for i in range(1, len(ns_stack) + 1):
+                    namespaces.add(".".join(ns_stack[:i]))
+                continue
+            end_m = _END_RE.match(line)
+            if end_m:
+                end_name = end_m.group(1)
+                if end_name:
+                    segs = end_name.split(".")
+                    if len(ns_stack) >= len(segs) and ns_stack[-len(segs) :] == segs:
+                        del ns_stack[-len(segs) :]
+                elif ns_stack:
+                    ns_stack.pop()
+                continue
+            decl_m = _DECL_RE.match(line)
+            if decl_m:
+                sym = decl_m.group(1)
+                fqn = f"{'.'.join(ns_stack)}.{sym}" if ns_stack else sym
+                fqns.add(fqn)
+                shorts.add(fqn.rsplit(".", 1)[-1])
+    return fqns, shorts, modules, namespaces
+
+
+def is_declared_symbol(
+    sym: str, fqns: set[str], shorts: set[str], modules: set[str], namespaces: set[str]
+) -> bool:
+    """Resolve a cited Lean symbol against declared symbols, modules, and namespaces."""
+    if "." not in sym:
+        return sym in shorts
+    if sym in fqns or sym in modules or sym in namespaces:
+        return True
+    suffix = "." + sym
+    return any(fqn.endswith(suffix) for fqn in fqns)
+
+
+def _collect_json_keys_and_lean_values(
+    obj: object, all_keys: set[str], all_str_values: set[str], lean_vals: list[str]
+) -> None:
+    """Recursively gather JSON keys, plain string values, and Lean symbol/theorem values."""
+    if isinstance(obj, str):
+        all_str_values.add(obj)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            all_keys.add(k)
+            kl = k.lower()
+            if "lean" in kl and ("symbol" in kl or "theorem" in kl):
+                if isinstance(v, str) and v.strip():
+                    lean_vals.append(v.strip())
+                elif isinstance(v, list):
+                    for item in v:
+                        if isinstance(item, str) and item.strip():
+                            lean_vals.append(item.strip())
+            _collect_json_keys_and_lean_values(v, all_keys, all_str_values, lean_vals)
+    elif isinstance(obj, list):
+        for item in obj:
+            _collect_json_keys_and_lean_values(item, all_keys, all_str_values, lean_vals)
+
+
+def collect_bundle_citations() -> tuple[dict[str, set[str]], list[tuple[str, str, str]]]:
+    """Scan all .json, .csv, .md files under dist/grokbot_bundle/ for cited Lean symbols."""
+    all_json_keys: set[str] = set()
+    all_json_str_values: set[str] = set()
+    json_lean_vals_by_file: dict[Path, list[str]] = {}
+    bundle_files = sorted(
+        p for ext in ("*.json", "*.csv", "*.md") for p in DIST_DIR.rglob(ext)
+    )
+    bundle_filenames = {p.name for p in bundle_files} | {p.stem for p in bundle_files}
+
+    for p in bundle_files:
+        if p.suffix == ".json":
+            vals: list[str] = []
+            _collect_json_keys_and_lean_values(
+                json.loads(p.read_text(encoding="utf-8")),
+                all_json_keys,
+                all_json_str_values,
+                vals,
+            )
+            json_lean_vals_by_file[p] = vals
+
+    cat_syms: dict[str, set[str]] = {
+        "a_qualified": set(),
+        "b_fault_holds": set(),
+        "c_json_lean_key": set(),
+        "d_md_backtick": set(),
+    }
+    citations: list[tuple[str, str, str]] = []  # (rel_path, category, symbol)
+
+    for p in bundle_files:
+        rel = str(p.relative_to(DIST_DIR))
+        txt = p.read_text(encoding="utf-8")
+
+        for m in _RE_QUALIFIED.finditer(txt):
+            sym = m.group(0).rstrip(".,;:!?)")
+            cat_syms["a_qualified"].add(sym)
+            citations.append((rel, "a_qualified", sym))
+
+        for m in _RE_FAULT_HOLDS.finditer(txt):
+            sym = m.group(0)
+            cat_syms["b_fault_holds"].add(sym)
+            citations.append((rel, "b_fault_holds", sym))
+
+        if p.suffix == ".json":
+            for sym in json_lean_vals_by_file.get(p, ()):
+                cat_syms["c_json_lean_key"].add(sym)
+                citations.append((rel, "c_json_lean_key", sym))
+
+        if p.suffix == ".md":
+            for line in txt.splitlines():
+                has_lean_context = bool(_RE_MD_CONTEXT.search(line))
+                for m in _RE_BACKTICK.finditer(line):
+                    tok = m.group(1)
+                    is_ind_qual = bool(_RE_QUALIFIED.fullmatch(tok))
+                    if ("." in tok or "/" in tok) and not is_ind_qual:
+                        continue
+                    if tok in all_json_keys or tok in bundle_filenames:
+                        continue
+                    is_holds = tok.endswith("_holds") or tok.endswith("_hold")
+                    if not is_holds:
+                        if tok in all_json_str_values or not has_lean_context:
+                            continue
+                    if is_holds or _RE_MD_IDENT.fullmatch(tok) or is_ind_qual:
+                        cat_syms["d_md_backtick"].add(tok)
+                        citations.append((rel, "d_md_backtick", tok))
+
+    return cat_syms, citations
 
 
 def main() -> None:
@@ -81,25 +222,18 @@ def main() -> None:
     print("CROSS-ARTIFACT CONSISTENCY OK")
 
     # 4. Verify all cited Lean theorem symbols exist and .olean artifacts exist
-    decls = collect_lean_declarations()
-    cited_syms: list[str] = []
-    for f in faults:
-        if f.get("lean_theorem_symbol"):
-            cited_syms.append(f["lean_theorem_symbol"])
-    lsm = loaded["loopholes_and_state_machines.json"]
-    for sm_item in lsm["state_machines"]:
-        for k in ("lean_theorem", "lean_aux", "lean_aux_theorem"):
-            if sm_item.get(k):
-                cited_syms.append(sm_item[k])
-    for z in lsm["zombie_text_inventory"]:
-        if z.get("lean_theorem"):
-            cited_syms.append(z["lean_theorem"])
-    for bl in lsm["billlint_demonstrations"]:
-        cited_syms.append(bl["unfixed_theorem"])
-        cited_syms.append(bl["fixed_theorem"])
+    fqns, shorts, modules, namespaces = collect_lean_declarations()
+    cat_syms, citations = collect_bundle_citations()
 
-    missing_syms = [s for s in cited_syms if s not in decls]
-    assert not missing_syms, f"Missing Lean symbols cited in bundle: {missing_syms}"
+    missing_pairs = sorted(
+        {
+            (rel, sym)
+            for rel, _cat, sym in citations
+            if not is_declared_symbol(sym, fqns, shorts, modules, namespaces)
+        }
+    )
+    missing_unique_syms = sorted({sym for _rel, sym in missing_pairs})
+
     assert (OLEAN_DIR / "Proofs" / "AllValidRefs.olean").exists()
     assert (OLEAN_DIR / "Proofs" / "ProvedFaults.olean").exists()
     assert (OLEAN_DIR / "Proofs" / "Overrides.olean").exists()
@@ -107,7 +241,23 @@ def main() -> None:
     assert (OLEAN_DIR / "Proofs" / "RulesCoverage.olean").exists()
     assert (OLEAN_DIR / "BillLint" / "HistoricalActLint.olean").exists()
     assert (OLEAN_DIR / "BillLint" / "ModernBillLint.olean").exists()
-    print(f"LEAN SYMBOLS & OLEANS OK: {len(set(cited_syms))} unique cited symbols verified in compiled library")
+
+    all_unique = set().union(*cat_syms.values())
+    print(
+        "LEAN SYMBOL CHECK SUMMARY: "
+        f"a_qualified={len(cat_syms['a_qualified'])}, "
+        f"b_fault_holds={len(cat_syms['b_fault_holds'])}, "
+        f"c_json_lean_key={len(cat_syms['c_json_lean_key'])}, "
+        f"d_md_backtick={len(cat_syms['d_md_backtick'])}, "
+        f"total_unique={len(all_unique)}, "
+        f"missing_unique={len(missing_unique_syms)}"
+    )
+    if missing_pairs:
+        print(f"MISSING LEAN SYMBOLS ({len(missing_unique_syms)} unique, {len(missing_pairs)} file-symbol citations):")
+        for rel, sym in missing_pairs:
+            print(f"  - {rel}: {sym}")
+        sys.exit(1)
+    print(f"LEAN SYMBOLS & OLEANS OK: {len(all_unique)} unique cited symbols verified in compiled library")
 
     # 5. Markdown reports check
     for md in ("editorial_report.md", "legislative_memorandum.md", "SUGGESTIONS_AND_DISCOVERIES.md"):
