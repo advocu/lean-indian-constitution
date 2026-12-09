@@ -17,7 +17,6 @@ def provedFaults : List ProvedFault := [
   { faultId := "F-0007", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/312A/cl/3", affected := ["art/312A/cl/3", "art/314"], evidence := .inactiveTarget "art/312A/cl/3" "art/314" .omitted "article 314" },
   { faultId := "F-0008", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/312A/cl/4", affected := ["art/312A/cl/4", "art/314"], evidence := .inactiveTarget "art/312A/cl/4" "art/314" .omitted "article 314" },
   { faultId := "F-0009", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/323B/cl/2", affected := ["art/323B/cl/2", "art/329A"], evidence := .inactiveTarget "art/323B/cl/2" "art/329A" .omitted "article 329A" },
-  { faultId := "F-0010", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/370/cl/1", affected := ["art/370/cl/1", "art/238"], evidence := .inactiveTarget "art/370/cl/1" "art/238" .repealed "article 238" },
   { faultId := "F-0011", faultClass := .reference, faultKind := .missingSubdivision, severity := .structural, primaryCulprit := "art/372/cl/3", affected := ["art/372/cl/3", "art/382"], evidence := .missingSubdiv "art/372/cl/3" "art/382" "art/382/cl/1" "clause (1) of article 382" },
   { faultId := "F-0012", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/372/cl/3", affected := ["art/372/cl/3", "art/382"], evidence := .inactiveTarget "art/372/cl/3" "art/382" .omitted "article 382, " },
   { faultId := "F-0013", faultClass := .reference, faultKind := .inactiveRef, severity := .structural, primaryCulprit := "art/392/cl/3", affected := ["art/392/cl/3", "art/391"], evidence := .inactiveTarget "art/392/cl/3" "art/391" .omitted "article 391" },
@@ -53,28 +52,25 @@ theorem fault_F_0008_holds : checkFaultEvidence constitutionIndex (F_0008).evide
 def F_0009 : ProvedFault := provedFaults[7]
 theorem fault_F_0009_holds : checkFaultEvidence constitutionIndex (F_0009).evidence = true := by decide
 
-def F_0010 : ProvedFault := provedFaults[8]
-theorem fault_F_0010_holds : checkFaultEvidence constitutionIndex (F_0010).evidence = true := by decide
-
-def F_0011 : ProvedFault := provedFaults[9]
+def F_0011 : ProvedFault := provedFaults[8]
 theorem fault_F_0011_holds : checkFaultEvidence constitutionIndex (F_0011).evidence = true := by decide
 
-def F_0012 : ProvedFault := provedFaults[10]
+def F_0012 : ProvedFault := provedFaults[9]
 theorem fault_F_0012_holds : checkFaultEvidence constitutionIndex (F_0012).evidence = true := by decide
 
-def F_0013 : ProvedFault := provedFaults[11]
+def F_0013 : ProvedFault := provedFaults[10]
 theorem fault_F_0013_holds : checkFaultEvidence constitutionIndex (F_0013).evidence = true := by decide
 
-def F_0014 : ProvedFault := provedFaults[12]
+def F_0014 : ProvedFault := provedFaults[11]
 theorem fault_F_0014_holds : checkFaultEvidence constitutionIndex (F_0014).evidence = true := by decide
 
-def F_0015 : ProvedFault := provedFaults[13]
+def F_0015 : ProvedFault := provedFaults[12]
 theorem fault_F_0015_holds : checkFaultEvidence constitutionIndex (F_0015).evidence = true := by decide
 
-def F_0016 : ProvedFault := provedFaults[14]
+def F_0016 : ProvedFault := provedFaults[13]
 theorem fault_F_0016_holds : checkFaultEvidence constitutionIndex (F_0016).evidence = true := by decide
 
-def F_0017 : ProvedFault := provedFaults[15]
+def F_0017 : ProvedFault := provedFaults[14]
 theorem fault_F_0017_holds : checkFaultEvidence constitutionIndex (F_0017).evidence = true := by decide
 
 end IndConst.Proofs

@@ -77,6 +77,8 @@ def main() -> None:
             units = [(a["id"], intro)] + units
 
         for src_id, txt in units:
+            if status_of.get(src_id) != "inForce":
+                continue
             masked = re.sub(r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:agreement|protocol)|:\s*ENCLAVES)\b", "EXT", txt, flags=re.I)
             masked = re.sub(r"\b(?:sub-)?sections?\s+[\d\(\)a-zA-Z,\s]+of\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}", "EXT", masked)
 

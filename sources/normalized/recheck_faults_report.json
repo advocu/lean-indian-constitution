@@ -1,7 +1,7 @@
 {
-  "lean_kernel_faults_count": 16,
-  "cleanroom_recomputed_count": 16,
-  "exact_matches": 16,
+  "lean_kernel_faults_count": 15,
+  "cleanroom_recomputed_count": 15,
+  "exact_matches": 15,
   "agreement_pct": 100.0,
   "only_in_lean": [],
   "only_in_cleanroom": [],

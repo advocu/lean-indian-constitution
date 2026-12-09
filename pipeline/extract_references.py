@@ -125,17 +125,19 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                     "effective_date": "1950-01-26",
                     "raw_footnote_text": prov.get("raw_footnote_text", "") if prov else "",
                 }
-            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl.get("status", a["status"]), a["part"], cl_prov)
+            cl_st = cl.get("status", a["status"])
+            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl_st, a["part"], cl_prov)
             for it in cl.get("items", []):
-                add(it["id"], "item", cl["id"], it["label"].strip("()"), it["label"], cl.get("status", a["status"]), a["part"], prov)
+                add(it["id"], "item", cl["id"], it["label"].strip("()"), it["label"], it.get("status", cl_st), a["part"], prov)
             for scl in cl["sub_clauses"]:
-                add(scl["id"], "subClause", cl["id"], scl["label"].strip("()"), scl["label"], scl.get("status", cl.get("status", a["status"])), a["part"], prov)
+                scl_st = scl.get("status", cl_st)
+                add(scl["id"], "subClause", cl["id"], scl["label"].strip("()"), scl["label"], scl_st, a["part"], prov)
                 for it in scl.get("items", []):
-                    add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], scl.get("status", a["status"]), a["part"], prov)
+                    add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], it.get("status", scl_st), a["part"], prov)
             for pv in cl["provisos"]:
-                add(pv["id"], "proviso", cl["id"], pv["label"], pv["label"], pv.get("status", a["status"]), a["part"], prov)
+                add(pv["id"], "proviso", cl["id"], pv["label"], pv["label"], pv.get("status", cl_st), a["part"], prov)
             for ex in cl["explanations"]:
-                add(ex["id"], "explanation", cl["id"], ex["label"], ex["label"], a["status"], a["part"], prov)
+                add(ex["id"], "explanation", cl["id"], ex["label"], ex["label"], ex.get("status", cl_st), a["part"], prov)
         for it in subs.get("items", []):
             add(it["id"], "item", a["id"], it["label"].strip("()"), it["label"], a["status"], a["part"], prov)
         for scl in subs["sub_clauses"]:
@@ -199,6 +201,10 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
 
     def add_ref(target: str, raw: str, kind: str, cited_level: str | None = None):
         nonlocal ref_counter
+        # References from Appendix II / III to clauses of art 370 describe the 2019 enabling
+        # power under which C.O. 272 and C.O. 273 were issued prior to cessation (PDF p262, p401).
+        if source_id in ("app/II", "app/III") and target.startswith("art/370/cl/") and kind == "internal":
+            kind = "historical"
         key = (source_id, target, kind)
         if key in seen_keys:
             return
@@ -394,9 +400,9 @@ def detect_structural_and_ref_faults(ast: dict, nodes: list[dict], node_map: dic
             continue
         src = r["source_provision"]
         tgt = r["target_provision"]
-        # Skip self-audit if source itself is omitted/repealed
+        # Skip self-audit if source itself is inactive (not inForce)
         src_node = node_map.get(src)
-        if src_node and src_node["status"] in ("omitted", "repealed"):
+        if src_node and src_node["status"] != "inForce":
             continue
         tgt_node = node_map.get(tgt)
         if tgt_node is None:

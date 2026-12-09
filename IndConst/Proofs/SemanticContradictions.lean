@@ -135,4 +135,15 @@ theorem art22_cl4_original_inForce :
     constitutionIndex.lookupStatus "art/22/cl/7/scl/a" = some .inForce := by
   decide
 
+/-- 7. Article 370 clauses ceased to operate (PDF p262 / printed p231, C.O. 273, w.e.f. 6-8-2019):
+    Article 370 remains `inForce` in its substituted form declared by C.O. 273, while
+    clauses (1), (1)(a), (2), and (3) are `ceasedToOperate`. -/
+theorem art370_clauses_ceased :
+    constitutionIndex.lookupStatus "art/370" = some .inForce ∧
+    constitutionIndex.lookupStatus "art/370/cl/1" = some .ceasedToOperate ∧
+    constitutionIndex.lookupStatus "art/370/cl/1/scl/a" = some .ceasedToOperate ∧
+    constitutionIndex.lookupStatus "art/370/cl/2" = some .ceasedToOperate ∧
+    constitutionIndex.lookupStatus "art/370/cl/3" = some .ceasedToOperate := by
+  decide
+
 end IndConst.Proofs

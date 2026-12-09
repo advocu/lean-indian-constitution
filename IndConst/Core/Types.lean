@@ -34,13 +34,15 @@ inductive Level where
   | appendix
   deriving Repr, DecidableEq, BEq, Hashable, Inhabited
 
-/-- Five lifecycle states specific to Indian constitutional provisions. -/
+/-- Six lifecycle states specific to Indian constitutional provisions. -/
 inductive ProvisionStatus where
   | inForce
   | omitted
   | repealed
   | notYetCommenced
   | judiciallyStruckDown
+  /-- Text still printed, but declared inoperative, e.g. Art 370 clauses under C.O. 273 -/
+  | ceasedToOperate
   deriving Repr, DecidableEq, BEq, Hashable, Inhabited
 
 /-- Whether a provision status represents active, operative law. -/

@@ -1188,7 +1188,8 @@
               {
                 "id": "art/15/cl/6/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this article and article 16, “economically weaker sections” shall be such as may be notified by the State from time to time on the basis of family income and other indicators of economic disadvantage."
+                "text": "Explanation.—For the purposes of this article and article 16, “economically weaker sections” shall be such as may be notified by the State from time to time on the basis of family income and other indicators of economic disadvantage.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -1596,12 +1597,14 @@
               {
                 "id": "art/19/cl/6/item/i",
                 "label": "(i)",
-                "text": "(i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business; or"
+                "text": "(i) the professional or technical qualifications necessary for practising any profession or carrying on any occupation, trade or business; or",
+                "status": "inForce"
               },
               {
                 "id": "art/19/cl/6/item/ii",
                 "label": "(ii)",
-                "text": "(ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise."
+                "text": "(ii) the carrying on by the State, or by a corporation owned or controlled by the State, of any trade, business, industry or service, whether to the exclusion, complete or partial, of citizens or otherwise.",
+                "status": "inForce"
               }
             ],
             "provisos": [],
@@ -2114,12 +2117,14 @@
               {
                 "id": "art/25/cl/2/expl/1",
                 "label": "Explanation I",
-                "text": "Explanation I.—The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion."
+                "text": "Explanation I.—The wearing and carrying of kirpans shall be deemed to be included in the profession of the Sikh religion.",
+                "status": "inForce"
               },
               {
                 "id": "art/25/cl/2/expl/2",
                 "label": "Explanation II",
-                "text": "Explanation II.—In sub-clause (b) of clause (2), the reference to Hindus shall be construed as including a reference to persons professing the Sikh, Jaina or Buddhist religion, and the reference to Hindu religious institutions shall be construed accordingly."
+                "text": "Explanation II.—In sub-clause (b) of clause (2), the reference to Hindus shall be construed as including a reference to persons professing the Sikh, Jaina or Buddhist religion, and the reference to Hindu religious institutions shall be construed accordingly.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -2479,17 +2484,20 @@
                   {
                     "id": "art/31A/cl/2/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) any jagir, inam or muafi or other similar grant and in the States of Tamil Nadu and Keralam, any janmam right;"
+                    "text": "(i) any jagir, inam or muafi or other similar grant and in the States of Tamil Nadu and Keralam, any janmam right;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/31A/cl/2/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) any land held under ryotwari settlement;"
+                    "text": "(ii) any land held under ryotwari settlement;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/31A/cl/2/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) any land held or let for purposes of agriculture or for purposes ancillary thereto, including waste land, forest land, land for pasture or sites of buildings and other structures occupied by cultivators of land, agricultural labourers and village artisans;"
+                    "text": "(iii) any land held or let for purposes of agriculture or for purposes ancillary thereto, including waste land, forest land, land for pasture or sites of buildings and other structures occupied by cultivators of land, agricultural labourers and village artisans;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -3913,7 +3921,8 @@
               {
                 "id": "art/55/cl/3/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:"
+                "text": "Explanation.—In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -4099,7 +4108,8 @@
               {
                 "id": "art/58/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this article, a person shall not be deemed to hold any office of profit by reason only that he is the President or Vice-President of the Union or the Governor *** of any State or is a Minister either for the Union or for any State."
+                "text": "Explanation.—For the purposes of this article, a person shall not be deemed to hold any office of profit by reason only that he is the President or Vice-President of the Union or the Governor *** of any State or is a Minister either for the Union or for any State.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -4511,7 +4521,8 @@
               {
                 "id": "art/66/cl/4/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this article, a person shall not be deemed to hold any office of profit by reason only that he is the President or Vice-President of the Union or the Governor *** of any State or is a Minister either for the Union or for any State."
+                "text": "Explanation.—For the purposes of this article, a person shall not be deemed to hold any office of profit by reason only that he is the President or Vice-President of the Union or the Governor *** of any State or is a Minister either for the Union or for any State.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -5531,12 +5542,14 @@
               {
                 "id": "art/81/cl/3/item/i",
                 "label": "(i)",
-                "text": "(i) for the purposes of sub-clause (a) of clause (2) and the proviso to that clause, as a reference to the 1971 census; and"
+                "text": "(i) for the purposes of sub-clause (a) of clause (2) and the proviso to that clause, as a reference to the 1971 census; and",
+                "status": "inForce"
               },
               {
                 "id": "art/81/cl/3/item/ii",
                 "label": "(ii)",
-                "text": "(ii) for the purposes of sub-clause (b) of clause (2) as a reference to the 2001 census."
+                "text": "(ii) for the purposes of sub-clause (b) of clause (2) as a reference to the 2001 census.",
+                "status": "inForce"
               }
             ],
             "provisos": [
@@ -6795,7 +6808,8 @@
               {
                 "id": "art/102/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this clause a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State by reason only that he is a Minister either for the Union or for such State."
+                "text": "Explanation.—For the purposes of this clause a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State by reason only that he is a Minister either for the Union or for such State.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -7527,17 +7541,20 @@
                   {
                     "id": "art/112/cl/3/scl/d/item/i",
                     "label": "(i)",
-                    "text": "(i) the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court;"
+                    "text": "(i) the salaries, allowances and pensions payable to or in respect of Judges of the Supreme Court;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/112/cl/3/scl/d/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the pensions payable to or in respect of Judges of the Federal Court;"
+                    "text": "(ii) the pensions payable to or in respect of Judges of the Federal Court;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/112/cl/3/scl/d/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the pensions payable to or in respect of Judges of any High Court which exercises jurisdiction in relation to any area included in the territory of India or which at any time before the commencement of this Constitution exercised jurisdiction in relation to any area included in a Governor's Province of the Dominion of India;"
+                    "text": "(iii) the pensions payable to or in respect of Judges of any High Court which exercises jurisdiction in relation to any area included in the territory of India or which at any time before the commencement of this Constitution exercised jurisdiction in relation to any area included in a Governor's Province of the Dominion of India;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -8162,7 +8179,8 @@
               {
                 "id": "art/123/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—Where the Houses of Parliament are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause."
+                "text": "Explanation.—Where the Houses of Parliament are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -8296,12 +8314,14 @@
               {
                 "id": "art/124/cl/3/expl/1",
                 "label": "Explanation I",
-                "text": "Explanation I.—In this clause \"High Court'' means a High Court which exercises, or which at any time before the commencement of this Constitution exercised, jurisdiction in any part of the territory of India."
+                "text": "Explanation I.—In this clause \"High Court'' means a High Court which exercises, or which at any time before the commencement of this Constitution exercised, jurisdiction in any part of the territory of India.",
+                "status": "inForce"
               },
               {
                 "id": "art/124/cl/3/expl/2",
                 "label": "Explanation II",
-                "text": "Explanation II.—In computing for the purpose of this clause the period during which a person has been an advocate, any period during which a person has held judicial office not inferior to that of a district judge after he became an advocate shall be included."
+                "text": "Explanation II.—In computing for the purpose of this clause the period during which a person has been an advocate, any period during which a person has held judicial office not inferior to that of a district judge after he became an advocate shall be included.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -8837,7 +8857,8 @@
               {
                 "id": "art/132/cl/3/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this article, the expression “final order” includes an order deciding an issue which, if decided in favour of the appellant, would be sufficient for the final disposal of the case."
+                "text": "Explanation.—For the purposes of this article, the expression “final order” includes an order deciding an issue which, if decided in favour of the appellant, would be sufficient for the final disposal of the case.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -9629,7 +9650,8 @@
                   {
                     "id": "art/145/cl/1/scl/i/item/i",
                     "label": "(i)",
-                    "text": "(i) rules providing for the summary determination of any appeal which appears to the Court to be frivolous or vexatious or brought for the purpose of delay;"
+                    "text": "(i) rules providing for the summary determination of any appeal which appears to the Court to be frivolous or vexatious or brought for the purpose of delay;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -11095,7 +11117,8 @@
               {
                 "id": "art/170/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this clause, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:"
+                "text": "Explanation.—In this clause, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -11109,12 +11132,14 @@
               {
                 "id": "art/170/cl/3/item/i",
                 "label": "(i)",
-                "text": "(i) the total number of seats in the Legislative Assembly of each State as readjusted on the basis of the 1971 census; and"
+                "text": "(i) the total number of seats in the Legislative Assembly of each State as readjusted on the basis of the 1971 census; and",
+                "status": "inForce"
               },
               {
                 "id": "art/170/cl/3/item/ii",
                 "label": "(ii)",
-                "text": "(ii) the division of such State into territorial constituencies as may be readjusted on the basis of the 2001 census, under this clause."
+                "text": "(ii) the division of such State into territorial constituencies as may be readjusted on the basis of the 2001 census, under this clause.",
+                "status": "inForce"
               }
             ],
             "provisos": [
@@ -12353,7 +12378,8 @@
               {
                 "id": "art/191/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this clause, a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State specified in the First Schedule by reason only that he is a Minister either for the Union or for such State."
+                "text": "Explanation.—For the purposes of this clause, a person shall not be deemed to hold an office of profit under the Government of India or the Government of any State specified in the First Schedule by reason only that he is a Minister either for the Union or for such State.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -13777,7 +13803,8 @@
               {
                 "id": "art/213/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—Where the Houses of the Legislature of a State having a Legislative Council are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause."
+                "text": "Explanation.—Where the Houses of the Legislature of a State having a Legislative Council are summoned to reassemble on different dates, the period of six weeks shall be reckoned from the later of those dates for the purposes of this clause.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -14003,7 +14030,8 @@
               {
                 "id": "art/217/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this clause— (a) in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law; (aa) in computing the period during which a person has been an advocate of a High Court, there shall be included any period during which the person has held judicial office or the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law after he became an advocate; (b) in computing the period during which a person has held judicial office in the territory of India or been an advocate of a High Court, there shall be included any period before the commencement of this Constitution during which he has held judicial office in any area which was comprised before the fifteenth day of August, 1947, within India as defined by the Government of India Act, 1935, or has been an advocate of any High Court in any such area, as the case may be."
+                "text": "Explanation.—For the purposes of this clause— (a) in computing the period during which a person has held judicial office in the territory of India, there shall be included any period, after he has held any judicial office, during which the person has been an advocate of a High Court or has held the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law; (aa) in computing the period during which a person has been an advocate of a High Court, there shall be included any period during which the person has held judicial office or the office of a member of a tribunal or any post, under the Union or a State, requiring special knowledge of law after he became an advocate; (b) in computing the period during which a person has held judicial office in the territory of India or been an advocate of a High Court, there shall be included any period before the commencement of this Constitution during which he has held judicial office in any area which was comprised before the fifteenth day of August, 1947, within India as defined by the Government of India Act, 1935, or has been an advocate of any High Court in any such area, as the case may be.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -16485,12 +16513,14 @@
                   {
                     "id": "art/243C/cl/3/scl/d/item/i",
                     "label": "(i)",
-                    "text": "(i) a Panchayat area at the intermediate level, in Panchayat at the intermediate level;"
+                    "text": "(i) a Panchayat area at the intermediate level, in Panchayat at the intermediate level;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243C/cl/3/scl/d/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) a Panchayat area at the district level, in Panchayat at the district level."
+                    "text": "(ii) a Panchayat area at the district level, in Panchayat at the district level.",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -16921,17 +16951,20 @@
                   {
                     "id": "art/243-I/cl/1/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) the distribution between the State and the Panchayats of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Panchayats at all levels of their respective shares of such proceeds;"
+                    "text": "(i) the distribution between the State and the Panchayats of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Panchayats at all levels of their respective shares of such proceeds;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243-I/cl/1/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Panchayats;"
+                    "text": "(ii) the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Panchayats;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243-I/cl/1/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the grants-in-aid to the Panchayats from the Consolidated Fund of the State;"
+                    "text": "(iii) the grants-in-aid to the Panchayats from the Consolidated Fund of the State;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -17483,27 +17516,32 @@
                   {
                     "id": "art/243R/cl/2/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) persons having special knowledge or experience in Municipal administration;"
+                    "text": "(i) persons having special knowledge or experience in Municipal administration;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243R/cl/2/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the members of the House of the People and the members of the Legislative Assembly of the State representing constituencies which comprise wholly or partly the Municipal area;"
+                    "text": "(ii) the members of the House of the People and the members of the Legislative Assembly of the State representing constituencies which comprise wholly or partly the Municipal area;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243R/cl/2/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the members of the Council of States and the members of the Legislative Council of the State registered as electors within the Municipal area;"
+                    "text": "(iii) the members of the Council of States and the members of the Legislative Council of the State registered as electors within the Municipal area;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243R/cl/2/scl/a/item/iv",
                     "label": "(iv)",
-                    "text": "(iv) the Chairpersons of the Committees constituted under clause (5) of article 243S: Provided that the persons referred to in paragraph"
+                    "text": "(iv) the Chairpersons of the Committees constituted under clause (5) of article 243S: Provided that the persons referred to in paragraph",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243R/cl/2/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) shall not have the right to vote in the meetings of the Municipality;"
+                    "text": "(i) shall not have the right to vote in the meetings of the Municipality;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -18000,17 +18038,20 @@
                   {
                     "id": "art/243Y/cl/1/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) the distribution between the State and the Municipalities of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Municipalities at all levels of their respective shares of such proceeds;"
+                    "text": "(i) the distribution between the State and the Municipalities of the net proceeds of the taxes, duties, tolls and fees leviable by the State, which may be divided between them under this Part and the allocation between the Municipalities at all levels of their respective shares of such proceeds;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243Y/cl/1/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Municipalities;"
+                    "text": "(ii) the determination of the taxes, duties, tolls and fees which may be assigned to, or appropriated by, the Municipalities;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243Y/cl/1/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the grants-in-aid to the Municipalities from the Consolidated Fund of the State;"
+                    "text": "(iii) the grants-in-aid to the Municipalities from the Consolidated Fund of the State;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -18284,12 +18325,14 @@
                   {
                     "id": "art/243ZD/cl/3/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) matters of common interest between the Panchayats and the Municipalities including spatial planning, sharing of water and other physical and natural resources, the integrated development of infrastructure and environmental conservation;"
+                    "text": "(i) matters of common interest between the Panchayats and the Municipalities including spatial planning, sharing of water and other physical and natural resources, the integrated development of infrastructure and environmental conservation;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243ZD/cl/3/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the extent and type of available resources whether financial or otherwise;"
+                    "text": "(ii) the extent and type of available resources whether financial or otherwise;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -18416,22 +18459,26 @@
                   {
                     "id": "art/243ZE/cl/3/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) the plans prepared by the Municipalities and the Panchayats in the Metropolitan area;"
+                    "text": "(i) the plans prepared by the Municipalities and the Panchayats in the Metropolitan area;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243ZE/cl/3/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) matters of common interest between the Municipalities and the Panchayats, including coordinated spatial planning of the area, sharing of water and other physical and natural resources, the integrated development of infrastructure and environmental conservation;"
+                    "text": "(ii) matters of common interest between the Municipalities and the Panchayats, including coordinated spatial planning of the area, sharing of water and other physical and natural resources, the integrated development of infrastructure and environmental conservation;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243ZE/cl/3/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the overall objectives and priorities set by the Government of India and the Government of the State;"
+                    "text": "(iii) the overall objectives and priorities set by the Government of India and the Government of the State;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/243ZE/cl/3/scl/a/item/iv",
                     "label": "(iv)",
-                    "text": "(iv) the extent and nature of investments likely to be made in the Metropolitan area by agencies of the Government of India and of the Government of the State and other available resources whether financial or otherwise;"
+                    "text": "(iv) the extent and nature of investments likely to be made in the Metropolitan area by agencies of the Government of India and of the Government of the State and other available resources whether financial or otherwise;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -18790,27 +18837,32 @@
               {
                 "id": "art/243ZL/cl/1/item/i",
                 "label": "(i)",
-                "text": "(i) of its persistent default; or"
+                "text": "(i) of its persistent default; or",
+                "status": "inForce"
               },
               {
                 "id": "art/243ZL/cl/1/item/ii",
                 "label": "(ii)",
-                "text": "(ii) of negligence in the performance of its duties; or"
+                "text": "(ii) of negligence in the performance of its duties; or",
+                "status": "inForce"
               },
               {
                 "id": "art/243ZL/cl/1/item/iii",
                 "label": "(iii)",
-                "text": "(iii) the board has committed any act prejudicial to the interests of the co-operative society or its members; or"
+                "text": "(iii) the board has committed any act prejudicial to the interests of the co-operative society or its members; or",
+                "status": "inForce"
               },
               {
                 "id": "art/243ZL/cl/1/item/iv",
                 "label": "(iv)",
-                "text": "(iv) there is stalemate in the constitution or functions of the board; or"
+                "text": "(iv) there is stalemate in the constitution or functions of the board; or",
+                "status": "inForce"
               },
               {
                 "id": "art/243ZL/cl/1/item/v",
                 "label": "(v)",
-                "text": "(v) the authority or body as provided by the Legislature of a State, by law, under clause (2) of article 243ZK, has failed to conduct elections in accordance with the provisions of the State Act: Provided further that the board of any such co-operative society shall not be superseded or kept under suspension where there is no Government shareholding or loan or financial assistance or any guarantee by the Government: Provided also that in case of a co-operative society carrying on the business of banking, the provisions of the Banking Regulation Act, 1949 (10 of 1949) shall also apply: Provided also that in case of a co-operative society, other than a multi-State co-operative society, carrying on the business of banking, the provisions of this clause shall have the effect as if for the words “six months”, the words “one year” had been substituted."
+                "text": "(v) the authority or body as provided by the Legislature of a State, by law, under clause (2) of article 243ZK, has failed to conduct elections in accordance with the provisions of the State Act: Provided further that the board of any such co-operative society shall not be superseded or kept under suspension where there is no Government shareholding or loan or financial assistance or any guarantee by the Government: Provided also that in case of a co-operative society carrying on the business of banking, the provisions of the Banking Regulation Act, 1949 (10 of 1949) shall also apply: Provided also that in case of a co-operative society, other than a multi-State co-operative society, carrying on the business of banking, the provisions of this clause shall have the effect as if for the words “six months”, the words “one year” had been substituted.",
+                "status": "inForce"
               }
             ],
             "provisos": [
@@ -19628,7 +19680,8 @@
               {
                 "id": "art/246A/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—The provisions of this article, shall, in respect of goods and services tax referred to in clause (5) of article 279A, take effect from the date recommended by the Goods and Services Tax Council."
+                "text": "Explanation.—The provisions of this article, shall, in respect of goods and services tax referred to in clause (5) of article 279A, take effect from the date recommended by the Goods and Services Tax Council.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -20747,7 +20800,8 @@
               {
                 "id": "art/269/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this clause,— (a) the expression \"taxes on the sale or purchase of goods\" shall mean taxes on sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter-State trade or commerce; (b) the expression \"taxes on the consignment of goods\" shall mean taxes on the consignment of goods (whether the consignment is to the person making it or to any other person), where such consignment takes place in the course of inter-State trade or commerce."
+                "text": "Explanation.—For the purposes of this clause,— (a) the expression \"taxes on the sale or purchase of goods\" shall mean taxes on sale or purchase of goods other than newspapers, where such sale or purchase takes place in the course of inter-State trade or commerce; (b) the expression \"taxes on the consignment of goods\" shall mean taxes on the consignment of goods (whether the consignment is to the person making it or to any other person), where such consignment takes place in the course of inter-State trade or commerce.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -20847,7 +20901,8 @@
               {
                 "id": "art/269A/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this clause, supply of goods, or of services, or both in the course of import into the territory of India shall be deemed to be supply of goods, or of services, or both in the course of inter-State trade or commerce."
+                "text": "Explanation.—For the purposes of this clause, supply of goods, or of services, or both in the course of import into the territory of India shall be deemed to be supply of goods, or of services, or both in the course of inter-State trade or commerce.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -20975,12 +21030,14 @@
               {
                 "id": "art/270/cl/3/item/i",
                 "label": "(i)",
-                "text": "(i) until a Finance Commission has been constituted, prescribed by the President by order, and"
+                "text": "(i) until a Finance Commission has been constituted, prescribed by the President by order, and",
+                "status": "inForce"
               },
               {
                 "id": "art/270/cl/3/item/ii",
                 "label": "(ii)",
-                "text": "(ii) after a Finance Commission has been constituted, prescribed by the President by order after considering the recommendations of the Finance Commission."
+                "text": "(ii) after a Finance Commission has been constituted, prescribed by the President by order after considering the recommendations of the Finance Commission.",
+                "status": "inForce"
               }
             ],
             "provisos": [],
@@ -21264,12 +21321,14 @@
               {
                 "id": "art/275/cl/1A/item/i",
                 "label": "(i)",
-                "text": "(i) any sums payable under clause (a) of the second proviso to clause (1) shall, if the autonomous State comprises all the tribal areas referred to therein, be paid to the autonomous State, and, if the autonomous State comprises only some of those tribal areas, be apportioned between the State of Assam and the autonomous State as the President may, by order, specify;"
+                "text": "(i) any sums payable under clause (a) of the second proviso to clause (1) shall, if the autonomous State comprises all the tribal areas referred to therein, be paid to the autonomous State, and, if the autonomous State comprises only some of those tribal areas, be apportioned between the State of Assam and the autonomous State as the President may, by order, specify;",
+                "status": "inForce"
               },
               {
                 "id": "art/275/cl/1A/item/ii",
                 "label": "(ii)",
-                "text": "(ii) there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of the autonomous State sums, capital and recurring, equivalent to the costs of such schemes of development as may be undertaken by the autonomous State with the approval of the Government of India for the purpose of raising the level of administration of that State to that of the administration of the rest of the State of Assam."
+                "text": "(ii) there shall be paid out of the Consolidated Fund of India as grants-in-aid of the revenues of the autonomous State sums, capital and recurring, equivalent to the costs of such schemes of development as may be undertaken by the autonomous State with the approval of the Government of India for the purpose of raising the level of administration of that State to that of the administration of the rest of the State of Assam.",
+                "status": "inForce"
               }
             ],
             "provisos": [],
@@ -22260,7 +22319,8 @@
               {
                 "id": "art/288/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—The expression “law of a State in force” in this clause shall include a law of a State passed or made before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas."
+                "text": "Explanation.—The expression “law of a State in force” in this clause shall include a law of a State passed or made before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -24495,7 +24555,8 @@
                   {
                     "id": "art/323B/cl/2/scl/i/item/i",
                     "label": "(i)",
-                    "text": "(i) offences against laws with respect to any of the matters specified in sub-clauses (a) to (h) and fees in respect of any of those matters;"
+                    "text": "(i) offences against laws with respect to any of the matters specified in sub-clauses (a) to (h) and fees in respect of any of those matters;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -24577,7 +24638,8 @@
               {
                 "id": "art/323B/cl/4/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article, “appropriate Legislature”, in relation to any matter, means Parliament or, as the case may be, a State Legislature competent to make laws with respect to such matter in accordance with the provisions of Part XI.]"
+                "text": "Explanation.—In this article, “appropriate Legislature”, in relation to any matter, means Parliament or, as the case may be, a State Legislature competent to make laws with respect to such matter in accordance with the provisions of Part XI.]",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -25020,7 +25082,8 @@
               {
                 "id": "art/330/cl/3/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article and in article 332, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:"
+                "text": "Explanation.—In this article and in article 332, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -26834,7 +26897,8 @@
               {
                 "id": "art/342A/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of clauses (1) and (2), the expression “Central List” means the list of socially and educationally backward classes prepared and maintained by and for the Central Government."
+                "text": "Explanation.—For the purposes of clauses (1) and (2), the expression “Central List” means the list of socially and educationally backward classes prepared and maintained by and for the Central Government.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -27208,17 +27272,20 @@
                   {
                     "id": "art/348/cl/1/scl/b/item/i",
                     "label": "(i)",
-                    "text": "(i) of all Bills to be introduced or amendments thereto to be moved in either House of Parliament or in the House or either House of the Legislature of a State;"
+                    "text": "(i) of all Bills to be introduced or amendments thereto to be moved in either House of Parliament or in the House or either House of the Legislature of a State;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/348/cl/1/scl/b/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) of all Acts passed by Parliament or the Legislature of a State and of all Ordinances promulgated by the President or the Governor *** of a State; and"
+                    "text": "(ii) of all Acts passed by Parliament or the Legislature of a State and of all Ordinances promulgated by the President or the Governor *** of a State; and",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/348/cl/1/scl/b/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) of all orders, rules, regulations and bye-laws issued under this Constitution or under any law made by Parliament or the Legislature of a State, shall be in the English language."
+                    "text": "(iii) of all orders, rules, regulations and bye-laws issued under this Constitution or under any law made by Parliament or the Legislature of a State, shall be in the English language.",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -27255,7 +27322,8 @@
               {
                 "id": "art/348/cl/3/item/iii",
                 "label": "(iii)",
-                "text": "(iii) of that sub-clause, a translation of the same in the English language published under the authority of the Governor *** of the State in the Official Gazette of that State shall be deemed to be the authoritative text thereof in the English language under this article."
+                "text": "(iii) of that sub-clause, a translation of the same in the English language published under the authority of the Governor *** of the State in the Official Gazette of that State shall be deemed to be the authoritative text thereof in the English language under this article.",
+                "status": "inForce"
               }
             ],
             "provisos": [],
@@ -27459,7 +27527,8 @@
               {
                 "id": "art/352/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—A Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression or by armed rebellion may be made before the actual occurrence of war or of any such aggression or rebellion, if the President is satisfied that there is imminent danger thereof."
+                "text": "Explanation.—A Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression or by armed rebellion may be made before the actual occurrence of war or of any such aggression or rebellion, if the President is satisfied that there is imminent danger thereof.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -28461,12 +28530,14 @@
                   {
                     "id": "art/360/cl/4/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State;"
+                    "text": "(i) a provision requiring the reduction of salaries and allowances of all or any class of persons serving in connection with the affairs of a State;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/360/cl/4/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) a provision requiring all Money Bills or other Bills to which the provisions of article 207 apply to be reserved for the consideration of the President after they are passed by the Legislature of the State;"
+                    "text": "(ii) a provision requiring all Money Bills or other Bills to which the provisions of article 207 apply to be reserved for the consideration of the President after they are passed by the Legislature of the State;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -28653,7 +28724,8 @@
               {
                 "id": "art/361A/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article, “newspaper” includes a news agency report containing material for publication in a newspaper."
+                "text": "Explanation.—In this article, “newspaper” includes a news agency report containing material for publication in a newspaper.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -29787,7 +29859,7 @@
                 "label": "(a)",
                 "text": "(a) the provisions of article 238 shall not apply in relation to the State of Jammu and Kashmir;",
                 "items": [],
-                "status": "inForce"
+                "status": "ceasedToOperate"
               },
               {
                 "id": "art/370/cl/1/scl/b",
@@ -29797,22 +29869,24 @@
                   {
                     "id": "art/370/cl/1/scl/b/item/i",
                     "label": "(i)",
-                    "text": "(i) those matters in the Union List and the Concurrent List which, in consultation with the Government of the State, are declared by the President to correspond to matters specified in the Instrument of Accession governing the accession of the State to the Dominion of India as the matters with respect to which the Dominion Legislature may make laws for that State; and"
+                    "text": "(i) those matters in the Union List and the Concurrent List which, in consultation with the Government of the State, are declared by the President to correspond to matters specified in the Instrument of Accession governing the accession of the State to the Dominion of India as the matters with respect to which the Dominion Legislature may make laws for that State; and",
+                    "status": "ceasedToOperate"
                   },
                   {
                     "id": "art/370/cl/1/scl/b/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) such other matters in the said Lists as, with the concurrence of the Government of the State, the President may by order specify. Explanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja’s Proclamation dated the fifth day of March, 1948;"
+                    "text": "(ii) such other matters in the said Lists as, with the concurrence of the Government of the State, the President may by order specify. Explanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja’s Proclamation dated the fifth day of March, 1948;",
+                    "status": "ceasedToOperate"
                   }
                 ],
-                "status": "inForce"
+                "status": "ceasedToOperate"
               },
               {
                 "id": "art/370/cl/1/scl/c",
                 "label": "(c)",
                 "text": "(c) the provisions of article 1 and of this article shall apply in relation to that State;",
                 "items": [],
-                "status": "inForce"
+                "status": "ceasedToOperate"
               },
               {
                 "id": "art/370/cl/1/scl/d",
@@ -29822,10 +29896,11 @@
                   {
                     "id": "art/370/cl/1/scl/d/item/i",
                     "label": "(i)",
-                    "text": "(i) of sub-clause (b) shall be issued except in consultation with the Government of the State: Provided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government."
+                    "text": "(i) of sub-clause (b) shall be issued except in consultation with the Government of the State: Provided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government.",
+                    "status": "ceasedToOperate"
                   }
                 ],
-                "status": "inForce"
+                "status": "ceasedToOperate"
               }
             ],
             "items": [],
@@ -29834,23 +29909,24 @@
                 "id": "art/370/cl/1/proviso/1",
                 "label": "Proviso 1",
                 "text": "Provided that no such order which relates to the matters specified in the Instrument of Accession of the State referred to in paragraph (i) of sub-clause (b) shall be issued except in consultation with the Government of the State:",
-                "status": "inForce"
+                "status": "ceasedToOperate"
               },
               {
                 "id": "art/370/cl/1/proviso/2",
                 "label": "Proviso 2",
                 "text": "Provided further that no such order which relates to matters other than those referred to in the last preceding proviso shall be issued except with the concurrence of that Government.",
-                "status": "inForce"
+                "status": "ceasedToOperate"
               }
             ],
             "explanations": [
               {
                 "id": "art/370/cl/1/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja’s Proclamation dated the fifth day of March, 1948; (c) the provisions of article 1 and of this article shall apply in relation to that State; (d) such of the other provisions of this Constitution shall apply in relation to that State subject to such exceptions and modifications as the President may by order specify:"
+                "text": "Explanation.—For the purposes of this article, the Government of the State means the person for the time being recognised by the President as the Maharaja of Jammu and Kashmir acting on the advice of the Council of Ministers for the time being in office under the Maharaja’s Proclamation dated the fifth day of March, 1948; (c) the provisions of article 1 and of this article shall apply in relation to that State; (d) such of the other provisions of this Constitution shall apply in relation to that State subject to such exceptions and modifications as the President may by order specify:",
+                "status": "ceasedToOperate"
               }
             ],
-            "status": "inForce"
+            "status": "ceasedToOperate"
           },
           {
             "id": "art/370/cl/2",
@@ -29861,12 +29937,13 @@
               {
                 "id": "art/370/cl/2/item/ii",
                 "label": "(ii)",
-                "text": "(ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Assembly for such decision as it may take thereon."
+                "text": "(ii) of sub-clause (b) of clause (1) or in the second proviso to sub-clause (d) of that clause be given before the Constituent Assembly for the purpose of framing the Constitution of the State is convened, it shall be placed before such Assembly for such decision as it may take thereon.",
+                "status": "ceasedToOperate"
               }
             ],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "ceasedToOperate"
           },
           {
             "id": "art/370/cl/3",
@@ -29879,11 +29956,11 @@
                 "id": "art/370/cl/3/proviso/1",
                 "label": "Proviso 1",
                 "text": "Provided that the recommendation of the clause (2) of Legislative Assembly of the State shall be necessary before the President issues such a notification.",
-                "status": "inForce"
+                "status": "ceasedToOperate"
               }
             ],
             "explanations": [],
-            "status": "inForce"
+            "status": "ceasedToOperate"
           }
         ],
         "sub_clauses": [],
@@ -30054,22 +30131,26 @@
                   {
                     "id": "art/371A/cl/1/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) religious or social practices of the Nagas;"
+                    "text": "(i) religious or social practices of the Nagas;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) Naga customary law and procedure;"
+                    "text": "(ii) Naga customary law and procedure;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/a/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) administration of civil and criminal justice involving decisions according to Naga customary law;"
+                    "text": "(iii) administration of civil and criminal justice involving decisions according to Naga customary law;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/a/item/iv",
                     "label": "(iv)",
-                    "text": "(iv) ownership and transfer of land and its resources, shall apply to the State of Nagaland unless the Legislative Assembly of Nagaland by a resolution so decides;"
+                    "text": "(iv) ownership and transfer of land and its resources, shall apply to the State of Nagaland unless the Legislative Assembly of Nagaland by a resolution so decides;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30096,32 +30177,38 @@
                   {
                     "id": "art/371A/cl/1/scl/d/item/i",
                     "label": "(i)",
-                    "text": "(i) the composition of the regional council and the manner in which the members of the regional council shall be chosen: Provided that the Deputy Commissioner of the Tuensang district shall be the Chairman ex officio of the regional council and the Vice-Chairman of the regional council shall be elected by the members thereof from amongst themselves;"
+                    "text": "(i) the composition of the regional council and the manner in which the members of the regional council shall be chosen: Provided that the Deputy Commissioner of the Tuensang district shall be the Chairman ex officio of the regional council and the Vice-Chairman of the regional council shall be elected by the members thereof from amongst themselves;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/d/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the qualifications for being chosen as, and for being, members of the regional council;"
+                    "text": "(ii) the qualifications for being chosen as, and for being, members of the regional council;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/d/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) the term of office of, and the salaries and allowances, if any, to be paid to members of, the regional council;"
+                    "text": "(iii) the term of office of, and the salaries and allowances, if any, to be paid to members of, the regional council;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/d/item/iv",
                     "label": "(iv)",
-                    "text": "(iv) the procedure and conduct of business of the regional council;"
+                    "text": "(iv) the procedure and conduct of business of the regional council;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/d/item/v",
                     "label": "(v)",
-                    "text": "(v) the appointment of officers and staff of the regional council and their conditions of services; and"
+                    "text": "(v) the appointment of officers and staff of the regional council and their conditions of services; and",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/1/scl/d/item/vi",
                     "label": "(vi)",
-                    "text": "(vi) any other matter in respect of which it is necessary to make rules for the constitution and proper functioning of the regional council."
+                    "text": "(vi) any other matter in respect of which it is necessary to make rules for the constitution and proper functioning of the regional council.",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30192,12 +30279,14 @@
                   {
                     "id": "art/371A/cl/2/scl/e/item/i",
                     "label": "(i)",
-                    "text": "(i) one of the members representing the Tuensang district in the Legislative Assembly of Nagaland shall be appointed Minister for Tuensang affairs by the Governor on the advice of the Chief Minister and the Chief Minister in tendering his advice shall act on the recommendation of the majority of the members as aforesaid;"
+                    "text": "(i) one of the members representing the Tuensang district in the Legislative Assembly of Nagaland shall be appointed Minister for Tuensang affairs by the Governor on the advice of the Chief Minister and the Chief Minister in tendering his advice shall act on the recommendation of the majority of the members as aforesaid;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/2/scl/e/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) the Minister for Tuensang affairs shall deal with, and have direct access to the Governor on, all matters relating to the Tuensang district but he shall keep the Chief Minister informed about the same;"
+                    "text": "(ii) the Minister for Tuensang affairs shall deal with, and have direct access to the Governor on, all matters relating to the Tuensang district but he shall keep the Chief Minister informed about the same;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30231,17 +30320,20 @@
                   {
                     "id": "art/371A/cl/2/scl/i/item/i",
                     "label": "(i)",
-                    "text": "(i) clause (1) shall, in relation to the Legislative Assembly of Nagaland, have effect as if for the word “sixty”, the word “fortysix” had been substituted;"
+                    "text": "(i) clause (1) shall, in relation to the Legislative Assembly of Nagaland, have effect as if for the word “sixty”, the word “fortysix” had been substituted;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/2/scl/i/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) in the said clause, the reference to direct election from territorial constituencies in the State shall include election by the members of the regional council established under this article;"
+                    "text": "(ii) in the said clause, the reference to direct election from territorial constituencies in the State shall include election by the members of the regional council established under this article;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371A/cl/2/scl/i/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) in clauses (2) and (3), references to territorial constituencies shall mean references to territorial constituencies in the Kohima and Mokokchung districts."
+                    "text": "(iii) in clauses (2) and (3), references to territorial constituencies shall mean references to territorial constituencies in the Kohima and Mokokchung districts.",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30277,7 +30369,8 @@
               {
                 "id": "art/371A/cl/3/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article, the Kohima, Mokokchung and Tuensang districts shall have the same meanings as in the State of Nagaland Act, 1962."
+                "text": "Explanation.—In this article, the Kohima, Mokokchung and Tuensang districts shall have the same meanings as in the State of Nagaland Act, 1962.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -30390,7 +30483,8 @@
               {
                 "id": "art/371C/cl/2/expl/1",
                 "label": "Explanation",
-                "text": "Explanation.—In this article, the expression “Hill Areas” means such areas as the President may, by order, declare to be Hill areas."
+                "text": "Explanation.—In this article, the expression “Hill Areas” means such areas as the President may, by order, declare to be Hill areas.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"
@@ -30459,17 +30553,20 @@
                   {
                     "id": "art/371D/cl/2/scl/b/item/i",
                     "label": "(i)",
-                    "text": "(i) for direct recruitment to posts in any local cadre (whether organised in pursuance of an order under this article or constituted otherwise) under the State Government;"
+                    "text": "(i) for direct recruitment to posts in any local cadre (whether organised in pursuance of an order under this article or constituted otherwise) under the State Government;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371D/cl/2/scl/b/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) for direct recruitment to posts in any cadre under any local authority within the State; and"
+                    "text": "(ii) for direct recruitment to posts in any cadre under any local authority within the State; and",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371D/cl/2/scl/b/item/iii",
                     "label": "(iii)",
-                    "text": "(iii) for the purposes of admission to any University within the State or to any other educational institution which is subject to the control of the State Government;"
+                    "text": "(iii) for the purposes of admission to any University within the State or to any other educational institution which is subject to the control of the State Government;",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30482,12 +30579,14 @@
                   {
                     "id": "art/371D/cl/2/scl/c/item/i",
                     "label": "(i)",
-                    "text": "(i) in the matter of direct recruitment to posts in any such cadre referred to in sub-clause (b) as may be specified in this behalf in the order;"
+                    "text": "(i) in the matter of direct recruitment to posts in any such cadre referred to in sub-clause (b) as may be specified in this behalf in the order;",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371D/cl/2/scl/c/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) in the matter of admission to any such University or other educational institution referred to in sub-clause (b) as may be specified in this behalf in the order, to or in favour of candidates who have resided or studied for any period specified in the order in the local area in respect of such cadre, University or other educational institution, as the case may be."
+                    "text": "(ii) in the matter of admission to any such University or other educational institution referred to in sub-clause (b) as may be specified in this behalf in the order, to or in favour of candidates who have resided or studied for any period specified in the order in the local area in respect of such cadre, University or other educational institution, as the case may be.",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -30629,12 +30728,14 @@
                   {
                     "id": "art/371D/cl/9/scl/a/item/i",
                     "label": "(i)",
-                    "text": "(i) made before the 1st day of November, 1956, to any post under the Government of, or any local authority within, the State of Hyderabad as it existed before that date; or"
+                    "text": "(i) made before the 1st day of November, 1956, to any post under the Government of, or any local authority within, the State of Hyderabad as it existed before that date; or",
+                    "status": "inForce"
                   },
                   {
                     "id": "art/371D/cl/9/scl/a/item/ii",
                     "label": "(ii)",
-                    "text": "(ii) made before the commencement of the Constitution (Thirty-second Amendment) Act, 1973, to any post under the Government of, or any local or other authority within, the State of Andhra Pradesh; and"
+                    "text": "(ii) made before the commencement of the Constitution (Thirty-second Amendment) Act, 1973, to any post under the Government of, or any local or other authority within, the State of Andhra Pradesh; and",
+                    "status": "inForce"
                   }
                 ],
                 "status": "inForce"
@@ -31250,22 +31351,26 @@
               {
                 "id": "art/372/cl/3/expl/1",
                 "label": "Explanation I",
-                "text": "Explanation I.—The expression “law in force” in this article shall include a law passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas."
+                "text": "Explanation I.—The expression “law in force” in this article shall include a law passed or made by a Legislature or other competent authority in the territory of India before the commencement of this Constitution and not previously repealed, notwithstanding that it or parts of it may not be then in operation either at all or in particular areas.",
+                "status": "inForce"
               },
               {
                 "id": "art/372/cl/3/expl/2",
                 "label": "Explanation II",
-                "text": "Explanation II.—Any law passed or made by a Legislature or other competent authority in the territory of India which immediately before the commencement of this Constitution had extra-territorial effect as well as effect in the territory of India shall, subject to any such adaptations and modifications as aforesaid, continue to have such extra-territorial effect."
+                "text": "Explanation II.—Any law passed or made by a Legislature or other competent authority in the territory of India which immediately before the commencement of this Constitution had extra-territorial effect as well as effect in the territory of India shall, subject to any such adaptations and modifications as aforesaid, continue to have such extra-territorial effect.",
+                "status": "inForce"
               },
               {
                 "id": "art/372/cl/3/expl/3",
                 "label": "Explanation III",
-                "text": "Explanation III.—Nothing in this article shall be construed as continuing any temporary law in force beyond the date fixed for its expiration or the date on which it would have expired if this Constitution had not come into force."
+                "text": "Explanation III.—Nothing in this article shall be construed as continuing any temporary law in force beyond the date fixed for its expiration or the date on which it would have expired if this Constitution had not come into force.",
+                "status": "inForce"
               },
               {
                 "id": "art/372/cl/3/expl/4",
                 "label": "Explanation IV",
-                "text": "Explanation IV.—An Ordinance promulgated by the Governor of a Province under section 88 of the Government of India Act, 1935, and in force immediately before the commencement of this Constitution shall, unless withdrawn by the Governor of the corresponding State earlier, cease to operate at the expiration of six weeks from the first meeting after such commencement of the Legislative Assembly of that State functioning under clause (1) of article 382, and nothing in this article shall be construed as continuing any such Ordinance in force beyond the said period."
+                "text": "Explanation IV.—An Ordinance promulgated by the Governor of a Province under section 88 of the Government of India Act, 1935, and in force immediately before the commencement of this Constitution shall, unless withdrawn by the Governor of the corresponding State earlier, cease to operate at the expiration of six weeks from the first meeting after such commencement of the Legislative Assembly of that State functioning under clause (1) of article 382, and nothing in this article shall be construed as continuing any such Ordinance in force beyond the said period.",
+                "status": "inForce"
               }
             ],
             "status": "inForce"

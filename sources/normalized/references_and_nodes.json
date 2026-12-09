@@ -3,15 +3,15 @@
     "total_nodes": 3109,
     "total_refs": 1188,
     "refs_by_kind": {
-      "internal": 757,
+      "internal": 753,
       "selfOrRelative": 322,
       "externalStatute": 22,
-      "historical": 87
+      "historical": 91
     },
-    "candidate_faults_count": 16,
+    "candidate_faults_count": 15,
     "faults_by_kind": {
       "levelSlip": 2,
-      "inactiveRef": 13,
+      "inactiveRef": 12,
       "missingSubdivision": 1
     }
   },
@@ -36913,7 +36913,7 @@
       "parent_id": "art/370",
       "designation": "1",
       "title": "(1)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -36932,7 +36932,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "a",
       "title": "(a)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -36951,7 +36951,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "b",
       "title": "(b)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -36970,7 +36970,7 @@
       "parent_id": "art/370/cl/1/scl/b",
       "designation": "i",
       "title": "(i)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -36989,7 +36989,7 @@
       "parent_id": "art/370/cl/1/scl/b",
       "designation": "ii",
       "title": "(ii)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37008,7 +37008,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "c",
       "title": "(c)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37027,7 +37027,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "d",
       "title": "(d)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37046,7 +37046,7 @@
       "parent_id": "art/370/cl/1/scl/d",
       "designation": "i",
       "title": "(i)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37065,7 +37065,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "Proviso 1",
       "title": "Proviso 1",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37084,7 +37084,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "Proviso 2",
       "title": "Proviso 2",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37103,7 +37103,7 @@
       "parent_id": "art/370/cl/1",
       "designation": "Explanation",
       "title": "Explanation",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37122,7 +37122,7 @@
       "parent_id": "art/370",
       "designation": "2",
       "title": "(2)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37141,7 +37141,7 @@
       "parent_id": "art/370/cl/2",
       "designation": "ii",
       "title": "(ii)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37160,7 +37160,7 @@
       "parent_id": "art/370",
       "designation": "3",
       "title": "(3)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -37179,7 +37179,7 @@
       "parent_id": "art/370/cl/3",
       "designation": "Proviso 1",
       "title": "Proviso 1",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XXI",
       "provenance": {
         "page": 262,
@@ -59959,7 +59959,7 @@
       "source_provision": "app/II",
       "target_provision": "art/370/cl/1",
       "raw_text": "clause (1) of article 370",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "clause"
     },
     {
@@ -59967,7 +59967,7 @@
       "source_provision": "app/II",
       "target_provision": "art/370/cl/3",
       "raw_text": "clause (3) of article 370",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "clause"
     },
     {
@@ -59999,7 +59999,7 @@
       "source_provision": "app/III",
       "target_provision": "art/370/cl/3",
       "raw_text": "clause (3) of article 370",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "clause"
     },
     {
@@ -60007,7 +60007,7 @@
       "source_provision": "app/III",
       "target_provision": "art/370/cl/1",
       "raw_text": "clause (1) of article 370",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "clause"
     },
     {
@@ -60188,24 +60188,6 @@
         "target": "art/329A",
         "actual_status": "omitted",
         "quote": "article 329A"
-      }
-    },
-    {
-      "fault_id": "F-0010",
-      "fault_class": "reference",
-      "fault_kind": "inactiveRef",
-      "severity": "structural",
-      "primary_culprit": "art/370/cl/1",
-      "affected": [
-        "art/370/cl/1",
-        "art/238"
-      ],
-      "evidence": {
-        "kind": "inactiveTarget",
-        "source": "art/370/cl/1",
-        "target": "art/238",
-        "actual_status": "repealed",
-        "quote": "article 238"
       }
     },
     {

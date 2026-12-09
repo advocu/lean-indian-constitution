@@ -2441,7 +2441,7 @@ def constitutionIndex : IndexTree :=
                     (.node "art/366/cl/25" .inForce .clause
                       (.node "art/366/cl/24" .inForce .clause .leaf .leaf)
                       (.leaf)))))))
-          (.node "art/370/cl/1/scl/d/item/i" .inForce .item
+          (.node "art/370/cl/1/scl/d/item/i" .ceasedToOperate .item
             (.node "art/368/cl/2/proviso/1" .inForce .proviso
               (.node "art/366/cl/7" .inForce .clause
                 (.node "art/366/cl/4" .inForce .clause
@@ -2490,30 +2490,30 @@ def constitutionIndex : IndexTree :=
                     (.node "art/369/scl/b" .inForce .subClause
                       (.node "art/369/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))))
-                (.node "art/370/cl/1/scl/a" .inForce .subClause
-                  (.node "art/370/cl/1/expl/1" .inForce .explanation
-                    (.node "art/370/cl/1" .inForce .clause
+                (.node "art/370/cl/1/scl/a" .ceasedToOperate .subClause
+                  (.node "art/370/cl/1/expl/1" .ceasedToOperate .explanation
+                    (.node "art/370/cl/1" .ceasedToOperate .clause
                       (.node "art/370" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/370/cl/1/proviso/2" .inForce .proviso
-                      (.node "art/370/cl/1/proviso/1" .inForce .proviso .leaf .leaf)
+                    (.node "art/370/cl/1/proviso/2" .ceasedToOperate .proviso
+                      (.node "art/370/cl/1/proviso/1" .ceasedToOperate .proviso .leaf .leaf)
                       (.leaf)))
-                  (.node "art/370/cl/1/scl/b/item/ii" .inForce .item
-                    (.node "art/370/cl/1/scl/b/item/i" .inForce .item
-                      (.node "art/370/cl/1/scl/b" .inForce .subClause .leaf .leaf)
+                  (.node "art/370/cl/1/scl/b/item/ii" .ceasedToOperate .item
+                    (.node "art/370/cl/1/scl/b/item/i" .ceasedToOperate .item
+                      (.node "art/370/cl/1/scl/b" .ceasedToOperate .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/370/cl/1/scl/d" .inForce .subClause
-                      (.node "art/370/cl/1/scl/c" .inForce .subClause .leaf .leaf)
+                    (.node "art/370/cl/1/scl/d" .ceasedToOperate .subClause
+                      (.node "art/370/cl/1/scl/c" .ceasedToOperate .subClause .leaf .leaf)
                       (.leaf))))))
             (.node "art/371A/cl/1/scl/d/item/ii" .inForce .item
               (.node "art/371A/cl/1/proviso/1" .inForce .proviso
                 (.node "art/371-I" .inForce .article
-                  (.node "art/370/cl/3" .inForce .clause
-                    (.node "art/370/cl/2/item/ii" .inForce .item
-                      (.node "art/370/cl/2" .inForce .clause .leaf .leaf)
+                  (.node "art/370/cl/3" .ceasedToOperate .clause
+                    (.node "art/370/cl/2/item/ii" .ceasedToOperate .item
+                      (.node "art/370/cl/2" .ceasedToOperate .clause .leaf .leaf)
                       (.leaf))
                     (.node "art/371" .inForce .article
-                      (.node "art/370/cl/3/proviso/1" .inForce .proviso .leaf .leaf)
+                      (.node "art/370/cl/3/proviso/1" .ceasedToOperate .proviso .leaf .leaf)
                       (.leaf)))
                   (.node "art/371/scl/c" .inForce .subClause
                     (.node "art/371/scl/b" .inForce .subClause

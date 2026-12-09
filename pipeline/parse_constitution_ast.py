@@ -699,17 +699,26 @@ def main() -> None:
 
         # Apply subdivision-level status tags
         # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
+        # PDF p262 / printed p231, C.O. 273, w.e.f. 6-8-2019: all clauses of Art. 370 ceased to operate
+        # while art/370 itself remains inForce in its substituted form.
+        default_subdiv_status = "ceasedToOperate" if art_id == "370" else "inForce"
         for cl in subdivs["clauses"]:
             if cl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
                 cl["status"] = "judiciallyStruckDown"
             else:
-                cl["status"] = "inForce"
+                cl["status"] = default_subdiv_status
+            for it in cl.get("items", []):
+                it["status"] = default_subdiv_status
             for scl in cl["sub_clauses"]:
-                scl["status"] = "judiciallyStruckDown" if scl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+                scl["status"] = "judiciallyStruckDown" if scl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
+                for it in scl.get("items", []):
+                    it["status"] = default_subdiv_status
             for pv in cl["provisos"]:
-                pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+                pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
+            for ex in cl.get("explanations", []):
+                ex["status"] = default_subdiv_status
         for pv in subdivs["provisos"]:
-            pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+            pv["status"] = "judiciallyStruckDown" if pv["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else default_subdiv_status
 
         articles.append({
             "id": f"art/{art_id}",
