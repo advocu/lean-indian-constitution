@@ -25,6 +25,8 @@ JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
     "art/31C/proviso/1",  # Kesavananda Bharati (conclusiveness clause)
     "art/323A/cl/2/scl/d",  # L. Chandra Kumar v. Union of India (1997)
     "art/323B/cl/3/scl/d",  # L. Chandra Kumar v. Union of India (1997)
+    "art/368/cl/4",         # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
+    "art/368/cl/5",         # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
     "sch/10/para/7",        # Kihoto Hollohan v. Zachillhu (1992)
 }
 # Part IXB co-operative societies (state co-op provisions struck down in UOI v. Rajendra N. Shah, 2021)
@@ -697,7 +699,12 @@ def main() -> None:
 
         # Apply subdivision-level status tags
         for cl in subdivs["clauses"]:
-            cl["status"] = "notYetCommenced" if (art_id == "22" and cl["label"] == "(4)") else "inForce"
+            if art_id == "22" and cl["label"] == "(4)":
+                cl["status"] = "notYetCommenced"
+            elif cl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
+                cl["status"] = "judiciallyStruckDown"
+            else:
+                cl["status"] = "inForce"
             for scl in cl["sub_clauses"]:
                 scl["status"] = "judiciallyStruckDown" if scl["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
             for pv in cl["provisos"]:

@@ -65,6 +65,8 @@ KNOWN_INACTIVE_SUBDIV_TARGETS = {
     "art/31C/proviso/1": "judiciallyStruckDown",
     "art/323A/cl/2/scl/d": "judiciallyStruckDown",
     "art/323B/cl/3/scl/d": "judiciallyStruckDown",
+    "art/368/cl/4": "judiciallyStruckDown",  # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
+    "art/368/cl/5": "judiciallyStruckDown",  # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
     "sch/10/para/3": "omitted",
     "sch/10/para/7": "judiciallyStruckDown",
 }

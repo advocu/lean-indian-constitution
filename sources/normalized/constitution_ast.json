@@ -29626,7 +29626,7 @@
             "items": [],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "judiciallyStruckDown"
           },
           {
             "id": "art/368/cl/5",
@@ -29636,7 +29636,7 @@
             "items": [],
             "provisos": [],
             "explanations": [],
-            "status": "inForce"
+            "status": "judiciallyStruckDown"
           }
         ],
         "sub_clauses": [],
