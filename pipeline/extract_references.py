@@ -470,6 +470,20 @@ STABLE_FAULT_IDS = {
 }
 
 
+def _has_unlabelled_leading_sentence(article: dict, first_label: str) -> bool:
+    """Return True if the article has body text before its first labelled clause."""
+    op = article.get("operative_text", "")
+    idx = op.find(first_label)
+    if idx <= 0:
+        return False
+    prefix = op[:idx]
+    m = re.match(r"^\d+[A-Z]*\.\s*.*?—\s*(.*)$", prefix, re.DOTALL)
+    if not m:
+        return False
+    body = re.sub(r"[\s*]+", " ", m.group(1)).strip()
+    return bool(re.search(r"[A-Za-z]", body))
+
+
 def detect_structural_and_ref_faults(ast: dict, nodes: list[dict], node_map: dict[str, dict], refs: list[dict]) -> list[dict]:
     faults: list[dict] = []
     f_idx = 17
@@ -608,6 +622,8 @@ def detect_structural_and_ref_faults(ast: dict, nodes: list[dict], node_map: dic
         cls = a["subdivisions"]["clauses"]
         num_cls = sorted({int(re.match(r"^\d+", c["label"].strip("()")).group(0)) for c in cls})
         if num_cls:
+            if 1 not in num_cls and _has_unlabelled_leading_sentence(a, cls[0]["label"]):
+                num_cls = [1] + num_cls
             for k in range(1, max(num_cls)):
                 if k not in num_cls:
                     # Check if omitted marker exists in operative text (e.g. (2)* * *)

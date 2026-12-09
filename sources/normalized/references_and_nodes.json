@@ -8,12 +8,11 @@
       "externalStatute": 22,
       "historical": 91
     },
-    "candidate_faults_count": 16,
+    "candidate_faults_count": 15,
     "faults_by_kind": {
       "levelSlip": 2,
       "inactiveRef": 12,
-      "missingSubdivision": 1,
-      "designationGap": 1
+      "missingSubdivision": 1
     }
   },
   "nodes": [
@@ -75654,23 +75653,6 @@
         "target": "art/391",
         "actual_status": "omitted",
         "quote": "articles 5, 6, 7, 8, 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393"
-      }
-    },
-    {
-      "fault_id": "F-0018",
-      "fault_class": "designation",
-      "fault_kind": "designationGap",
-      "severity": "structural",
-      "primary_culprit": "art/214",
-      "affected": [
-        "art/214"
-      ],
-      "evidence": {
-        "kind": "gapDesig",
-        "parent_id": "art/214",
-        "prev_desig": "(0)",
-        "next_desig": "(2)",
-        "missing_id": "art/214/cl/1"
       }
     }
   ]
