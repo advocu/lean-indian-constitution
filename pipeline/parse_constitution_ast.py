@@ -42,7 +42,7 @@ WORDS_TO_INT = {
     "Thirty-first": 31, "Thirty-second": 32, "Thirty-third": 33, "Thirty-fourth": 34,
     "Thirty-fifth": 35, "Thirty-sixth": 36, "Thirty-seventh": 37, "Thirty-eighth": 38,
     "Thirty-ninth": 39, "Fortieth": 40, "Forty-first": 41, "Forty-second": 42,
-    "Forty-third": 43, "Forty-fourth": 44, "Forty-fifth": 45, "Forty-sixth": 46,
+    "Forty-third": 43, "Fortythird": 43, "Forty-fourth": 44, "Forty-fifth": 45, "Forty-sixth": 46,
     "Forty-seventh": 47, "Forty-eighth": 48, "Forty-ninth": 49, "Fiftieth": 50,
     "Fifty-first": 51, "Fifty-second": 52, "Fifty-third": 53, "Fifty-fourth": 54,
     "Fifty-fifth": 55, "Fifty-sixth": 56, "Fifty-seventh": 57, "Fifty-eighth": 58,
@@ -76,13 +76,15 @@ def normalize_art_id(raw_id: str) -> str:
     return mapping.get(raw_id, raw_id)
 
 
-def strip_editorial_brackets(annotated_text: str) -> str:
+def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, list[tuple[int, str]]]:
     """
     Strip footnote tags `⟪fn:...⟫` and editorial brackets `[` ... `]` introduced by
     footnote annotations while preserving non-editorial square brackets like `[Articles 1 and 4]`.
+    Also returns a list of `(char_offset_in_output, marker_str)` for each `⟪fn:...⟫` tag.
     """
     # Track bracket stack: True = editorial bracket preceded by ⟪fn:...⟫, False = literal
     out: list[str] = []
+    raw_markers: list[tuple[int, str]] = []
     stack: list[bool] = []
     i = 0
     n = len(annotated_text)
@@ -90,6 +92,7 @@ def strip_editorial_brackets(annotated_text: str) -> str:
         if annotated_text.startswith("⟪fn:", i):
             end = annotated_text.find("⟫", i)
             if end != -1:
+                raw_markers.append((len(out), annotated_text[i + 4 : end]))
                 # Check if immediately followed by '['
                 j = end + 1
                 if j < n and annotated_text[j] == "[":
@@ -112,11 +115,69 @@ def strip_editorial_brackets(annotated_text: str) -> str:
         else:
             out.append(ch)
         i += 1
-    txt = "".join(out)
-    # Clean residual omission stars "***" -> "..."? No, keep *** only where omitted words exist, normalize spaces
-    txt = re.sub(r"[ \t]+", " ", txt)
-    txt = re.sub(r" *\n *", "\n", txt)
-    return txt.strip()
+
+    # Collapse [ \t]+ to " " and " *\n *" to "\n", remapping marker offsets
+    markers_by_idx: dict[int, list[str]] = {}
+    for pos, mk in raw_markers:
+        markers_by_idx.setdefault(pos, []).append(mk)
+
+    collapsed: list[str] = []
+    pos_map: dict[int, int] = {}
+    idx = 0
+    m = len(out)
+    while idx < m:
+        ch = out[idx]
+        if ch in (" ", "\t"):
+            # Look ahead to see if this space run precedes '\n'
+            j = idx
+            while j < m and out[j] in (" ", "\t"):
+                j += 1
+            if j < m and out[j] == "\n":
+                for k in range(idx, j):
+                    pos_map[k] = len(collapsed)
+                idx = j
+                continue
+            # Otherwise collapse run to single ' '
+            pos_map[idx] = len(collapsed)
+            collapsed.append(" ")
+            for k in range(idx + 1, j):
+                pos_map[k] = len(collapsed)
+            idx = j
+        elif ch == "\n":
+            pos_map[idx] = len(collapsed)
+            collapsed.append("\n")
+            idx += 1
+            while idx < m and out[idx] in (" ", "\t"):
+                pos_map[idx] = len(collapsed)
+                idx += 1
+        else:
+            pos_map[idx] = len(collapsed)
+            collapsed.append(ch)
+            idx += 1
+    pos_map[m] = len(collapsed)
+
+    s = "".join(collapsed)
+    ltrim = len(s) - len(s.lstrip())
+    rtrim = len(s.rstrip())
+    txt = s.strip()
+
+    mapped_markers: list[tuple[int, str]] = []
+    for pos, mk in raw_markers:
+        cpos = pos_map[pos]
+        final_pos = max(0, min(len(txt), cpos - ltrim))
+        if rtrim < cpos:
+            final_pos = len(txt)
+        mapped_markers.append((final_pos, mk))
+
+    return txt, mapped_markers
+
+
+def strip_editorial_brackets(annotated_text: str) -> str:
+    """
+    Strip footnote tags `⟪fn:...⟫` and editorial brackets `[` ... `]` introduced by
+    footnote annotations while preserving non-editorial square brackets like `[Articles 1 and 4]`.
+    """
+    return strip_editorial_brackets_with_markers(annotated_text)[0]
 
 
 def join_wrapped_lines(lines: list[str]) -> str:
@@ -195,12 +256,14 @@ def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
     }
 
 
-def parse_subdivisions(art_id: str, body_text: str) -> dict:
+def parse_subdivisions(art_id: str, body_text: str, base_offset: int = 0) -> dict:
     """
     Parse an Article's operative text (after marginal heading) into clauses, sub-clauses,
     items, provisos, and explanations.
     """
     # Strip leading "—"
+    stripped_left = body_text.lstrip("—–- ").lstrip()
+    text_offset = base_offset + (len(body_text) - len(stripped_left))
     text = body_text.lstrip("—–- ").strip()
     clauses: list[dict] = []
     sub_clauses: list[dict] = []
@@ -233,7 +296,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             valid_cl.append(m)
             last_num = c_num
 
-    def extract_sub_units(parent_id: str, seg_text: str) -> tuple[list[dict], list[dict], list[dict]]:
+    def extract_sub_units(parent_id: str, seg_text: str, seg_offset: int = 0) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
         scls: list[dict] = []
         provs: list[dict] = []
         expls: list[dict] = []
@@ -264,6 +327,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
         for ci, (off, kind, obj) in enumerate(cuts):
             end_off = cuts[ci + 1][0] if ci + 1 < len(cuts) else len(seg_text)
             obj["text"] = seg_text[off:end_off].strip()
+            obj["_span"] = (seg_offset + off, seg_offset + end_off)
             del obj["start_offset"]
 
         # Extract sub-clauses (a), (aa), (b), ...
@@ -301,6 +365,7 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
                     "id": f"{parent_id}/item/{im.group(1)}",
                     "label": f"({im.group(1)})",
                     "text": seg_text[i_start:i_end].strip(),
+                    "_span": (seg_offset + i_start, seg_offset + i_end),
                 })
 
         for si, sm in enumerate(valid_scl):
@@ -311,7 +376,9 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
                 s_end = min(valid_scl[si + 1].start(), next_expl)
             else:
                 s_end = cuts[0][0] if cuts and cuts[0][0] > s_start else len(seg_text)
-            s_text = seg_text[s_start:s_end].strip()
+            s_raw = seg_text[s_start:s_end]
+            s_text = s_raw.strip()
+            s_text_offset = seg_offset + s_start + (len(s_raw) - len(s_raw.lstrip()))
             scl_id = f"{parent_id}/scl/{lbl}"
             # Items (i), (ii), ... inside sub-clause
             items: list[dict] = []
@@ -323,11 +390,13 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
                     "id": f"{scl_id}/item/{im.group(1)}",
                     "label": f"({im.group(1)})",
                     "text": s_text[i_start:i_end].strip(),
+                    "_span": (s_text_offset + i_start, s_text_offset + i_end),
                 })
             scls.append({
                 "id": scl_id,
                 "label": f"({lbl})",
                 "text": s_text,
+                "_span": (seg_offset + s_start, seg_offset + s_end),
                 "items": items,
             })
 
@@ -339,20 +408,23 @@ def parse_subdivisions(art_id: str, body_text: str) -> dict:
             cl_label = cm.group(1)
             c_start = cm.start()
             c_end = valid_cl[ci + 1].start() if ci + 1 < len(valid_cl) else len(text)
-            c_text = text[c_start:c_end].strip()
+            c_raw = text[c_start:c_end]
+            c_text = c_raw.strip()
+            c_text_offset = text_offset + c_start + (len(c_raw) - len(c_raw.lstrip()))
             cl_id = f"art/{art_id}/cl/{cl_label}"
-            scls, provs, expls, r_items = extract_sub_units(cl_id, c_text)
+            scls, provs, expls, r_items = extract_sub_units(cl_id, c_text, c_text_offset)
             clauses.append({
                 "id": cl_id,
                 "label": f"({cl_label})",
                 "text": c_text,
+                "_span": (text_offset + c_start, text_offset + c_end),
                 "sub_clauses": scls,
                 "items": r_items,
                 "provisos": provs,
                 "explanations": expls,
             })
     else:
-        scls, provs, expls, r_items = extract_sub_units(f"art/{art_id}", text)
+        scls, provs, expls, r_items = extract_sub_units(f"art/{art_id}", text, text_offset)
         sub_clauses.extend(scls)
         root_items_all.extend(r_items)
         provisos.extend(provs)
@@ -432,8 +504,9 @@ def parse_schedule(
     page_fn_map: dict[int, dict[str, dict]] | None = None,
 ) -> dict:
     """Parse an individual Schedule into header citations, sub-units/entries, and full text."""
-    clean_lines = [l["clean"] for l in lines if l["clean"].strip()]
-    annot_lines = [l["annotated"] for l in lines if l["annotated"].strip()]
+    nonempty_lines = [l for l in lines if l["clean"].strip()]
+    clean_lines = [l["clean"] for l in nonempty_lines]
+    annot_lines = [l["annotated"] for l in nonempty_lines]
     raw_clean_text = join_wrapped_lines(clean_lines)
     annot_text = join_wrapped_lines(annot_lines)
     operative_text = strip_editorial_brackets(annot_text)
@@ -447,16 +520,21 @@ def parse_schedule(
     enabling_raw = enabling_match.group(1).strip() if enabling_match else ""
 
     units: list[dict] = []
+    line_owner: list[dict | None] = [None] * len(nonempty_lines)
+    section_footnotes: dict[str, list[dict]] = {}
     if sch_num == 1:
         # States & Union Territories
         sec = "states"
+        cur_unit = None
         for i, l in enumerate(clean_lines):
             s = l.strip()
             if s.startswith("I. THE STATES"):
                 sec = "states"
+                cur_unit = None
                 continue
             if s.startswith("II. THE UNION TERRITORIES"):
                 sec = "uts"
+                cur_unit = None
                 continue
             m2 = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
             if m2 and int(m2.group(1)) <= 35:
@@ -466,43 +544,56 @@ def parse_schedule(
                     # Check if omitted (e.g. 5. ***)
                     ctx = " ".join(clean_lines[i : i + 3])
                     status = "omitted" if ("*" in ctx and not re.search(r"[A-Za-z]{3,}", m2.group(2))) else "inForce"
-                    units.append({"id": uid, "section": sec, "entry": eid, "status": status, "text": s})
+                    cur_unit = {"id": uid, "section": sec, "entry": eid, "status": status, "text": s}
+                    units.append(cur_unit)
+            line_owner[i] = cur_unit
     elif sch_num == 2:
         part = "A"
-        for l in clean_lines:
+        cur_unit = None
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             mp = re.match(r"^PART\s+([A-E])\b", s)
             if mp:
                 part = mp.group(1)
+                cur_unit = None
                 continue
             m = re.match(r"^(?:\[)*(\d+)\.\s*(.+)$", s)
             if m and int(m.group(1)) <= 20:
                 eid = m.group(1)
-                units.append({"id": f"sch/2/part/{part}/para/{eid}", "part": part, "para": eid, "text": s})
+                cur_unit = {"id": f"sch/2/part/{part}/para/{eid}", "part": part, "para": eid, "text": s}
+                units.append(cur_unit)
+            line_owner[i] = cur_unit
         if not any(u.get("part") == "B" for u in units):
             units.append({"id": "sch/2/part/B", "part": "B", "para": "B", "status": "omitted", "text": "PART B.—[Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.]"})
     elif sch_num == 3:
-        for l in clean_lines:
+        cur_unit = None
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             m = re.match(r"^(?:\[)*([IVX]+(?:-[A-Z])?)\s*$", s)
             if m:
-                units.append({"id": f"sch/3/form/{m.group(1)}", "form": m.group(1), "text": s})
+                cur_unit = {"id": f"sch/3/form/{m.group(1)}", "form": m.group(1), "text": s}
+                units.append(cur_unit)
+            line_owner[i] = cur_unit
     elif sch_num == 4:
-        for l in clean_lines:
+        cur_unit = None
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             m = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
             if m and int(m.group(1)) <= 40:
                 eid = m.group(1)
                 if not any(u["entry"] == eid for u in units):
-                    units.append({"id": f"sch/4/entry/{eid}", "entry": eid, "text": s})
+                    cur_unit = {"id": f"sch/4/entry/{eid}", "entry": eid, "text": s}
+                    units.append(cur_unit)
+            line_owner[i] = cur_unit
     elif sch_num in (5, 6, 10):
         part = "A"
         cur_para = None
-        for l in clean_lines:
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             mp = re.match(r"^PART\s+([A-D])\b", s)
             if mp and sch_num == 5:
                 part = mp.group(1)
+                cur_para = None
                 continue
             m = re.match(r"^(?:\[|\*)*(\d+[A-Z]*)\.\s*([^\d].*)$", s)
             if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= 25:
@@ -513,9 +604,11 @@ def parse_schedule(
                     if sch_num == 5:
                         cur_para["part"] = part
                     units.append(cur_para)
+                    line_owner[i] = cur_para
                     continue
             if cur_para is not None:
                 cur_para["text"] += " " + s
+            line_owner[i] = cur_para
         if sch_num == 10 and not any(u["id"] == "sch/10/para/3" for u in units):
             units.append({
                 "id": "sch/10/para/3",
@@ -527,7 +620,7 @@ def parse_schedule(
     elif sch_num == 7:
         cur_list = "I"
         cur_entry = None
-        for l in clean_lines:
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             if re.match(r"^List\s+I\s*[—\-]", s):
                 cur_list = "I"
@@ -549,13 +642,15 @@ def parse_schedule(
                     status = "omitted" if ("*" in s and not re.search(r"[A-Za-z]{3,}", m.group(2))) else "inForce"
                     cur_entry = {"id": uid, "list": cur_list, "entry": eid, "status": status, "text": s}
                     units.append(cur_entry)
+                    line_owner[i] = cur_entry
                     continue
             if cur_entry is not None:
                 cur_entry["text"] += " " + s
+            line_owner[i] = cur_entry
     elif sch_num in (8, 9, 11, 12):
         cur_entry = None
         max_n = {8: 25, 9: 300, 11: 32, 12: 20}[sch_num]
-        for l in clean_lines:
+        for i, l in enumerate(clean_lines):
             s = l.strip()
             m = re.match(r"^(?:\[)*(\d+[A-Z]*)(?:\.\s*|\*)(.*)$", s) if sch_num == 9 else re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
             if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= max_n:
@@ -565,9 +660,31 @@ def parse_schedule(
                     status = "omitted" if ("*" in s and not re.search(r"[A-Za-z]{3,}", m.group(2))) else "inForce"
                     cur_entry = {"id": uid, "entry": eid, "status": status, "text": s}
                     units.append(cur_entry)
+                    line_owner[i] = cur_entry
                     continue
             if cur_entry is not None:
                 cur_entry["text"] += " " + s
+            line_owner[i] = cur_entry
+
+    # Attach footnotes by line/unit ownership
+    own_footnotes: list[dict] = []
+    for u in units:
+        u["footnotes"] = []
+    if page_fn_map:
+        for i, l_obj in enumerate(nonempty_lines):
+            pg = l_obj["page"]
+            pg_fns = page_fn_map.get(pg, {})
+            owner = line_owner[i]
+            for mm in re.finditer(r"⟪fn:([^⟫]+)⟫", l_obj["annotated"]):
+                mk = mm.group(1)
+                fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
+                if fn:
+                    if owner is not None:
+                        if fn not in owner["footnotes"]:
+                            owner["footnotes"].append(fn)
+                    else:
+                        if fn not in own_footnotes:
+                            own_footnotes.append(fn)
 
     # Clean unit texts
     for u in units:
@@ -588,6 +705,7 @@ def parse_schedule(
         "enabling_citation_raw": enabling_raw,
         "status": "inForce",
         "units": units,
+        "own_footnotes": own_footnotes,
         "operative_text": operative_text,
         "raw_clean_text": raw_clean_text,
         "annotated_text": annot_text,
@@ -702,6 +820,11 @@ def main() -> None:
             # Repealed Part VII / Art 238 tombstone
             l = art_region[line_idx]
             prov = [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]]
+            omit_prov_238 = parse_footnote_provenance(
+                "Repealed by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).",
+                "",
+                l["page"],
+            )
             articles.append({
                 "id": f"art/{art_id}",
                 "article": art_id,
@@ -716,6 +839,8 @@ def main() -> None:
                 "annotated_text": "[Part VII / Art. 238 omitted/repealed]",
                 "subdivisions": {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []},
                 "provenance": prov,
+                "own_footnotes": prov,
+                "omitting_provenance": omit_prov_238,
             })
             continue
 
@@ -733,15 +858,18 @@ def main() -> None:
 
         raw_clean = join_wrapped_lines([l["clean"] for l in slice_lines])
         annot = join_wrapped_lines([l["annotated"] for l in slice_lines])
-        operative = strip_editorial_brackets(annot)
+        operative, marker_offsets = strip_editorial_brackets_with_markers(annot)
 
         # Split marginal heading vs body (handle rare missing em-dash like 330A "People.(1)")
         body_part = operative
+        body_offset = 0
         m_head = re.match(r"^\s*\[?\d{1,3}[A-Z]*(?:-[A-Z]+)?\s*\.\s*[^—]+—(.*)$", operative)
         if not m_head:
             m_head = re.match(r"^\s*\[?\d{1,3}[A-Z]*(?:-[A-Z]+)?\s*\.\s*[^()]+\.\s*(\(1\).*)$", operative)
         if m_head:
-            body_part = m_head.group(1).strip()
+            raw_b = m_head.group(1)
+            body_part = raw_b.strip()
+            body_offset = m_head.start(1) + (len(raw_b) - len(raw_b.lstrip()))
 
         # Determine status directly from operative body text (never from TOC noise)
         if art_id == "395":
@@ -767,7 +895,67 @@ def main() -> None:
                     seen_fn.add((pg, m))
                     prov.append(page_fn_map[pg][m])
 
-        subdivs = parse_subdivisions(art_id, body_part) if status == "inForce" else {"clauses": [], "sub_clauses": [], "provisos": [], "explanations": []}
+        subdivs = parse_subdivisions(art_id, body_part, body_offset) if status == "inForce" else {"clauses": [], "sub_clauses": [], "items": [], "provisos": [], "explanations": []}
+
+        # Attach each footnote marker to the smallest node whose own span contains it
+        line_markers: list[tuple[int, str]] = []
+        for l in slice_lines:
+            pg = l["page"]
+            for mm in re.finditer(r"⟪fn:([^⟫]+)⟫", l["annotated"]):
+                line_markers.append((pg, mm.group(1)))
+
+        sub_nodes: list[dict] = []
+        for cl in subdivs["clauses"]:
+            sub_nodes.append(cl)
+            sub_nodes.extend(cl.get("items", []))
+            for scl in cl["sub_clauses"]:
+                sub_nodes.append(scl)
+                sub_nodes.extend(scl.get("items", []))
+            sub_nodes.extend(cl["provisos"])
+            sub_nodes.extend(cl.get("explanations", []))
+        sub_nodes.extend(subdivs.get("items", []))
+        for scl in subdivs["sub_clauses"]:
+            sub_nodes.append(scl)
+            sub_nodes.extend(scl.get("items", []))
+        sub_nodes.extend(subdivs["provisos"])
+        sub_nodes.extend(subdivs.get("explanations", []))
+
+        for sn in sub_nodes:
+            sn["footnotes"] = []
+
+        art_own_footnotes: list[dict] = []
+        if len(line_markers) == len(marker_offsets):
+            op_len = len(operative)
+            for (pos, _), (pg, mk) in zip(marker_offsets, line_markers):
+                pg_fns = page_fn_map.get(pg, {})
+                fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
+                if not fn:
+                    continue
+                best = None
+                best_len = op_len + 1
+                for sn in sub_nodes:
+                    s, e = sn["_span"]
+                    if (s <= pos < e) or (pos == op_len and e == op_len and s <= pos <= e):
+                        if (e - s) <= best_len:
+                            best = sn
+                            best_len = e - s
+                if best is not None:
+                    if fn not in best["footnotes"]:
+                        best["footnotes"].append(fn)
+                else:
+                    if fn not in art_own_footnotes:
+                        art_own_footnotes.append(fn)
+        else:
+            art_own_footnotes = list(prov)
+
+        for sn in sub_nodes:
+            sn.pop("_span", None)
+
+        omitting_prov = None
+        if status in ("omitted", "repealed"):
+            m_omit = re.search(r"((?:Omitted|Repealed)\s+by\b.*)", operative)
+            if m_omit:
+                omitting_prov = parse_footnote_provenance(m_omit.group(1), "", slice_lines[0]["page"])
 
         # Apply subdivision-level status tags
         # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
@@ -799,7 +987,7 @@ def main() -> None:
         for pv in subdivs["provisos"]:
             pv["status"] = resolve_subdiv_status(pv["id"], pv["text"])
 
-        articles.append({
+        art_obj = {
             "id": f"art/{art_id}",
             "article": art_id,
             "part": f"part/{part_id}",
@@ -814,7 +1002,11 @@ def main() -> None:
             "annotated_text": annot,
             "subdivisions": subdivs,
             "provenance": prov,
-        })
+            "own_footnotes": art_own_footnotes,
+        }
+        if omitting_prov is not None:
+            art_obj["omitting_provenance"] = omitting_prov
+        articles.append(art_obj)
 
     # Schedules region: pages 284..381
     sch_region = [l for l in all_body_lines if 284 <= l["page"] <= 381]

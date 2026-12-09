@@ -57,6 +57,8 @@ inductive OriginKind where
   | presidentialOrder
   | statutoryReorganisation
   | judicialInvalidation
+  /-- No footnote attaches to this node's own text; an ancestor's footnote may cover it. -/
+  | noOwnFootnote
   deriving Repr, DecidableEq, BEq, Hashable, Inhabited
 
 /-- Action performed on a provision by an instrument. -/

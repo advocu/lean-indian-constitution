@@ -45,14 +45,21 @@ def lean_opt_level(v: str | None) -> str:
 
 def lean_provenance(p: dict | None) -> str:
     if not p:
-        return "{ originKind := .original1950 }"
-    ok = "amendmentAct" if p.get("amendment_number") else (
-        "presidentialOrder" if p.get("action_type") == "presidential_order" else (
-            "judicialInvalidation" if p.get("action_type") == "judicially_invalidated" else "original1950"
-        )
-    )
+        return '{ originKind := .noOwnFootnote, amendmentNumber := none, year := 0, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" }'
+    ok = p.get("origin_kind")
+    if not ok:
+        if p.get("amendment_number"):
+            ok = "amendmentAct"
+        elif p.get("action_type") == "presidential_order":
+            ok = "presidentialOrder"
+        elif p.get("action_type") == "judicially_invalidated":
+            ok = "judicialInvalidation"
+        elif "reorganisation" in (p.get("raw_footnote_text") or "").lower():
+            ok = "statutoryReorganisation"
+        else:
+            ok = "original1950"
     am = f"some {p['amendment_number']}" if p.get("amendment_number") else "none"
-    yr = p.get("amendment_year") or 1950
+    yr = p["amendment_year"] if p.get("amendment_year") is not None else (0 if ok == "noOwnFootnote" else 1950)
     sec = lean_str(p.get("amending_section") or "")
     act_map = {
         "original": "original",

@@ -77,10 +77,51 @@ def norm_art(raw: str) -> str:
     return m.get(raw.strip(), raw.strip())
 
 
+AMENDMENT_ACTION_TYPES = {"inserted", "substituted", "omitted", "repealed", "renumbered"}
+
+NO_OWN_FOOTNOTE_PROV = {
+    "origin_kind": "noOwnFootnote",
+    "amendment_number": None,
+    "amendment_year": 0,
+    "amending_section": "",
+    "action_type": "original",
+    "effective_date": "",
+    "raw_footnote_text": "",
+}
+
+
+def select_provenance(
+    footnotes: list[dict],
+    *,
+    has_any_footnote_in_scope: bool,
+    omitting_prov: dict | None = None,
+) -> dict:
+    if omitting_prov is not None:
+        return omitting_prov
+    if footnotes:
+        for fn in footnotes:
+            if fn.get("action_type") in AMENDMENT_ACTION_TYPES:
+                return fn
+        return footnotes[0]
+    if not has_any_footnote_in_scope:
+        return {"origin_kind": "original1950", "year": 1950, "action_type": "original"}
+    return dict(NO_OWN_FOOTNOTE_PROV)
+
+
 def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
     nodes: list[dict] = []
 
-    def add(nid: str, level: str, parent_id: str | None, desig: str, title: str, status: str, part_id: str | None = None, prov: dict | None = None):
+    def add(
+        nid: str,
+        level: str,
+        parent_id: str | None,
+        desig: str,
+        title: str,
+        status: str,
+        part_id: str | None = None,
+        prov: dict | None = None,
+        footnotes: list[dict] | None = None,
+    ):
         node = {
             "id": nid,
             "level": level,
@@ -89,31 +130,48 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
             "title": title,
             "status": status,
             "part_id": part_id,
-            "provenance": prov or {"origin_kind": "original1950", "year": 1950, "action_type": "original"},
+            "provenance": prov or dict(NO_OWN_FOOTNOTE_PROV),
+            "footnotes": footnotes if footnotes is not None else [],
         }
         nodes.append(node)
 
     # Preamble
-    add("preamble", "preamble", None, "preamble", "Preamble", "inForce", None,
-        ast["preamble"]["provenance"][0] if ast["preamble"]["provenance"] else None)
+    pre_fns = ast["preamble"].get("provenance", [])
+    add(
+        "preamble", "preamble", None, "preamble", "Preamble", "inForce", None,
+        select_provenance(pre_fns, has_any_footnote_in_scope=bool(pre_fns)),
+        pre_fns,
+    )
 
     # Parts
     for p in ast["parts"]:
-        add(p["id"], "part", None, p["part"], f"Part {p['part']}", p["status"], p["id"],
-            p["provenance"][0] if p["provenance"] else None)
+        p_fns = p.get("provenance", [])
+        add(
+            p["id"], "part", None, p["part"], f"Part {p['part']}", p["status"], p["id"],
+            select_provenance(p_fns, has_any_footnote_in_scope=True),
+            p_fns,
+        )
 
     # Chapters
     for c in ast["chapters"]:
-        add(c["id"], "chapter", f"part/{c['part']}", c["chapter"], c["title"], "inForce", f"part/{c['part']}")
+        add(c["id"], "chapter", f"part/{c['part']}", c["chapter"], c["title"], "inForce", f"part/{c['part']}",
+            dict(NO_OWN_FOOTNOTE_PROV), [])
 
     # Articles and subdivisions
     for a in ast["articles"]:
         parent = a["chapter"] or a["part"]
-        prov = a["provenance"][0] if a["provenance"] else None
-        add(a["id"], "article", parent, a["article"], a["title"], a["status"], a["part"], prov)
+        art_has_any_fn = bool(a.get("provenance"))
+        art_fns = a.get("own_footnotes", a.get("provenance", []))
+        art_prov = select_provenance(
+            art_fns,
+            has_any_footnote_in_scope=art_has_any_fn,
+            omitting_prov=a.get("omitting_provenance"),
+        )
+        add(a["id"], "article", parent, a["article"], a["title"], a["status"], a["part"], art_prov, art_fns)
         subs = a["subdivisions"]
         for cl in subs["clauses"]:
-            cl_prov = prov
+            cl_fns = cl.get("footnotes", [])
+            cl_prov = select_provenance(cl_fns, has_any_footnote_in_scope=art_has_any_fn)
             if cl["id"] == "art/22/cl/4":
                 # PDF p43 / printed p12: original cl. (4) in force; 44th Amdt s.3 substitution date yet to be notified
                 cl_prov = {
@@ -123,38 +181,68 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                     "amending_section": "",
                     "action_type": "original",
                     "effective_date": "1950-01-26",
-                    "raw_footnote_text": prov.get("raw_footnote_text", "") if prov else "",
+                    "raw_footnote_text": cl_fns[0].get("raw_footnote_text", "") if cl_fns else "",
                 }
             cl_st = cl.get("status", a["status"])
-            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl_st, a["part"], cl_prov)
+            add(cl["id"], "clause", a["id"], cl["label"].strip("()"), cl["label"], cl_st, a["part"], cl_prov, cl_fns)
             for it in cl.get("items", []):
-                add(it["id"], "item", cl["id"], it["label"].strip("()"), it["label"], it.get("status", cl_st), a["part"], prov)
+                it_fns = it.get("footnotes", [])
+                add(it["id"], "item", cl["id"], it["label"].strip("()"), it["label"], it.get("status", cl_st), a["part"],
+                    select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
             for scl in cl["sub_clauses"]:
                 scl_st = scl.get("status", cl_st)
-                add(scl["id"], "subClause", cl["id"], scl["label"].strip("()"), scl["label"], scl_st, a["part"], prov)
+                scl_fns = scl.get("footnotes", [])
+                add(scl["id"], "subClause", cl["id"], scl["label"].strip("()"), scl["label"], scl_st, a["part"],
+                    select_provenance(scl_fns, has_any_footnote_in_scope=art_has_any_fn), scl_fns)
                 for it in scl.get("items", []):
-                    add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], it.get("status", scl_st), a["part"], prov)
+                    it_fns = it.get("footnotes", [])
+                    add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], it.get("status", scl_st), a["part"],
+                        select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
             for pv in cl["provisos"]:
-                add(pv["id"], "proviso", cl["id"], pv["label"], pv["label"], pv.get("status", cl_st), a["part"], prov)
+                pv_fns = pv.get("footnotes", [])
+                add(pv["id"], "proviso", cl["id"], pv["label"], pv["label"], pv.get("status", cl_st), a["part"],
+                    select_provenance(pv_fns, has_any_footnote_in_scope=art_has_any_fn), pv_fns)
             for ex in cl["explanations"]:
-                add(ex["id"], "explanation", cl["id"], ex["label"], ex["label"], ex.get("status", cl_st), a["part"], prov)
+                ex_fns = ex.get("footnotes", [])
+                add(ex["id"], "explanation", cl["id"], ex["label"], ex["label"], ex.get("status", cl_st), a["part"],
+                    select_provenance(ex_fns, has_any_footnote_in_scope=art_has_any_fn), ex_fns)
         for it in subs.get("items", []):
-            add(it["id"], "item", a["id"], it["label"].strip("()"), it["label"], a["status"], a["part"], prov)
+            it_fns = it.get("footnotes", [])
+            add(it["id"], "item", a["id"], it["label"].strip("()"), it["label"], a["status"], a["part"],
+                select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
         for scl in subs["sub_clauses"]:
-            add(scl["id"], "subClause", a["id"], scl["label"].strip("()"), scl["label"], scl.get("status", a["status"]), a["part"], prov)
+            scl_fns = scl.get("footnotes", [])
+            add(scl["id"], "subClause", a["id"], scl["label"].strip("()"), scl["label"], scl.get("status", a["status"]), a["part"],
+                select_provenance(scl_fns, has_any_footnote_in_scope=art_has_any_fn), scl_fns)
             for it in scl.get("items", []):
-                add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], a["status"], a["part"], prov)
+                it_fns = it.get("footnotes", [])
+                add(it["id"], "item", scl["id"], it["label"].strip("()"), it["label"], a["status"], a["part"],
+                    select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
         for pv in subs["provisos"]:
-            add(pv["id"], "proviso", a["id"], pv["label"], pv["label"], pv.get("status", a["status"]), a["part"], prov)
+            pv_fns = pv.get("footnotes", [])
+            add(pv["id"], "proviso", a["id"], pv["label"], pv["label"], pv.get("status", a["status"]), a["part"],
+                select_provenance(pv_fns, has_any_footnote_in_scope=art_has_any_fn), pv_fns)
         for ex in subs["explanations"]:
-            add(ex["id"], "explanation", a["id"], ex["label"], ex["label"], a["status"], a["part"], prov)
+            ex_fns = ex.get("footnotes", [])
+            add(ex["id"], "explanation", a["id"], ex["label"], ex["label"], a["status"], a["part"],
+                select_provenance(ex_fns, has_any_footnote_in_scope=art_has_any_fn), ex_fns)
 
     # Schedules & Units
     for s in ast["schedules"]:
-        add(s["id"], "schedule", None, str(s["schedule_number"]), s["name"], s["status"])
+        sch_has_any_fn = bool(s.get("provenance"))
+        sch_fns = s.get("own_footnotes", [])
+        add(
+            s["id"], "schedule", None, str(s["schedule_number"]), s["name"], s["status"], None,
+            select_provenance(sch_fns, has_any_footnote_in_scope=sch_has_any_fn),
+            sch_fns,
+        )
         if s["schedule_number"] == 7:
             for lst in ("I", "II", "III"):
-                add(f"sch/7/list/{lst}", "scheduleSection", "sch/7", lst, f"List {lst}", "inForce")
+                add(
+                    f"sch/7/list/{lst}", "scheduleSection", "sch/7", lst, f"List {lst}", "inForce", None,
+                    select_provenance([], has_any_footnote_in_scope=sch_has_any_fn),
+                    [],
+                )
         for u in s["units"]:
             uid = u["id"]
             if "/entry/" in uid:
@@ -177,11 +265,21 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                 lvl = "scheduleEntry"
                 parent = s["id"]
                 desig = uid.rsplit("/", 1)[-1]
-            add(uid, lvl, parent, desig, uid, u.get("status", "inForce"))
+            u_fns = u.get("footnotes", [])
+            add(
+                uid, lvl, parent, desig, uid, u.get("status", "inForce"), None,
+                select_provenance(u_fns, has_any_footnote_in_scope=sch_has_any_fn),
+                u_fns,
+            )
 
     # Appendices
     for ap in ast["appendices"]:
-        add(ap["id"], "appendix", None, ap["appendix"], ap["title"], ap["status"])
+        ap_fns = ap.get("provenance", [])
+        add(
+            ap["id"], "appendix", None, ap["appendix"], ap["title"], ap["status"], None,
+            select_provenance(ap_fns, has_any_footnote_in_scope=True),
+            ap_fns,
+        )
 
     # Deduplicate by id preserving first (track any duplicates!)
     node_map: dict[str, dict] = {}
