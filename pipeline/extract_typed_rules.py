@@ -282,6 +282,7 @@ def main() -> None:
         total_overrides += len(r["override_edges"])
 
     out = {
+        "labels": "heuristic, unchecked: actor, modality, override_edges",
         "stats": {
             "total_typed_rules": len(rules),
             "by_modality": by_mod,

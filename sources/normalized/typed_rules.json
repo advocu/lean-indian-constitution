@@ -1,4 +1,5 @@
 {
+  "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
     "total_typed_rules": 1758,
     "by_modality": {

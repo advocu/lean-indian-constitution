@@ -96,12 +96,15 @@ structure NumericParam where
 structure TypedRule where
   ruleId           : String
   sourceProvision  : ProvisionId
+  /-- Heuristic label from `pipeline/extract_typed_rules.py`; not checked against the text, and must not be relied on by any theorem without a hand check. -/
   actor            : Actor
+  /-- Heuristic label from `pipeline/extract_typed_rules.py`; not checked against the text, and must not be relied on by any theorem without a hand check. -/
   modality         : Modality
   actionSummary    : String
   condition        : Option String := none
   temporalBound    : Option String := none
   numericParams    : List NumericParam := []
+  /-- Heuristic label from `pipeline/extract_typed_rules.py`; not checked against the text, and must not be relied on by any theorem without a hand check. -/
   overrideEdges    : List OverrideEdge := []
   definitionTerm   : Option String := none
   definitionScope  : Option DefinitionScope := none

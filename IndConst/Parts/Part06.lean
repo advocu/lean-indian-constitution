@@ -530,6 +530,21 @@ def nonInternalOrFlaggedRefs : List CrossRef := [
   { refId := "art/222/cl/1::ref_1", sourceProvision := "art/222/cl/1", targetProvision := "art/124A", rawText := "article 124A, ", refKind := .internal, citedLevel := some .article }
 ]
 
+/-- the index agrees with the refs the pipeline classified valid -/
 theorem validRefs_hold : allValidRefs constitutionIndex validRefs = true := by decide
+
+def allRefs : List CrossRef := validRefs ++ nonInternalOrFlaggedRefs
+
+def failingRefIds : List String := ["art/217/cl/1::ref_2", "art/222/cl/1::ref_1"]
+
+/-- Exact list of refIds in `allRefs` that fail `isValidActiveRef constitutionIndex`. -/
+theorem refs_exceptions_exact :
+    (allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId) = failingRefIds := by
+  decide
+
+/-- Exact count of internal refs in `allRefs`. -/
+theorem internalRefs_count :
+    (allRefs.filter (fun r => r.refKind == .internal)).length = 86 := by
+  decide
 
 end IndConst.Parts.Part06

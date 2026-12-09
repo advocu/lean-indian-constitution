@@ -140,6 +140,10 @@ def render_fault(f: dict) -> str:
 
 
 def write_shard(path: Path, ns: str, mod_doc: str, nodes: list[dict], valid_refs: list[dict], extra_refs: list[dict]) -> None:
+    all_refs = valid_refs + extra_refs
+    failing_ids = [r["ref_id"] for r in extra_refs]
+    failing_ids_str = "[" + ", ".join(lean_str(rid) for rid in failing_ids) + "]"
+    internal_count = sum(1 for r in all_refs if r["ref_kind"] == "internal")
     lines = [
         f"/-",
         f"  {mod_doc}",
@@ -162,7 +166,22 @@ def write_shard(path: Path, ns: str, mod_doc: str, nodes: list[dict], valid_refs
         ",\n".join(render_ref(r) for r in extra_refs),
         f"]",
         f"",
+        f"/-- the index agrees with the refs the pipeline classified valid -/",
         f"theorem validRefs_hold : allValidRefs constitutionIndex validRefs = true := by decide",
+        f"",
+        f"def allRefs : List CrossRef := validRefs ++ nonInternalOrFlaggedRefs",
+        f"",
+        f"def failingRefIds : List String := {failing_ids_str}",
+        f"",
+        f"/-- Exact list of refIds in `allRefs` that fail `isValidActiveRef constitutionIndex`. -/",
+        f"theorem refs_exceptions_exact :",
+        f"    (allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId) = failingRefIds := by",
+        f"  decide",
+        f"",
+        f"/-- Exact count of internal refs in `allRefs`. -/",
+        f"theorem internalRefs_count :",
+        f"    (allRefs.filter (fun r => r.refKind == .internal)).length = {internal_count} := by",
+        f"  decide",
         f"",
         f"end {ns}",
         f"",
@@ -284,30 +303,17 @@ def main() -> None:
     shard_ns_list.append(("IndConst.Appendices", "appendices"))
 
     # AllValidRefs.lean
-    avr_lines = [
-        "/-",
-        "  IndConst/Proofs/AllValidRefs.lean",
-        "  Master theorem proving all classified valid cross-references across",
-        "  Preamble, all 26 Parts, all 12 Schedules, and all 3 Appendices resolve to inForce nodes.",
-        "-/",
-    ] + [f"import {imp}" for imp in imports if imp.startswith(("IndConst.Parts", "IndConst.Schedules", "IndConst.Appendices"))] + [
-        "",
-        "namespace IndConst.Proofs",
-        "",
-        "def allValidConstitutionRefs : List CrossRef :=",
-        "  " + " ++\n  ".join(f"{ns}.validRefs" for ns, _ in shard_ns_list),
-        "",
-        "theorem allValidConstitutionRefs_hold :",
-        "    allValidRefs constitutionIndex allValidConstitutionRefs = true := by",
-        "  simp only [allValidConstitutionRefs, allValidRefs, List.all_append, Bool.and_eq_true]",
-        "  refine ⟨" * (len(shard_ns_list) - 1) + f"{shard_ns_list[0][0]}.validRefs_hold",
-    ]
-    # Simpler clean proof term using List.all_append decomposition or direct conjunction
+    all_failing_ids: list[str] = []
+    for r in pre_refs + [r for part_id in PART_MODULE_NAMES for r in refs if r["source_provision"] in {n["id"] for n in nodes if n.get("part_id") == part_id}] + [r for sn in range(1, 13) for r in refs if r["source_provision"] in {n["id"] for n in nodes if n["id"] == f"sch/{sn}" or n["id"].startswith(f"sch/{sn}/")}] + ap_refs:
+        if not is_valid_active_ref(r):
+            all_failing_ids.append(r["ref_id"])
+
     avr_lines = [
         "/-",
         "  IndConst/Proofs/AllValidRefs.lean",
         "  Master kernel-checked theorem aggregating all valid cross-reference proofs",
-        "  across Preamble, all 26 Parts, all 12 Schedules, and all 3 Appendices.",
+        "  and exact failing-reference exceptions across Preamble, all 26 Parts,",
+        "  all 12 Schedules, and all 3 Appendices.",
         "-/",
     ] + [f"import {imp}" for imp in imports if imp.startswith(("IndConst.Parts", "IndConst.Schedules", "IndConst.Appendices"))] + [
         "",
@@ -318,15 +324,38 @@ def main() -> None:
         "",
         "theorem allValidConstitutionRefs_hold : allValidModulesHold = true := by",
         "  simp only [allValidModulesHold, Bool.and_eq_true]",
-        "  exact " + ", ".join(f"{ns}.validRefs_hold" for ns, _ in shard_ns_list) if False else "",
     ]
     # Construct left-nested And.intro cleanly to match Bool.and_eq_true left-associativity
     theorems_list = [f"{ns}.validRefs_hold" for ns, _ in shard_ns_list]
     and_proof = theorems_list[0]
     for th in theorems_list[1:]:
         and_proof = f"⟨{and_proof}, {th}⟩"
-    avr_lines[-1] = f"  exact {and_proof}"
+    avr_lines.append(f"  exact {and_proof}")
     avr_lines += [
+        "",
+        "def allFailingRefIds : List String := [",
+        "  " + ",\n  ".join(lean_str(rid) for rid in all_failing_ids),
+        "]",
+        "",
+        "/-- Exact list of refIds across all shards that fail `isValidActiveRef constitutionIndex`. -/",
+        "theorem allFailingRefIds_exact :",
+        "    " + " ++\n    ".join(
+            f"({ns}.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId)"
+            for ns, _ in shard_ns_list
+        ) + " = allFailingRefIds := by",
+        "  rw [",
+        "    " + ",\n    ".join(f"{ns}.refs_exceptions_exact" for ns, _ in shard_ns_list),
+        "  ]",
+        "  rfl",
+        "",
+        "/-- Total number of refs across all shards that fail `isValidActiveRef constitutionIndex`. -/",
+        f"theorem allFailingRefIds_count :",
+        "    (" + " ++\n     ".join(
+            f"({ns}.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId)"
+            for ns, _ in shard_ns_list
+        ) + f").length = {len(all_failing_ids)} := by",
+        "  rw [allFailingRefIds_exact]",
+        "  rfl",
         "",
         "end IndConst.Proofs",
         "",

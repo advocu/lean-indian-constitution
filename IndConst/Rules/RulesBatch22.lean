@@ -1,6 +1,9 @@
 /-
   IndConst/Rules/RulesBatch22.lean
   TypedRule definitions batch 22/36 (50 rules).
+  NOTE: `actor`, `modality`, and `overrideEdges` are heuristic labels from
+  pipeline/extract_typed_rules.py, not checked against the text, and must not
+  be relied on by any theorem without a hand check.
 -/
 import IndConst.Core.IndexData
 import IndConst.Core.Rules
@@ -64,6 +67,7 @@ def rules : List TypedRule := [
 def rulesValid (idx : IndexTree) (rs : List TypedRule) : Bool :=
   rs.all (fun r => idx.contains r.sourceProvision && r.verbatimQuote != "")
 
+/-- each rule's sourceProvision exists in the index and its verbatimQuote is non-empty; nothing about quote fidelity, actor or modality -/
 theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide
 
 end IndConst.Rules.RulesBatch22
