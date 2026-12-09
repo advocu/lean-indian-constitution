@@ -468,7 +468,7 @@ def parse_schedule(sch_num: int, sch_name: str, lines: list[dict], toc_summary: 
                 cur_list = "III"
                 cur_entry = None
                 continue
-            m = re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
+            m = re.match(r"^(?:\[)*(\d+[A-Z]*)(?:\.\s*|\*)(.*)$", s)
             if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= 105:
                 eid = m.group(1)
                 uid = f"sch/7/list/{cur_list}/entry/{eid}"
@@ -484,12 +484,13 @@ def parse_schedule(sch_num: int, sch_name: str, lines: list[dict], toc_summary: 
         max_n = {8: 25, 9: 300, 11: 32, 12: 20}[sch_num]
         for l in clean_lines:
             s = l.strip()
-            m = re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
+            m = re.match(r"^(?:\[)*(\d+[A-Z]*)(?:\.\s*|\*)(.*)$", s) if sch_num == 9 else re.match(r"^(?:\[)*(\d+[A-Z]*)\.\s*(.*)$", s)
             if m and int(re.match(r"^\d+", m.group(1)).group(0)) <= max_n:
                 eid = m.group(1)
                 uid = f"sch/{sch_num}/entry/{eid}"
                 if not any(u["id"] == uid for u in units):
-                    cur_entry = {"id": uid, "entry": eid, "text": s}
+                    status = "omitted" if ("*" in s and not re.search(r"[A-Za-z]{3,}", m.group(2))) else "inForce"
+                    cur_entry = {"id": uid, "entry": eid, "status": status, "text": s}
                     units.append(cur_entry)
                     continue
             if cur_entry is not None:

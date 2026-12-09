@@ -1,0 +1,103 @@
+{
+  "total_rejected": 14,
+  "candidates": [
+    {
+      "candidate_id": "REJ-001",
+      "provision": "art/53/cl/2",
+      "pass1_flag": "Textual: singular 'foregoing provision' instead of 'provisions'",
+      "pass2_refutation_reason": "Valid singular antecedent: Art. 53(2) follows immediately after single clause Art. 53(1) ('The executive power of the Union shall be vested in the President...'). Singular 'foregoing provision' accurately cites clause (1) alone, unlike Art. 334A(1).",
+      "refutation_rule": "Same-Article preceding single-clause antecedent check"
+    },
+    {
+      "candidate_id": "REJ-002",
+      "provision": "art/227/cl/2",
+      "pass1_flag": "Textual: singular 'foregoing provision'",
+      "pass2_refutation_reason": "Valid singular antecedent: Art. 227(2) ('Without prejudice to the generality of the foregoing provision...') refers solely to single clause Art. 227(1) ('Every High Court shall have superintendence...').",
+      "refutation_rule": "Same-Article preceding single-clause antecedent check"
+    },
+    {
+      "candidate_id": "REJ-003",
+      "provision": "art/395",
+      "pass1_flag": "Reference / External: 'The Indian Independence Act, 1947, and the Government of India Act, 1935 ... are hereby repealed'",
+      "pass2_refutation_reason": "Intentional ExternalStatuteRef: Art. 395 repeals pre-1950 Imperial enactments cleanly typed as ExternalStatuteRef; not an internal dangling constitutional reference.",
+      "refutation_rule": "ExternalStatuteRef boundary filter"
+    },
+    {
+      "candidate_id": "REJ-004",
+      "provision": "app/I",
+      "pass1_flag": "Reference: 'Articles 1(12) and 2 of the agreement dated the 16th day of May, 1974'",
+      "pass2_refutation_reason": "External treaty citation inside Appendix I (100th Amendment Act, 2015 Land Boundary Agreement with Bangladesh), not Constitution Art. 1(12).",
+      "refutation_rule": "ExternalStatuteRef / Treaty-Article disambiguation"
+    },
+    {
+      "candidate_id": "REJ-005",
+      "provision": "art/119",
+      "pass1_flag": "Reference: 'clause (2) of that article' flagged as missing art/119/cl/2",
+      "pass2_refutation_reason": "Relative antecedent 'that article' resolves to 'article 118' cited earlier in the same sentence ('under clause (1) of article 118 or ... under clause (2) of that article'); art/118/cl/2 exists and is inForce.",
+      "refutation_rule": "Intra-sentence relative antecedent resolution"
+    },
+    {
+      "candidate_id": "REJ-006",
+      "provision": "art/209",
+      "pass1_flag": "Reference: 'clause (2) of that article' flagged as missing art/209/cl/2",
+      "pass2_refutation_reason": "Relative antecedent 'that article' resolves to 'article 208' cited immediately prior in the same sentence; art/208/cl/2 exists and is inForce.",
+      "refutation_rule": "Intra-sentence relative antecedent resolution"
+    },
+    {
+      "candidate_id": "REJ-007",
+      "provision": "art/349",
+      "pass1_flag": "Reference: 'clause (4) of that article' flagged as missing art/349/cl/4",
+      "pass2_refutation_reason": "Relative antecedent 'that article' resolves to 'article 344' cited earlier in Art. 349 ('clause (1) of article 344 and the report of the Committee constituted under clause (4) of that article'); art/344/cl/4 exists and is inForce.",
+      "refutation_rule": "Intra-sentence relative antecedent resolution"
+    },
+    {
+      "candidate_id": "REJ-008",
+      "provision": "art/334A/cl/1",
+      "pass1_flag": "Reference: 'Part VIII' suspected to be mistyped 'Part VII' (omitted)",
+      "pass2_refutation_reason": "False alarm: Art. 334A(1) covers women's reservation in the NCT of Delhi Legislative Assembly, which is governed by Art. 239AA inside Part VIII ('The Union Territories'). 'Part VIII' is therefore legally exact.",
+      "refutation_rule": "Part/Article containment verification (Art. 239AA ∈ Part VIII)"
+    },
+    {
+      "candidate_id": "REJ-009",
+      "provision": "art/12",
+      "pass1_flag": "Semantic: 'the State' includes Parliament/Govt of India (unlike Art. 152 or First Sch.)",
+      "pass2_refutation_reason": "Intentional scoped definition: Art. 12 explicitly scopes its expanded definition ('In this Part, unless the context otherwise requires, \"the State\" includes...') to Part III (and Art. 36 adopts it for Part IV), avoiding contradiction with Part VI's federal State definition.",
+      "refutation_rule": "Part-scoped DefinitionScope check"
+    },
+    {
+      "candidate_id": "REJ-010",
+      "provision": "art/367/cl/1",
+      "pass1_flag": "Reference / External: 'General Clauses Act, 1897' cited for interpretation",
+      "pass2_refutation_reason": "Intentional ExternalStatuteRef authorized by Art. 367(1) subject to adaptations made under Art. 372.",
+      "refutation_rule": "ExternalStatuteRef & Art. 367 statutory bridge check"
+    },
+    {
+      "candidate_id": "REJ-011",
+      "provision": "art/105/cl/2",
+      "pass1_flag": "Semantic: absolute parliamentary immunity vs criminal bribery prohibition",
+      "pass2_refutation_reason": "Resolved by Supreme Court 7-judge Constitution Bench in Sita Soren v. Union of India (2024): parliamentary bribery is not protected under Art. 105(2)/194(2) speech/vote immunity; textual scope is limited to 'anything said or any vote given'.",
+      "refutation_rule": "Textual scope & Constitution Bench jurisprudence verification"
+    },
+    {
+      "candidate_id": "REJ-012",
+      "provision": "art/6/scl/a",
+      "pass1_flag": "Temporal / Defunct: cites 'Government of India Act, 1935' repealed by Art. 395",
+      "pass2_refutation_reason": "Intentional historical baseline: Art. 6 explicitly cites 'India as defined in the Government of India Act, 1935 (as originally enacted)' to fix 1947-1950 territorial boundaries for citizenship at commencement.",
+      "refutation_rule": "Historical baseline / commencement-anchor filter"
+    },
+    {
+      "candidate_id": "REJ-013",
+      "provision": "art/358/cl/1",
+      "pass1_flag": "Semantic: clash with Art. 19 Fundamental Rights",
+      "pass2_refutation_reason": "Explicit constitutional priority: Art. 358(1) begins 'While a Proclamation of Emergency declaring that the security of India or any part of the territory thereof is threatened by war or by external aggression is in operation, nothing in article 19 shall restrict...'. Conditional override, not an unconditional contradiction.",
+      "refutation_rule": "Conditional Emergency override guard check"
+    },
+    {
+      "candidate_id": "REJ-014",
+      "provision": "art/359/cl/1",
+      "pass1_flag": "Semantic: President suspending enforcement of Part III rights vs Art. 32",
+      "pass2_refutation_reason": "44th Amendment Act, 1978 expressly carved out '(except articles 20 and 21)' from Art. 359(1), establishing a well-defined conditional exception boundary.",
+      "refutation_rule": "Explicit exception guard check"
+    }
+  ]
+}

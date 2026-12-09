@@ -28,3 +28,9 @@
 - Emitted 36 sharded Lean modules (`IndConst/Rules/RulesBatch01..36.lean`) and `IndConst/Proofs/RulesCoverage.lean` proving `totalTypedRuleCount = 1764` (`by rfl`) and `allRulesValid_hold` across all 1,764 rules (`by decide`).
 - Ran `tests/audit_quotes.py` achieving **100.0% exact verbatim quote match (1,764 / 1,764, 0 placeholders, 0 Lean mismatches)**.
 - Updated `tools/build-all.sh` to strip string literals/comments before checking for `sorry`/`admit`/`axiom`; full 88-job `lake build` passed cleanly.
+
+## Phase 4 — Exhaustive Five-Class Error Sweep, Adversarial Pass 2 & Origin Attribution (2026-12-09)
+- Executed zero-sampling sweep across all 506 Articles, 12 Schedules (702 units), and 3 Appendices (`pipeline/audit_errors_pass1_pass2.py`), cross-checking high-severity defects against the 2026 Diglot Hindi-English PDF (Art. 394A).
+- Confirmed **50 faults** (15 Semantic, 14 Reference, 9 Temporal, 7 Designation, 5 Textual; 16 Substantive/Loophole, 22 Structural, 12 Slip) with 100% verbatim quote verification and full root-cause/origin/patch attribution in `dist/grokbot_bundle/faults_catalog.json` and `.csv`.
+- Falsified and archived **14 Pass 1 candidates** in `dist/grokbot_bundle/rejected_candidates_audit.json`.
+- Built the **1st–106th Amendment Hygiene Scorecard** in `dist/grokbot_bundle/amendment_hygiene_scorecard.json` (identifying the 7th Amendment Act, 1956 as introducing 12 downstream breakage/omission defects, and the 99th, 42nd, 44th, 52nd, 97th, and 106th Amendments as major hygiene culprits).
