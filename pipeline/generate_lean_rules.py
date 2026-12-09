@@ -120,9 +120,13 @@ def main() -> None:
 
     # Update IndConst.lean cleanly removing any stale RulesBatch imports
     ind_path = ROOT / "IndConst.lean"
-    existing = [l for l in ind_path.read_text().splitlines() if not l.startswith("import IndConst.Rules.") and l != "import IndConst.Proofs.RulesCoverage"]
+    lines = ind_path.read_text().splitlines()
+    is_rule_imp = lambda l: l.startswith("import IndConst.Rules.") or l == "import IndConst.Proofs.RulesCoverage"
+    insert_at = next((i for i, l in enumerate(lines) if is_rule_imp(l)), len(lines))
+    before = [l for l in lines[:insert_at] if not is_rule_imp(l)]
+    after = [l for l in lines[insert_at:] if not is_rule_imp(l)]
     needed = [f"import IndConst.Rules.{m}" for m in batch_mods] + ["import IndConst.Proofs.RulesCoverage"]
-    ind_path.write_text("\n".join(existing + needed) + "\n")
+    ind_path.write_text("\n".join(before + needed + after) + "\n")
     print(f"Generated {n_batches} rule batches ({len(rules)} TypedRules) and RulesCoverage.lean.")
 
 

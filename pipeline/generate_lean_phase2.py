@@ -355,8 +355,26 @@ def main() -> None:
     (IND_DIR / "Proofs" / "ProvedFaults.lean").write_text("\n".join(pf_lines))
     imports.append("IndConst.Proofs.ProvedFaults")
 
-    # Root IndConst.lean
-    (ROOT / "IndConst.lean").write_text("\n".join(f"import {imp}" for imp in imports) + "\n")
+    # Root IndConst.lean (preserve Rules and hand-authored imports)
+    ind_path = ROOT / "IndConst.lean"
+    phase2_lines = [f"import {imp}" for imp in imports]
+    extra_lines: list[str] = []
+    if ind_path.exists():
+        phase2_prefixes = (
+            "import IndConst.Core.",
+            "import IndConst.Parts.",
+            "import IndConst.Schedules.",
+            "import IndConst.Appendices.",
+        )
+        phase2_exact = {
+            "import IndConst.Proofs.AllValidRefs",
+            "import IndConst.Proofs.ProvedFaults",
+        }
+        extra_lines = [
+            l for l in ind_path.read_text().splitlines()
+            if l.strip() and not l.startswith(phase2_prefixes) and l not in phase2_exact
+        ]
+    ind_path.write_text("\n".join(phase2_lines + extra_lines) + "\n")
     print(f"Generated {len(shard_ns_list)} sharded modules, IndexData ({len(sorted_nodes)} nodes), AllValidRefs, and ProvedFaults ({len(faults)} faults).")
 
 
