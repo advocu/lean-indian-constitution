@@ -1,27 +1,437 @@
 {
   "summary": {
-    "closed_pdf_bracket_markers": 587,
+    "closed_pdf_bracket_markers": 588,
     "unclosed_pdf_bracket_markers": 26,
-    "located_nodes": 3031,
+    "located_nodes": 3018,
     "total_nodes": 3069,
-    "unlocated_nodes": 38,
+    "unlocated_nodes": 51,
     "unlocated_by_reason": {
+      "other": 13,
       "text not in PDF body": 3,
       "too short": 35
     },
-    "missing_violations": 0,
-    "extra_violations": 0,
-    "real_data_errors": 0,
-    "unexpected_violations": 0
+    "missing_violations": 2,
+    "extra_violations": 7,
+    "real_data_errors": 9,
+    "unexpected_violations": 0,
+    "backward_total_node_held_notes": 1941,
+    "backward_checked": 1890,
+    "backward_unchecked": 51
   },
-  "real_data_errors": [],
+  "real_data_errors": [
+    {
+      "kind": "MISSING",
+      "node_id": "art/31",
+      "page": 47,
+      "marker": "2",
+      "reason": "Sub-heading 'Right to Property' footnote (p47 fn2) at art/31 boundary not attached to art/31",
+      "pdf_context": "31compulsoryacquisitionofpropertyomittedbytheconstitutionfortyfourthamendmentact"
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "part/VI",
+      "page": 101,
+      "marker": "1",
+      "reason": "PART VI heading footnote (p101 fn1) missing from part/VI provenance",
+      "pdf_context": ""
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/304/scl/a",
+      "page": 202,
+      "marker": "1",
+      "reason": "raw_footnote_text has stray printed page number '171' appended",
+      "pdf_context": "er States [or the Union territories] any tax to which similar goods manufactured"
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/332A",
+      "page": 223,
+      "marker": "1",
+      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
+      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/332A/cl/1",
+      "page": 223,
+      "marker": "1",
+      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
+      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/332A/cl/2",
+      "page": 223,
+      "marker": "1",
+      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
+      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/332A/cl/3",
+      "page": 223,
+      "marker": "1",
+      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
+      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/366/cl/25",
+      "page": 257,
+      "marker": "4",
+      "reason": "p257 fn4 ('Cl. (29A) ins. by...') attached to art/366/cl/25 outside unit range",
+      "pdf_context": "its tax; [(29A) “tax on the sale or purchase of goods” includes— (a) a tax on th"
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/370",
+      "page": 262,
+      "marker": "1",
+      "reason": "raw_footnote_text includes separate '*' footnote ('*Now \"Governor\".')",
+      "pdf_context": "370temporaryprovisionswithrespecttothestateofjammuandkashmir1notwithstandinganyt"
+    }
+  ],
   "unexpected_violations": [],
+  "backward_unchecked_notes": [
+    {
+      "node_id": "art/123/cl/4",
+      "page": 88,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/132/cl/2",
+      "page": 93,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/166/cl/4",
+      "page": 106,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/19/cl/1/scl/f",
+      "page": 41,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/213/cl/4",
+      "page": 129,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/214/cl/2",
+      "page": 130,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/214/cl/3",
+      "page": 130,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/217/cl/2/scl/c",
+      "page": 131,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/227/cl/5",
+      "page": 137,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/231/cl/2/scl/a",
+      "page": 139,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/238",
+      "page": 142,
+      "marker": "*",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/239B/cl/4",
+      "page": 148,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/240/cl/1/scl/d",
+      "page": 148,
+      "marker": "5",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/240/cl/1/scl/f",
+      "page": 148,
+      "marker": "8",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/240/cl/1/scl/g",
+      "page": 148,
+      "marker": "9",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/286/cl/3",
+      "page": 195,
+      "marker": "6",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/360/cl/5",
+      "page": 249,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/366/cl/21",
+      "page": 256,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/366/cl/4A",
+      "page": 254,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/367/cl/4",
+      "page": 258,
+      "marker": "5",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/371/cl/1",
+      "page": 264,
+      "marker": "3",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "art/371F/scl/o",
+      "page": 274,
+      "marker": "*",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "art/372/cl/2",
+      "page": 277,
+      "marker": "*",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "art/77/cl/4",
+      "page": 66,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/10/para/3",
+      "page": 377,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/2/part/B",
+      "page": 294,
+      "marker": "4",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/6/para/1",
+      "page": 311,
+      "marker": "2",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/10",
+      "page": 326,
+      "marker": "*",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/12",
+      "page": 326,
+      "marker": "**",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/12",
+      "page": 326,
+      "marker": "***",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/14",
+      "page": 330,
+      "marker": "2",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/15",
+      "page": 331,
+      "marker": "2",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/18",
+      "page": 333,
+      "marker": "7",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/6/para/2",
+      "page": 312,
+      "marker": "2",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/2",
+      "page": 315,
+      "marker": "1",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/6/para/3",
+      "page": 315,
+      "marker": "2",
+      "reason": "no PDF marker on page"
+    },
+    {
+      "node_id": "sch/7/list/I/entry/33",
+      "page": 343,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/I/entry/92",
+      "page": 347,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/I/entry/92C",
+      "page": 347,
+      "marker": "4",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/11",
+      "page": 348,
+      "marker": "4",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/19",
+      "page": 349,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/20",
+      "page": 349,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/29",
+      "page": 350,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/36",
+      "page": 350,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/52",
+      "page": 351,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/7/list/II/entry/55",
+      "page": 351,
+      "marker": "3",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/9/entry/130",
+      "page": 365,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/9/entry/130",
+      "page": 365,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/9/entry/87",
+      "page": 363,
+      "marker": "1",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/9/entry/87",
+      "page": 363,
+      "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/9/entry/92",
+      "page": 363,
+      "marker": "2",
+      "reason": "node unlocated"
+    }
+  ],
   "unlocated": {
     "counts": {
+      "other": 13,
       "text not in PDF body": 3,
       "too short": 35
     },
     "nodes": [
+      {
+        "node_id": "art/123",
+        "reason_category": "other",
+        "alnum_len": 965,
+        "text_preview": "123. Power of President to promulgate Ordinances during recess of Parliament.—(1"
+      },
+      {
+        "node_id": "art/123/cl/1",
+        "reason_category": "other",
+        "alnum_len": 217,
+        "text_preview": "(1) If at any time, except when both Houses of Parliament are in session, the Pr"
+      },
+      {
+        "node_id": "art/123/cl/2",
+        "reason_category": "other",
+        "alnum_len": 550,
+        "text_preview": "(2) An Ordinance promulgated under this article shall have the same force and ef"
+      },
+      {
+        "node_id": "art/123/cl/2/scl/a",
+        "reason_category": "other",
+        "alnum_len": 243,
+        "text_preview": "(a) shall be laid before both Houses of Parliament and shall cease to operate at"
+      },
       {
         "node_id": "art/123/cl/4",
         "reason_category": "too short",
@@ -117,6 +527,18 @@
         "reason_category": "too short",
         "alnum_len": 1,
         "text_preview": "(3) * * * *"
+      },
+      {
+        "node_id": "art/294",
+        "reason_category": "other",
+        "alnum_len": 883,
+        "text_preview": "294. Succession to property, assets, rights, liabilities and obligations in cert"
+      },
+      {
+        "node_id": "art/294/scl/a",
+        "reason_category": "other",
+        "alnum_len": 323,
+        "text_preview": "(a) all property and assets which immediately before such commencement were vest"
       },
       {
         "node_id": "art/360/cl/5",
@@ -231,6 +653,48 @@
         "reason_category": "too short",
         "alnum_len": 2,
         "text_preview": "[55. * * * * * *]"
+      },
+      {
+        "node_id": "sch/9/entry/111",
+        "reason_category": "other",
+        "alnum_len": 100,
+        "text_preview": "111. The Maharashtra Agricultural Lands (Ceiling on Holdings) (Second Amendment)"
+      },
+      {
+        "node_id": "sch/9/entry/112",
+        "reason_category": "other",
+        "alnum_len": 92,
+        "text_preview": "112. The Maharashtra Agricultural Lands (Ceiling on Holdings) (Amendment) Act, 1"
+      },
+      {
+        "node_id": "sch/9/entry/113",
+        "reason_category": "other",
+        "alnum_len": 91,
+        "text_preview": "113. The Maharashtra Agricultural Lands (Ceiling on Holdings) (Amendment) Act, 1"
+      },
+      {
+        "node_id": "sch/9/entry/114",
+        "reason_category": "other",
+        "alnum_len": 88,
+        "text_preview": "114. The Maharashtra Agricultural Lands (Ceiling on Holdings) (Amendment) Act, 1"
+      },
+      {
+        "node_id": "sch/9/entry/115",
+        "reason_category": "other",
+        "alnum_len": 56,
+        "text_preview": "115. The Orissa Land Reforms (Amendment) Act, 1965 (Orissa Act 13 of 1965)."
+      },
+      {
+        "node_id": "sch/9/entry/116",
+        "reason_category": "other",
+        "alnum_len": 55,
+        "text_preview": "116. The Orissa Land Reforms (Amendment) Act, 1966 (Orissa Act 8 of 1967)."
+      },
+      {
+        "node_id": "sch/9/entry/117",
+        "reason_category": "other",
+        "alnum_len": 56,
+        "text_preview": "117. The Orissa Land Reforms (Amendment) Act, 1967 (Orissa Act 13 of 1967)."
       },
       {
         "node_id": "sch/9/entry/130",
