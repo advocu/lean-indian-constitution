@@ -98,7 +98,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-019 — Zombie / judicially struck-down Articles 124A-124C printed as in-force (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/124A` (Affected: `art/124A`, `art/124B`, `art/124C`, `art/124`, `art/127`, `art/128`, `art/217`, `art/222`, `art/224`, `art/224A`, `art/231`)
-- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.zombie_njac_invalidated`
+- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.njac_status_is_struckDown`
 - **Origin & Mode:** Constitution (Ninety-ninth Amendment) Act, 2014, ss. 2-10 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"124A. National Judicial Appointments Commission."`
 - **Finding & Boundary:** The entire NJAC apparatus (articles 124A, 124B, 124C and references across 8 judicial appointment articles) remains printed in the official 2026 text 11 years after being struck down as unconstitutional. Articles 124A, 124B, 124C and consequential amendments in arts. 124, 127, 128, 217, 222, 224, 224A, 231 were struck down in toto by a 5-judge Constitution Bench in SCAORA v. Union of India (2015), yet remain printed as main body text in 2026.
@@ -107,7 +107,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-020 — Zombie / struck-down judicial-review exclusion in Tribunals (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/323A/cl/2/scl/d` (Affected: `art/323A/cl/2/scl/d`, `art/323B/cl/3/scl/d`, `art/226`, `art/227`)
-- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.zombie_tribunals_invalidated`
+- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.tribunals_status_is_struckDown`
 - **Origin & Mode:** Constitution (Forty-second Amendment) Act, 1976, s. 46 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"exclude the jurisdiction of all courts, except the jurisdiction of the Supreme Court under article 136"`
 - **Finding & Boundary:** Articles 323A(2)(d) and 323B(3)(d) still purport to exclude High Court writ jurisdiction under articles 226 and 227, directly contradicting L. Chandra Kumar (1997) which held High Court judicial review is part of the Basic Structure. Only sub-clauses 323A(2)(d) and 323B(3)(d) (excluding High Court arts. 226/227 writ jurisdiction) were struck down in L. Chandra Kumar v. Union of India (1997); all other clauses of Part XIVA remain valid.
@@ -116,7 +116,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-021 — Zombie / struck-down bar of court jurisdiction in Tenth Schedule (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `sch/10/para/7` (Affected: `sch/10/para/7`, `art/136`, `art/226`, `art/227`)
-- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.zombie_sch10_para7_invalidated`
+- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.sch10_para7_status_is_struckDown`
 - **Origin & Mode:** Constitution (Fifty-second Amendment) Act, 1985, s. 6 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"no court shall have any jurisdiction in respect of any matter connected with the disqualification of a member of a House under this Schedule."`
 - **Finding & Boundary:** Tenth Schedule Paragraph 7 purports to bar all court jurisdiction (even Supreme Court and High Courts) and remains printed in the 2026 text—with an asterisk '*7.' whose explanatory footnote is omitted on p. 379. Paragraph 7 of the Tenth Schedule was struck down in Kihoto Hollohan v. Zachillhu (1992) for lacking State ratification under art. 368(2) proviso; Paragraphs 1, 2, 4, 5, 6, 8 remain valid (Para 3 omitted in 2003).

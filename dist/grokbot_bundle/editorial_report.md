@@ -52,9 +52,9 @@ Inspired by formal-verification-of-law work such as Lexifina's *lean-us-law*, th
 | Provision(s) | Struck Down By | Year | Residual Printed Text in 2026 PDF | Lean Kernel Proof |
 | :--- | :--- | :---: | :--- | :--- |
 | `art/31C` (expansion & conclusive bar) | *Kesavananda Bharati* / *Minerva Mills* | 1973 / 1980 | `"all or any of the principles laid down in Part IV"` & `"no law ... shall be called in question"` (body keeps text; footnotes 4 and 6 printed at p. 18 / PDF p. 49) | `IndConst.Proofs.art31C_struck_words_still_printed` |
-| `arts. 124A–124C` & `124, 127, 128, 217, 222, 224, 224A, 231` | *SCAORA v. Union of India* | 2015 | Complete NJAC machinery printed verbatim in operative text | `IndConst.Proofs.zombie_njac_invalidated` |
-| `art/323A(2)(d)` & `art/323B(3)(d)` | *L. Chandra Kumar v. Union of India* | 1997 | Purports to exclude High Court Arts. 226/227 writ jurisdiction | `IndConst.Proofs.zombie_tribunals_invalidated` |
-| `sch/10/para/7` | *Kihoto Hollohan v. Zachillhu* | 1992 | `"no court shall have any jurisdiction"` (marked `*7.` with empty footnote block on p. 379) | `IndConst.Proofs.zombie_sch10_para7_invalidated` |
+| `arts. 124A–124C` & `124, 127, 128, 217, 222, 224, 224A, 231` | *SCAORA v. Union of India* | 2015 | Complete NJAC machinery printed verbatim in operative text | `IndConst.Proofs.njac_status_is_struckDown` |
+| `art/323A(2)(d)` & `art/323B(3)(d)` | *L. Chandra Kumar v. Union of India* | 1997 | Purports to exclude High Court Arts. 226/227 writ jurisdiction | `IndConst.Proofs.tribunals_status_is_struckDown` |
+| `sch/10/para/7` | *Kihoto Hollohan v. Zachillhu* | 1992 | `"no court shall have any jurisdiction"` (marked `*7.` with empty footnote block on p. 379) | `IndConst.Proofs.sch10_para7_status_is_struckDown` |
 | `part/IXB` (`arts. 243ZH–243ZT` State co-ops) | *Union of India v. Rajendra N. Shah* | 2021 | State co-operative rules printed with no 2021 invalidation note | `T3 — official note or judicial record` |
 
 - **Conflicting Definitions of `"State"` (`COI-023`, `COI-024`, `T3`):** Both `art/152` and `art/308` remain `inForce` defining `"State"` as *excluding* `"the State of Jammu and Kashmir"` — the exclusion is still printed in Arts 152/308; obsolete and overridden by C.O. 273, not a contradiction (`IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force`).

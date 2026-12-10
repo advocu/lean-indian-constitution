@@ -64,18 +64,21 @@ theorem art31C_struck_words_still_printed :
       " shall be deemed to be void on the ground that it is inconsistent with, or takes away or" :=
   ⟨by decide, by decide, by rfl, by rfl, by rfl⟩
 
-theorem zombie_njac_invalidated :
+/-- Encoded status lookup for Arts. 124A–124C in `constitutionIndex`. -/
+theorem njac_status_is_struckDown :
     constitutionIndex.lookupStatus "art/124A" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/124B" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/124C" = some .judiciallyStruckDown := by
   decide
 
-theorem zombie_tribunals_invalidated :
+/-- Encoded status lookup for Arts. 323A(2)(d) and 323B(3)(d) in `constitutionIndex`. -/
+theorem tribunals_status_is_struckDown :
     constitutionIndex.lookupStatus "art/323A/cl/2/scl/d" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/323B/cl/3/scl/d" = some .judiciallyStruckDown := by
   decide
 
-theorem zombie_sch10_para7_invalidated :
+/-- Encoded status lookup for Tenth Schedule para 7 in `constitutionIndex`. -/
+theorem sch10_para7_status_is_struckDown :
     constitutionIndex.lookupStatus "sch/10/para/7" = some .judiciallyStruckDown := by
   decide
 

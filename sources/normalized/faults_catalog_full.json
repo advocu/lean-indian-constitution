@@ -441,7 +441,7 @@
     "audit_tier": "T3",
     "audit_why": "Arts 124A-124C, the judicial appointments commission, are still printed although the Court struck them down in 2015. A reader of the text alone would think a body exists that does not. The official print carries footnotes.",
     "audit_gap": "None on the fact. Printing with a footnote is the Department's practice, so 'defect' is editorial.",
-    "lean_theorem_symbol": "IndConst.Proofs.zombie_njac_invalidated",
+    "lean_theorem_symbol": "IndConst.Proofs.njac_status_is_struckDown",
     "primary_responsible_article": "art/124A",
     "affected_articles": [
       "art/124A",
@@ -474,7 +474,7 @@
     "audit_tier": "T3",
     "audit_why": "323A(2)(d) and 323B(3)(d) still let a law shut out every court except the Supreme Court, although L. Chandra Kumar protects High Court review. The official print has no footnote, so the text misleads on judicial review.",
     "audit_gap": "The official text has no footnote (I checked). I did not re-read the judgment.",
-    "lean_theorem_symbol": "IndConst.Proofs.zombie_tribunals_invalidated",
+    "lean_theorem_symbol": "IndConst.Proofs.tribunals_status_is_struckDown",
     "primary_responsible_article": "art/323A/cl/2/scl/d",
     "affected_articles": [
       "art/323A/cl/2/scl/d",
@@ -500,7 +500,7 @@
     "audit_tier": "T3",
     "audit_why": "Para 7 of the Tenth Schedule still bars courts from reviewing defection rulings, but Kihoto Hollohon held it invalid. The official print has a footnote; a reader who skips it would think Speaker rulings are beyond the courts.",
     "audit_gap": "The '*7.' footnote IS present in the Sept-2026 English edition (pdf p379), the May-2026 English copy (Kihoto Hollohon, AIR 1993 SC 412), so the catalog's 'footnote missing' line fails in both. Tier T3 unchanged.",
-    "lean_theorem_symbol": "IndConst.Proofs.zombie_sch10_para7_invalidated",
+    "lean_theorem_symbol": "IndConst.Proofs.sch10_para7_status_is_struckDown",
     "primary_responsible_article": "sch/10/para/7",
     "affected_articles": [
       "sch/10/para/7",

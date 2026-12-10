@@ -302,7 +302,7 @@ def main() -> None:
 
     add_fault(
         "COI-019", "semantic", "Zombie / judicially struck-down Articles 124A-124C printed as in-force", "Substantive / Loophole",
-        "IndConst.Proofs.zombie_njac_invalidated",
+        "IndConst.Proofs.njac_status_is_struckDown",
         "art/124A", ["art/124A", "art/124B", "art/124C", "art/124", "art/127", "art/128", "art/217", "art/222", "art/224", "art/224A", "art/231"],
         "Constitution (Ninety-ninth Amendment) Act, 2014, ss. 2-10", 99, "broken_by_judicial_invalidation",
         "Articles 124A, 124B, 124C and consequential amendments in arts. 124, 127, 128, 217, 222, 224, 224A, 231 were struck down in toto by a 5-judge Constitution Bench in SCAORA v. Union of India (2015), yet remain printed as main body text in 2026.",
@@ -314,7 +314,7 @@ def main() -> None:
 
     add_fault(
         "COI-020", "semantic", "Zombie / struck-down judicial-review exclusion in Tribunals", "Substantive / Loophole",
-        "IndConst.Proofs.zombie_tribunals_invalidated",
+        "IndConst.Proofs.tribunals_status_is_struckDown",
         "art/323A/cl/2/scl/d", ["art/323A/cl/2/scl/d", "art/323B/cl/3/scl/d", "art/226", "art/227"],
         "Constitution (Forty-second Amendment) Act, 1976, s. 46", 42, "broken_by_judicial_invalidation",
         "Only sub-clauses 323A(2)(d) and 323B(3)(d) (excluding High Court arts. 226/227 writ jurisdiction) were struck down in L. Chandra Kumar v. Union of India (1997); all other clauses of Part XIVA remain valid.",
@@ -326,7 +326,7 @@ def main() -> None:
 
     add_fault(
         "COI-021", "semantic", "Zombie / struck-down bar of court jurisdiction in Tenth Schedule", "Substantive / Loophole",
-        "IndConst.Proofs.zombie_sch10_para7_invalidated",
+        "IndConst.Proofs.sch10_para7_status_is_struckDown",
         "sch/10/para/7", ["sch/10/para/7", "art/136", "art/226", "art/227"],
         "Constitution (Fifty-second Amendment) Act, 1985, s. 6", 52, "broken_by_judicial_invalidation",
         "Paragraph 7 of the Tenth Schedule was struck down in Kihoto Hollohan v. Zachillhu (1992) for lacking State ratification under art. 368(2) proviso; Paragraphs 1, 2, 4, 5, 6, 8 remain valid (Para 3 omitted in 2003).",
