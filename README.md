@@ -69,3 +69,9 @@ MUTATION_WORKERS=2 tools/capcmd.sh /tmp/mutation.log 600 .venv/bin/python tests/
 - [`amendment_hygiene_scorecard.json`](dist/grokbot_bundle/amendment_hygiene_scorecard.json) — 1st–106th Amendment hygiene audit.
 - [`mechanical_tests.json`](dist/grokbot_bundle/mechanical_tests.json) — Complete results for all 12 mechanical verification modules.
 - [`GROKBOT_PUBLISH_MANIFEST.json`](dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json) — Deployment and route manifest.
+
+## Corpus Policy: Footnote-Only Text
+
+- **Body-printed provisions only for `ProvisionNode`s:** Structural nodes, cross-references, and typed rules are extracted only from provisions printed in the main body of the official English PDF (`sources/official/constitution_of_india_2026_en.pdf`). State-specific insertions printed solely inside editorial footnotes—specifically Sixth Schedule paragraphs `3A` and `3B` (Assam-only insertions in footnote 2 to paragraph 3, printed pp. 284–285 / physical pp. 315–316)—are omitted from `ProvisionNode`s, references, and rules (unlike body-printed paragraphs `20BA` and `20BB` on printed p. 308 / physical p. 339, which are nodes).
+- **Exception for live operative Art. 370 text (`R-1766`):** In the official PDF (printed p. 231 / physical p. 262), the operative C.O. 273 replacement text of Art. 370 is printed in the footnote (`See Appendix III`, `C.O. 273`; full declaration in Appendix III on printed p. 371 / physical p. 402). Because this is the sole live constitutional text of Art. 370, rule `R-1766` on `art/370` is retained from that footnote text.
+
