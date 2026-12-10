@@ -34,3 +34,7 @@ def test_stated_numbers():
 
 def test_bracket_footnotes():
     subprocess.run([PY, str(ROOT / "tests" / "check_bracket_footnotes.py")], check=True, cwd=ROOT)
+
+
+def test_stated_numbers_controls():
+    subprocess.run([PY, str(ROOT / "tests" / "test_stated_numbers_controls.py")], check=True, cwd=ROOT)

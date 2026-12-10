@@ -314,7 +314,7 @@ def main() -> None:
             "required": ["edition", "lean_toolchain", "structural_counts", "cross_reference_counts", "typed_rules_and_quotes", "fault_summary", "verification_gates"],
             "properties": {
                 "structural_counts": {"type": "object", "required": ["parts", "chapters", "articles", "schedules", "appendices"]},
-                "verification_gates": {"type": "object", "required": ["mutants_total", "mutants_rejected", "mutant_kill_rate_pct", "zero_sorry_zero_axiom"]},
+                "verification_gates": {"type": "object", "required": ["mutants_total", "mutants_rejected", "mutant_kill_rate_pct", "zero_sorry_no_custom_axioms"]},
             },
         },
         "faults_catalog.schema.json": {

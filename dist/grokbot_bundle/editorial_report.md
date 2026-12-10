@@ -8,7 +8,7 @@
 
 Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**705 Schedule units**), and **3 Appendices**.
 
-We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,123 canonical typed nodes** and **1,752 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **217** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders or unchecked axioms**.
+We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,123 canonical typed nodes** and **1,752 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **217** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders**—no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 160 of 217 theorems (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
 
 ### Headline Verification Metrics
 
@@ -25,9 +25,9 @@ We converted the **official English text of the Constitution of India (as on 10t
 | Audit Tier Breakdown | **1** `T1 — statement proved in Lean matches the claim` (`COI-025`), **22** `T2 — proved over the encoded data; claim rests on a reading`, **10** `T3 — official note or judicial record`, **4** `T4 — model-based reading`, **13** `Withdrawn` |
 | Severity Breakdown | **16** Substantive / Loophole, **22** Structural, **12** Slip |
 | Adversarial Pass 2 Refuted Candidates | **14** false alarms disproved and archived in `rejected_candidates_audit.json` |
-| Proof Mutation Kill Rate | **240 / 240** mutants rejected in **19.39s**; **32 / 32** controls passed; **32 / 32** neutral edits passed |
+| Proof Mutation Kill Rate | **240 / 240** mutants rejected (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s); **32 / 32** controls passed; **32 / 32** neutral edits passed |
 | Clean-Room Fault Re-Check Agreement | **15 / 15** exact match with `IndConst/Proofs/ProvedFaults.lean` |
-| Lean `theorem` Declarations | **217** under `IndConst/` (`zero_sorry_zero_axiom`: true) |
+| Lean `theorem` Declarations | **217** under `IndConst/` (`zero_sorry_no_custom_axioms`: true) |
 
 ---
 
@@ -103,7 +103,7 @@ Live Articles pointing into omitted or struck-down targets (with `COI-007`, `COI
 
 ## 4. Highlights from the 12-Module Mechanical Suite (`mechanical_tests.json`)
 
-- **Proof Mutations (M1):** **240 / 240** mutants across all 4 mutation classes rejected in **19.39s** across 16 cores; **32 / 32** controls and **32 / 32** neutral edits passed.
+- **Proof Mutations (M1):** **240 / 240** mutants across all 4 mutation classes rejected (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s); **32 / 32** controls and **32 / 32** neutral edits passed.
 - **Cross-Reference Graph & SCCs (M7):** `509` nodes, `396` edges, **17 strongly connected components** (largest SCC: **19** interconnected salary/oath/disqualification nodes linking Arts. `59, 65, 75, 97, 99, 102, 124, 125, 148, 158, 164, 186, 188, 191, 219, 221` with Schedules `2, 3, 10`). Longest non-cyclic dependency chain (**9 hops**): `art/394 -> art/366 -> art/352 -> art/102 -> art/1 -> art/13 -> art/246A -> art/246 -> art/371E`.
 - **Orphan & Dead-Letter Separation (M8):** `290` `inForce` Articles have zero incoming citations—`269` standalone substantive grants/institutions vs. `21` transitional/dead-letter provisions.
 - **Constitutional Duty Holders (M9):** Across `35` typed actors, the **President** holds the highest total rule count (**185** rules: `72` mandatory duties, `39` discretionary powers, `36` prohibitions), followed by **Parliament** (**156** rules: `38` duties, `38` powers, `29` prohibitions), **Supreme Court** (**90**), **State** (**85**), and **Governor** (**64**).
@@ -124,6 +124,6 @@ Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospe
 
 ## 6. Verification Rigor & Limitations
 
-Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **217** `theorem` declarations, zero `sorry`), **240/240 proof mutants rejected** in 19.39 seconds (`tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,437 of 1,752** strict verbatim `L0`, **307** words-in-order `L2`–`L4` [`L2`: 55, `L3`: 179, `L4`: 73], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,751** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
+Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **217** `theorem` declarations, zero `sorry`), **240/240 proof mutants rejected** (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s; `tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,437 of 1,752** strict verbatim `L0`, **307** words-in-order `L2`–`L4` [`L2`: 55, `L3`: 179, `L4`: 73], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,751** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
 
 **Limitations:** Formal verification proves consistency against the typed structural and state-machine model encoded in Lean 4—it does not adjudicate open questions of substantive constitutional interpretation (such as Basic Structure boundaries or the pending 7-judge reference on Art. 110 Money Bills), which remain the province of the Supreme Court of India and Parliament.

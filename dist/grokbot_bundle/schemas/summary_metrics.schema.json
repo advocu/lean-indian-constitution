@@ -27,7 +27,7 @@
         "mutants_total",
         "mutants_rejected",
         "mutant_kill_rate_pct",
-        "zero_sorry_zero_axiom"
+        "zero_sorry_no_custom_axioms"
       ]
     }
   }

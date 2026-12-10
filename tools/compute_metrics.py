@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """
-Compute summary metrics from committed data and Lean sources only,
+Compute summary metrics from data, Lean sources, and fresh audit/harness runs,
 and write dist/grokbot_bundle/summary_metrics.json.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
+import os
 import re
+import subprocess
+import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -15,22 +20,95 @@ ROOT = Path(__file__).resolve().parent.parent
 NORM_DIR = ROOT / "sources" / "normalized"
 DIST_DIR = ROOT / "dist" / "grokbot_bundle"
 IND_DIR = ROOT / "IndConst"
+VENV_PYTHON = ROOT / ".venv" / "bin" / "python"
 
 _THEOREM_RE = re.compile(
-    r"^\s*(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|partial)\s+)*theorem\s+"
+    r"^\s*(?:@\[[^\]]*\]\s*)*(?:(?:private|protected|noncomputable|partial)\s+)*theorem\s+([A-Za-z0-9_']+)"
 )
+_NS_RE = re.compile(r"^\s*namespace\s+([A-Za-z0-9_.']+)")
+_END_RE = re.compile(r"^\s*end\s+([A-Za-z0-9_.']+)")
 _REF_LINE_RE = re.compile(r"refKind\s*:=\s*\.([A-Za-z0-9_]+)")
 _PROVED_FAULT_RE = re.compile(r'faultId\s*:=\s*"([^"]+)".*?faultKind\s*:=\s*\.([A-Za-z0-9_]+)')
+_STANDARD_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+
+
+def collect_lean_theorems() -> list[str]:
+    """Collect fully-qualified `theorem` names across all .lean files under IndConst/."""
+    names: list[str] = []
+    for p in sorted(IND_DIR.rglob("*.lean")):
+        ns_stack: list[str] = []
+        for line in p.read_text(encoding="utf-8").splitlines():
+            ns_m = _NS_RE.match(line)
+            if ns_m:
+                ns_stack.append(ns_m.group(1))
+                continue
+            end_m = _END_RE.match(line)
+            if end_m and ns_stack and ns_stack[-1] == end_m.group(1):
+                ns_stack.pop()
+                continue
+            thm_m = _THEOREM_RE.match(line)
+            if thm_m:
+                prefix = ".".join(ns_stack)
+                full_name = f"{prefix}.{thm_m.group(1)}" if prefix else thm_m.group(1)
+                names.append(full_name)
+    return names
 
 
 def count_lean_theorems() -> int:
     """Count `theorem ` declarations across all .lean files under IndConst/."""
-    count = 0
-    for p in sorted(IND_DIR.rglob("*.lean")):
-        for line in p.read_text(encoding="utf-8").splitlines():
-            if _THEOREM_RE.match(line):
-                count += 1
-    return count
+    return len(collect_lean_theorems())
+
+
+def scan_lean_axioms(theorem_names: list[str]) -> dict:
+    """
+    Run `lake env lean` on a generated file with `#print axioms` for every theorem.
+    Returns counts of theorems using Classical.choice and any custom axioms found.
+    """
+    env = os.environ.copy()
+    env["PATH"] = f"{Path.home() / '.elan' / 'bin'}:{env.get('PATH', '')}"
+    lines = ["import IndConst", ""]
+    for name in theorem_names:
+        lines.append(f"#print axioms {name}")
+    content = "\n".join(lines) + "\n"
+
+    with tempfile.NamedTemporaryFile("w", suffix=".lean", dir=ROOT, delete=False, encoding="utf-8") as tf:
+        tf.write(content)
+        tmp_path = Path(tf.name)
+    try:
+        proc = subprocess.run(
+            ["lake", "env", "lean", str(tmp_path)],
+            cwd=ROOT,
+            env=env,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+    finally:
+        tmp_path.unlink(missing_ok=True)
+
+    output = (proc.stdout or "") + "\n" + (proc.stderr or "")
+    classical_count = 0
+    checked_count = 0
+    custom_axioms: set[str] = set()
+    for line in output.splitlines():
+        m_deps = re.match(r"^'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]", line.strip())
+        if m_deps:
+            checked_count += 1
+            axioms = [a.strip() for a in m_deps.group(2).split(",") if a.strip()]
+            if "Classical.choice" in axioms:
+                classical_count += 1
+            for ax in axioms:
+                if ax not in _STANDARD_AXIOMS:
+                    custom_axioms.add(ax)
+            continue
+        if re.match(r"^'([^']+)'\s+does not depend on any axioms", line.strip()):
+            checked_count += 1
+
+    return {
+        "theorems_using_classical_choice": classical_count,
+        "theorems_total": checked_count or len(theorem_names),
+        "custom_axioms_found": sorted(custom_axioms),
+    }
 
 
 def count_lean_valid_refs() -> tuple[int, dict[str, int]]:
@@ -79,8 +157,34 @@ def count_lean_proved_faults() -> tuple[int, dict[str, int]]:
     return total, dict(by_kind)
 
 
-def compute_metrics() -> dict:
-    """Compute all metrics from committed data and Lean sources."""
+def _python_exe() -> str:
+    return str(VENV_PYTHON) if VENV_PYTHON.exists() else sys.executable
+
+
+def rerun_audits() -> None:
+    """Re-run tests/audit_quotes.py and tests/mutation_harness.py as subprocesses."""
+    py = _python_exe()
+    print("Re-running tests/audit_quotes.py...")
+    subprocess.run([py, str(ROOT / "tests" / "audit_quotes.py")], cwd=ROOT, check=True)
+
+    env = os.environ.copy()
+    env.setdefault("MUTATION_WORKERS", "2")
+    print(f"Re-running tests/mutation_harness.py (MUTATION_WORKERS={env['MUTATION_WORKERS']})...")
+    subprocess.run([py, str(ROOT / "tests" / "mutation_harness.py")], cwd=ROOT, env=env, check=True)
+
+
+def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
+    """Compute all metrics from data, Lean sources, and audit/harness runs."""
+    if not no_rerun:
+        rerun_audits()
+    else:
+        print("NOTE: --no-rerun set; quote audit and mutation figures are from report, not re-run.")
+
+    out_path = DIST_DIR / "summary_metrics.json"
+    prev_vg: dict = {}
+    if out_path.exists():
+        prev_vg = json.loads(out_path.read_text(encoding="utf-8")).get("verification_gates", {})
+
     ast = json.loads((NORM_DIR / "constitution_ast.json").read_text(encoding="utf-8"))
     refs_data = json.loads((NORM_DIR / "references_and_nodes.json").read_text(encoding="utf-8"))
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text(encoding="utf-8"))
@@ -109,7 +213,8 @@ def compute_metrics() -> dict:
     # Lean validRefs and ProvedFaults counts
     lean_valid_refs_total, lean_valid_refs_by_kind = count_lean_valid_refs()
     proved_faults_count, proved_faults_by_kind = count_lean_proved_faults()
-    lean_theorems_count = count_lean_theorems()
+    theorem_names = collect_lean_theorems()
+    lean_theorems_count = len(theorem_names)
 
     # Quote fidelity strictly from the PDF audit in quote_audit_report.json
     pdf_check = quote_audit["pdf_check"]
@@ -128,12 +233,23 @@ def compute_metrics() -> dict:
         short = f.get("audit_tier") or vt.split(" ", 1)[0]
         by_tier_short[short] = by_tier_short.get(short, 0) + 1
 
-    # Verification gates: read committed mutation_results.json and recheck_faults_report.json if present
+    run_mode_label = "from report, not re-run" if no_rerun else "freshly re-run"
+
+    # Verification gates: read mutation_results.json and recheck_faults_report.json if present
     verification_gates: dict = {
         "lean_theorems_count": lean_theorems_count,
         "amendments_scored": scorecard["total_amendments_audited"],
-        "zero_sorry_zero_axiom": True,
+        "zero_sorry_no_custom_axioms": True,
+        "mutation_harness_mode": run_mode_label,
     }
+
+    if check_axioms:
+        axiom_info = scan_lean_axioms(theorem_names)
+        verification_gates.update(axiom_info)
+    else:
+        verification_gates["theorems_using_classical_choice"] = prev_vg.get("theorems_using_classical_choice")
+        verification_gates["theorems_total"] = prev_vg.get("theorems_total", lean_theorems_count)
+        verification_gates["custom_axioms_found"] = prev_vg.get("custom_axioms_found", [])
 
     mut_path = NORM_DIR / "mutation_results.json"
     if mut_path.exists():
@@ -141,6 +257,7 @@ def compute_metrics() -> dict:
         verification_gates["mutants_total"] = mut_sum["mutants_total"]
         verification_gates["mutants_rejected"] = mut_sum["mutants_rejected"]
         verification_gates["mutant_kill_rate_pct"] = mut_sum["mutant_rejection_rate_pct"]
+        verification_gates["mutants_wall_seconds"] = mut_sum.get("total_wall_seconds")
         verification_gates["controls_passed"] = f"{mut_sum['controls_passed']}/{mut_sum['controls_total']}"
         verification_gates["neutral_edits_passed"] = (
             f"{mut_sum['neutral_edits_passed']}/{mut_sum['neutral_edits_total']}"
@@ -187,6 +304,7 @@ def compute_metrics() -> dict:
             "total_typed_rules": len(rules_data["rules"]),
             "total_override_edges": rules_data["stats"]["total_override_edges"],
             "quote_audit_source": "sources/normalized/quote_audit_report.json",
+            "quote_audit_mode": run_mode_label,
             "pdf_quote_strict_verbatim_L0": pdf_check["strict_verbatim_L0"],
             "pdf_quote_words_in_order_L1_to_L5": pdf_check["words_in_order_L1_to_L5"],
             "pdf_quote_short_whole_unit_count": pdf_check["short_whole_unit_count"],
@@ -210,7 +328,19 @@ def compute_metrics() -> dict:
 
 
 def main() -> None:
-    metrics = compute_metrics()
+    parser = argparse.ArgumentParser(description="Compute summary_metrics.json for IndConst.")
+    parser.add_argument(
+        "--no-rerun",
+        action="store_true",
+        help="Skip re-running audit_quotes.py and mutation_harness.py; use committed reports (marked 'from report, not re-run').",
+    )
+    parser.add_argument(
+        "--axioms",
+        action="store_true",
+        help="Run `lake env lean` on a generated #print axioms file for every theorem.",
+    )
+    args = parser.parse_args()
+    metrics = compute_metrics(no_rerun=args.no_rerun, check_axioms=args.axioms)
     out_path = DIST_DIR / "summary_metrics.json"
     out_path.write_text(json.dumps(metrics, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {out_path}")

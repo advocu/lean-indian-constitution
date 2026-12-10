@@ -879,7 +879,7 @@
     "verification_tier": "T2 — proved over the encoded data; claim rests on a reading",
     "audit_tier": "T2",
     "audit_why": "The Art 330A heading is missing its em-dash. Typography only.",
-    "audit_gap": "The Sept-2026 English edition (pdf p221) prints 'People.- (1)': a hyphen plus a space, not nothing. Only the em-dash is missing. The repo's parsed quote 'People.(1)' drops the hyphen. Tier T2 unchanged.",
+    "audit_gap": "The Sept-2026 English edition prints 'People.- (1)' (p221/190): a hyphen plus a space, not an em-dash. In the repo, constitution_ast.json's parsed text has 'People.(1)' (and typed_rules.json R-0854 starts at '(1) Seats shall be reserved for women in the House of the People.'), while the catalog verbatim_quote has 'People.- (1)' ('330A. Reservation of seats for women in the House of the People.- (1) Seats shall be reserved'). Tier T2 unchanged.",
     "lean_theorem_symbol": null,
     "primary_responsible_article": "art/330A",
     "affected_articles": [

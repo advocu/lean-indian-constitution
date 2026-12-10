@@ -53,7 +53,7 @@
 - Verified full `./tools/build-all.sh` (95 Lean jobs, zero `sorry`/`admit`/`axiom`) and `pytest` pass cleanly after all final edits.
 
 ## Post-Audit Expansion & Cleanup (2026-12-09)
-- Fixed visual-row baseline clustering in `pipeline/extract_official_pdf.py` (fixing 129 superscript-offset pairs such as Art. 16(4A), Art. 368, and First Schedule entries) and removed a duplicated append block in `parse_footnotes_block` (780 unique footnotes).
+- Fixed visual-row baseline clustering in `pipeline/extract_official_pdf.py` (fixing 129 superscript-offset pairs such as Art. 16(4A), Art. 368, and First Schedule entries) and removed a duplicated append block in `parse_footnotes_block` (780 unique footnotes at that time).
 - Prevented Roman item leakage into alphabetical sub-clauses in `pipeline/parse_constitution_ast.py` (3,109 clean Lean `ProvisionNode`s, 1,765 `TypedRule`s with 100.0% AST quote fidelity) (at that time).
 - Added `IndConst/Proofs/SemanticContradictions.lean` and wired all extension/BillLint modules into `IndConst.lean` (96 Lake jobs), expanding Tier 1 Lean 4 kernel-proved faults from 22 to 35 out of 50 (at that time; subsequently re-graded under independent audit tiers).
 - Cleaned `amendment_hygiene_scorecard.json` titles and dates (filtering `SOR` duplicates, portal upload timestamps, and trailing enforcement prose; adding #37/#78/#101 metadata).
