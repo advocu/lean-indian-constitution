@@ -364,6 +364,11 @@ def main() -> None:
             rules.append(make_rule(next_id(), u["id"], u["text"], None))
 
     for cid, ctext, cpart in deferred_art_clauses:
+        if cid == "art/366/cl/26":
+            # R-1771 (art/366/cl/26) absorbed omitted Cl. (26A) '1* * *' into its node text;
+            # drop the rule while consuming its slot so R-1772..R-1779 stay stable.
+            next_id()
+            continue
         rules.append(make_rule(next_id(), cid, ctext, cpart))
 
     by_mod: dict[str, int] = {}

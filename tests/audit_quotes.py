@@ -75,7 +75,12 @@ def fold_unicode(s: str) -> str:
 
 
 def squash_alnum(s: str) -> str:
-    return re.sub(r"[^0-9a-z]", "", fold_unicode(s).lower())
+    folded = fold_unicode(s).lower()
+    parts = re.split(r"(\.{3,})", folded)
+    return "".join(
+        part if i % 2 == 1 else re.sub(r"[^0-9a-z]", "", part)
+        for i, part in enumerate(parts)
+    )
 
 
 def strip_markup(s: str, strip_clause_fn: bool = False) -> str:

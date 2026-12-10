@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Emit all 1,761 TypedRules into sharded Lean 4 modules under IndConst/Rules/
+Emit all 1,760 TypedRules into sharded Lean 4 modules under IndConst/Rules/
 with kernel-checked coverage & non-empty quote theorems in IndConst/Proofs/RulesCoverage.lean.
 """
 

@@ -1,9 +1,9 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1761,
+    "total_typed_rules": 1760,
     "by_modality": {
-      "definition": 667,
+      "definition": 666,
       "mandatoryDuty": 437,
       "discretionaryPower": 224,
       "prohibition": 203,
@@ -17,7 +17,7 @@
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 686,
+      "otherActor": 685,
       "unionOfIndia": 37,
       "parliament": 156,
       "president": 182,
@@ -27233,20 +27233,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "12. [Application of Acts of Parliament and of the Legislature of the State of Assam to autonomous districts and autonomous regions in the State of Assam].— (1) Notwithstanding anything in this Constitution,— (a) no Act of the [Legislature of the State of Assam] in respect of any of the matters specified in paragraph 3"
-    },
-    {
-      "rule_id": "R-1771",
-      "source_provision": "art/366/cl/26",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "(26) “securities” includes stock; * * *",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": "securities",
-      "definition_scope": "clause",
-      "verbatim_quote": "(26) “securities” includes stock; * * *"
     },
     {
       "rule_id": "R-1772",
