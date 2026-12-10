@@ -16,7 +16,7 @@ structure ProvisionNode where
   title       : String
   status      : ProvisionStatus
   partId      : Option String := none
-  provenance  : Provenance := { originKind := .original1950 }
+  provenance  : Provenance := { originKind := .unknown }
   deriving Repr, DecidableEq, BEq, Inhabited
 
 /-- Pre-balanced Binary Search Tree over ProvisionId for fast kernel reduction. -/

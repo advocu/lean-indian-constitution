@@ -319,44 +319,69 @@ def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
             "raw_footnote_text": t,
         }
 
+    # If the footnote describes an earlier action followed by "subsequently ...",
+    # parse the operative (latest) clause while keeping the full raw_footnote_text.
+    m_subseq = re.search(r"\bsubsequently\b", t, re.IGNORECASE)
+    parse_t = t[m_subseq.end() :].strip() if m_subseq else t
+    parse_tl = parse_t.lower()
+
     action = "editorial_note"
-    if tl.startswith(("ins.", "added", "part ")) or " ins. by" in tl or " added by" in tl:
+    if parse_tl.startswith(("ins.", "added", "part ")) or " ins. by" in parse_tl or " added by" in parse_tl:
         action = "inserted"
-    elif tl.startswith(("subs.", "for ")) or " subs. by" in tl:
+    elif parse_tl.startswith(("subs.", "for ")) or " subs. by" in parse_tl or " amended by" in parse_tl:
         action = "substituted"
-    elif "omitted" in tl:
+    elif "omitted" in parse_tl:
         action = "omitted"
-    elif "repealed" in tl or tl.startswith("rep."):
+    elif "repealed" in parse_tl or parse_tl.startswith("rep."):
         action = "repealed"
-    elif "renumbered" in tl or "re-lettered" in tl:
+    elif "renumbered" in parse_tl or "re-lettered" in parse_tl:
         action = "renumbered"
-    elif "c.o." in tl or "constitution (application" in tl:
+    elif "c.o." in parse_tl or "constitution (application" in parse_tl:
         action = "presidential_order"
 
     if "struck down" in tl:
         action = "judicially_invalidated"
 
     amend_num = None
-    m_am = re.search(r"Constitution\s*\(([^)]+?)\s+Amendment\)\s*Act,\s*(\d{4})", t, re.IGNORECASE)
+    m_am = re.search(r"Constitution\s*\(([^)]+?)\s+Amendment\)\s*Act,\s*(\d{4})", parse_t, re.IGNORECASE)
     year = None
     if m_am:
         word_num = re.sub(r"\s+", " ", m_am.group(1)).strip().lower()
-        amend_num = WORDS_TO_INT_LOWER.get(word_num)
+        amend_num = WORDS_TO_INT_LOWER.get(word_num) or WORDS_TO_INT_LOWER.get(word_num.replace("-", " "))
         year = int(m_am.group(2))
     else:
-        m_yr = re.search(r"\b(19\d{2}|20\d{2})\b", t)
+        m_yr = re.search(r"\b(19\d{2}|20\d{2})\b", parse_t)
         if m_yr:
             year = int(m_yr.group(1))
 
-    m_sec = re.search(r",\s*(ss?\.?\s*[\dA-Za-z\(\)]+(?:\s+and\s+Sch\.)?)", t)
+    m_sec = re.search(
+        r"(?:,\s*|\)\s+|\bby\s+)(ss?\.\s*\d[\dA-Za-z\(\)]*(?:\s+and\s+(?:[A-Za-z]+\s+)?Sch\.)?)",
+        parse_t,
+    )
     sec = m_sec.group(1).strip() if m_sec else ""
 
-    m_wef = re.search(r"\(w\.e\.f\.\s*([^)]+)\)", t)
-    wef = m_wef.group(1).strip() if m_wef else ("date_yet_to_be_notified" if "date yet to be notified" in tl or "date to be notified" in tl else "")
+    m_wef = re.search(r"\(w\.e\.f\.\s*([^)]+)\)", parse_t)
+    wef = m_wef.group(1).strip() if m_wef else ("date_yet_to_be_notified" if "date yet to be notified" in parse_tl or "date to be notified" in parse_tl else "")
+
+    origin_kind = None
+    if amend_num is not None:
+        origin_kind = "amendmentAct"
+    elif action == "presidential_order" or "c.o." in parse_tl or "constitution (application" in parse_tl or "removal of difficulties" in parse_tl:
+        origin_kind = "presidentialOrder"
+    elif action == "judicially_invalidated":
+        origin_kind = "judicialInvalidation"
+    elif (
+        "reorganisation" in parse_tl
+        or "alteration of" in parse_tl
+        or "merger of" in parse_tl
+        or re.search(r"\bact,\s*\d{4}\s*\(\d+\s+of\s+\d{4}\)", parse_tl)
+    ):
+        origin_kind = "statutoryReorganisation"
 
     return {
         "page": page,
         "marker": marker,
+        "origin_kind": origin_kind,
         "amendment_number": amend_num,
         "amendment_year": year,
         "amending_section": sec,
@@ -1022,9 +1047,22 @@ def main() -> None:
     for p in pages:
         pg = p["page"]
         page_fn_map[pg] = {}
+        prev_fn: dict | None = None
         for fn in p["footnotes"]:
             parsed_fn = parse_footnote_provenance(fn["text"], fn["marker"], pg)
+            if (
+                prev_fn is not None
+                and parsed_fn["amendment_number"] is None
+                and "ibid" in fn["text"].lower()
+            ):
+                if prev_fn.get("amendment_number") is not None:
+                    parsed_fn["amendment_number"] = prev_fn["amendment_number"]
+                if prev_fn.get("origin_kind") is not None:
+                    parsed_fn["origin_kind"] = prev_fn["origin_kind"]
+                if parsed_fn["amendment_year"] is None and prev_fn.get("amendment_year") is not None:
+                    parsed_fn["amendment_year"] = prev_fn["amendment_year"]
             page_fn_map[pg][fn["marker"]] = parsed_fn
+            prev_fn = parsed_fn
         for l in p["body_lines"]:
             item = dict(l)
             item["page"] = pg
@@ -1413,6 +1451,105 @@ def main() -> None:
                         art_obj["own_footnotes"].append(fn)
                     if fn not in art_obj["provenance"]:
                         art_obj["provenance"].append(fn)
+                    if fn.get("action_type") == "inserted":
+                        art_obj["_in_inserted_bracket"] = True
+
+    # Propagate Part-level insertion footnotes (e.g. Part IVA, IX, IXA, IXB, XIVA)
+    # to articles in that Part that have no own amendment footnote.
+    inserted_part_fn: dict[str, dict] = {}
+    for p_obj in parts:
+        for fn in p_obj.get("provenance", []):
+            if fn.get("action_type") == "inserted":
+                inserted_part_fn[p_obj["id"]] = fn
+                break
+    for art_obj in articles:
+        p_fn = inserted_part_fn.get(art_obj["part"])
+        if p_fn is not None:
+            has_own_amend = any(
+                f.get("action_type") in ("inserted", "substituted", "omitted", "repealed")
+                for f in art_obj["own_footnotes"]
+            )
+            if not has_own_amend:
+                if p_fn not in art_obj["own_footnotes"]:
+                    art_obj["own_footnotes"].append(p_fn)
+                if p_fn not in art_obj["provenance"]:
+                    art_obj["provenance"].append(p_fn)
+
+    # Propagate whole-article / whole-clause / whole-subclause insertion footnotes
+    # to child subdivisions that have no own footnote.
+    def _is_whole_unit_insertion(fn: dict, art_obj: dict, in_inserted_part: bool) -> bool:
+        if fn.get("action_type") != "inserted":
+            return False
+        if in_inserted_part or art_obj.get("_in_inserted_bracket"):
+            return True
+        raw_l = fn.get("raw_footnote_text", "").lower()
+        if re.search(r"\b(?:word|words|cl\.|cls\.|clause|sub-clause|proviso|explanation|item)\b", raw_l):
+            return False
+        return art_obj["raw_clean_text"].lstrip().startswith("[")
+
+    for art_obj in articles:
+        in_ins_part = art_obj["part"] in inserted_part_fn
+        art_ins_fn = next(
+            (
+                f
+                for f in art_obj["own_footnotes"]
+                if _is_whole_unit_insertion(f, art_obj, in_ins_part)
+            ),
+            None,
+        )
+        art_obj.pop("_in_inserted_bracket", None)
+        subs = art_obj["subdivisions"]
+        for cl in subs["clauses"]:
+            if art_ins_fn is not None and not cl["footnotes"]:
+                cl["footnotes"].append(art_ins_fn)
+            cl_fn = next(
+                (
+                    f
+                    for f in cl["footnotes"]
+                    if f.get("action_type") in ("inserted", "substituted")
+                    and (
+                        f is art_ins_fn
+                        or (
+                            cl.get("text", "").lstrip().startswith("[")
+                            and not re.search(r"\b(?:word|words|sub-clause|proviso|explanation|item)\b", f.get("raw_footnote_text", "").lower())
+                        )
+                    )
+                ),
+                None,
+            )
+            child_fn = cl_fn if cl_fn is not None else art_ins_fn
+            if child_fn is not None:
+                for it in cl.get("items", []):
+                    if not it["footnotes"]:
+                        it["footnotes"].append(child_fn)
+                for scl in cl["sub_clauses"]:
+                    if not scl["footnotes"]:
+                        scl["footnotes"].append(child_fn)
+                    for it in scl.get("items", []):
+                        if not it["footnotes"]:
+                            it["footnotes"].append(child_fn)
+                for pv in cl["provisos"]:
+                    if not pv["footnotes"]:
+                        pv["footnotes"].append(child_fn)
+                for ex in cl["explanations"]:
+                    if not ex["footnotes"]:
+                        ex["footnotes"].append(child_fn)
+        if art_ins_fn is not None:
+            for it in subs.get("items", []):
+                if not it["footnotes"]:
+                    it["footnotes"].append(art_ins_fn)
+            for scl in subs["sub_clauses"]:
+                if not scl["footnotes"]:
+                    scl["footnotes"].append(art_ins_fn)
+                for it in scl.get("items", []):
+                    if not it["footnotes"]:
+                        it["footnotes"].append(art_ins_fn)
+            for pv in subs["provisos"]:
+                if not pv["footnotes"]:
+                    pv["footnotes"].append(art_ins_fn)
+            for ex in subs["explanations"]:
+                if not ex["footnotes"]:
+                    ex["footnotes"].append(art_ins_fn)
 
     # Schedules region: pages 284..381
     sch_region = [l for l in all_body_lines if 284 <= l["page"] <= 381]

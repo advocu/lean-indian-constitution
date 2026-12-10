@@ -59,6 +59,8 @@ inductive OriginKind where
   | judicialInvalidation
   /-- No footnote attaches to this node's own text; an ancestor's footnote may cover it. -/
   | noOwnFootnote
+  /-- Origin could not be established from available footnotes or 1950 text. -/
+  | unknown
   deriving Repr, DecidableEq, BEq, Hashable, Inhabited
 
 /-- Action performed on a provision by an instrument. -/
@@ -77,10 +79,10 @@ inductive ActionType where
 structure Provenance where
   originKind      : OriginKind
   amendmentNumber : Option Nat := none
-  year            : Nat := 1950
+  year            : Nat := 0
   amendingSection : String := ""
   actionType      : ActionType := .original
-  effectiveDate   : String := "1950-01-26"
+  effectiveDate   : String := ""
   rawFootnote     : String := ""
   deriving Repr, DecidableEq, BEq, Inhabited
 

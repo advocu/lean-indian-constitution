@@ -13,6 +13,7 @@ Generate sharded Lean 4 structural + cross-reference modules (Phase 2):
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,21 +46,31 @@ def lean_opt_level(v: str | None) -> str:
 
 def lean_provenance(p: dict | None) -> str:
     if not p:
-        return '{ originKind := .noOwnFootnote, amendmentNumber := none, year := 0, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" }'
+        return '{ originKind := .unknown, amendmentNumber := none, year := 0, amendingSection := "", actionType := .original, effectiveDate := "", rawFootnote := "" }'
     ok = p.get("origin_kind")
     if not ok:
+        raw_low = (p.get("raw_footnote_text") or "").lower()
         if p.get("amendment_number"):
             ok = "amendmentAct"
         elif p.get("action_type") == "presidential_order":
             ok = "presidentialOrder"
         elif p.get("action_type") == "judicially_invalidated":
             ok = "judicialInvalidation"
-        elif "reorganisation" in (p.get("raw_footnote_text") or "").lower():
+        elif (
+            "reorganisation" in raw_low
+            or "alteration of" in raw_low
+            or "merger of" in raw_low
+            or re.search(r"\bact,\s*\d{4}\s*\(\d+\s+of\s+\d{4}\)", raw_low)
+        ):
             ok = "statutoryReorganisation"
         else:
-            ok = "original1950"
+            ok = "unknown"
     am = f"some {p['amendment_number']}" if p.get("amendment_number") else "none"
-    yr = p["amendment_year"] if p.get("amendment_year") is not None else (0 if ok == "noOwnFootnote" else 1950)
+    yr = (
+        p["amendment_year"]
+        if p.get("amendment_year") is not None
+        else (p["year"] if p.get("year") is not None else 0)
+    )
     sec = lean_str(p.get("amending_section") or "")
     act_map = {
         "original": "original",
