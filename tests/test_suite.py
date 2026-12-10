@@ -42,3 +42,11 @@ def test_stated_numbers_controls():
 
 def test_watchdog_guard():
     subprocess.run([PY, str(ROOT / "tests" / "test_watchdog_guard.py")], check=True, cwd=ROOT)
+
+
+def test_node_text_fidelity():
+    subprocess.run([PY, str(ROOT / "tests" / "audit_node_text.py")], check=True, cwd=ROOT)
+
+
+def test_node_text_controls():
+    subprocess.run([PY, str(ROOT / "tests" / "test_node_text_controls.py")], check=True, cwd=ROOT)

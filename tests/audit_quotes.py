@@ -46,6 +46,8 @@ PDF_PATH = ROOT / "sources" / "official" / "constitution_of_india_2026_en.pdf"
 EXPECTED_PDF_SHA256 = "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608"
 
 LEVELS = ("L0", "L1", "L2", "L3", "L4", "L5")
+# Explicit allowlist for rules that fall back to page-span matching: rule_id -> reason.
+SCOPE_FALLBACK_ALLOWLIST: dict[str, str] = {}
 
 _FOLD_TABLE = {
     0x2018: 39,
@@ -835,6 +837,10 @@ def main() -> None:
     words_in_order_looser = sum(level_counts[lv] for lv in ("L1", "L2", "L3", "L4", "L5"))
     total_matched = strict_l0 + words_in_order_looser + level_counts["short_whole_unit"]
 
+    unallowed_scope_fallback = [
+        item for item in scope_fallback_pages if item["rule_id"] not in SCOPE_FALLBACK_ALLOWLIST
+    ]
+
     gate_passed = (
         len(ast_mismatches) == 0
         and placeholders == 0
@@ -842,6 +848,7 @@ def main() -> None:
         and lean_quotes_checked == len(rules)
         and len(not_found) == 0
         and len(unverifiable_short) == 0
+        and len(unallowed_scope_fallback) == 0
     )
 
     report = {
@@ -866,6 +873,8 @@ def main() -> None:
             "short_whole_unit_count": len(short_whole_unit),
             "flagged_unverifiable_count": len(flagged_unverifiable),
             "scope_fallback_pages_count": len(scope_fallback_pages),
+            "scope_fallback_rule_ids": [item["rule_id"] for item in scope_fallback_pages],
+            "unallowed_scope_fallback_count": len(unallowed_scope_fallback),
             "total_matched": total_matched,
             "unverifiable_short_count": len(unverifiable_short),
             "not_found_count": len(not_found),
@@ -936,6 +945,10 @@ def main() -> None:
             print("PDF not_found:")
             for item in not_found:
                 print(f"  {item['rule_id']} ({item['source_provision']}): {item['quote']}")
+        if unallowed_scope_fallback:
+            print("PDF unallowed scope_fallback_pages:")
+            for item in unallowed_scope_fallback:
+                print(f"  {item['rule_id']} ({item['source_provision']}, {item['level']}): {item['quote']}")
         raise SystemExit(1)
 
 

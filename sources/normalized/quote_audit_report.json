@@ -20,6 +20,8 @@
     "short_whole_unit_count": 7,
     "flagged_unverifiable_count": 1,
     "scope_fallback_pages_count": 0,
+    "scope_fallback_rule_ids": [],
+    "unallowed_scope_fallback_count": 0,
     "total_matched": 1752,
     "unverifiable_short_count": 0,
     "not_found_count": 0,
