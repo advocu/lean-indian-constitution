@@ -560,7 +560,7 @@
     "audit_tier": "T3",
     "audit_why": "Art 152 still says State excludes J&K, which is now a Union territory, so the exclusion applies to nothing. C.O. 273 applies every provision to J&K notwithstanding Arts 152 and 308, so there is no contradiction.",
     "audit_gap": "I checked entry 8 myself: UT entry 8 is 'Jammu and Kashmir', and J&K is gone from the list of States. But this is not a contradiction. C.O. 273's Art 370 applies every provision 'notwithstanding anything contrary contained in article 152 or article 308'. The words are obsolete and expressly overridden, with no footnote at Art 152. In re Article 370 (2023) was not re-read.",
-    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force",
     "primary_responsible_article": "art/152",
     "affected_articles": [
       "art/152",
@@ -586,7 +586,7 @@
     "audit_tier": "T3",
     "audit_why": "Art 308 still says State excludes J&K, which is now a Union territory, so the exclusion applies to nothing. C.O. 273 overrides it, so there is no contradiction.",
     "audit_gap": "I checked entry 8 myself: UT entry 8 is 'Jammu and Kashmir', and J&K is gone from the list of States. But this is not a contradiction. C.O. 273's Art 370 applies every provision 'notwithstanding anything contrary contained in article 152 or article 308'. The words are obsolete and expressly overridden, with no footnote at Art 308. In re Article 370 (2023) was not re-read.",
-    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+    "lean_theorem_symbol": "IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force",
     "primary_responsible_article": "art/308",
     "affected_articles": [
       "art/308",

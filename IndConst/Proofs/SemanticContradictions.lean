@@ -38,11 +38,13 @@ def containsSubstr (haystack needle : String) : Bool :=
 def findRule? (rules : List TypedRule) (pid : ProvisionId) : Option TypedRule :=
   rules.find? (fun r => r.sourceProvision == pid)
 
-/-- 1. Territorial/Definition contradiction (COI-023 & COI-024):
-    Articles 152 and 308 remain `inForce` and define "State" as excluding
-    "the State of Jammu and Kashmir", while First Schedule UT Entry 8
-    (Jammu and Kashmir) and Appendix III (C.O. 273) are simultaneously `inForce`. -/
-theorem art152_art308_jk_contradiction_with_sch1 :
+/-- 1. In-force status & verbatim quote check for Arts 152, 308, Sch 1 UT 8, and App III (COI-023 & COI-024):
+    Proves only that `art/152`, `art/308`, `sch/1/uts/entry/8` and `app/III` are `inForce`
+    in `constitutionIndex`, and the encoded verbatim quotes of Arts 152 (PDF p101, printed p70)
+    and 308 (p204, printed p173) contain `"does not include the State of Jammu and Kashmir"`.
+    It does not show a contradiction (C.O. 273's Art 370, p262, applies all provisions
+    notwithstanding Arts 152 and 308). -/
+theorem art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force :
     constitutionIndex.lookupStatus "art/152" = some .inForce ∧
     constitutionIndex.lookupStatus "art/308" = some .inForce ∧
     constitutionIndex.lookupStatus "sch/1/uts/entry/8" = some .inForce ∧

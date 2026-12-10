@@ -350,7 +350,7 @@ def main() -> None:
 
     add_fault(
         "COI-023", "semantic", "Conflicting definitions ('State' excludes J&K vs Appendix III C.O. 273)", "Substantive / Loophole",
-        "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+        "IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force",
         "art/152", ["art/152", "art/308", "app/III", "sch/1"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 & Sch. / C.O. 273 (2019)", 7, "broken_later_by_amendment",
         "Arts. 152 and 308 explicitly exclude 'the State of Jammu and Kashmir', clashing with Appendix III (C.O. 273) which applies all provisions notwithstanding art. 152 or art. 308, and with First Schedule UT Entry 8 (J&K is no longer a State since 2019).",
@@ -362,7 +362,7 @@ def main() -> None:
 
     add_fault(
         "COI-024", "semantic", "Conflicting definitions ('State' in Art. 308 vs Art. 12, 36 & App III)", "Substantive / Loophole",
-        "IndConst.Proofs.art152_art308_jk_contradiction_with_sch1",
+        "IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force",
         "art/308", ["art/308", "art/12", "art/36", "app/III"],
         "Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch.", 7, "broken_later_by_amendment",
         "Art. 308 restricts 'State' in Part XIV (Services) by excluding J&K, contradicting C.O. 273 (2019) and Part XIV's uniform application across India.",

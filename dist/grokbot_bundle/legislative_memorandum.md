@@ -134,7 +134,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-023 — Conflicting definitions ('State' excludes J&K vs Appendix III C.O. 273) (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/152` (Affected: `art/152`, `art/308`, `app/III`, `sch/1`)
-- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.art152_art308_jk_contradiction_with_sch1`
+- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force` (the exclusion is still printed in Arts 152/308; obsolete and overridden by C.O. 273, not a contradiction)
 - **Origin & Mode:** Constitution (Seventh Amendment) Act, 1956, s. 29 & Sch. / C.O. 273 (2019) (`broken_later_by_amendment`)
 - **Verbatim Quote:** `"the expression “State” does not include the State of Jammu and Kashmir."`
 - **Finding & Boundary:** Both Article 152 (Part VI) and Article 308 (Part XIV) still define 'State' as excluding 'the State of Jammu and Kashmir', creating a direct textual contradiction with Appendix III (C.O. 273) and First Schedule UT Entry 8. Arts. 152 and 308 explicitly exclude 'the State of Jammu and Kashmir', clashing with Appendix III (C.O. 273) which applies all provisions notwithstanding art. 152 or art. 308, and with First Schedule UT Entry 8 (J&K is no longer a State since 2019).
@@ -143,7 +143,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-024 — Conflicting definitions ('State' in Art. 308 vs Art. 12, 36 & App III) (`semantic` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/308` (Affected: `art/308`, `art/12`, `art/36`, `app/III`)
-- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.art152_art308_jk_contradiction_with_sch1`
+- **Verification:** T3 — official note or judicial record · Lean symbol: `IndConst.Proofs.art152_art308_jk_exclusion_and_sch1_ut8_app3_in_force` (the exclusion is still printed in Arts 152/308; obsolete and overridden by C.O. 273, not a contradiction)
 - **Origin & Mode:** Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (`broken_later_by_amendment`)
 - **Verbatim Quote:** `"the expression “State” does not include the State of Jammu and Kashmir."`
 - **Finding & Boundary:** Article 308 retains the superseded 1956 exclusion of the State of Jammu and Kashmir from Part XIV (Services under the Union and the States). Art. 308 restricts 'State' in Part XIV (Services) by excluding J&K, contradicting C.O. 273 (2019) and Part XIV's uniform application across India.
