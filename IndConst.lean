@@ -86,5 +86,6 @@ import IndConst.Proofs.RulesCoverage
 import IndConst.Proofs.Overrides
 import IndConst.Proofs.Loopholes
 import IndConst.Proofs.SemanticContradictions
+import IndConst.Proofs.JKClaims
 import IndConst.BillLint.HistoricalActLint
 import IndConst.BillLint.ModernBillLint
