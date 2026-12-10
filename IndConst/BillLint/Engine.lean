@@ -42,18 +42,23 @@ def upsertNode (t : IndexTree) (k : ProvisionId) (st : ProvisionStatus) (lvl : L
     else .node key curSt curLvl l (upsertNode r k st lvl)
 
 structure BillState where
-  index      : IndexTree
-  refs       : List CrossRef
-  textIssues : List (ProvisionId × String)
+  index          : IndexTree
+  refs           : List CrossRef
+  textIssues     : List (ProvisionId × String)
+  missingTargets : List (String × ProvisionId) := []
 
 def applyOp (st : BillState) (op : PatchOp) : BillState :=
   match op with
   | .insertNode id pSt lvl =>
     { st with index := upsertNode st.index id pSt lvl }
   | .setNodeStatus id pSt =>
-    { st with index := setStatus st.index id pSt }
+    match st.index.lookup id with
+    | none => { st with missingTargets := ("setNodeStatus", id) :: st.missingTargets }
+    | some _ => { st with index := setStatus st.index id pSt }
   | .omitNode id =>
-    { st with index := setStatus st.index id .omitted }
+    match st.index.lookup id with
+    | none => { st with missingTargets := ("omitNode", id) :: st.missingTargets }
+    | some _ => { st with index := setStatus st.index id .omitted }
   | .addRef r =>
     { st with refs := r :: st.refs }
   | .removeRefsFrom targetId =>
@@ -88,6 +93,16 @@ def lintBill (st : BillState) : List LintFinding :=
           | none => none
   let textFindings := st.textIssues.map fun (p, msg) =>
     { code := "TEXT_OR_TEMPORAL_ISSUE", source := p, target := p, message := msg }
-  refFindings ++ textFindings
+  let missingFindings := st.missingTargets.map fun (opName, id) =>
+    { code := "UNKNOWN_TARGET", source := id, target := id, message := opName ++ " target provision does not exist" }
+  refFindings ++ textFindings ++ missingFindings
+
+/-- Negative control: `omitNode` / `setNodeStatus` on an absent id emits `UNKNOWN_TARGET`. -/
+example :
+    (lintBill (applyBill { index := .leaf, refs := [], textIssues := [] } [
+      .omitNode "art/999",
+      .setNodeStatus "art/998" .repealed
+    ])).map (fun f => f.code) = ["UNKNOWN_TARGET", "UNKNOWN_TARGET"] := by
+  decide
 
 end IndConst.BillLint
