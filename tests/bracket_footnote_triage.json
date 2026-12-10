@@ -15,9 +15,9 @@
     "extra_violations": 0,
     "real_data_errors": 0,
     "unexpected_violations": 0,
-    "backward_total_node_held_notes": 1956,
+    "backward_total_node_held_notes": 1957,
     "backward_checked": 1904,
-    "backward_unchecked": 52
+    "backward_unchecked": 53
   },
   "real_data_errors": [],
   "unexpected_violations": [],
@@ -177,6 +177,12 @@
       "page": 377,
       "marker": "1",
       "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/10/para/7",
+      "page": 379,
+      "marker": "*",
+      "reason": "no PDF marker on page"
     },
     {
       "node_id": "sch/2/part/B",

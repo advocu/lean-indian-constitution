@@ -67515,6 +67515,17 @@
               "action_type": "inserted",
               "effective_date": "1-3-1985",
               "raw_footnote_text": "Tenth Schedule added by the Constitution (Fifty-second Amendment) Act, 1985, s. 6 (w.e.f. 1-3-1985)."
+            },
+            {
+              "page": 379,
+              "marker": "*",
+              "origin_kind": "judicialInvalidation",
+              "amendment_number": null,
+              "amendment_year": 1993,
+              "amending_section": "",
+              "action_type": "judicially_invalidated",
+              "effective_date": "",
+              "raw_footnote_text": "Paragraph 7 declared invalid for want of ratification in accordance with the proviso to clause (2) of article 368 as per majority opinion in Kihoto Hollohon Vs. Zachilhu and Others A.I.R. 1993 SC 412."
             }
           ],
           "title": "Bar of jurisdiction of courts",

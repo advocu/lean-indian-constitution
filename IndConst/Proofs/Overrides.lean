@@ -64,20 +64,36 @@ theorem art31C_struck_words_still_printed :
       " shall be deemed to be void on the ground that it is inconsistent with, or takes away or" :=
   ⟨by decide, by decide, by rfl, by rfl, by rfl⟩
 
-/-- Encoded status lookup for Arts. 124A–124C in `constitutionIndex`. -/
+/-- Encoded status lookup for Arts. 124A–124C in `constitutionIndex`.
+    Status `.judiciallyStruckDown` is derived in `pipeline/parse_constitution_ast.py`
+    from footnote 2 on printed p. 58–59 / physical p. 89–90:
+    "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015).
+    This amendment has been struck down by the Supreme Court in the case of Supreme Court
+    Advocates-on-Record Association and another vs. Union of India in its judgment dated
+    16-10-2015, AIR 2016 SC 117." -/
 theorem njac_status_is_struckDown :
     constitutionIndex.lookupStatus "art/124A" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/124B" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/124C" = some .judiciallyStruckDown := by
   decide
 
-/-- Encoded status lookup for Arts. 323A(2)(d) and 323B(3)(d) in `constitutionIndex`. -/
+/-- Encoded status lookup for Arts. 323A(2)(d) and 323B(3)(d) in `constitutionIndex`.
+    OPEN: Status `.judiciallyStruckDown` is hand-listed in `JUDICIALLY_STRUCK_DOWN_SUBDIVS`
+    (`pipeline/parse_constitution_ast.py`). The official PDF has no judicial invalidation note
+    on printed p. 183–185 / physical p. 214–216: printed p. 183 / physical p. 214 has only
+    fn 1 ("Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977).")
+    and printed p. 184–185 / physical p. 215–216 have only 75th Amendment footnotes. -/
 theorem tribunals_status_is_struckDown :
     constitutionIndex.lookupStatus "art/323A/cl/2/scl/d" = some .judiciallyStruckDown ∧
     constitutionIndex.lookupStatus "art/323B/cl/3/scl/d" = some .judiciallyStruckDown := by
   decide
 
-/-- Encoded status lookup for Tenth Schedule para 7 in `constitutionIndex`. -/
+/-- Encoded status lookup for Tenth Schedule para 7 in `constitutionIndex`.
+    Status `.judiciallyStruckDown` is derived in `pipeline/parse_constitution_ast.py`
+    from the `*` footnote on printed p. 348 / physical p. 379:
+    "* Paragraph 7 declared invalid for want of ratification in accordance with the proviso
+    to clause (2) of article 368 as per majority opinion in Kihoto Hollohon Vs. Zachilhu
+    and Others A.I.R. 1993 SC 412." -/
 theorem sch10_para7_status_is_struckDown :
     constitutionIndex.lookupStatus "sch/10/para/7" = some .judiciallyStruckDown := by
   decide

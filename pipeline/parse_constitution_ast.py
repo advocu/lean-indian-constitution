@@ -19,17 +19,31 @@ ORDINAL_TO_NUM = {
     "NINTH": 9, "TENTH": 10, "ELEVENTH": 11, "TWELFTH": 12,
 }
 
-# Known judicial invalidations and uncommenced enactments (Tier 3 official/judicial records)
-# Entries without an attached judicially_invalidated footnote on the node itself:
-JUDICIALLY_STRUCK_DOWN_ARTICLES = {
-    "124A",  # PDF p89 / printed p58, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
-    "124B",  # PDF p89-90 / printed p58-59, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
-    "124C",  # PDF p90 / printed p59, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
-}
+def is_whole_node_struck_down(fn: dict) -> bool:
+    """Return True when a judicially_invalidated footnote strikes down the whole node."""
+    if fn.get("action_type") != "judicially_invalidated":
+        return False
+    raw = (fn.get("raw_footnote_text") or "").lstrip().lower()
+    # Partial substitutions ("Subs. by ... for ..."), struck-down omissions ("... omitted by ..."),
+    # and partial word invalidations ("the words in italics struck down ...") do not invalidate the whole node.
+    if raw.startswith("subs.") or "was omitted by" in raw or "words in italics struck down" in raw:
+        return False
+    return True
+
+
+# Known judicial invalidations without an attached judicially_invalidated footnote in the PDF:
 JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
-    "art/323A/cl/2/scl/d",  # PDF p214-215 / printed p183-184 (L. Chandra Kumar (1997) 3 SCC 261; no PDF footnote)
-    "art/323B/cl/3/scl/d",  # PDF p215-216 / printed p184-185 (L. Chandra Kumar (1997) 3 SCC 261; no PDF footnote)
-    "sch/10/para/7",        # PDF p379 / printed p348, fn * (Kihoto Hollohan AIR 1993 SC 412; unanchored * note)
+    # OPEN: PDF printed p. 183 / physical p. 214 has only fn 1:
+    # "1. Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+    # and printed p. 183-184 / physical p. 214-215 prints "(d) exclude the jurisdiction of all courts, except
+    # the jurisdiction of the Supreme Court under article 136, with respect to the disputes or complaints
+    # referred to in clause (1);" with no judicial invalidation note.
+    "art/323A/cl/2/scl/d",
+    # OPEN: PDF printed p. 184-185 / physical p. 215-216 has only fn 1-3 (75th Amendment Act, 1993) and prints
+    # "(d) exclude the jurisdiction of all courts, except the jurisdiction of the Supreme Court under article 136,
+    # with respect to all or any of the matters falling within the jurisdiction of the said tribunals;" with no
+    # judicial invalidation note.
+    "art/323B/cl/3/scl/d",
 }
 # Part IXB co-operative societies (state co-op provisions struck down in UOI v. Rajendra N. Shah, 2021;
 # 243ZR multi-State co-ops and 243ZS Union territories upheld; no PDF footnote in Sept 2026 edition).
@@ -1085,13 +1099,26 @@ def parse_schedule(
                         if fn not in u2["footnotes"]:
                             u2["footnotes"].append(fn)
 
+        # Attach literal '*'-prefixed unit footnotes (e.g. Tenth Schedule '*7.' on PDF p379 / printed p348)
+        for i, owner in enumerate(line_owner):
+            if owner is not None and re.match(r"^\*+\s*\d+\.", clean_lines[i].strip()):
+                pg = nonempty_lines[i]["page"]
+                fn = page_fn_map.get(pg, {}).get("*")
+                if fn and fn not in owner["footnotes"]:
+                    owner["footnotes"].append(fn)
+
     # Clean unit texts
     for u in units:
         u["text"] = re.sub(r"\s+", " ", u["text"]).strip()
         if "title" not in u:
             u["title"] = _derive_schedule_unit_title(u["id"], u["text"])
         if "status" not in u:
-            u["status"] = "judiciallyStruckDown" if u["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS else "inForce"
+            if u["id"] in JUDICIALLY_STRUCK_DOWN_SUBDIVS or any(
+                is_whole_node_struck_down(fn) for fn in u.get("footnotes", [])
+            ):
+                u["status"] = "judiciallyStruckDown"
+            else:
+                u["status"] = "inForce"
         if u["status"] == "inForce" and is_star_only_body(u["text"]):
             if page_fn_map and unit_has_omit_footnote(u["id"], u["text"], lines, page_fn_map):
                 u["status"] = "omitted"
@@ -1311,8 +1338,6 @@ def main() -> None:
         # Determine status directly from operative body text (never from TOC noise)
         if art_id == "395":
             status = "inForce"  # Art. 395 itself is the repealing article in the Constitution
-        elif art_id in JUDICIALLY_STRUCK_DOWN_ARTICLES:
-            status = "judiciallyStruckDown"
         elif (
             art_id == "232"
             or (re.search(r"—\s*(?:Omitted|Repealed)\s+by\b", operative) and len(operative) < 320)
@@ -1445,19 +1470,9 @@ def main() -> None:
         # while art/370 itself remains inForce in its substituted form.
         default_subdiv_status = "ceasedToOperate" if art_id == "370" else "inForce"
 
-        def is_whole_subdiv_struck_down(fn: dict) -> bool:
-            if fn.get("action_type") != "judicially_invalidated":
-                return False
-            raw = (fn.get("raw_footnote_text") or "").lstrip().lower()
-            # Partial substitutions ("Subs. by ... for ...") or struck-down omissions ("... omitted by ...")
-            # do not invalidate the whole subdivision; they mark the parent article partially_struck_down.
-            if raw.startswith("subs.") or "was omitted by" in raw:
-                return False
-            return True
-
         def resolve_subdiv_status(uid: str, utext: str, u_fns: list[dict] | None = None) -> str:
             fns = u_fns or []
-            if uid in JUDICIALLY_STRUCK_DOWN_SUBDIVS or any(is_whole_subdiv_struck_down(fn) for fn in fns):
+            if uid in JUDICIALLY_STRUCK_DOWN_SUBDIVS or any(is_whole_node_struck_down(fn) for fn in fns):
                 return "judiciallyStruckDown"
             if default_subdiv_status == "inForce" and is_star_only_body(utext):
                 if unit_has_omit_footnote(uid, utext, slice_lines, page_fn_map):
@@ -1586,6 +1601,16 @@ def main() -> None:
                         art_obj["provenance"].append(fn)
                     if fn.get("action_type") == "inserted":
                         art_obj["_in_inserted_bracket"] = True
+
+    # Derive whole-article judiciallyStruckDown status from own_footnotes (e.g., art/124A-124C,
+    # printed p. 58-59 / physical p. 89-90, fn 2: "This amendment has been struck down by the Supreme Court...").
+    for art_obj in articles:
+        if art_obj["status"] == "inForce" and any(is_whole_node_struck_down(fn) for fn in art_obj["own_footnotes"]):
+            art_obj["status"] = "judiciallyStruckDown"
+            art_obj["partially_struck_down"] = False
+            art_obj["subdivisions"] = {
+                "clauses": [], "sub_clauses": [], "items": [], "provisos": [], "explanations": []
+            }
 
     # Propagate Part-level insertion footnotes (e.g. Part IVA, IX, IXA, IXB, XIVA)
     # to articles in that Part that have no own amendment footnote.
