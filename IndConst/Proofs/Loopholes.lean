@@ -188,12 +188,19 @@ theorem sch10_speaker_delay_unbounded :
     ∀ days : Nat, ∃ s : TenthSchState,
       s.defected = true ∧ s.daysPendingSpeaker = days ∧ stillMemberInBareText s = true := by
   intro days
-  refine ⟨{ defected := true, mergerMembers := 0, legislatureSize := 100, daysPendingSpeaker := days, speakerDecided := false }, rfl, rfl, ?_⟩
+  refine ⟨{ defected := true, mergerMembers := 0, legislaturePartySize := 100, daysPendingSpeaker := days, speakerDecided := false }, rfl, rfl, ?_⟩
   simp [stillMemberInBareText]
 
-/-- 6. Tenth Schedule Para 4(2) exact 2/3 merger arithmetic boundary. -/
+/-- 6. Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378) exact 2/3 merger arithmetic
+    boundary on legislature party size (e.g., 7/10 ≥ 2/3, 6/10 < 2/3). -/
 theorem sch10_merger_two_thirds_boundary :
     qualifiesAsMerger 7 10 = true ∧ qualifiesAsMerger 6 10 = false := by
+  decide
+
+/-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): exact 2/3 holds and
+    a zero-size legislature party never qualifies as a merger. -/
+theorem sch10_merger_two_thirds_exact_and_nonempty :
+    qualifiesAsMerger 2 3 = true ∧ qualifiesAsMerger 0 0 = false := by
   decide
 
 /-- 7. Article 200 Governor pocket-veto: no numeric calendar bound exists in bare text. -/

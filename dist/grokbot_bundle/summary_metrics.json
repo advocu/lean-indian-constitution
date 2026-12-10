@@ -107,12 +107,12 @@
     "pass2_rejected_candidates": 14
   },
   "verification_gates": {
-    "lean_theorems_count": 271,
+    "lean_theorems_count": 272,
     "amendments_scored": 106,
     "zero_sorry_no_custom_axioms": true,
     "mutation_harness_mode": "freshly re-run",
     "theorems_using_classical_choice": 172,
-    "theorems_declared_total": 271,
+    "theorems_declared_total": 272,
     "theorems_total": 224,
     "theorems_axiom_check_scope": "theorem declarations under IndConst/",
     "custom_axioms_found": [],
@@ -121,7 +121,7 @@
     "mutants_distinct_non_vacuous": 182,
     "mutants_rejected": 240,
     "mutant_kill_rate_pct": 100.0,
-    "mutants_wall_seconds": 92.18,
+    "mutants_wall_seconds": 95.2,
     "controls_passed": "32/32",
     "neutral_edits_passed": "32/32",
     "cleanroom_fault_agreement_pct": 100.0,

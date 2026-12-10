@@ -249,20 +249,24 @@ def art358AutoSuspendsArt19 (k : EmergencyKind) : Bool :=
   | .nationalWarOrAggression => true
   | _ => false
 
-/-- 5. Tenth Schedule Anti-Defection & Speaker Adjudication. -/
+/-- 5. Tenth Schedule Anti-Defection & Speaker Adjudication
+    (Tenth Schedule, paras 2, 4, 6; printed pp. 345–347 / physical pp. 376–378). -/
 structure TenthSchState where
-  defected           : Bool
-  mergerMembers      : Nat
-  legislatureSize    : Nat
-  daysPendingSpeaker : Nat
-  speakerDecided     : Bool
+  defected             : Bool
+  mergerMembers        : Nat
+  legislaturePartySize : Nat
+  daysPendingSpeaker   : Nat
+  speakerDecided       : Bool
   deriving Repr, DecidableEq
 
-def qualifiesAsMerger (m n : Nat) : Bool :=
-  n > 0 && 3 * m ≥ 2 * n
+/-- Tenth Schedule para 4(2) (printed p. 347 / physical p. 378):
+    "not less than two-thirds of the members of the legislature party concerned
+    have agreed to such merger." -/
+def qualifiesAsMerger (agreeingMembers legislaturePartySize : Nat) : Bool :=
+  legislaturePartySize > 0 && 3 * agreeingMembers ≥ 2 * legislaturePartySize
 
 def stillMemberInBareText (s : TenthSchState) : Bool :=
-  !s.speakerDecided || qualifiesAsMerger s.mergerMembers s.legislatureSize
+  !s.speakerDecided || qualifiesAsMerger s.mergerMembers s.legislaturePartySize
 
 /-- 6. Article 200 Governor Assent Pocket-Veto State Machine. -/
 inductive GovernorDecision where
