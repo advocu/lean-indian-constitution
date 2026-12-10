@@ -250,23 +250,39 @@ def art358AutoSuspendsArt19 (k : EmergencyKind) : Bool :=
   | _ => false
 
 /-- 5. Tenth Schedule Anti-Defection & Speaker Adjudication
-    (Tenth Schedule, paras 2, 4, 6; printed pp. 345–347 / physical pp. 376–378). -/
+    (Tenth Schedule, paras 2, 4, 6; printed pp. 345–347 / physical pp. 376–378).
+    `houseSize` is the total membership of the House; `legislaturePartySize` is
+    the number of members of that legislature party in the House
+    (`legislaturePartySize ≤ houseSize`). -/
 structure TenthSchState where
   defected             : Bool
   mergerMembers        : Nat
   legislaturePartySize : Nat
+  houseSize            : Nat
   daysPendingSpeaker   : Nat
   speakerDecided       : Bool
   deriving Repr, DecidableEq
 
+/-- Well-formedness constraint on `TenthSchState`: agreeing members cannot exceed
+    the legislature party, and the legislature party cannot exceed the House. -/
+def TenthSchState.wellFormed (s : TenthSchState) : Prop :=
+  s.mergerMembers ≤ s.legislaturePartySize ∧ s.legislaturePartySize ≤ s.houseSize
+
 /-- Tenth Schedule para 4(2) (printed p. 347 / physical p. 378):
-    "not less than two-thirds of the members of the legislature party concerned
-    have agreed to such merger." -/
-def qualifiesAsMerger (agreeingMembers legislaturePartySize : Nat) : Bool :=
-  legislaturePartySize > 0 && 3 * agreeingMembers ≥ 2 * legislaturePartySize
+    "the merger of the original political party of a member of a House shall be
+    deemed to have taken place if, and only if, not less than two-thirds of the
+    members of the legislature party concerned have agreed to such merger."
+    Takes `(agreeingMembers, legislaturePartySize, houseSize)`: requires
+    `agreeingMembers ≤ legislaturePartySize`, `legislaturePartySize > 0`, and
+    `3 * agreeingMembers ≥ 2 * legislaturePartySize`. `houseSize` is irrelevant
+    to the statutory threshold. -/
+def qualifiesAsMerger (agreeingMembers legislaturePartySize _houseSize : Nat) : Bool :=
+  legislaturePartySize > 0 &&
+  agreeingMembers ≤ legislaturePartySize &&
+  3 * agreeingMembers ≥ 2 * legislaturePartySize
 
 def stillMemberInBareText (s : TenthSchState) : Bool :=
-  !s.speakerDecided || qualifiesAsMerger s.mergerMembers s.legislaturePartySize
+  !s.speakerDecided || qualifiesAsMerger s.mergerMembers s.legislaturePartySize s.houseSize
 
 /-- 6. Article 200 Governor Assent Pocket-Veto State Machine. -/
 inductive GovernorDecision where

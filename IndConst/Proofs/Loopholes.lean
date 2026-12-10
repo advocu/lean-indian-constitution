@@ -188,20 +188,58 @@ theorem sch10_speaker_delay_unbounded :
     ∀ days : Nat, ∃ s : TenthSchState,
       s.defected = true ∧ s.daysPendingSpeaker = days ∧ stillMemberInBareText s = true := by
   intro days
-  refine ⟨{ defected := true, mergerMembers := 0, legislaturePartySize := 100, daysPendingSpeaker := days, speakerDecided := false }, rfl, rfl, ?_⟩
+  refine ⟨{ defected := true, mergerMembers := 0, legislaturePartySize := 100, houseSize := 543, daysPendingSpeaker := days, speakerDecided := false }, rfl, rfl, ?_⟩
   simp [stillMemberInBareText]
 
 /-- 6. Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378) exact 2/3 merger arithmetic
-    boundary on legislature party size (e.g., 7/10 ≥ 2/3, 6/10 < 2/3). -/
+    boundary on legislature party size (e.g., 7/10 ≥ 2/3, 6/10 < 2/3), independent of House size. -/
 theorem sch10_merger_two_thirds_boundary :
-    qualifiesAsMerger 7 10 = true ∧ qualifiesAsMerger 6 10 = false := by
+    qualifiesAsMerger 7 10 100 = true ∧ qualifiesAsMerger 6 10 100 = false := by
   decide
 
 /-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): exact 2/3 holds and
     a zero-size legislature party never qualifies as a merger. -/
 theorem sch10_merger_two_thirds_exact_and_nonempty :
-    qualifiesAsMerger 2 3 = true ∧ qualifiesAsMerger 0 0 = false := by
+    qualifiesAsMerger 2 3 100 = true ∧ qualifiesAsMerger 0 0 0 = false := by
   decide
+
+/-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): iff characterisation
+    of `qualifiesAsMerger` for all agreeing counts, legislature-party sizes, and House sizes. -/
+theorem sch10_merger_iff (agreeing party house : Nat) :
+    qualifiesAsMerger agreeing party house = true ↔
+      (agreeing ≤ party ∧ party > 0 ∧ 2 * party ≤ 3 * agreeing) := by
+  simp only [qualifiesAsMerger, Bool.and_eq_true, decide_eq_true_eq]
+  omega
+
+/-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): merger qualification
+    depends only on the legislature party concerned, not on the total House size
+    (for any two House sizes both at least `party`). -/
+theorem sch10_merger_house_size_irrelevant (agreeing party house1 house2 : Nat)
+    (_h1 : party ≤ house1) (_h2 : party ≤ house2) :
+    qualifiesAsMerger agreeing party house1 = qualifiesAsMerger agreeing party house2 := by
+  rfl
+
+/-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): `qualifiesAsMerger`
+    is monotone in `agreeing` (within `agreeing ≤ party`). -/
+theorem sch10_merger_monotone_in_agreeing (a1 a2 party house : Nat)
+    (hle : a1 ≤ a2) (hbound : a2 ≤ party)
+    (hq : qualifiesAsMerger a1 party house = true) :
+    qualifiesAsMerger a2 party house = true := by
+  rw [sch10_merger_iff] at hq ⊢
+  omega
+
+/-- Tenth Schedule Para 4(2) (printed p. 347 / physical p. 378): for every non-empty
+    legislature party divisible by 3, exact two-thirds (`2 * party / 3`) qualifies
+    and one less (`2 * party / 3 - 1`) does not. -/
+theorem sch10_merger_div3_boundary (party house : Nat)
+    (hpos : 0 < party) (hdiv : party % 3 = 0) :
+    qualifiesAsMerger (2 * party / 3) party house = true ∧
+    qualifiesAsMerger (2 * party / 3 - 1) party house = false := by
+  constructor
+  · rw [sch10_merger_iff]
+    omega
+  · simp only [qualifiesAsMerger, Bool.and_eq_false_iff, decide_eq_false_iff_not]
+    omega
 
 /-- 7. Article 200 Governor pocket-veto: no numeric calendar bound exists in bare text. -/
 theorem art200_pocket_veto_unbounded :
