@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+if [ "${WATCHDOG_CAPPED:-}" != "1" ]; then
+  echo "REFUSED: tools/build-all.sh must run under lemma-work/capcmd.sh or capbuild.sh (WATCHDOG_CAPPED=1 not set)" >&2
+  exit 3
+fi
+
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 

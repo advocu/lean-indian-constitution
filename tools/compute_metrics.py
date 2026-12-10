@@ -17,6 +17,11 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+
+from watchdog_guard import require_watchdog  # noqa: E402
+
 NORM_DIR = ROOT / "sources" / "normalized"
 DIST_DIR = ROOT / "dist" / "grokbot_bundle"
 IND_DIR = ROOT / "IndConst"
@@ -64,6 +69,7 @@ def scan_lean_axioms(theorem_names: list[str]) -> dict:
     Run `lake env lean` on a generated file with `#print axioms` for every theorem.
     Returns counts of theorems using Classical.choice and any custom axioms found.
     """
+    require_watchdog("tools/compute_metrics.py --axioms (lake env lean)")
     env = os.environ.copy()
     env["PATH"] = f"{Path.home() / '.elan' / 'bin'}:{env.get('PATH', '')}"
     lines = ["import IndConst", ""]
@@ -163,6 +169,7 @@ def _python_exe() -> str:
 
 def rerun_audits() -> None:
     """Re-run tests/audit_quotes.py and tests/mutation_harness.py as subprocesses."""
+    require_watchdog("tools/compute_metrics.py (mutation harness)")
     py = _python_exe()
     print("Re-running tests/audit_quotes.py...")
     subprocess.run([py, str(ROOT / "tests" / "audit_quotes.py")], cwd=ROOT, check=True)

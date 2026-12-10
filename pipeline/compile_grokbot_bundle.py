@@ -6,6 +6,7 @@ into dist/grokbot_bundle/ for Grokbot deployment.
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -15,6 +16,7 @@ if str(ROOT / "tools") not in sys.path:
     sys.path.insert(0, str(ROOT / "tools"))
 
 from compute_metrics import compute_metrics  # noqa: E402
+from watchdog_guard import require_watchdog  # noqa: E402
 
 NORM_DIR = ROOT / "sources" / "normalized"
 DIST_DIR = ROOT / "dist" / "grokbot_bundle"
@@ -23,13 +25,23 @@ SCHEMA_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Compile Grokbot JSON bundle and schemas.")
+    parser.add_argument(
+        "--no-harness",
+        action="store_true",
+        help="Skip re-running the mutation harness and reuse sources/normalized/mutation_results.json (marked 'from report, not re-run').",
+    )
+    args = parser.parse_args()
+    if not args.no_harness:
+        require_watchdog("pipeline/compile_grokbot_bundle.py (mutation harness)")
+
     ast = json.loads((NORM_DIR / "constitution_ast.json").read_text())
     refs_data = json.loads((NORM_DIR / "references_and_nodes.json").read_text())
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())
     faults = json.loads((DIST_DIR / "faults_catalog.json").read_text())
 
     # 1. summary_metrics.json (delegated to tools/compute_metrics.py)
-    summary_metrics = compute_metrics()
+    summary_metrics = compute_metrics(no_rerun=args.no_harness)
     (DIST_DIR / "summary_metrics.json").write_text(
         json.dumps(summary_metrics, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",

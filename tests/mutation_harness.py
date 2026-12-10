@@ -12,15 +12,22 @@ import concurrent.futures
 import json
 import os
 import subprocess
+import sys
 import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+
+from watchdog_guard import require_watchdog  # noqa: E402
+
 NORM_DIR = ROOT / "sources" / "normalized"
 LEAN_BIN = str(Path.home() / ".elan" / "bin" / "lean")
 
 
 def get_lean_path() -> str:
+    require_watchdog("tests/mutation_harness.py (lake)")
     env = dict(os.environ)
     env["PATH"] = f"{Path.home() / '.elan' / 'bin'}:{env.get('PATH', '')}"
     out = subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"], cwd=ROOT, env=env, text=True).strip()
@@ -28,6 +35,7 @@ def get_lean_path() -> str:
 
 
 def run_lean_snippet(code: str, lean_path: str) -> tuple[bool, float, str]:
+    require_watchdog("tests/mutation_harness.py (lean)")
     env = dict(os.environ)
     env["LEAN_PATH"] = lean_path
     t0 = time.perf_counter()
@@ -47,6 +55,7 @@ def run_lean_snippet(code: str, lean_path: str) -> tuple[bool, float, str]:
 
 
 def main() -> None:
+    require_watchdog("tests/mutation_harness.py")
     lean_path = get_lean_path()
     data = json.loads((NORM_DIR / "references_and_nodes.json").read_text())
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())

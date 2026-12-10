@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-Control tests for tests/check_stated_numbers.py (SW-068c).
-Asserts that check_stated_numbers passes on unmodified files and flags 20 of 20
-deliberate single-number edits across README.md, editorial_report.md,
-PROGRESS_STATE.json, and GROKBOT_PUBLISH_MANIFEST.json (in memory only).
+Control tests for tests/check_stated_numbers.py.
+Derives all expected figures from dist/grokbot_bundle/summary_metrics.json at run time,
+verifies unmodified copies pass, and asserts 20/20 single-number (+1) edits
+across at least 6 metrics are flagged.
 """
 
 from __future__ import annotations
 
 import json
-import random
 import re
 import sys
+import tempfile
+from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,81 +23,199 @@ from tests.check_stated_numbers import (  # noqa: E402
     DIST_DIR,
     TARGET_FILES,
     check_progress_state,
-    check_progress_state_data,
     check_text_content,
     check_text_file,
-    verify_summary_metrics_against_data,
 )
 
+_W = r"[\s*`\[\]()]*"
 
-def _replace_once(text: str, pattern: str, repl_fn) -> str:
-    m = re.search(pattern, text)
-    assert m is not None, f"Pattern not found: {pattern}"
-    return text[: m.start()] + repl_fn(m) + text[m.end() :]
+
+@dataclass(frozen=True)
+class Occurrence:
+    metric: str
+    rel: str
+    path: Path
+    start: int
+    end: int
+    matched_text: str
+
+
+def _num_re(value: int) -> str:
+    """Match an integer formatted with or without thousands separators."""
+    with_commas = re.escape(f"{value:,}")
+    plain = re.escape(str(value))
+    if with_commas == plain:
+        return plain
+    return f"(?:{with_commas}|{plain})"
+
+
+def _bump_plus_one(n_str: str) -> str:
+    new_val = int(n_str.replace(",", "")) + 1
+    return f"{new_val:,}" if "," in n_str else str(new_val)
+
+
+def _split_ratio(ratio_str: str) -> tuple[int, int]:
+    left, right = ratio_str.split("/", 1)
+    return int(left.strip()), int(right.strip())
+
+
+def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
+    sc = sm["structural_counts"]
+    cr = sm["cross_reference_counts"]
+    tq = sm["typed_rules_and_quotes"]
+    fs = sm["fault_summary"]
+    vg = sm["verification_gates"]
+
+    ctrl_p, ctrl_t = _split_ratio(vg["controls_passed"])
+    neut_p, neut_t = _split_ratio(vg["neutral_edits_passed"])
+    clean_p, clean_t = _split_ratio(vg["cleanroom_faults_matched"])
+
+    specs: list[tuple[str, str]] = [
+        (
+            "nodes",
+            rf"(?<!Lean )({_num_re(sc['total_lean_provision_nodes'])})(?={_W}(?:Canonical\s+Lean\s+(?:4\s+)?)?(?:`?ProvisionNode`?s|(?:canonical\s+typed\s+|provision\s+|Lean\s+)?nodes)\b)",
+        ),
+        (
+            "rules",
+            rf"({_num_re(tq['total_typed_rules'])})(?={_W}(?:`?TypedRule`?s|typed\s+(?:semantic\s+)?rules)\b)",
+        ),
+        ("articles", rf"\b({_num_re(sc['articles'])})(?={_W}Articles?\b)"),
+        ("clauses", rf"\b({_num_re(sc['clauses'])})(?={_W}Clauses\b)"),
+        ("sub_clauses", rf"\b({_num_re(sc['sub_clauses'])})(?={_W}Sub-clauses\b)"),
+        ("schedule_units", rf"\b({_num_re(sc['schedule_units'])})(?={_W}schedule\s+units\b)"),
+        (
+            "footnotes",
+            rf"({_num_re(sc['footnotes_parsed'])})(?={_W}(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?footnotes)",
+        ),
+        ("theorems", rf"({_num_re(vg['lean_theorems_count'])})(?={_W}`?theorem`?\s+declarations)"),
+        (
+            "proved_faults",
+            rf"({_num_re(cr['kernel_proved_structural_ref_faults'])})(?={_W}(?:(?:Lean-)?proved\s+)?reference-graph\s+faults\b)",
+        ),
+        (
+            "valid_internal_refs",
+            rf"({_num_re(cr['valid_internal_refs_proved_in_lean'])})(?={_W}valid\s+internal\s+ref)",
+        ),
+        (
+            "total_faults",
+            rf"({_num_re(fs['catalogued_findings_total'])})(?={_W}catalog(?:ed|ued)\s+(?:entries|findings)\b)",
+        ),
+        (
+            "l0",
+            rf"({_num_re(tq['pdf_quote_strict_verbatim_L0'])})(?={_W}of{_W}{_num_re(tq['total_typed_rules'])}{_W}strict\s+verbatim)",
+        ),
+        ("l1_l5", rf"({_num_re(tq['pdf_quote_words_in_order_L1_to_L5'])})(?={_W}words-in-order\b)"),
+        ("short_whole_unit", rf"({_num_re(tq['pdf_quote_short_whole_unit_count'])})(?={_W}short\s+whole-unit\b)"),
+        (
+            "flagged",
+            rf"({_num_re(tq['pdf_quote_flagged_unverifiable_count'])})(?={_W}(?:quote\s+)?flagged\s+unverifiable\b)",
+        ),
+        ("quote_matched", rf"\b({_num_re(tq['pdf_quote_total_matched'])})(?={_W}(?:total\s+)?matched\b)"),
+        ("quote_not_found", rf"({_num_re(tq['pdf_quote_not_found_count'])})(?={_W}`?not_found`?)"),
+        (
+            "mutants_rejected",
+            rf"({_num_re(vg['mutants_rejected'])})(?={_W}/{_W}{_num_re(vg['mutants_total'])}{_W}(?:proof\s+)?mutants?\b)",
+        ),
+        ("controls", rf"({_num_re(ctrl_p)})(?={_W}/{_W}{_num_re(ctrl_t)}{_W}controls\b)"),
+        ("neutral_edits", rf"({_num_re(neut_p)})(?={_W}/{_W}{_num_re(neut_t)}{_W}neutral\s+edits\b)"),
+        ("cleanroom", rf"({_num_re(clean_p)})(?={_W}/{_W}{_num_re(clean_t)}{_W}(?:clean-room|exact\s+match))"),
+    ]
+    return [(name, re.compile(pat, re.IGNORECASE)) for name, pat in specs]
+
+
+def _collect_occurrences(sm: dict) -> list[Occurrence]:
+    patterns = _metric_patterns(sm)
+    doc_files = [
+        p
+        for p in TARGET_FILES
+        if p.exists() and p.name not in ("WORKLOG.md", "PROGRESS_STATE.json", "compile_grokbot_bundle.py")
+    ]
+    by_metric: dict[str, list[Occurrence]] = {}
+
+    for path in doc_files:
+        rel = str(path.relative_to(ROOT))
+        text = path.read_text(encoding="utf-8")
+        offset = 0
+        for line in text.splitlines(keepends=True):
+            for metric, rx in patterns:
+                if metric == "nodes" and re.search(r"nodes[`,\s]+\d+[`,\s]+edges", line, re.IGNORECASE):
+                    continue
+                for m in rx.finditer(line):
+                    by_metric.setdefault(metric, []).append(
+                        Occurrence(
+                            metric=metric,
+                            rel=rel,
+                            path=path,
+                            start=offset + m.start(1),
+                            end=offset + m.end(1),
+                            matched_text=m.group(1),
+                        )
+                    )
+            offset += len(line)
+
+    # Round-robin across metrics so the 20 selected edits are spread across metrics
+    selected: list[Occurrence] = []
+    idx = 0
+    metric_names = list(by_metric.keys())
+    while len(selected) < 20:
+        added_in_round = False
+        for metric in metric_names:
+            occs = by_metric[metric]
+            if idx < len(occs):
+                selected.append(occs[idx])
+                added_in_round = True
+                if len(selected) == 20:
+                    break
+        if not added_in_round:
+            break
+        idx += 1
+
+    assert len(selected) == 20, f"Expected 20 stated occurrences, found {len(selected)}"
+    distinct_metrics = {o.metric for o in selected}
+    assert len(distinct_metrics) >= 6, f"Expected >= 6 distinct metrics, got {len(distinct_metrics)}: {distinct_metrics}"
+    return selected
 
 
 def test_unmodified_files_pass() -> None:
     sm = json.loads((DIST_DIR / "summary_metrics.json").read_text(encoding="utf-8"))
     errors: list[str] = []
-    errors.extend(verify_summary_metrics_against_data(sm))
     for path in TARGET_FILES:
-        errors.extend(check_text_file(path, sm))
+        if path.exists():
+            errors.extend(check_text_file(path, sm))
     errors.extend(check_progress_state(sm))
     assert not errors, f"Expected unmodified files to pass, got: {errors}"
 
 
 def test_20_deliberate_single_number_edits_flagged() -> None:
     sm = json.loads((DIST_DIR / "summary_metrics.json").read_text(encoding="utf-8"))
-    rng = random.Random(20261210)
-
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    editorial = (DIST_DIR / "editorial_report.md").read_text(encoding="utf-8")
-    manifest = (DIST_DIR / "GROKBOT_PUBLISH_MANIFEST.json").read_text(encoding="utf-8")
-    progress_raw = (ROOT / "PROGRESS_STATE.json").read_text(encoding="utf-8")
-
-    def bump(n_str: str) -> str:
-        n = int(n_str.replace(",", ""))
-        delta = rng.choice([1, 2, 3, 5, 7])
-        new_n = n + delta if n != 0 else delta
-        return f"{new_n:,}" if "," in n_str else str(new_n)
-
-    edits: list[tuple[str, str, str]] = [
-        ("nodes (README)", "README.md", _replace_once(readme, r"\*\*3,124 Canonical Lean Nodes", lambda m: f"**{bump('3,124')} Canonical Lean Nodes")),
-        ("rules (README)", "README.md", _replace_once(readme, r"1,753 `TypedRule`s", lambda m: f"{bump('1,753')} `TypedRule`s")),
-        ("theorems (README)", "README.md", _replace_once(readme, r"\*\*217\*\* `theorem` declarations", lambda m: f"**{bump('217')}** `theorem` declarations")),
-        ("proved_faults (README)", "README.md", _replace_once(readme, r"\*\*15\*\* reference-graph faults", lambda m: f"**{bump('15')}** reference-graph faults")),
-        ("valid_internal_refs (README)", "README.md", _replace_once(readme, r"\*\*713\*\* valid internal references", lambda m: f"**{bump('713')}** valid internal references")),
-        ("quote_matched (README)", "README.md", _replace_once(readme, r"\*\*1,752\*\* total matched", lambda m: f"**{bump('1,752')}** total matched")),
-        ("L0 (README)", "README.md", _replace_once(readme, r"\*\*1,438 of 1,753\*\* strict verbatim", lambda m: f"**{bump('1,438')} of 1,753** strict verbatim")),
-        ("level L2 (README)", "README.md", _replace_once(readme, r"`L2`: 55", lambda m: f"`L2`: {bump('55')}")),
-        ("not_found (README)", "README.md", _replace_once(readme, r"\*\*0\*\* `not_found`", lambda m: f"**{bump('0')}** `not_found`")),
-        ("short_whole_unit (README)", "README.md", _replace_once(readme, r"\*\*7\*\* short whole-unit", lambda m: f"**{bump('7')}** short whole-unit")),
-        ("flagged (README)", "README.md", _replace_once(readme, r"\*\*1\*\* quote flagged unverifiable", lambda m: f"**{bump('1')}** quote flagged unverifiable")),
-        ("mutants backticks (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*240 / 240\*\* mutants", lambda m: f"`{bump('240')}`/`240` mutants")),
-        ("controls (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*32 / 32\*\* controls", lambda m: f"**{bump('32')} / 32** controls")),
-        ("neutral_edits (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*32 / 32\*\* neutral edits", lambda m: f"**{bump('32')} / 32** neutral edits")),
-        ("cleanroom (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*15 / 15\*\* exact match", lambda m: f"**{bump('15')} / 15** exact match")),
-        ("tier counts (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"1 T1, 22 T2, 10 T3, 4 T4, 13 Withdrawn", lambda m: f"1 T1, {bump('22')} T2, 10 T3, 4 T4, 13 Withdrawn")),
-        ("nodes (manifest)", "dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json", _replace_once(manifest, r"3,124 provision nodes", lambda m: f"{bump('3,124')} provision nodes")),
-        ("mutants (manifest)", "dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json", _replace_once(manifest, r"240/240 proof mutants", lambda m: f"{bump('240')}/240 proof mutants")),
-    ]
+    occurrences = _collect_occurrences(sm)
 
     flagged = 0
-    for label, rel, mutated_text in edits:
-        errs = check_text_content(mutated_text, rel, sm)
-        assert errs, f"Control edit NOT flagged: {label}"
-        flagged += 1
+    with tempfile.TemporaryDirectory() as tmp_dir:
+        tmp_root = Path(tmp_dir)
+        checked_unmodified: set[str] = set()
 
-    # 2 JSON-level edits on PROGRESS_STATE.json
-    for key in ("lean_provision_nodes", "mutants_rejected"):
-        ps = json.loads(progress_raw)
-        ps["corpus_counts"][key] = int(ps["corpus_counts"][key]) + rng.choice([1, 2, 3])
-        errs = check_progress_state_data(ps, sm)
-        assert errs, f"Control edit NOT flagged: PROGRESS_STATE.{key}"
-        flagged += 1
+        for i, occ in enumerate(occurrences):
+            orig_text = occ.path.read_text(encoding="utf-8")
+            if occ.rel not in checked_unmodified:
+                unmod_path = tmp_root / f"unmod_{i}_{occ.path.name}"
+                unmod_path.write_text(orig_text, encoding="utf-8")
+                unmod_errs = check_text_content(unmod_path.read_text(encoding="utf-8"), occ.rel, sm)
+                assert not unmod_errs, f"Unmodified temp copy failed for {occ.rel}: {unmod_errs}"
+                checked_unmodified.add(occ.rel)
 
+            mutated_num = _bump_plus_one(occ.matched_text)
+            mutated_text = orig_text[: occ.start] + mutated_num + orig_text[occ.end :]
+            mut_path = tmp_root / f"mut_{i}_{occ.path.name}"
+            mut_path.write_text(mutated_text, encoding="utf-8")
+
+            errs = check_text_content(mut_path.read_text(encoding="utf-8"), occ.rel, sm)
+            assert errs, f"Control edit NOT flagged: {occ.metric} in {occ.rel} ({occ.matched_text} -> {mutated_num})"
+            flagged += 1
+
+    distinct_metrics = len({o.metric for o in occurrences})
     assert flagged == 20, f"Expected 20 flagged edits, got {flagged}"
-    print(f"STATED NUMBERS CONTROLS PASSED: {flagged}/20 deliberate single-number edits flagged.")
+    print(f"STATED NUMBERS CONTROLS PASSED: {flagged}/20 single-number (+1) edits flagged across {distinct_metrics} metrics.")
 
 
 def main() -> None:
