@@ -110,62 +110,62 @@ private theorem sch1_head_ok_step (i : Nat) (n : ProvisionNode) (r : TypedRule)
 
 private theorem sch1_head_ok_0 : (IndConst.Schedules.Sch01.nodes.drop 0).head?.map sch1NodeOk = some true := by rfl
 private theorem sch1_head_ok_1 : (IndConst.Schedules.Sch01.nodes.drop 1).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 1 (IndConst.Schedules.Sch01.nodes[1]!) (IndConst.Rules.RulesBatch22.rules[12]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 1 (IndConst.Schedules.Sch01.nodes[1]!) (IndConst.Rules.RulesBatch22.rules[11]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_2 : (IndConst.Schedules.Sch01.nodes.drop 2).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 2 (IndConst.Schedules.Sch01.nodes[2]!) (IndConst.Rules.RulesBatch22.rules[13]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 2 (IndConst.Schedules.Sch01.nodes[2]!) (IndConst.Rules.RulesBatch22.rules[12]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_3 : (IndConst.Schedules.Sch01.nodes.drop 3).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 3 (IndConst.Schedules.Sch01.nodes[3]!) (IndConst.Rules.RulesBatch22.rules[14]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 3 (IndConst.Schedules.Sch01.nodes[3]!) (IndConst.Rules.RulesBatch22.rules[13]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_4 : (IndConst.Schedules.Sch01.nodes.drop 4).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 4 (IndConst.Schedules.Sch01.nodes[4]!) (IndConst.Rules.RulesBatch22.rules[15]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 4 (IndConst.Schedules.Sch01.nodes[4]!) (IndConst.Rules.RulesBatch22.rules[14]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_5 : (IndConst.Schedules.Sch01.nodes.drop 5).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 5 (IndConst.Schedules.Sch01.nodes[5]!) (IndConst.Rules.RulesBatch22.rules[16]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 5 (IndConst.Schedules.Sch01.nodes[5]!) (IndConst.Rules.RulesBatch22.rules[15]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_6 : (IndConst.Schedules.Sch01.nodes.drop 6).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 6 (IndConst.Schedules.Sch01.nodes[6]!) (IndConst.Rules.RulesBatch22.rules[17]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 6 (IndConst.Schedules.Sch01.nodes[6]!) (IndConst.Rules.RulesBatch22.rules[16]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_7 : (IndConst.Schedules.Sch01.nodes.drop 7).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 7 (IndConst.Schedules.Sch01.nodes[7]!) (IndConst.Rules.RulesBatch22.rules[18]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 7 (IndConst.Schedules.Sch01.nodes[7]!) (IndConst.Rules.RulesBatch22.rules[17]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_8 : (IndConst.Schedules.Sch01.nodes.drop 8).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 8 (IndConst.Schedules.Sch01.nodes[8]!) (IndConst.Rules.RulesBatch22.rules[19]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 8 (IndConst.Schedules.Sch01.nodes[8]!) (IndConst.Rules.RulesBatch22.rules[18]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_9 : (IndConst.Schedules.Sch01.nodes.drop 9).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 9 (IndConst.Schedules.Sch01.nodes[9]!) (IndConst.Rules.RulesBatch22.rules[20]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 9 (IndConst.Schedules.Sch01.nodes[9]!) (IndConst.Rules.RulesBatch22.rules[19]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_10 : (IndConst.Schedules.Sch01.nodes.drop 10).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 10 (IndConst.Schedules.Sch01.nodes[10]!) (IndConst.Rules.RulesBatch22.rules[21]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 10 (IndConst.Schedules.Sch01.nodes[10]!) (IndConst.Rules.RulesBatch22.rules[20]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_11 : (IndConst.Schedules.Sch01.nodes.drop 11).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 11 (IndConst.Schedules.Sch01.nodes[11]!) (IndConst.Rules.RulesBatch22.rules[22]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 11 (IndConst.Schedules.Sch01.nodes[11]!) (IndConst.Rules.RulesBatch22.rules[21]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_12 : (IndConst.Schedules.Sch01.nodes.drop 12).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 12 (IndConst.Schedules.Sch01.nodes[12]!) (IndConst.Rules.RulesBatch22.rules[23]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 12 (IndConst.Schedules.Sch01.nodes[12]!) (IndConst.Rules.RulesBatch22.rules[22]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_13 : (IndConst.Schedules.Sch01.nodes.drop 13).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 13 (IndConst.Schedules.Sch01.nodes[13]!) (IndConst.Rules.RulesBatch22.rules[24]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 13 (IndConst.Schedules.Sch01.nodes[13]!) (IndConst.Rules.RulesBatch22.rules[23]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_14 : (IndConst.Schedules.Sch01.nodes.drop 14).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 14 (IndConst.Schedules.Sch01.nodes[14]!) (IndConst.Rules.RulesBatch22.rules[25]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 14 (IndConst.Schedules.Sch01.nodes[14]!) (IndConst.Rules.RulesBatch22.rules[24]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_15 : (IndConst.Schedules.Sch01.nodes.drop 15).head?.map sch1NodeOk = some true := by rfl
 private theorem sch1_head_ok_16 : (IndConst.Schedules.Sch01.nodes.drop 16).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 16 (IndConst.Schedules.Sch01.nodes[16]!) (IndConst.Rules.RulesBatch22.rules[26]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 16 (IndConst.Schedules.Sch01.nodes[16]!) (IndConst.Rules.RulesBatch22.rules[25]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_17 : (IndConst.Schedules.Sch01.nodes.drop 17).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 17 (IndConst.Schedules.Sch01.nodes[17]!) (IndConst.Rules.RulesBatch22.rules[27]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 17 (IndConst.Schedules.Sch01.nodes[17]!) (IndConst.Rules.RulesBatch22.rules[26]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_18 : (IndConst.Schedules.Sch01.nodes.drop 18).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 18 (IndConst.Schedules.Sch01.nodes[18]!) (IndConst.Rules.RulesBatch22.rules[28]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 18 (IndConst.Schedules.Sch01.nodes[18]!) (IndConst.Rules.RulesBatch22.rules[27]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_19 : (IndConst.Schedules.Sch01.nodes.drop 19).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 19 (IndConst.Schedules.Sch01.nodes[19]!) (IndConst.Rules.RulesBatch22.rules[29]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 19 (IndConst.Schedules.Sch01.nodes[19]!) (IndConst.Rules.RulesBatch22.rules[28]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_20 : (IndConst.Schedules.Sch01.nodes.drop 20).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 20 (IndConst.Schedules.Sch01.nodes[20]!) (IndConst.Rules.RulesBatch22.rules[30]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 20 (IndConst.Schedules.Sch01.nodes[20]!) (IndConst.Rules.RulesBatch22.rules[29]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_21 : (IndConst.Schedules.Sch01.nodes.drop 21).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 21 (IndConst.Schedules.Sch01.nodes[21]!) (IndConst.Rules.RulesBatch22.rules[31]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 21 (IndConst.Schedules.Sch01.nodes[21]!) (IndConst.Rules.RulesBatch22.rules[30]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_22 : (IndConst.Schedules.Sch01.nodes.drop 22).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 22 (IndConst.Schedules.Sch01.nodes[22]!) (IndConst.Rules.RulesBatch22.rules[32]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 22 (IndConst.Schedules.Sch01.nodes[22]!) (IndConst.Rules.RulesBatch22.rules[31]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_23 : (IndConst.Schedules.Sch01.nodes.drop 23).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 23 (IndConst.Schedules.Sch01.nodes[23]!) (IndConst.Rules.RulesBatch22.rules[33]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 23 (IndConst.Schedules.Sch01.nodes[23]!) (IndConst.Rules.RulesBatch22.rules[32]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_24 : (IndConst.Schedules.Sch01.nodes.drop 24).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 24 (IndConst.Schedules.Sch01.nodes[24]!) (IndConst.Rules.RulesBatch22.rules[34]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 24 (IndConst.Schedules.Sch01.nodes[24]!) (IndConst.Rules.RulesBatch22.rules[33]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_25 : (IndConst.Schedules.Sch01.nodes.drop 25).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 25 (IndConst.Schedules.Sch01.nodes[25]!) (IndConst.Rules.RulesBatch22.rules[35]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 25 (IndConst.Schedules.Sch01.nodes[25]!) (IndConst.Rules.RulesBatch22.rules[34]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_26 : (IndConst.Schedules.Sch01.nodes.drop 26).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 26 (IndConst.Schedules.Sch01.nodes[26]!) (IndConst.Rules.RulesBatch22.rules[36]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 26 (IndConst.Schedules.Sch01.nodes[26]!) (IndConst.Rules.RulesBatch22.rules[35]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_27 : (IndConst.Schedules.Sch01.nodes.drop 27).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 27 (IndConst.Schedules.Sch01.nodes[27]!) (IndConst.Rules.RulesBatch22.rules[37]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 27 (IndConst.Schedules.Sch01.nodes[27]!) (IndConst.Rules.RulesBatch22.rules[36]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_28 : (IndConst.Schedules.Sch01.nodes.drop 28).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 28 (IndConst.Schedules.Sch01.nodes[28]!) (IndConst.Rules.RulesBatch22.rules[38]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 28 (IndConst.Schedules.Sch01.nodes[28]!) (IndConst.Rules.RulesBatch22.rules[37]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_head_ok_29 : (IndConst.Schedules.Sch01.nodes.drop 29).head?.map sch1NodeOk = some true :=
-  sch1_head_ok_step 29 (IndConst.Schedules.Sch01.nodes[29]!) (IndConst.Rules.RulesBatch22.rules[39]!) rfl (by decide) rfl (by decide) rfl (by decide)
+  sch1_head_ok_step 29 (IndConst.Schedules.Sch01.nodes[29]!) (IndConst.Rules.RulesBatch22.rules[38]!) rfl (by decide) rfl (by decide) rfl (by decide)
 private theorem sch1_ok_30 : (IndConst.Schedules.Sch01.nodes.drop 30).all sch1NodeOk = true := by rfl
 
 private theorem jk_sch1_in_force_states_no_jk :

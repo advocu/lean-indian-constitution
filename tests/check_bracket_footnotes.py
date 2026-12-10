@@ -444,6 +444,18 @@ def _collect_ast_nodes(
         nodes[nid] = {"id": nid, "text": text, "footnotes": list(fns)}
         parents[nid] = parent_id
 
+    for p in ast.get("parts", []):
+        pid = p["id"]
+        pg = p.get("page", BODY_START_PAGE)
+        top_pages[pid] = (pg, pg)
+        _add(pid, f"PART {p['part']} {p.get('title', '')}", p.get("provenance", []), None)
+
+    for c in ast.get("chapters", []):
+        cid = c["id"]
+        pg = c.get("page", BODY_START_PAGE)
+        top_pages[cid] = (pg, pg)
+        _add(cid, f"CHAPTER {c['chapter']} {c.get('title', '')}", c.get("provenance", []), None)
+
     for a in ast["articles"]:
         aid = a["id"]
         top_pages[aid] = (a["page_start"], a["page_end"])

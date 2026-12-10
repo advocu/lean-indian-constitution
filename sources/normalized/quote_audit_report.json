@@ -1,14 +1,14 @@
 {
-  "total_rules": 1760,
+  "total_rules": 1759,
   "ast_check": {
-    "ast_exact_matches": 1759,
+    "ast_exact_matches": 1758,
     "ast_match_in_node_footnote": 1,
     "placeholders": 0,
     "ast_mismatches_count": 0,
     "ast_mismatches": []
   },
   "lean_check": {
-    "lean_quotes_checked": 1760,
+    "lean_quotes_checked": 1759,
     "lean_mismatches_count": 0,
     "lean_mismatches": []
   },
@@ -18,7 +18,7 @@
     "strict_verbatim_L0": 1435,
     "words_in_order_L1_to_L5": 317,
     "short_whole_unit_count": 7,
-    "flagged_unverifiable_count": 1,
+    "flagged_unverifiable_count": 0,
     "scope_fallback_pages_count": 0,
     "scope_fallback_rule_ids": [],
     "unallowed_scope_fallback_count": 0,
@@ -33,7 +33,7 @@
       "L4": 74,
       "L5": 0,
       "short_whole_unit": 7,
-      "flagged_unverifiable": 1,
+      "flagged_unverifiable": 0,
       "unverifiable_short": 0,
       "not_found": 0
     },
@@ -74,13 +74,7 @@
         "quote": "[22.] Urdu."
       }
     ],
-    "flagged_unverifiable": [
-      {
-        "rule_id": "R-1013",
-        "source_provision": "art/367/cl/4",
-        "quote": "(4) * * * *"
-      }
-    ],
+    "flagged_unverifiable": [],
     "scope_fallback_pages": [],
     "unverifiable_short": [],
     "not_found": []

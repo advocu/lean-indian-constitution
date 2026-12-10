@@ -4,7 +4,7 @@ An open-source, kernel-checked structural and logical audit of the **Constitutio
 
 - **Single-Instrument Scope:** Constitution of India ONLY (Preamble, 26 Parts, 23 Chapters, 506 Articles including alphanumeric insertions and omitted tombstones, 877 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 704 schedule units, and 3 Appendices). External statutes are typed as `ExternalStatuteRef`.
 - **Zero `sorry` / No Custom Axioms:** **271** `theorem` declarations under `IndConst/` compile with zero `sorry`/`admit` and no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 172 of 271 theorem declarations under IndConst/ (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
-- **3,135 Canonical Lean Nodes & 1,760 `TypedRule`s:** PDF quote check (`sources/normalized/quote_audit_report.json`): **1,435 of 1,760** strict verbatim (`L0`), **317** words-in-order (`L2`: 59, `L3`: 184, `L4`: 74), **7** short whole-unit entries, **1** quote flagged unverifiable (`R-1013`, art 367(4), stars only), **1,759** total matched, and **0** `not_found`; matching is scoped to the source node's own text window in the PDF (with a counted page-span fallback) and seeded controls (100 one-word deletions, 55 adjacent splices) all fail to match.
+- **3,135 Canonical Lean Nodes & 1,759 `TypedRule`s:** PDF quote check (`sources/normalized/quote_audit_report.json`): **1,435 of 1,759** strict verbatim (`L0`), **317** words-in-order (`L2`: 59, `L3`: 184, `L4`: 74), **7** short whole-unit entries, **0** quotes flagged unverifiable, **1,759** total matched, and **0** `not_found`; matching is scoped to the source node's own text window in the PDF (with a counted page-span fallback) and seeded controls (100 one-word deletions, 55 adjacent splices) all fail to match.
 - **16 Proved Reference-Graph Faults & 50 Cataloged Entries:** **16** reference-graph faults proved in `IndConst/Proofs/ProvedFaults.lean` over the encoded data (13 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`), **705** valid internal references in `AllValidRefs` (**1,240** total valid references), and **50** cataloged entries graded by audit tier (**1** `T1`, **22** `T2`, **10** `T3`, **4** `T4`, **13** `Withdrawn`), plus **14** Pass-2 refuted candidates archived in `dist/grokbot_bundle/rejected_candidates_audit.json`.
 - **182 Distinct Non-Vacuous Checker-Input Mutants Rejected:** 182 distinct, non-vacuous checker-input mutants (of 240 runs) all rejected; these test that the checker functions reject altered inputs, not the corpus data or the generated Lean (`32/32` controls passed, `32/32` neutral edits passed), plus **16/16** clean-room fault re-check agreement (`tests/recheck_faults.py`).
 
@@ -16,7 +16,7 @@ An open-source, kernel-checked structural and logical audit of the **Constitutio
 │   ├── Parts/          # Sharded structural + reference modules (Preamble, Part01..Part22, 04A, 09A, 09B, 14A)
 │   ├── Schedules/      # Sharded Schedule 1..12 modules + enabling-Article checks
 │   ├── Appendices/     # Appendices I–III
-│   ├── Rules/          # 36 sharded TypedRule modules (1,760 rules)
+│   ├── Rules/          # 36 sharded TypedRule modules (1,759 rules)
 │   ├── Proofs/         # AllValidRefs, ProvedFaults, RulesCoverage, Overrides, Loopholes, SemanticContradictions
 │   └── BillLint/       # Lean 4 Amendment Bill Linter (Engine, HistoricalActLint, ModernBillLint)
 ├── pipeline/           # Official PDF extractor, AST parser, reconciler, reference/rule extractors, 12-module suite

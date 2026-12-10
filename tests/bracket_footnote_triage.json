@@ -2,11 +2,11 @@
   "summary": {
     "closed_pdf_bracket_markers": 588,
     "unclosed_pdf_bracket_markers": 26,
-    "located_nodes": 3027,
-    "total_nodes": 3079,
-    "unlocated_nodes": 52,
+    "located_nodes": 3074,
+    "total_nodes": 3128,
+    "unlocated_nodes": 54,
     "unlocated_by_reason": {
-      "other": 13,
+      "other": 15,
       "table cell": 1,
       "text not in PDF body": 3,
       "too short": 35
@@ -15,8 +15,8 @@
     "extra_violations": 0,
     "real_data_errors": 0,
     "unexpected_violations": 0,
-    "backward_total_node_held_notes": 1945,
-    "backward_checked": 1893,
+    "backward_total_node_held_notes": 1956,
+    "backward_checked": 1904,
     "backward_unchecked": 52
   },
   "real_data_errors": [],
@@ -337,7 +337,7 @@
   ],
   "unlocated": {
     "counts": {
-      "other": 13,
+      "other": 15,
       "table cell": 1,
       "text not in PDF body": 3,
       "too short": 35
@@ -510,6 +510,18 @@
         "reason_category": "too short",
         "alnum_len": 1,
         "text_preview": "(4) * * * *"
+      },
+      {
+        "node_id": "part/V/ch/III",
+        "reason_category": "other",
+        "alnum_len": 41,
+        "text_preview": "CHAPTER III LEGISLATIVE POWERS OF THE PRESIDENT"
+      },
+      {
+        "node_id": "part/XII/ch/III",
+        "reason_category": "other",
+        "alnum_len": 44,
+        "text_preview": "CHAPTER III PROPERTY, CONTRACTS, RIGHTS, LIABILITIES,"
       },
       {
         "node_id": "sch/1/states/deleted/15",

@@ -155,8 +155,9 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
 
     # Chapters
     for c in ast["chapters"]:
+        c_fns = c.get("provenance", [])
         add(c["id"], "chapter", f"part/{c['part']}", c["chapter"], c["title"], "inForce", f"part/{c['part']}",
-            dict(NO_OWN_FOOTNOTE_PROV), [])
+            select_provenance(c_fns, has_any_footnote_in_scope=True), c_fns)
 
     # Articles and subdivisions
     for a in ast["articles"]:

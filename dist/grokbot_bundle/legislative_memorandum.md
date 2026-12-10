@@ -8,7 +8,7 @@
 
 ## 1. Purpose, Scope, and Verification Standard
 
-This memorandum catalogues **50 entries** examined during formal verification of the **Constitution of India** in **Lean 4** (`leanprover/lean4:v4.33.0`), graded under the independent audit into **37 active findings (T1–T4)** and **13 Withdrawn entries**. Coverage spans 100% of the official text (**26 Parts**, **23 Chapters**, **506 Articles**, **12 Schedules / 704 units**, and **3 Appendices**, encoded as **3,135 Lean `ProvisionNode`s** and **1,760 `TypedRule`s**). No external Acts of Parliament or State Legislatures are verified herein, and no policy positions are advocated; every proposed patch for an active finding is a minimal, neutral housekeeping correction preserving settled constitutional intent and binding Supreme Court Constitution Bench declarations.
+This memorandum catalogues **50 entries** examined during formal verification of the **Constitution of India** in **Lean 4** (`leanprover/lean4:v4.33.0`), graded under the independent audit into **37 active findings (T1–T4)** and **13 Withdrawn entries**. Coverage spans 100% of the official text (**26 Parts**, **23 Chapters**, **506 Articles**, **12 Schedules / 704 units**, and **3 Appendices**, encoded as **3,135 Lean `ProvisionNode`s** and **1,759 `TypedRule`s**). No external Acts of Parliament or State Legislatures are verified herein, and no policy positions are advocated; every proposed patch for an active finding is a minimal, neutral housekeeping correction preserving settled constitutional intent and binding Supreme Court Constitution Bench declarations.
 
 - **T1 — statement proved in Lean matches the claim:** 1 finding (`COI-025`).
 - **T2 — proved over the encoded data; claim rests on a reading:** 22 findings.
@@ -62,7 +62,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-003 — Struck-down target reference (inactiveRef) (`reference` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/124A` (Affected: `art/124/cl/2`, `art/124A`)
-- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Lean symbol: `IndConst.Proofs.fault_F_0003_holds`
+- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Source: `art/124/cl/2` (`judiciallyStruckDown`)
 - **Origin & Mode:** Constitution (Ninety-ninth Amendment) Act, 2014, s. 2 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"article 124A"`
 - **Finding & Boundary:** Operative text of art/124/cl/2 cites the National Judicial Appointments Commission under article 124A, which was declared unconstitutional and void in 2015. art/124/cl/2 still prints the 99th Amendment NJAC reference to 'article 124A' despite the Supreme Court striking down the entire 99th Amendment in SCAORA v. Union of India (16-10-2015, AIR 2016 SC 117), reviving the pre-2014 Collegium text.
@@ -71,7 +71,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-004 — Struck-down target reference (inactiveRef) (`reference` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/124A` (Affected: `art/217/cl/1`, `art/124A`)
-- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Lean symbol: `IndConst.Proofs.fault_F_0004_holds`
+- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Source: `art/217/cl/1` (`judiciallyStruckDown`)
 - **Origin & Mode:** Constitution (Ninety-ninth Amendment) Act, 2014, s. 6 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"article 124A"`
 - **Finding & Boundary:** Operative text of art/217/cl/1 cites the National Judicial Appointments Commission under article 124A, which was declared unconstitutional and void in 2015. art/217/cl/1 still prints the 99th Amendment NJAC reference to 'article 124A' despite the Supreme Court striking down the entire 99th Amendment in SCAORA v. Union of India (16-10-2015, AIR 2016 SC 117), reviving the pre-2014 Collegium text.
@@ -80,7 +80,7 @@ Tracing every fault to its originating instrument shows that **omnibus reorganis
 
 #### COI-005 — Struck-down target reference (inactiveRef) (`reference` | `Substantive / Loophole`)
 - **Primary Responsible Provision:** `art/124A` (Affected: `art/222/cl/1`, `art/124A`)
-- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Lean symbol: `IndConst.Proofs.fault_F_0005_holds`
+- **Verification:** T2 — proved over the encoded data; claim rests on a reading · Source: `art/222/cl/1` (`judiciallyStruckDown`)
 - **Origin & Mode:** Constitution (Ninety-ninth Amendment) Act, 2014, s. 7 (`broken_by_judicial_invalidation`)
 - **Verbatim Quote:** `"article 124A"`
 - **Finding & Boundary:** Operative text of art/222/cl/1 cites the National Judicial Appointments Commission under article 124A, which was declared unconstitutional and void in 2015. art/222/cl/1 still prints the 99th Amendment NJAC reference to 'article 124A' despite the Supreme Court striking down the entire 99th Amendment in SCAORA v. Union of India (16-10-2015, AIR 2016 SC 117), reviving the pre-2014 Collegium text.

@@ -154,9 +154,9 @@ def main() -> None:
     )
 
     for fid, thm, src, orig_sec in [
-        ("COI-003", "IndConst.Proofs.fault_F_0003_holds", "art/124/cl/2", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 2"),
-        ("COI-004", "IndConst.Proofs.fault_F_0004_holds", "art/217/cl/1", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 6"),
-        ("COI-005", "IndConst.Proofs.fault_F_0005_holds", "art/222/cl/1", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 7"),
+        ("COI-003", None, "art/124/cl/2", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 2"),
+        ("COI-004", None, "art/217/cl/1", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 6"),
+        ("COI-005", None, "art/222/cl/1", "Constitution (Ninety-ninth Amendment) Act, 2014, s. 7"),
     ]:
         add_fault(
             fid, "reference", "Struck-down target reference (inactiveRef)", "Substantive / Loophole",

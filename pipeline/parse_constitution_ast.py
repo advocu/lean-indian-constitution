@@ -20,19 +20,23 @@ ORDINAL_TO_NUM = {
 }
 
 # Known judicial invalidations and uncommenced enactments (Tier 3 official/judicial records)
-JUDICIALLY_STRUCK_DOWN_ARTICLES = {"124A", "124B", "124C"}
-JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
-    # PDF p49 / printed p18, fn 4 and 6: art/31C/proviso/1 is inForce; struck parts are word-spans in main body
-    "art/323A/cl/2/scl/d",  # L. Chandra Kumar v. Union of India (1997)
-    "art/323B/cl/3/scl/d",  # L. Chandra Kumar v. Union of India (1997)
-    "art/368/cl/4",         # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
-    "art/368/cl/5",         # PDF p260 / printed p229, fn 3, Minerva Mills AIR 1980 SC 1789
-    "art/371D/cl/5",        # PDF p271 / printed p240, fn *, P. Sambamurthy (1987) 1 SCC 362
-    "art/371D/cl/5/proviso/1",  # PDF p271 / printed p240, fn *, P. Sambamurthy (1987) 1 SCC 362
-    "sch/10/para/7",        # Kihoto Hollohan v. Zachillhu (1992)
+# Entries without an attached judicially_invalidated footnote on the node itself:
+JUDICIALLY_STRUCK_DOWN_ARTICLES = {
+    "124A",  # PDF p89 / printed p58, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
+    "124B",  # PDF p89-90 / printed p58-59, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
+    "124C",  # PDF p90 / printed p59, fn 2 (99th Amdt struck down, AIR 2016 SC 117)
 }
-# Part IXB co-operative societies (state co-op provisions struck down in UOI v. Rajendra N. Shah, 2021)
-PARTIAL_STRUCK_DOWN_ARTICLES = {"31C", "243ZH", "243ZI", "243ZJ", "243ZK", "243ZL", "243ZM", "243ZN", "243ZO", "243ZP", "243ZQ", "243ZR", "243ZS", "243ZT"}
+JUDICIALLY_STRUCK_DOWN_SUBDIVS = {
+    "art/323A/cl/2/scl/d",  # PDF p214-215 / printed p183-184 (L. Chandra Kumar (1997) 3 SCC 261; no PDF footnote)
+    "art/323B/cl/3/scl/d",  # PDF p215-216 / printed p184-185 (L. Chandra Kumar (1997) 3 SCC 261; no PDF footnote)
+    "sch/10/para/7",        # PDF p379 / printed p348, fn * (Kihoto Hollohan AIR 1993 SC 412; unanchored * note)
+}
+# Part IXB co-operative societies (state co-op provisions struck down in UOI v. Rajendra N. Shah, 2021;
+# 243ZR multi-State co-ops and 243ZS Union territories upheld; no PDF footnote in Sept 2026 edition).
+# Art. 31C: PDF p49 / printed p18, fn 4 & 6 (Kesavananda Bharati AIR 1973 SC 1461 / Minerva Mills AIR 1980 SC 1789).
+PARTIAL_STRUCK_DOWN_ARTICLES = {
+    "31C", "243ZH", "243Z-I", "243ZJ", "243ZK", "243ZL", "243ZM", "243ZN", "243Z-O", "243ZP", "243ZQ", "243ZT",
+}
 
 WORDS_TO_INT = {
     "First": 1, "Second": 2, "Third": 3, "Fourth": 4, "Fifth": 5, "Sixth": 6,
@@ -372,7 +376,7 @@ def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
         elif "c.o." in parse_tl or "constitution (application" in parse_tl:
             action = "presidential_order"
 
-    if "struck down" in tl or "unconstitutional and void" in tl:
+    if "struck down" in tl or "unconstitutional and void" in tl or "declared invalid" in tl:
         action = "judicially_invalidated"
 
     amend_num = None
@@ -1213,12 +1217,14 @@ def main() -> None:
         if cm:
             ch_id = f"part/{current_part}/ch/{cm.group(1)}"
             current_chapter = ch_id
+            ch_prov = [page_fn_map[l["page"]][m] for m in l["markers"] if m in page_fn_map[l["page"]]]
             chapters.append({
                 "id": ch_id,
                 "part": current_part,
                 "chapter": cm.group(1),
                 "title": cm.group(2).strip(),
                 "page": l["page"],
+                "provenance": ch_prov,
             })
             continue
 
@@ -1432,30 +1438,50 @@ def main() -> None:
         # while art/370 itself remains inForce in its substituted form.
         default_subdiv_status = "ceasedToOperate" if art_id == "370" else "inForce"
 
-        def resolve_subdiv_status(uid: str, utext: str) -> str:
-            if uid in JUDICIALLY_STRUCK_DOWN_SUBDIVS:
+        def is_whole_subdiv_struck_down(fn: dict) -> bool:
+            if fn.get("action_type") != "judicially_invalidated":
+                return False
+            raw = (fn.get("raw_footnote_text") or "").lstrip().lower()
+            # Partial substitutions ("Subs. by ... for ...") or struck-down omissions ("... omitted by ...")
+            # do not invalidate the whole subdivision; they mark the parent article partially_struck_down.
+            if raw.startswith("subs.") or "was omitted by" in raw:
+                return False
+            return True
+
+        def resolve_subdiv_status(uid: str, utext: str, u_fns: list[dict] | None = None) -> str:
+            fns = u_fns or []
+            if uid in JUDICIALLY_STRUCK_DOWN_SUBDIVS or any(is_whole_subdiv_struck_down(fn) for fn in fns):
                 return "judiciallyStruckDown"
             if default_subdiv_status == "inForce" and is_star_only_body(utext):
                 if unit_has_omit_footnote(uid, utext, slice_lines, page_fn_map):
                     return "omitted"
+                # PDF p258 / printed p227, fn 5: C.O. 272 J&K-only art/367(4) superseded by C.O. 273 (Appendix III p402 / printed p371)
+                if any("c.o. 272" in (fn.get("raw_footnote_text") or "").lower() or "appendix ii" in (fn.get("raw_footnote_text") or "").lower() for fn in fns):
+                    return "ceasedToOperate"
                 print(f"STAR_BODY_NO_OMIT_FOOTNOTE {uid}")
             return default_subdiv_status
 
         for cl in subdivs["clauses"]:
-            cl["status"] = resolve_subdiv_status(cl["id"], cl["text"])
+            cl["status"] = resolve_subdiv_status(cl["id"], cl["text"], cl.get("footnotes"))
             for it in cl.get("items", []):
-                it["status"] = resolve_subdiv_status(it["id"], it["text"])
+                it["status"] = resolve_subdiv_status(it["id"], it["text"], it.get("footnotes"))
             for scl in cl["sub_clauses"]:
-                scl["status"] = resolve_subdiv_status(scl["id"], scl["text"])
+                scl["status"] = resolve_subdiv_status(scl["id"], scl["text"], scl.get("footnotes"))
                 for it in scl.get("items", []):
-                    it["status"] = resolve_subdiv_status(it["id"], it["text"])
+                    it["status"] = resolve_subdiv_status(it["id"], it["text"], it.get("footnotes"))
             for pv in cl["provisos"]:
-                pv["status"] = resolve_subdiv_status(pv["id"], pv["text"])
+                pv["status"] = resolve_subdiv_status(pv["id"], pv["text"], pv.get("footnotes"))
             for ex in cl.get("explanations", []):
-                ex["status"] = resolve_subdiv_status(ex["id"], ex["text"])
+                ex["status"] = resolve_subdiv_status(ex["id"], ex["text"], ex.get("footnotes"))
         for pv in subdivs["provisos"]:
-            pv["status"] = resolve_subdiv_status(pv["id"], pv["text"])
+            pv["status"] = resolve_subdiv_status(pv["id"], pv["text"], pv.get("footnotes"))
 
+        has_struck_fn = any(fn.get("action_type") == "judicially_invalidated" for fn in art_own_footnotes)
+        has_struck_subdiv = any(
+            n.get("status") == "judiciallyStruckDown"
+            or any(fn.get("action_type") == "judicially_invalidated" for fn in n.get("footnotes", []))
+            for n in sub_nodes
+        )
         art_obj = {
             "id": f"art/{art_id}",
             "article": art_id,
@@ -1463,7 +1489,9 @@ def main() -> None:
             "chapter": chap_id,
             "title": toc_art_meta[art_id]["title"],
             "status": status,
-            "partially_struck_down": art_id in PARTIAL_STRUCK_DOWN_ARTICLES,
+            "partially_struck_down": (status == "inForce") and (
+                art_id in PARTIAL_STRUCK_DOWN_ARTICLES or has_struck_fn or has_struck_subdiv
+            ),
             "page_start": slice_lines[0]["page"],
             "page_end": slice_lines[-1]["page"],
             "operative_text": operative,

@@ -1,9 +1,9 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1760,
+    "total_typed_rules": 1759,
     "by_modality": {
-      "definition": 666,
+      "definition": 665,
       "mandatoryDuty": 437,
       "discretionaryPower": 224,
       "prohibition": 203,
@@ -17,7 +17,7 @@
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 685,
+      "otherActor": 684,
       "unionOfIndia": 37,
       "parliament": 156,
       "president": 182,
@@ -16177,21 +16177,6 @@
       "definition_term": "foreign State",
       "definition_scope": "clause",
       "verbatim_quote": "(3) For the purposes of this Constitution “foreign State” means any State other than India: Provided that, subject to the provisions of any law made by Parliament, the President may by order declare any State not to be a foreign State for such purposes as may be specified in the order."
-    },
-    {
-      "rule_id": "R-1013",
-      "source_provision": "art/367/cl/4",
-      "actor": "otherActor",
-      "modality": "definition",
-      "action_summary": "(4) * * * *",
-      "condition": null,
-      "temporal_bound": null,
-      "numeric_parameters": [],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(4) * * * *",
-      "quote_unverifiable": true
     },
     {
       "rule_id": "R-1014",

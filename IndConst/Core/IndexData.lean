@@ -2476,7 +2476,7 @@ def constitutionIndex : IndexTree :=
                       (.leaf)))))
               (.node "art/368/cl/2/scl/e" .inForce .subClause
                 (.node "art/368/cl/2" .inForce .clause
-                  (.node "art/367/cl/4" .inForce .clause
+                  (.node "art/367/cl/4" .ceasedToOperate .clause
                     (.node "art/367/cl/3/proviso/1" .inForce .proviso
                       (.node "art/367/cl/3" .inForce .clause .leaf .leaf)
                       (.leaf))
@@ -2617,7 +2617,7 @@ def constitutionIndex : IndexTree :=
                       (.node "art/371D/cl/4/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))
                     (.node "art/371D/cl/6" .inForce .clause
-                      (.node "art/371D/cl/5/proviso/1" .judiciallyStruckDown .proviso .leaf .leaf)
+                      (.node "art/371D/cl/5/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf))))
                 (.node "art/371D/cl/9/scl/b" .inForce .subClause
                   (.node "art/371D/cl/9/scl/a" .inForce .subClause

@@ -1007,15 +1007,29 @@
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "page": 201,
+        "marker": "3",
+        "origin_kind": "amendmentAct",
+        "amendment_number": 44,
+        "amendment_year": 1978,
+        "amending_section": "s. 34",
+        "action_type": "inserted",
+        "effective_date": "20-6-1979",
+        "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 201,
+          "marker": "3",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 34",
+          "action_type": "inserted",
+          "effective_date": "20-6-1979",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
+        }
+      ]
     },
     {
       "id": "part/XIV/ch/I",
@@ -4592,7 +4606,7 @@
           "amendment_number": 42,
           "amendment_year": 1976,
           "amending_section": "s. 4",
-          "action_type": "substituted",
+          "action_type": "judicially_invalidated",
           "effective_date": "3-1-1977",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 4, for “the principles specified in clause (b) or clause (c) of article 39” (w.e.f. 3-1-1977). Section 4 has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others Vs Union of India and Others, AIR 1980 SC 1789."
         },
@@ -54561,7 +54575,7 @@
       "parent_id": "art/367",
       "designation": "4",
       "title": "(4)",
-      "status": "inForce",
+      "status": "ceasedToOperate",
       "part_id": "part/XIX",
       "provenance": {
         "page": 258,
@@ -54888,7 +54902,7 @@
         "amendment_number": 42,
         "amendment_year": 1976,
         "amending_section": "s. 55",
-        "action_type": "inserted",
+        "action_type": "judicially_invalidated",
         "effective_date": "3-1-1977",
         "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 55 (w.e.f. 3-1-1977). This section has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others vs. Union of India and Others AIR 1980 SC 1789."
       },
@@ -54900,7 +54914,7 @@
           "amendment_number": 42,
           "amendment_year": 1976,
           "amending_section": "s. 55",
-          "action_type": "inserted",
+          "action_type": "judicially_invalidated",
           "effective_date": "3-1-1977",
           "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 55 (w.e.f. 3-1-1977). This section has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others vs. Union of India and Others AIR 1980 SC 1789."
         }
@@ -54921,7 +54935,7 @@
         "amendment_number": 42,
         "amendment_year": 1976,
         "amending_section": "s. 55",
-        "action_type": "inserted",
+        "action_type": "judicially_invalidated",
         "effective_date": "3-1-1977",
         "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 55 (w.e.f. 3-1-1977). This section has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others vs. Union of India and Others AIR 1980 SC 1789."
       },
@@ -54933,7 +54947,7 @@
           "amendment_number": 42,
           "amendment_year": 1976,
           "amending_section": "s. 55",
-          "action_type": "inserted",
+          "action_type": "judicially_invalidated",
           "effective_date": "3-1-1977",
           "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 55 (w.e.f. 3-1-1977). This section has been declared invalid by the Supreme Court in Minerva Mills Ltd. and Others vs. Union of India and Others AIR 1980 SC 1789."
         }
@@ -57712,7 +57726,7 @@
       "parent_id": "art/371D/cl/5",
       "designation": "Proviso 1",
       "title": "Proviso 1",
-      "status": "judiciallyStruckDown",
+      "status": "inForce",
       "part_id": "part/XXI",
       "provenance": {
         "page": 268,

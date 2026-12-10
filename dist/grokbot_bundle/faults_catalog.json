@@ -56,7 +56,7 @@
     "audit_tier": "T2",
     "audit_why": "Art 124(2) still names the NJAC (Art 124A), struck down in 2015. Stale pointer with the same cause as COI-019; judges are appointed by the collegium method the Court restored.",
     "audit_gap": "The data matches the text. The theorem only checks the target's status. This is the same NJAC zombie text as COI-019, not a separate defect.",
-    "lean_theorem_symbol": "IndConst.Proofs.fault_F_0003_holds",
+    "lean_theorem_symbol": null,
     "primary_responsible_article": "art/124A",
     "affected_articles": [
       "art/124/cl/2",
@@ -80,7 +80,7 @@
     "audit_tier": "T2",
     "audit_why": "Art 217(1) still names the NJAC (Art 124A), struck down in 2015. Stale pointer with the same cause as COI-019.",
     "audit_gap": "The data matches the text. The theorem only checks the target's status. This is the same NJAC zombie text as COI-019, not a separate defect.",
-    "lean_theorem_symbol": "IndConst.Proofs.fault_F_0004_holds",
+    "lean_theorem_symbol": null,
     "primary_responsible_article": "art/124A",
     "affected_articles": [
       "art/217/cl/1",
@@ -104,7 +104,7 @@
     "audit_tier": "T2",
     "audit_why": "Art 222(1) still names the NJAC (Art 124A), struck down in 2015. Stale pointer with the same cause as COI-019.",
     "audit_gap": "The data matches the text. The theorem only checks the target's status. This is the same NJAC zombie text as COI-019, not a separate defect.",
-    "lean_theorem_symbol": "IndConst.Proofs.fault_F_0005_holds",
+    "lean_theorem_symbol": null,
     "primary_responsible_article": "art/124A",
     "affected_articles": [
       "art/222/cl/1",
@@ -879,7 +879,7 @@
     "verification_tier": "T2 — proved over the encoded data; claim rests on a reading",
     "audit_tier": "T2",
     "audit_why": "The Art 330A heading is missing its em-dash. Typography only.",
-    "audit_gap": "The Sept-2026 English edition prints 'People.- (1)' (p221/190): a hyphen plus a space, not an em-dash. In the repo, constitution_ast.json's parsed text has 'People.(1)' (and typed_rules.json R-0854 starts at '(1) Seats shall be reserved for women in the House of the People.'), while the catalog verbatim_quote has 'People.- (1)' ('330A. Reservation of seats for women in the House of the People.- (1) Seats shall be reserved'). Tier T2 unchanged.",
+    "audit_gap": "The Sept-2026 English edition (pdf p221) prints 'People.- (1)': a hyphen plus a space, not nothing. Only the em-dash is missing. The repo's parsed quote 'People.(1)' drops the hyphen. Tier T2 unchanged.",
     "lean_theorem_symbol": null,
     "primary_responsible_article": "art/330A",
     "affected_articles": [
