@@ -5,6 +5,8 @@
 -/
 import IndConst.Core.StateMachines
 import IndConst.Core.IndexData
+import IndConst.Core.Rules
+import IndConst.Rules.RulesBatch08
 
 namespace IndConst.Proofs
 
@@ -203,6 +205,78 @@ theorem art200_pocket_veto_unbounded :
 theorem art171_threshold_unsatisfiable_lt_120 :
     ∀ a c : Nat, a < 120 → ¬ (3 * c ≤ a ∧ 40 ≤ c) := by
   intro a c ha ⟨h1, h2⟩
+  omega
+
+/-- Structural prefix check on `List Char` (kernel-reducible under `decide`). -/
+private def art171PrefixChars : List Char → List Char → Bool
+  | [], _ => true
+  | _ :: _, [] => false
+  | x :: xs, y :: ys => (x == y) && art171PrefixChars xs ys
+
+/-- Structural substring check on `List Char` (kernel-reducible under `decide`). -/
+private def art171HasSubChars (needle : List Char) : List Char → Bool
+  | [] => needle.isEmpty
+  | ys@(_ :: rest) => art171PrefixChars needle ys || art171HasSubChars needle rest
+
+private def art171ContainsSubstr (haystack needle : String) : Bool :=
+  art171HasSubChars needle.toList haystack.toList
+
+private def art171Rule? : Option TypedRule :=
+  IndConst.Rules.RulesBatch08.rules.find? (fun r => r.ruleId == "R-0384" && r.sourceProvision == "art/171/cl/1")
+
+/-- Extract the Art. 171(1) Legislative Council cap denominator (`3`) from the verbatim text of `R-0384`.
+    The word-to-number mapping (`"one-third"` → denominator `3`, paired with `"forty"` → `40` in
+    `art171CouncilFloorFromText`) is the only hand-written step.
+    Verified against official English PDF `sources/official/constitution_of_india_2026_en.pdf`,
+    physical p. 109 / printed p. 78, Art. 171(1) and its proviso. -/
+def art171CapDenomFromText : Option Nat :=
+  match art171Rule? with
+  | some r =>
+    if art171ContainsSubstr r.verbatimQuote
+      "shall not exceed one-third of the total number of members in the Legislative Assembly"
+    then some 3 else none
+  | none => none
+
+/-- Extract the Art. 171(1) proviso Legislative Council minimum size (`40`) from the verbatim text of `R-0384`.
+    The word-to-number mapping (`"forty"` → `40`, paired with `"one-third"` → denominator `3` in
+    `art171CapDenomFromText`) is the only hand-written step.
+    Verified against official English PDF `sources/official/constitution_of_india_2026_en.pdf`,
+    physical p. 109 / printed p. 78, Art. 171(1) and its proviso. -/
+def art171CouncilFloorFromText : Option Nat :=
+  match art171Rule? with
+  | some r =>
+    if art171ContainsSubstr r.verbatimQuote
+      "shall in no case be less than forty"
+    then some 40 else none
+  | none => none
+
+set_option maxRecDepth 4096 in
+/-- Text-tied parameter verification for COI-025: both `art/171/cl/1` and `art/171/cl/1/proviso/1`
+    are `inForce` in `constitutionIndex`, and `R-0384`'s verbatim quote yields denominator `3`
+    and floor `40`. -/
+theorem art171_text_params :
+    constitutionIndex.lookupStatus "art/171/cl/1" = some .inForce ∧
+    constitutionIndex.lookupStatus "art/171/cl/1/proviso/1" = some .inForce ∧
+    art171CapDenomFromText = some 3 ∧
+    art171CouncilFloorFromText = some 40 := by
+  decide
+
+/-- COI-025 text-tied restatement: whatever denominator and floor the verbatim text of Art. 171(1)
+    and its proviso yield, no Legislative Council size `c` can satisfy both `c * denom ≤ a` and
+    `floor ≤ c` when the Legislative Assembly size `a < 120`. -/
+theorem art171_threshold_unsatisfiable_from_text :
+    ∀ denom floor : Nat,
+      art171CapDenomFromText = some denom →
+      art171CouncilFloorFromText = some floor →
+      ∀ a c : Nat, a < 120 → ¬ (c * denom ≤ a ∧ floor ≤ c) := by
+  intro denom floor hDenom hFloor a c ha ⟨h1, h2⟩
+  have hParams := art171_text_params
+  rw [hParams.2.2.1] at hDenom
+  rw [hParams.2.2.2] at hFloor
+  have hDenomEq : denom = 3 := (Option.some.inj hDenom).symm
+  have hFloorEq : floor = 40 := (Option.some.inj hFloor).symm
+  subst hDenomEq
+  subst hFloorEq
   omega
 
 end IndConst.Proofs
