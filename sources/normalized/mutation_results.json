@@ -11,7 +11,31 @@
     "neutral_edits_total": 32,
     "neutral_edits_passed": 32,
     "neutral_pass_rate_pct": 100.0,
-    "gate_passed": true
+    "gate_passed": true,
+    "mutants_distinct": 197,
+    "mutants_distinct_non_vacuous": 182,
+    "mutants_by_class": {
+      "mutated_cited_path": {
+        "mutants_total": 60,
+        "mutants_distinct": 60,
+        "mutants_distinct_non_vacuous": 45
+      },
+      "flipped_provision_status": {
+        "mutants_total": 60,
+        "mutants_distinct": 60,
+        "mutants_distinct_non_vacuous": 60
+      },
+      "dropped_cited_subdivision": {
+        "mutants_total": 60,
+        "mutants_distinct": 60,
+        "mutants_distinct_non_vacuous": 60
+      },
+      "altered_fault_evidence": {
+        "mutants_total": 60,
+        "mutants_distinct": 17,
+        "mutants_distinct_non_vacuous": 17
+      }
+    }
   },
   "runs": [
     {

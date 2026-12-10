@@ -8,7 +8,7 @@
 
 ## 1. Purpose, Scope, and Verification Standard
 
-This memorandum catalogues **50 entries** examined during formal verification of the **Constitution of India** in **Lean 4** (`leanprover/lean4:v4.33.0`), graded under the independent audit into **37 active findings (T1–T4)** and **13 Withdrawn entries**. Coverage spans 100% of the official text (**26 Parts**, **22 Chapters**, **506 Articles**, **12 Schedules / 703 units**, and **3 Appendices**, encoded as **3109 Lean `ProvisionNode`s** and **1765 `TypedRule`s**). No external Acts of Parliament or State Legislatures are verified herein, and no policy positions are advocated; every proposed patch for an active finding is a minimal, neutral housekeeping correction preserving settled constitutional intent and binding Supreme Court Constitution Bench declarations.
+This memorandum catalogues **50 entries** examined during formal verification of the **Constitution of India** in **Lean 4** (`leanprover/lean4:v4.33.0`), graded under the independent audit into **37 active findings (T1–T4)** and **13 Withdrawn entries**. Coverage spans 100% of the official text (**26 Parts**, **22 Chapters**, **506 Articles**, **12 Schedules / 706 units**, and **3 Appendices**, encoded as **3,124 Lean `ProvisionNode`s** and **1,753 `TypedRule`s**). No external Acts of Parliament or State Legislatures are verified herein, and no policy positions are advocated; every proposed patch for an active finding is a minimal, neutral housekeeping correction preserving settled constitutional intent and binding Supreme Court Constitution Bench declarations.
 
 - **T1 — statement proved in Lean matches the claim:** 1 finding (`COI-025`).
 - **T2 — proved over the encoded data; claim rests on a reading:** 22 findings.

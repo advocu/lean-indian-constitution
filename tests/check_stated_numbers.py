@@ -22,6 +22,7 @@ TARGET_FILES = [
     ROOT / "README.md",
     ROOT / "WORKLOG.md",
     DIST_DIR / "editorial_report.md",
+    DIST_DIR / "legislative_memorandum.md",
     DIST_DIR / "GROKBOT_PUBLISH_MANIFEST.json",
     ROOT / "PROGRESS_STATE.json",
     ROOT / "pipeline" / "compile_grokbot_bundle.py",
@@ -74,11 +75,23 @@ def verify_summary_metrics_against_data(sm: dict) -> list[str]:
             errors.append(f"summary_metrics.json: {key}={sc[key]} != {level_counts.get(lvl, 0)}")
     if cr["total_extracted_refs"] != len(refs):
         errors.append(f"summary_metrics.json: total_extracted_refs={cr['total_extracted_refs']} != {len(refs)}")
+    refs_by_kind = dict(Counter(r["ref_kind"] for r in refs))
+    for kind, key in [
+        ("internal", "internal_refs"),
+        ("selfOrRelative", "self_or_relative_refs"),
+        ("externalStatute", "external_statute_refs"),
+        ("historical", "historical_refs"),
+    ]:
+        if cr.get(key) != refs_by_kind.get(kind, 0):
+            errors.append(f"summary_metrics.json: {key}={cr.get(key)} != {refs_by_kind.get(kind, 0)}")
 
     # 2. Rules from typed_rules.json
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text(encoding="utf-8"))
     if tq["total_typed_rules"] != len(rules_data["rules"]):
         errors.append(f"summary_metrics.json: total_typed_rules={tq['total_typed_rules']} != {len(rules_data['rules'])}")
+    exp_oe = rules_data["stats"]["total_override_edges"]
+    if tq.get("total_override_edges") != exp_oe:
+        errors.append(f"summary_metrics.json: total_override_edges={tq.get('total_override_edges')} != {exp_oe}")
 
     # 3. Lean theorems, validRefs, provedFaults
     thm_count = 0
@@ -128,10 +141,30 @@ def verify_summary_metrics_against_data(sm: dict) -> list[str]:
     if cr["kernel_proved_structural_ref_faults"] != pf_total:
         errors.append(f"summary_metrics.json: kernel_proved_structural_ref_faults={cr['kernel_proved_structural_ref_faults']} != {pf_total}")
 
-    # 4. Faults catalog
+    # 4. Faults catalog & sharded modules
     faults = json.loads((DIST_DIR / "faults_catalog.json").read_text(encoding="utf-8"))
     if fs["catalogued_findings_total"] != len(faults):
         errors.append(f"summary_metrics.json: catalogued_findings_total={fs['catalogued_findings_total']} != {len(faults)}")
+    tier_counts: Counter[str] = Counter()
+    for f in faults:
+        short = f.get("audit_tier") or f["verification_tier"].split(" ", 1)[0]
+        tier_counts[short] += 1
+    if fs.get("by_tier_short") != dict(tier_counts):
+        errors.append(f"summary_metrics.json: by_tier_short={fs.get('by_tier_short')} != {dict(tier_counts)}")
+
+    sharded_structural = sum(
+        len(list((IND_DIR / sub).glob("*.lean")))
+        for sub in ("Parts", "Schedules", "Appendices")
+    )
+    if sc.get("sharded_structural_modules") != sharded_structural:
+        errors.append(
+            f"summary_metrics.json: sharded_structural_modules={sc.get('sharded_structural_modules')} != {sharded_structural}"
+        )
+    sharded_rules = len(list((IND_DIR / "Rules").glob("RulesBatch*.lean")))
+    if tq.get("sharded_rules_modules") != sharded_rules:
+        errors.append(
+            f"summary_metrics.json: sharded_rules_modules={tq.get('sharded_rules_modules')} != {sharded_rules}"
+        )
 
     # 5. Quote audit, mutation results, and clean-room recheck reports
     qa_path = NORM_DIR / "quote_audit_report.json"
@@ -154,6 +187,12 @@ def verify_summary_metrics_against_data(sm: dict) -> list[str]:
         mut_sum = json.loads(mut_path.read_text(encoding="utf-8"))["summary"]
         if vg.get("mutants_total") != mut_sum["mutants_total"]:
             errors.append(f"summary_metrics.json: mutants_total={vg.get('mutants_total')} != {mut_sum['mutants_total']}")
+        if "mutants_distinct" in mut_sum and vg.get("mutants_distinct") != mut_sum["mutants_distinct"]:
+            errors.append(f"summary_metrics.json: mutants_distinct={vg.get('mutants_distinct')} != {mut_sum['mutants_distinct']}")
+        if "mutants_distinct_non_vacuous" in mut_sum and vg.get("mutants_distinct_non_vacuous") != mut_sum["mutants_distinct_non_vacuous"]:
+            errors.append(
+                f"summary_metrics.json: mutants_distinct_non_vacuous={vg.get('mutants_distinct_non_vacuous')} != {mut_sum['mutants_distinct_non_vacuous']}"
+            )
         if vg.get("mutants_rejected") != mut_sum["mutants_rejected"]:
             errors.append(f"summary_metrics.json: mutants_rejected={vg.get('mutants_rejected')} != {mut_sum['mutants_rejected']}")
         exp_ctrl = f"{mut_sum['controls_passed']}/{mut_sum['controls_total']}"
@@ -196,10 +235,17 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
         "explanations": sc["explanations"],
         "schedule_units": sc["schedule_units"],
         "footnotes": sc["footnotes_parsed"],
+        "sharded_structural": sc.get("sharded_structural_modules"),
         "rules": tq["total_typed_rules"],
+        "override_edges": tq["total_override_edges"],
+        "sharded_rules": tq.get("sharded_rules_modules"),
         "theorems": vg["lean_theorems_count"],
         "proved_faults": cr["kernel_proved_structural_ref_faults"],
+        "total_refs": cr["total_extracted_refs"],
+        "internal_refs": cr["internal_refs"],
+        "external_statute_refs": cr["external_statute_refs"],
         "valid_internal_refs": cr["valid_internal_refs_proved_in_lean"],
+        "valid_refs_total": cr["valid_refs_total_in_lean"],
         "l0": tq["pdf_quote_strict_verbatim_L0"],
         "l1_l5": tq["pdf_quote_words_in_order_L1_to_L5"],
         "short_whole_unit": tq["pdf_quote_short_whole_unit_count"],
@@ -207,7 +253,9 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
         "quote_matched": tq["pdf_quote_total_matched"],
         "quote_not_found": tq["pdf_quote_not_found_count"],
         "total_faults": fs["catalogued_findings_total"],
+        "active_faults": sum(tiers[k] for k in ("T1", "T2", "T3", "T4")),
         "mutants_total": vg["mutants_total"],
+        "mutants_distinct_non_vacuous": vg.get("mutants_distinct_non_vacuous"),
         "mutants_rejected": vg["mutants_rejected"],
         "controls": vg["controls_passed"],
         "neutral_edits": vg["neutral_edits_passed"],
@@ -251,7 +299,7 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
 
         # 2. Stated metric checks (robust to markdown/formatting between figure and label)
         for m in re.finditer(
-            r"(?<!Lean )" + _NUM + _W + r"(?:Canonical\s+Lean\s+(?:4\s+)?)?(?:`?ProvisionNode`?s|(?:canonical\s+typed\s+|provision\s+|Lean\s+)?nodes)\b",
+            r"(?<!Lean )" + _NUM + _W + r"(?:(?:Canonical\s+)?Lean\s+(?:4\s+)?)?(?:`?ProvisionNode`?s|(?:canonical\s+typed\s+|provision\s+|Lean\s+)?nodes)\b",
             line,
             re.I,
         ):
@@ -269,7 +317,11 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
 
         for m in re.finditer(r"\b" + _NUM + _W + r"Articles?\b", line):
             val = _parse_int(m.group(1))
-            if (val == 395 and "395 Articles" in line) or (val == 16 and "in 16 Articles" in line):
+            if (
+                (val == 395 and "395 Articles" in line)
+                or (val == 16 and "in 16 Articles" in line)
+                or (val == 26 and "26 Articles simultaneously" in line)
+            ):
                 continue
             if val != expected["articles"]:
                 errors.append(f"{rel}:{lineno}: articles={val} != {expected['articles']}")
@@ -284,12 +336,28 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["sub_clauses"]:
                 errors.append(f"{rel}:{lineno}: sub_clauses={val} != {expected['sub_clauses']}")
 
+        for m in re.finditer(r"\b" + _NUM + _W + r"Provisos\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["provisos"]:
+                errors.append(f"{rel}:{lineno}: provisos={val} != {expected['provisos']}")
+
         for m in re.finditer(r"\b" + _NUM + _W + r"schedule\s+units\b", line, re.I):
             val = _parse_int(m.group(1))
             if val != expected["schedule_units"]:
                 errors.append(f"{rel}:{lineno}: schedule_units={val} != {expected['schedule_units']}")
 
-        for m in re.finditer(_NUM + _W + r"(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?footnotes", line, re.I):
+        for m in re.finditer(r"Schedules\s*/\s*" + _NUM + _W + r"(?:schedule\s+)?units\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["schedule_units"]:
+                errors.append(f"{rel}:{lineno}: schedule_units={val} != {expected['schedule_units']}")
+
+        for m in re.finditer(
+            _NUM + _W + r"(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?(?:footnotes|provenance\s+notes)",
+            line,
+            re.I,
+        ):
+            if re.search(r"pp?\.\s*(?:\d+[–-])?" + re.escape(m.group(1)), line):
+                continue
             val = _parse_int(m.group(1))
             if val != expected["footnotes"]:
                 errors.append(f"{rel}:{lineno}: footnotes={val} != {expected['footnotes']}")
@@ -308,6 +376,50 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             val = _parse_int(m.group(1))
             if val != expected["valid_internal_refs"]:
                 errors.append(f"{rel}:{lineno}: valid_internal_refs={val} != {expected['valid_internal_refs']}")
+
+        for m in re.finditer(_NUM + _W + r"total\s+valid\s+ref", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["valid_refs_total"]:
+                errors.append(f"{rel}:{lineno}: valid_refs_total={val} != {expected['valid_refs_total']}")
+
+        for m in re.finditer(_NUM + _W + r"extracted\s+refs?\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["total_refs"]:
+                errors.append(f"{rel}:{lineno}: total_refs={val} != {expected['total_refs']}")
+
+        for m in re.finditer(r"Extracted\s+Cross-References\s*\|\s*" + _W + _NUM, line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["total_refs"]:
+                errors.append(f"{rel}:{lineno}: total_refs={val} != {expected['total_refs']}")
+
+        for m in re.finditer(r"\(" + _W + _NUM + _W + r"internal\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["internal_refs"]:
+                errors.append(f"{rel}:{lineno}: internal_refs={val} != {expected['internal_refs']}")
+
+        for m in re.finditer(_NUM + _W + r"(?:typed\s+)?(?:`?ExternalStatuteRef`?|external\s+statute)", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["external_statute_refs"]:
+                errors.append(f"{rel}:{lineno}: external_statute_refs={val} != {expected['external_statute_refs']}")
+
+        for m in re.finditer(_NUM + _W + r"override\s+edges\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["override_edges"]:
+                errors.append(f"{rel}:{lineno}: override_edges={val} != {expected['override_edges']}")
+
+        if expected["sharded_rules"] is not None:
+            for m in re.finditer(_NUM + _W + r"(?:sharded\s+TypedRule\s+modules|`?RulesBatch`?\s+files)", line, re.I):
+                val = _parse_int(m.group(1))
+                if val != expected["sharded_rules"]:
+                    errors.append(f"{rel}:{lineno}: sharded_rules={val} != {expected['sharded_rules']}")
+
+        for m in re.finditer(_NUM + _W + r"sharded\s+(?:Lean\s+)?modules\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if re.search(r"TypedRule|Typed\s+Semantic\s+Rules", line, re.I):
+                if expected["sharded_rules"] is not None and val != expected["sharded_rules"]:
+                    errors.append(f"{rel}:{lineno}: sharded_rules={val} != {expected['sharded_rules']}")
+            elif expected["sharded_structural"] is not None and val != expected["sharded_structural"]:
+                errors.append(f"{rel}:{lineno}: sharded_structural={val} != {expected['sharded_structural']}")
 
         for m in re.finditer(_NUM + _W + r"catalog(?:ed|ued)\s+(?:entries|findings)\b", line, re.I):
             val = _parse_int(m.group(1))
@@ -363,6 +475,14 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["mutants_rejected"]:
                 errors.append(f"{rel}:{lineno}: mutants_rejected={val} != {expected['mutants_rejected']}")
 
+        if expected["mutants_distinct_non_vacuous"] is not None:
+            for m in re.finditer(_NUM + _W + r"distinct,?\s+non-vacuous\s+checker-input\s+mutants?\b", line, re.I):
+                val = _parse_int(m.group(1))
+                if val != expected["mutants_distinct_non_vacuous"]:
+                    errors.append(
+                        f"{rel}:{lineno}: mutants_distinct_non_vacuous={val} != {expected['mutants_distinct_non_vacuous']}"
+                    )
+
         for m in re.finditer(_NUM + _W + r"/" + _W + _NUM + _W + r"controls\b", line, re.I):
             got = f"{_parse_int(m.group(1))}/{_parse_int(m.group(2))}"
             if got != expected["controls"]:
@@ -390,6 +510,30 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             exp = [tiers["T1"], tiers["T2"], tiers["T3"], tiers["T4"], tiers["Withdrawn"]]
             if got != exp:
                 errors.append(f"{rel}:{lineno}: tier counts {got} != {exp}")
+
+        # Individual tier counts (e.g. "**22** `T2 — ...`" or "- **T2 — ...:** 22 findings")
+        for tier_key in ("T1", "T2", "T3", "T4", "Withdrawn"):
+            # Skip per-Priority breakdown lines (e.g., "Priority I ... 5 Withdrawn")
+            if tier_key == "Withdrawn" and re.search(r"\bPriority\s+(?:I|II|III)\b", line):
+                continue
+            for m in re.finditer(r"\b" + _NUM + _W + r"`?" + tier_key + r"(?!\s*[–-])\b", line):
+                val = _parse_int(m.group(1))
+                if val != tiers[tier_key]:
+                    errors.append(f"{rel}:{lineno}: tier_{tier_key}={val} != {tiers[tier_key]}")
+            if tier_key == "Withdrawn":
+                m_bullet = re.search(r"^\s*-\s*\*\*Withdrawn:\*\*\s*" + _NUM + _W + r"(?:entries|findings)?\b", line)
+            else:
+                m_bullet = re.search(r"^\s*-\s*\*\*" + tier_key + r"\s*—[^*]+:\*\*\s*" + _NUM + _W + r"findings?\b", line)
+            if m_bullet:
+                val = _parse_int(m_bullet.group(1))
+                if val != tiers[tier_key]:
+                    errors.append(f"{rel}:{lineno}: tier_{tier_key}={val} != {tiers[tier_key]}")
+
+        if not re.search(r"\bPriority\s+(?:I|II|III)\b", line):
+            for m in re.finditer(r"\b" + _NUM + _W + r"active\s+(?:T1[–-]T4|findings)\b", line, re.I):
+                val = _parse_int(m.group(1))
+                if val != expected["active_faults"]:
+                    errors.append(f"{rel}:{lineno}: active_faults={val} != {expected['active_faults']}")
 
     return errors
 
@@ -445,6 +589,9 @@ def check_progress_state_data(ps: dict, sm: dict) -> list[str]:
     for key, exp in checks:
         if cc.get(key) != exp:
             errors.append(f"PROGRESS_STATE.json: corpus_counts.{key}={cc.get(key)} != {exp}")
+    for opt_key in ("mutants_distinct", "mutants_distinct_non_vacuous"):
+        if vg.get(opt_key) is not None and cc.get(opt_key) != vg[opt_key]:
+            errors.append(f"PROGRESS_STATE.json: corpus_counts.{opt_key}={cc.get(opt_key)} != {vg[opt_key]}")
     if cc.get("cataloged_entries_by_tier") != fs["by_tier_short"]:
         errors.append(
             f"PROGRESS_STATE.json: cataloged_entries_by_tier={cc.get('cataloged_entries_by_tier')} != {fs['by_tier_short']}"
@@ -459,6 +606,46 @@ def check_progress_state(sm: dict) -> list[str]:
     return check_progress_state_data(ps, sm)
 
 
+def check_source_tree_rule_comments(sm: dict) -> list[str]:
+    """Scan *.lean, *.py, *.md, *.json across the repo (excluding .lake/, sources/, .venv/, .git/) for N rules/TypedRules."""
+    errors: list[str] = []
+    exp_rules = sm["typed_rules_and_quotes"]["total_typed_rules"]
+    skip_dirs = {".lake", "sources", ".venv", ".git", "__pycache__"}
+    skip_files = {
+        "BUILD_REPORT.md",
+        "tests/check_stated_numbers.py",
+        "tests/test_stated_numbers_controls.py",
+    }
+    rx = re.compile(r"\b" + _NUM + _W + r"(?:`?TypedRule`?s|typed\s+(?:semantic\s+)?rules|rules)\b", re.I)
+
+    for ext in ("*.lean", "*.py", "*.md", "*.json"):
+        for path in sorted(ROOT.rglob(ext)):
+            rel = str(path.relative_to(ROOT))
+            if any(part in skip_dirs for part in path.relative_to(ROOT).parts):
+                continue
+            if rel in skip_files:
+                continue
+            is_worklog = path.name == "WORKLOG.md"
+            text = path.read_text(encoding="utf-8", errors="replace")
+            for lineno, line in enumerate(text.splitlines(), start=1):
+                if is_worklog and "at that time" in line:
+                    continue
+                if re.search(r"batch\s+\d+/\d+\s*\(\d+\s+rules\)", line, re.I):
+                    continue
+                if re.search(r"up\s+to\s+\d+\s+rules\b", line, re.I):
+                    continue
+                for m in rx.finditer(line):
+                    # Skip per-actor counts like "(185 rules:" and mutant subset counts like "+ 15 TypedRules"
+                    prefix = line[: m.start()]
+                    suffix = line[m.end() :]
+                    if suffix.lstrip().startswith(":") or prefix.rstrip().endswith("+"):
+                        continue
+                    val = _parse_int(m.group(1))
+                    if val != exp_rules:
+                        errors.append(f"{rel}:{lineno}: source-tree rules={val} != {exp_rules}")
+    return errors
+
+
 def main() -> None:
     sm = json.loads((DIST_DIR / "summary_metrics.json").read_text(encoding="utf-8"))
     errors: list[str] = []
@@ -469,6 +656,7 @@ def main() -> None:
         else:
             errors.append(f"{path.relative_to(ROOT)}:1: missing target file")
     errors.extend(check_progress_state(sm))
+    errors.extend(check_source_tree_rule_comments(sm))
 
     if errors:
         print("STATED NUMBERS CHECK FAILED:")

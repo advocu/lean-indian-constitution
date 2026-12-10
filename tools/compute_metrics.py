@@ -262,6 +262,11 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
     proved_faults_count, proved_faults_by_kind = count_lean_proved_faults()
     theorem_names = collect_lean_theorems()
     lean_theorems_count = len(theorem_names)
+    sharded_structural_modules = sum(
+        len(list((IND_DIR / sub).glob("*.lean")))
+        for sub in ("Parts", "Schedules", "Appendices")
+    )
+    sharded_rules_modules = len(list((IND_DIR / "Rules").glob("RulesBatch*.lean")))
 
     # Quote fidelity strictly from the PDF audit in quote_audit_report.json
     pdf_check = quote_audit["pdf_check"]
@@ -304,6 +309,10 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
     if mut_path.exists():
         mut_sum = json.loads(mut_path.read_text(encoding="utf-8"))["summary"]
         verification_gates["mutants_total"] = mut_sum["mutants_total"]
+        if "mutants_distinct" in mut_sum:
+            verification_gates["mutants_distinct"] = mut_sum["mutants_distinct"]
+        if "mutants_distinct_non_vacuous" in mut_sum:
+            verification_gates["mutants_distinct_non_vacuous"] = mut_sum["mutants_distinct_non_vacuous"]
         verification_gates["mutants_rejected"] = mut_sum["mutants_rejected"]
         verification_gates["mutant_kill_rate_pct"] = mut_sum["mutant_rejection_rate_pct"]
         verification_gates["mutants_wall_seconds"] = mut_sum.get("total_wall_seconds")
@@ -337,6 +346,7 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
             "total_lean_provision_nodes": len(nodes),
             "nodes_by_level": level_counts,
             "footnotes_parsed": footnotes_parsed,
+            "sharded_structural_modules": sharded_structural_modules,
         },
         "cross_reference_counts": {
             "total_extracted_refs": len(refs),
@@ -352,6 +362,7 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
         "typed_rules_and_quotes": {
             "total_typed_rules": len(rules_data["rules"]),
             "total_override_edges": rules_data["stats"]["total_override_edges"],
+            "sharded_rules_modules": sharded_rules_modules,
             "quote_audit_source": "sources/normalized/quote_audit_report.json",
             "quote_audit_mode": run_mode_label,
             "pdf_quote_strict_verbatim_L0": pdf_check["strict_verbatim_L0"],

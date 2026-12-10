@@ -65,6 +65,8 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
     tq = sm["typed_rules_and_quotes"]
     fs = sm["fault_summary"]
     vg = sm["verification_gates"]
+    tiers = fs["by_tier_short"]
+    active_faults = sum(tiers[k] for k in ("T1", "T2", "T3", "T4"))
 
     ctrl_p, ctrl_t = _split_ratio(vg["controls_passed"])
     neut_p, neut_t = _split_ratio(vg["neutral_edits_passed"])
@@ -82,24 +84,38 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
         ("articles", rf"\b({_num_re(sc['articles'])})(?={_W}Articles?\b)"),
         ("clauses", rf"\b({_num_re(sc['clauses'])})(?={_W}Clauses\b)"),
         ("sub_clauses", rf"\b({_num_re(sc['sub_clauses'])})(?={_W}Sub-clauses\b)"),
-        ("schedule_units", rf"\b({_num_re(sc['schedule_units'])})(?={_W}schedule\s+units\b)"),
+        ("provisos", rf"\b({_num_re(sc['provisos'])})(?={_W}Provisos\b)"),
+        ("schedule_units", rf"\b({_num_re(sc['schedule_units'])})(?={_W}(?:schedule\s+)?units\b)"),
         (
             "footnotes",
-            rf"({_num_re(sc['footnotes_parsed'])})(?={_W}(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?footnotes)",
+            rf"({_num_re(sc['footnotes_parsed'])})(?={_W}(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?(?:footnotes|provenance\s+notes))",
         ),
+        ("sharded_structural", rf"({_num_re(sc['sharded_structural_modules'])})(?={_W}sharded\s+(?:Lean\s+)?modules\b)"),
+        ("sharded_rules", rf"({_num_re(tq['sharded_rules_modules'])})(?={_W}(?:sharded\s+TypedRule\s+modules|`?RulesBatch`?\s+files))"),
+        ("override_edges", rf"({_num_re(tq['total_override_edges'])})(?={_W}override\s+edges\b)"),
         ("theorems", rf"({_num_re(vg['lean_theorems_count'])})(?={_W}`?theorem`?\s+declarations)"),
         (
             "proved_faults",
             rf"({_num_re(cr['kernel_proved_structural_ref_faults'])})(?={_W}(?:(?:Lean-)?proved\s+)?reference-graph\s+faults\b)",
         ),
+        ("total_refs", rf"(?:Extracted\s+Cross-References\s*\|\s*{_W}|\b)({_num_re(cr['total_extracted_refs'])})(?={_W}(?:extracted\s+refs?\b|\())"),
+        ("internal_refs", rf"\({_W}({_num_re(cr['internal_refs'])})(?={_W}internal\b)"),
+        ("external_statute_refs", rf"({_num_re(cr['external_statute_refs'])})(?={_W}(?:typed\s+)?(?:`?ExternalStatuteRef`?|external\s+statute))"),
         (
             "valid_internal_refs",
             rf"({_num_re(cr['valid_internal_refs_proved_in_lean'])})(?={_W}valid\s+internal\s+ref)",
         ),
+        ("valid_refs_total", rf"({_num_re(cr['valid_refs_total_in_lean'])})(?={_W}total\s+valid\s+ref)"),
         (
             "total_faults",
             rf"({_num_re(fs['catalogued_findings_total'])})(?={_W}catalog(?:ed|ued)\s+(?:entries|findings)\b)",
         ),
+        ("active_faults", rf"\b({_num_re(active_faults)})(?={_W}active\s+(?:T1[–-]T4|findings)\b)"),
+        ("tier_T1", rf"\b({_num_re(tiers['T1'])})(?={_W}`?T1(?!\s*[–-])\b)"),
+        ("tier_T2", rf"\b({_num_re(tiers['T2'])})(?={_W}`?T2(?!\s*[–-])\b)"),
+        ("tier_T3", rf"\b({_num_re(tiers['T3'])})(?={_W}`?T3(?!\s*[–-])\b)"),
+        ("tier_T4", rf"\b({_num_re(tiers['T4'])})(?={_W}`?T4(?!\s*[–-])\b)"),
+        ("tier_Withdrawn", rf"\b({_num_re(tiers['Withdrawn'])})(?={_W}`?Withdrawn\b)"),
         (
             "l0",
             rf"({_num_re(tq['pdf_quote_strict_verbatim_L0'])})(?={_W}of{_W}{_num_re(tq['total_typed_rules'])}{_W}strict\s+verbatim)",
@@ -123,7 +139,7 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
     return [(name, re.compile(pat, re.IGNORECASE)) for name, pat in specs]
 
 
-def _collect_occurrences(sm: dict) -> list[Occurrence]:
+def _collect_occurrences_by_metric(sm: dict) -> dict[str, list[Occurrence]]:
     patterns = _metric_patterns(sm)
     doc_files = [
         p
@@ -140,6 +156,10 @@ def _collect_occurrences(sm: dict) -> list[Occurrence]:
             for metric, rx in patterns:
                 if metric == "nodes" and re.search(r"nodes[`,\s]+\d+[`,\s]+edges", line, re.IGNORECASE):
                     continue
+                if metric == "tier_Withdrawn" and re.search(r"\bPriority\s+(?:I|II|III)\b", line):
+                    continue
+                if metric == "active_faults" and re.search(r"\bPriority\s+(?:I|II|III)\b", line):
+                    continue
                 for m in rx.finditer(line):
                     by_metric.setdefault(metric, []).append(
                         Occurrence(
@@ -152,6 +172,11 @@ def _collect_occurrences(sm: dict) -> list[Occurrence]:
                         )
                     )
             offset += len(line)
+    return by_metric
+
+
+def _collect_occurrences(sm: dict) -> list[Occurrence]:
+    by_metric = _collect_occurrences_by_metric(sm)
 
     # Round-robin across metrics so the 20 selected edits are spread across metrics
     selected: list[Occurrence] = []
@@ -218,9 +243,57 @@ def test_20_deliberate_single_number_edits_flagged() -> None:
     print(f"STATED NUMBERS CONTROLS PASSED: {flagged}/20 single-number (+1) edits flagged across {distinct_metrics} metrics.")
 
 
+def test_new_category_control_edits_flagged() -> None:
+    """Ensure at least 1 seeded (+1) edit per new category (including source-tree rule comments) is flagged."""
+    sm = json.loads((DIST_DIR / "summary_metrics.json").read_text(encoding="utf-8"))
+    by_metric = _collect_occurrences_by_metric(sm)
+    new_categories = [
+        "provisos",
+        "footnotes",
+        "sharded_structural",
+        "sharded_rules",
+        "override_edges",
+        "total_refs",
+        "internal_refs",
+        "external_statute_refs",
+        "valid_refs_total",
+        "active_faults",
+        "tier_T1",
+        "tier_T2",
+        "tier_T3",
+        "tier_T4",
+        "tier_Withdrawn",
+    ]
+    flagged = 0
+    for cat in new_categories:
+        occs = by_metric.get(cat, [])
+        assert occs, f"No stated occurrence found for new category: {cat}"
+        occ = occs[0]
+        orig_text = occ.path.read_text(encoding="utf-8")
+        mutated_num = _bump_plus_one(occ.matched_text)
+        mutated_text = orig_text[: occ.start] + mutated_num + orig_text[occ.end :]
+        errs = check_text_content(mutated_text, occ.rel, sm)
+        assert errs, f"New category control edit NOT flagged: {cat} in {occ.rel} ({occ.matched_text} -> {mutated_num})"
+        flagged += 1
+
+    # Also test a seeded (+1) edit on a source-tree rules comment (e.g. RulesCoverage.lean)
+    exp_rules = sm["typed_rules_and_quotes"]["total_typed_rules"]
+    rules_cov = ROOT / "IndConst" / "Proofs" / "RulesCoverage.lean"
+    orig_rc = rules_cov.read_text(encoding="utf-8")
+    m_rc = re.search(rf"({_num_re(exp_rules)})(?={_W}(?:`?TypedRule`?s|rules)\b)", orig_rc)
+    assert m_rc, "No stated rule count found in IndConst/Proofs/RulesCoverage.lean"
+    mutated_rc = orig_rc[: m_rc.start(1)] + _bump_plus_one(m_rc.group(1)) + orig_rc[m_rc.end(1) :]
+    errs_rc = check_text_content(mutated_rc, "IndConst/Proofs/RulesCoverage.lean", sm)
+    assert errs_rc, "Source-tree rules comment control edit NOT flagged"
+    flagged += 1
+
+    print(f"NEW CATEGORY CONTROLS PASSED: {flagged}/{len(new_categories) + 1} categories flagged.")
+
+
 def main() -> None:
     test_unmodified_files_pass()
     test_20_deliberate_single_number_edits_flagged()
+    test_new_category_control_edits_flagged()
     print("ALL STATED NUMBERS CONTROL TESTS PASSED.")
 
 

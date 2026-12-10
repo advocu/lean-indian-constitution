@@ -3,10 +3,10 @@
 An open-source, kernel-checked structural and logical audit of the **Constitution of India** (Legislative Department official English edition as on 10th September, 2026, incorporating up to the Constitution (One Hundred and Sixth Amendment) Act, 2023 and the Kerala (Alteration of Name) Act, 2026) in **Lean 4 (`v4.33.0`)**.
 
 - **Single-Instrument Scope:** Constitution of India ONLY (Preamble, 26 Parts, 22 Chapters, 506 Articles including alphanumeric insertions and omitted tombstones, 868 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 706 schedule units, and 3 Appendices). External statutes are typed as `ExternalStatuteRef`.
-- **Zero `sorry` / No Custom Axioms:** **217** `theorem` declarations under `IndConst/` compile with zero `sorry`/`admit` and no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 160 of 217 theorems (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
-- **3,124 Canonical Lean Nodes & 1,753 `TypedRule`s:** PDF quote check (`sources/normalized/quote_audit_report.json`): **1,438 of 1,753** strict verbatim (`L0`), **307** words-in-order (`L2`: 55, `L3`: 178, `L4`: 74), **7** short whole-unit entries, **1** quote flagged unverifiable (`R-1013`, art 367(4), stars only), **1,752** total matched, and **0** `not_found`; matching is restricted to the source node's page span and seeded controls (100 one-word deletions, 55 adjacent splices) all fail to match.
-- **15 Proved Reference-Graph Faults & 50 Cataloged Entries:** **15** reference-graph faults proved in `IndConst/Proofs/ProvedFaults.lean` over the encoded data (12 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`), **713** valid internal references in `AllValidRefs` (**1,216** total valid references), and **50** cataloged entries graded by audit tier (**1** `T1`, **22** `T2`, **10** `T3`, **4** `T4`, **13** `Withdrawn`), plus **14** Pass-2 refuted candidates archived in `dist/grokbot_bundle/rejected_candidates_audit.json`.
-- **240/240 Proof Mutants Rejected:** 304 live Lean kernel runs (`240` mutants rejected, `32/32` controls passed, `32/32` neutral edits passed) and **15/15** clean-room fault re-check agreement (`tests/recheck_faults.py`).
+- **Zero `sorry` / No Custom Axioms:** **217** `theorem` declarations under `IndConst/` compile with zero `sorry`/`admit` and no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 165 of 217 theorem declarations under IndConst/ (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
+- **3,124 Canonical Lean Nodes & 1,753 `TypedRule`s:** PDF quote check (`sources/normalized/quote_audit_report.json`): **1,428 of 1,753** strict verbatim (`L0`), **317** words-in-order (`L2`: 57, `L3`: 185, `L4`: 75), **7** short whole-unit entries, **1** quote flagged unverifiable (`R-1013`, art 367(4), stars only), **1,752** total matched, and **0** `not_found`; matching is restricted to the source node's page span and seeded controls (100 one-word deletions, 55 adjacent splices) all fail to match.
+- **15 Proved Reference-Graph Faults & 50 Cataloged Entries:** **15** reference-graph faults proved in `IndConst/Proofs/ProvedFaults.lean` over the encoded data (12 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`), **711** valid internal references in `AllValidRefs` (**1,228** total valid references), and **50** cataloged entries graded by audit tier (**1** `T1`, **22** `T2`, **10** `T3`, **4** `T4`, **13** `Withdrawn`), plus **14** Pass-2 refuted candidates archived in `dist/grokbot_bundle/rejected_candidates_audit.json`.
+- **182 Distinct Non-Vacuous Checker-Input Mutants Rejected:** 182 distinct, non-vacuous checker-input mutants (of 240 runs) all rejected; these test that the checker functions reject altered inputs, not the corpus data or the generated Lean (`32/32` controls passed, `32/32` neutral edits passed), plus **15/15** clean-room fault re-check agreement (`tests/recheck_faults.py`).
 
 ## Repository Structure
 
@@ -34,7 +34,7 @@ An open-source, kernel-checked structural and logical audit of the **Constitutio
 # 2. Run quote fidelity, clean-room fault recheck, and JSON Schema / .olean symbol validation
 .venv/bin/pytest -v
 
-# 3. Run the 304-run Lean kernel proof mutation harness (240 mutants + 32 controls + 32 neutral edits)
+# 3. Run the 304-run Lean kernel checker-input mutation harness (240 mutant runs, 182 distinct non-vacuous + 32 controls + 32 neutral edits)
 .venv/bin/python tests/mutation_harness.py
 ```
 

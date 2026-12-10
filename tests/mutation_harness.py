@@ -8,9 +8,11 @@ Hard Gate: 100% mutant rejection, 100% control pass, 100% neutral-edit pass.
 
 from __future__ import annotations
 
+import argparse
 import concurrent.futures
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -54,9 +56,65 @@ def run_lean_snippet(code: str, lean_path: str) -> tuple[bool, float, str]:
     return passed, dt, err
 
 
-def main() -> None:
-    require_watchdog("tests/mutation_harness.py")
-    lean_path = get_lean_path()
+def normalize_mutant_snippet(code: str) -> str:
+    """Normalize a Lean mutant snippet by stripping label-only text such as '[variant N]'."""
+    return re.sub(r"\s*\[variant\s+\d+\]", "", code).strip()
+
+
+def is_non_vacuous_mutant(job: dict) -> bool:
+    """
+    Return True if the mutant constructs or mutates a rule, node, or ref/evidence value.
+
+    Excludes vacuous path mutants (such as the 15 TypedRule-path jobs that only assert
+    `constitutionIndex.contains "art/98N/cl/1" = true` without constructing or mutating
+    any TypedRule, CrossRef, FaultEvidence, or index node).
+    """
+    code = job["code"]
+    return any(tok in code for tok in ("CrossRef", "TypedRule", "FaultEvidence", "setStatus", "treeWithout"))
+
+
+def compute_mutant_counts(jobs: list[dict]) -> dict:
+    """Compute total, distinct, and distinct non-vacuous mutant counts overall and per class."""
+    muts = [j for j in jobs if j["expected"] == "reject"]
+    seen_all: set[str] = set()
+    seen_non_vacuous: set[str] = set()
+    by_class_seen_all: dict[str, set[str]] = {}
+    by_class_seen_nv: dict[str, set[str]] = {}
+    by_class_total: dict[str, int] = {}
+
+    for j in muts:
+        cls = j["class"]
+        if cls not in by_class_total:
+            by_class_total[cls] = 0
+            by_class_seen_all[cls] = set()
+            by_class_seen_nv[cls] = set()
+        by_class_total[cls] += 1
+
+        norm_code = normalize_mutant_snippet(j["code"])
+        seen_all.add(norm_code)
+        by_class_seen_all[cls].add(norm_code)
+        if is_non_vacuous_mutant(j):
+            seen_non_vacuous.add(norm_code)
+            by_class_seen_nv[cls].add(norm_code)
+
+    mutants_by_class = {
+        cls: {
+            "mutants_total": by_class_total[cls],
+            "mutants_distinct": len(by_class_seen_all[cls]),
+            "mutants_distinct_non_vacuous": len(by_class_seen_nv[cls]),
+        }
+        for cls in by_class_total
+    }
+    return {
+        "mutants_total": len(muts),
+        "mutants_distinct": len(seen_all),
+        "mutants_distinct_non_vacuous": len(seen_non_vacuous),
+        "mutants_by_class": mutants_by_class,
+    }
+
+
+def build_jobs() -> list[dict]:
+    """Build all mutant, control, and neutral-edit Lean snippet jobs without running Lean."""
     data = json.loads((NORM_DIR / "references_and_nodes.json").read_text())
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())
     nodes = data["nodes"]
@@ -265,6 +323,35 @@ def main() -> None:
         )
         add_job(f"NEUT-{i+1:03d}", un["id"], "neutral_edit", edit_desc, "pass", code)
 
+    return jobs
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Lean 4 Proof Mutation Testing Harness.")
+    parser.add_argument(
+        "--count-only",
+        action="store_true",
+        help="Build the mutant list, print distinct/non-vacuous counts, and update mutation_results.json without running Lean.",
+    )
+    args = parser.parse_args()
+
+    jobs = build_jobs()
+    mutant_counts = compute_mutant_counts(jobs)
+
+    if args.count_only:
+        res_path = NORM_DIR / "mutation_results.json"
+        if res_path.exists():
+            payload = json.loads(res_path.read_text(encoding="utf-8"))
+        else:
+            payload = {"summary": {}, "runs": []}
+        payload.setdefault("summary", {}).update(mutant_counts)
+        res_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        print("Mutant Counts (count-only):", json.dumps(mutant_counts, indent=2))
+        return
+
+    require_watchdog("tests/mutation_harness.py")
+    lean_path = get_lean_path()
+
     # Run all 304 jobs in parallel across CPU cores
     results: list[dict] = []
 
@@ -299,6 +386,9 @@ def main() -> None:
         "total_runs": len(results),
         "total_wall_seconds": total_sec,
         "mutants_total": len(muts),
+        "mutants_distinct": mutant_counts["mutants_distinct"],
+        "mutants_distinct_non_vacuous": mutant_counts["mutants_distinct_non_vacuous"],
+        "mutants_by_class": mutant_counts["mutants_by_class"],
         "mutants_rejected": mut_rejected,
         "mutant_rejection_rate_pct": round(100.0 * mut_rejected / len(muts), 2),
         "controls_total": len(ctrls),

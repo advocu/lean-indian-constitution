@@ -6,7 +6,7 @@
   "generated_at": "2026-12-09T21:30:00+05:30",
   "seo": {
     "title": "Debugging the Constitution of India in Lean 4 | Formal Legal Verification",
-    "description": "Formal model of the Constitution of India (2026 edition) in Lean 4: 3,124 provision nodes, 1,753 typed rules, 240/240 proof mutants rejected, 15 Lean-proved reference-graph faults, and 50 cataloged entries across audit tiers.",
+    "description": "Formal model of the Constitution of India (2026 edition) in Lean 4: 3,124 provision nodes, 1,753 typed rules, 182 distinct, non-vacuous checker-input mutants (of 240 runs) rejected, 15 Lean-proved reference-graph faults, and 50 cataloged entries across audit tiers.",
     "keywords": [
       "Constitution of India",
       "Lean 4",
@@ -93,7 +93,7 @@
     {
       "tab": 1,
       "key": "module_01_proof_mutations",
-      "label": "Proof Mutations (240 Mutants)"
+      "label": "Checker-Input Mutations (182 Distinct / 240 Runs)"
     },
     {
       "tab": 2,
