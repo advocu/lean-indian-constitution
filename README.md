@@ -3,10 +3,14 @@
 An open-source Lean 4 encoding of the Constitution of India (official English text as on 10 Sep 2026), with machine-checked structural checks and a separately tiered audit of the findings. Only one catalogued finding, COI-025, is graded as proved in Lean.
 
 - **Single-Instrument Scope:** Constitution of India ONLY (Preamble, 26 Parts, 23 Chapters, 506 Articles including alphanumeric insertions and omitted tombstones, 877 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 704 schedule units, and 3 Appendices). External statutes are typed as `ExternalStatuteRef`.
-- **Zero `sorry` / No Custom Axioms:** **276** `theorem` declarations under `IndConst/` compile with zero `sorry`/`admit` and no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 172 of 276 theorem declarations under IndConst/ (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
+- **Zero `sorry` / No Custom Axioms:** **276** `theorem` declarations under `IndConst/` compile with zero `sorry`/`admit` and no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); 178 of the 234 theorems that can currently be checked with `#print axioms` use `Classical.choice` (276 declared; 42 `private` theorems are not yet checked).
 - **3,135 Canonical Lean Nodes & 1,759 `TypedRule`s:** PDF quote check (`sources/normalized/quote_audit_report.json`): **1,435 of 1,759** strict verbatim (`L0`), **317** words-in-order (`L2`: 59, `L3`: 184, `L4`: 74), **7** short whole-unit entries, **0** quotes flagged unverifiable, **1,759** total matched, and **0** `not_found`; matching is scoped to the source node's own text window in the PDF (with a counted page-span fallback) and seeded controls (100 one-word deletions, 55 adjacent splices) all fail to match.
 - **16 Reference-Graph Faults & 50 Cataloged Entries:** **16** reference-graph faults stated as Lean theorems in `IndConst/Proofs/ProvedFaults.lean` over the encoded data (13 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) — these are structural checks over the encoded data, not graded findings — alongside **703** valid internal references in `AllValidRefs` (**1,240** total valid references), and **50** cataloged entries graded by audit tier (**1** `T1`, **22** `T2`, **10** `T3`, **4** `T4`, **13** `Withdrawn`; see [Audit Tiers](#audit-tiers) and [`dist/grokbot_bundle/faults_catalog.json`](dist/grokbot_bundle/faults_catalog.json)), plus **14** Pass-2 refuted candidates archived in `dist/grokbot_bundle/rejected_candidates_audit.json`.
 - **182 Distinct Non-Vacuous Checker-Input Mutants Rejected:** 182 distinct, non-vacuous checker-input mutants (of 240 runs) all rejected; these test that the checker functions reject altered inputs, not the corpus data or the generated Lean (`32/32` controls passed, `32/32` neutral edits passed), plus **16/16** clean-room fault re-check agreement (`tests/recheck_faults.py`).
+
+## How this was made
+
+This project was built by Suyash Verma with a team of Grok Bot agents: a build agent (Lemma), a separate AI auditor on the same team (Doubt), and a docs agent (Vyakhya). Google Antigravity wrote the Lean and pipeline code under their written direction. Suyash Verma owns the project and decides what is published; the commit history was consolidated under his name at publication.
 
 ## Repository Structure
 
@@ -90,16 +94,27 @@ All 50 cataloged entries are graded in [`dist/grokbot_bundle/faults_catalog.json
 ## Known open items
 
 ### Open sweep items & status gaps
-- `SW-023` (partial): struck-down status for `art/323A/cl/2/scl/d` and `art/323B/cl/3/scl/d` is hand-listed (the PDF has no invalidation note on printed pp. 183–185 / physical pp. 214–216); `art/124A`–`124C` and `sch/10/para/7` are derived from footnotes.
+- `SW-001`: struck-down status for `art/323A/cl/2/scl/d` and `art/323B/cl/3/scl/d` is hand-listed in `pipeline/parse_constitution_ast.py` because the PDF carries no invalidation note on printed pp. 183–185 / physical pp. 214–216.
+- `SW-002`: `art/367/cl/4` is marked `ceasedToOperate`, which is not supported by the PDF (printed p. 227 / physical p. 258 fn. 5 only says the clause was added by C.O. 272, and C.O. 273 on printed p. 371 / physical p. 402 does not mention Art. 367 or C.O. 272).
+- `SW-020`: `TypedRule` `actor`, `modality`, and `overrideEdges` fields are heuristic (about 11 of 25 sampled rules had wrong actor/modality tags; underlying rule-metadata data is unchanged).
+- `SW-071`: `tests/audit_quotes.py` matches quotes inside each node's own text window, but 5 of 747 wider same-article placements still pass.
+- `SW-079`: `tests/audit_node_text.py` passes with 12 entries still allowlisted.
+- `SW-087`: `tests/audit_node_text.py` catches interior edits, but a one-word cut at the start of a node can still pass.
+- `SW-090`: `art/371D/cl/5` is marked `judiciallyStruckDown`, while its proviso is still marked `inForce` despite the printed note (physical p. 271) stating that clause (5) and its proviso were declared unconstitutional and void.
+- `SW-099`: the `Known open items` list in `README.md` was incomplete and partly stale (updated here).
 - `SW-028`: emergency durations and parliamentary approvals (Arts. 352(4)–(6), 356(3)–(5), 360(2)–(3)) are not modelled.
 - `SW-029`: Tenth Schedule paras 2 and 6 `stillMemberInBareText` model is incomplete (any Speaker decision is treated as disqualified unless merger; para 2 grounds absent).
 - `SW-030`: Art. 200 first proviso ("as soon as possible") is not modelled (`governorExceededBareTextDeadline` returns `false` for all constructors).
+- `SW-040`: schedule-unit count and definition discrepancies across summary documents and `WORKLOG.md`.
+- `SW-041`: `footnotes_parsed` count definition discrepancy across summary documents and `WORKLOG.md`.
+- `SW-042`: cited theorem-symbol count discrepancy between `WORKLOG.md` (35) and `dist/grokbot_bundle/faults_catalog.json` (39 citations across 31 distinct symbols).
+- `SW-080`: `tests/check_stated_numbers.py` misses some document figures.
+- `SW-081`: `README.md` line 7 still mentions a "counted page-span fallback" for quote matching, whereas `scope_fallback_pages` is 0 and the fallback now fails unless allowlisted.
+- `SW-082`: `tools/watchdog_guard.py` is an honesty check only, and `tools/capbuild.sh` header comments say `LEAN_NUM_THREADS=2` while the code defaults to `1`.
+- `SW-096`: rule `R-1771` (`art/366/cl/26`, `"securities"` includes stock, printed p. 226 / physical p. 257) is dropped in the committed `sources/normalized/typed_rules.json` (1,759 rules); `art/366/cl/26` also absorbs trailing `* * *`, lacks fn. 1, and has no tombstone for omitted `(26A)`.
+- `SW-097`: `tools/compute_metrics.py --axioms` exits 1 because it cannot resolve the 42 `private` theorems in `IndConst/Proofs/JKClaims.lean` (only 234 of 276 theorems can currently be checked with `#print axioms`).
+- `SW-098`: 51 held footnotes in `tests/check_bracket_footnotes.py` sit on unlocated nodes and are not checked.
 - `art/334(b)` (`art/334/scl/b`): 70-year window for Anglo-Indian nomination ended 26-1-2020 per printed pp. 192–193 / physical pp. 223–224 fn. 1 (104th Amendment Act, 2019, s. 2), still encoded `inForce` in `sources/normalized/references_and_nodes.json`.
-- `SW-001` (partial): root cause of hand-listed statuses remains for non-star, non-footnoted provisions (e.g., `art/323A(2)(d)`, `art/323B(3)(d)`).
-- `SW-020`: `TypedRule` `actor`, `modality`, and `overrideEdges` fields are documented as heuristic; underlying rule-metadata data is unchanged.
-- `SW-040`, `SW-041`, `SW-042`: low-severity summary/`WORKLOG.md` count and definition discrepancies (schedule-unit count definition, `footnotes_parsed` definition, cited theorem-symbol count).
-- `SW-054` (partial): 7 bracket-span footnote residuals remain allowlisted in `tests/check_bracket_footnotes.py` (51 unlocated entries unchecked).
-- `SW-079` (partial): 12 entries remain allowlisted in `tests/audit_node_text.py` (reduced from 16).
 - `art31C_struck_words_still_printed` covers span (i) only (span (ii) lies past the 320-char `verbatimQuote` cap); `tests/mutation_harness.py` tests checker functions on altered inputs rather than corpus-data edits.
 
 ### Withdrawn findings (13 of 50 cataloged entries)
