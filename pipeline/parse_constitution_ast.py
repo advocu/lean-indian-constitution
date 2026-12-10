@@ -89,7 +89,12 @@ def _extract_fn_unit_constraints(fn_text: str) -> dict[str, list[tuple]]:
     """
     Extract explicit unit-range or unit-list constraints from a footnote's text
     for unit kinds ('entry', 'para', 'cl', 'scl').
+    SW-067: Only applies to notes that describe the bracket's own inserted/added
+    content ("Ins.", "added"), never to "Subs. ... for <units>" notes (which
+    name the replaced units, not the bracket's extent).
     """
+    if not re.search(r"\b(?:ins\.|added\b)", fn_text, re.I):
+        return {}
     constraints: dict[str, list[tuple]] = {}
     kind_pats = [
         ("entry", r"\b(?:entries|entry)\b"),
@@ -105,10 +110,13 @@ def _extract_fn_unit_constraints(fn_text: str) -> dict[str, list[tuple]]:
             re.I,
         )
         sing_pat = re.compile(
-            kpat + r"\s+" + num_tok + r"\s+(?:ins\.|omitted|added|subs\.|renumbered|were)",
+            kpat + r"\s+" + num_tok + r"\s+(?:ins\.|added\b)",
             re.I,
         )
         for m in pat.finditer(fn_text):
+            prefix = fn_text[max(0, m.start() - 12) : m.start()]
+            if re.search(r"\bfor\s+$", prefix, re.I):
+                continue
             seg = m.group(0)
             m_to = re.search(num_tok + r"\s+to\s+" + num_tok, seg, re.I)
             if m_to:
@@ -122,6 +130,9 @@ def _extract_fn_unit_constraints(fn_text: str) -> dict[str, list[tuple]]:
                     rules.append(("set", set(toks)))
         if not rules:
             for m in sing_pat.finditer(fn_text):
+                prefix = fn_text[max(0, m.start() - 12) : m.start()]
+                if re.search(r"\bfor\s+$", prefix, re.I):
+                    continue
                 rules.append(("set", {_parse_unit_num_key(m.group(1))}))
         if rules:
             constraints[kind] = rules
@@ -130,29 +141,30 @@ def _extract_fn_unit_constraints(fn_text: str) -> dict[str, list[tuple]]:
 
 def _footnote_allows_unit_range(fn_text: str, unit_id: str) -> bool:
     """
-    SW-056 safety-net range clamp: if a footnote names an explicit range or list
-    of the same unit kind ('Entries X to Y', 'paragraphs X and Y', 'cls. (x) and (y)',
-    'sub-cls. ...', or singular 'Paragraph X ins.'), never attach it via bracket
-    sharing to a unit of that kind whose number lies outside the named range.
+    SW-056 / SW-065 / SW-067 range clamp: if an insertion/addition footnote names
+    an explicit range or list of a unit kind ('Entries X to Y', 'paragraphs X and Y',
+    'cls. (x) and (y)', 'sub-cls. ...', or singular 'Paragraph X ins.'), never attach
+    it via bracket sharing to a unit whose own number or enclosing parent unit lies
+    outside the named range.
     """
     parts = unit_id.split("/")
-    if len(parts) < 2:
-        return True
-    kind = parts[-2]
-    if kind not in ("entry", "para", "cl", "scl"):
+    if len(parts) < 4:
         return True
     constraints = _extract_fn_unit_constraints(fn_text)
-    if kind not in constraints:
+    if not constraints:
         return True
-    num_key = _parse_unit_num_key(parts[-1])
-    for rule in constraints[kind]:
-        if rule[0] == "range":
-            if rule[1] <= num_key <= rule[2]:
-                return True
-        elif rule[0] == "set":
-            if num_key in rule[1]:
-                return True
-    return False
+    for idx in range(2, len(parts) - 1, 2):
+        kind = parts[idx]
+        if kind not in ("entry", "para", "cl", "scl") or kind not in constraints:
+            continue
+        num_key = _parse_unit_num_key(parts[idx + 1])
+        if not any(
+            (rule[0] == "range" and rule[1] <= num_key <= rule[2])
+            or (rule[0] == "set" and num_key in rule[1])
+            for rule in constraints[kind]
+        ):
+            return False
+    return True
 
 
 def strip_editorial_brackets_with_markers(annotated_text: str) -> tuple[str, list[tuple[int, str, int | None]]]:

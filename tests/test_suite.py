@@ -30,3 +30,7 @@ def test_titles():
 
 def test_stated_numbers():
     subprocess.run([PY, str(ROOT / "tests" / "check_stated_numbers.py")], check=True, cwd=ROOT)
+
+
+def test_bracket_footnotes():
+    subprocess.run([PY, str(ROOT / "tests" / "check_bracket_footnotes.py")], check=True, cwd=ROOT)
