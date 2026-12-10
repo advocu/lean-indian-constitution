@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generate sharded Lean 4 structural + cross-reference modules (Phase 2):
-  - IndConst/Core/IndexData.lean (pre-balanced IndexTree over all 3,128 nodes)
+  - IndConst/Core/IndexData.lean (pre-balanced IndexTree over all canonical ProvisionNodes)
   - IndConst/Parts/Preamble.lean & Part01..Part22 (+ 04A, 07, 09A, 09B, 14A)
   - IndConst/Schedules/Sch01..Sch12
   - IndConst/Appendices/Appendices.lean
@@ -213,7 +213,7 @@ def main() -> None:
     idx_code = "\n".join([
         "/-",
         "  IndConst/Core/IndexData.lean",
-        "  Pre-balanced IndexTree of all 3,128 canonical ProvisionNodes.",
+        f"  Pre-balanced IndexTree of all {len(sorted_nodes):,} canonical ProvisionNodes.",
         "-/",
         "import IndConst.Core.Structure",
         "",
