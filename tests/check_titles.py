@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NODES_PATH = ROOT / "sources" / "normalized" / "references_and_nodes.json"
 AST_PATH = ROOT / "sources" / "normalized" / "constitution_ast.json"
+SUMMARY_METRICS_PATH = ROOT / "dist" / "grokbot_bundle" / "summary_metrics.json"
 SCHEDULE_UNIT_LEVELS = {"scheduleEntry", "schedulePara", "scheduleForm", "scheduleSection"}
 
 
@@ -68,6 +69,16 @@ def main() -> None:
             errors.append(f"{uid}: schedule-unit title equals node id")
         if utitle not in utext:
             errors.append(f"{uid}: schedule-unit title {utitle!r} not found in text {utext[:100]!r}")
+
+    if SUMMARY_METRICS_PATH.exists():
+        sm = json.loads(SUMMARY_METRICS_PATH.read_text(encoding="utf-8"))
+        sm_schedule_units = sm["structural_counts"]["schedule_units"]
+        if len(sch_units) != sm_schedule_units:
+            errors.append(
+                f"schedule_units mismatch: constitution_ast.json has {len(sch_units)} != summary_metrics.json {sm_schedule_units}"
+            )
+    else:
+        errors.append(f"Missing summary_metrics.json at {SUMMARY_METRICS_PATH}")
 
     if errors:
         for e in errors:

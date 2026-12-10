@@ -2,8 +2,8 @@
 """
 Control tests for tests/check_stated_numbers.py.
 Derives all expected figures from dist/grokbot_bundle/summary_metrics.json at run time,
-verifies unmodified copies pass, and asserts 20/20 single-number (+1) edits
-across at least 6 metrics are flagged.
+verifies unmodified copies pass, and asserts at least 29 single-number (+1) edits
+spread across the metric keywords are flagged.
 """
 
 from __future__ import annotations
@@ -81,11 +81,16 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
             "rules",
             rf"({_num_re(tq['total_typed_rules'])})(?={_W}(?:`?TypedRule`?s|typed\s+(?:semantic\s+)?rules)\b)",
         ),
+        ("parts", rf"\b({_num_re(sc['parts'])})(?={_W}Parts\b)"),
+        ("chapters", rf"\b({_num_re(sc['chapters'])})(?={_W}Chapters\b)"),
         ("articles", rf"\b({_num_re(sc['articles'])})(?={_W}Articles?\b)"),
         ("clauses", rf"\b({_num_re(sc['clauses'])})(?={_W}Clauses\b)"),
         ("sub_clauses", rf"\b({_num_re(sc['sub_clauses'])})(?={_W}Sub-clauses\b)"),
         ("provisos", rf"\b({_num_re(sc['provisos'])})(?={_W}Provisos\b)"),
+        ("explanations", rf"\b({_num_re(sc['explanations'])})(?={_W}Explanations\b)"),
+        ("schedules", rf"\b({_num_re(sc['schedules'])})(?={_W}Schedules\b)"),
         ("schedule_units", rf"\b({_num_re(sc['schedule_units'])})(?={_W}(?:schedule\s+)?units\b)"),
+        ("appendices", rf"\b({_num_re(sc['appendices'])})(?={_W}Appendices\b)"),
         (
             "footnotes",
             rf"({_num_re(sc['footnotes_parsed'])})(?={_W}(?:unique\s+)?(?:bottom-of-page\s+)?(?:official\s+)?(?:footnotes|provenance\s+notes))",
@@ -100,7 +105,9 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
         ),
         ("total_refs", rf"(?:Extracted\s+Cross-References\s*\|\s*{_W}|\b)({_num_re(cr['total_extracted_refs'])})(?={_W}(?:extracted\s+refs?\b|\())"),
         ("internal_refs", rf"\({_W}({_num_re(cr['internal_refs'])})(?={_W}internal\b)"),
+        ("self_or_relative_refs", rf"({_num_re(cr['self_or_relative_refs'])})(?={_W}self(?:/|\s+or\s+)relative\b)"),
         ("external_statute_refs", rf"({_num_re(cr['external_statute_refs'])})(?={_W}(?:typed\s+)?(?:`?ExternalStatuteRef`?|external\s+statute))"),
+        ("historical_refs", rf"({_num_re(cr['historical_refs'])})(?={_W}historical(?:\s+baselines?)?\b)"),
         (
             "valid_internal_refs",
             rf"({_num_re(cr['valid_internal_refs_proved_in_lean'])})(?={_W}valid\s+internal\s+ref)",
@@ -121,6 +128,7 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
             rf"({_num_re(tq['pdf_quote_strict_verbatim_L0'])})(?={_W}of{_W}{_num_re(tq['total_typed_rules'])}{_W}strict\s+verbatim)",
         ),
         ("l1_l5", rf"({_num_re(tq['pdf_quote_words_in_order_L1_to_L5'])})(?={_W}words-in-order\b)"),
+        ("l3_count", rf"`?L3`?\s*:\s*{_W}({_num_re(tq['pdf_quote_level_counts']['L3'])})"),
         ("short_whole_unit", rf"({_num_re(tq['pdf_quote_short_whole_unit_count'])})(?={_W}short\s+whole-unit\b)"),
         (
             "flagged",
@@ -128,6 +136,17 @@ def _metric_patterns(sm: dict) -> list[tuple[str, re.Pattern[str]]]:
         ),
         ("quote_matched", rf"\b({_num_re(tq['pdf_quote_total_matched'])})(?={_W}(?:total\s+)?matched\b)"),
         ("quote_not_found", rf"({_num_re(tq['pdf_quote_not_found_count'])})(?={_W}`?not_found`?)"),
+        ("pass2_rejected", rf"({_num_re(fs['pass2_rejected_candidates'])})(?={_W}Pass[- ]2\s+refuted\s+candidates\b)"),
+        ("amendments_scored", rf"({_num_re(vg['amendments_scored'])})(?={_W}(?:Constitutional\s+Amendments|amendments\s+scored)\b)"),
+        (
+            "classical_choice",
+            rf"Classical\.choice\s+is\s+used\s+by\s+({_num_re(vg['theorems_using_classical_choice'])})(?=\s+of\s+\d+\s+theorems?)",
+        ),
+        (
+            "mutants_distinct_non_vacuous",
+            rf"({_num_re(vg['mutants_distinct_non_vacuous'])})(?={_W}distinct,?\s+non-vacuous\s+(?:checker-input\s+)?mutants?\b)",
+        ),
+        ("mutants_total_runs", rf"\bof{_W}({_num_re(vg['mutants_total'])})(?={_W}runs\b)"),
         (
             "mutants_rejected",
             rf"({_num_re(vg['mutants_rejected'])})(?={_W}/{_W}{_num_re(vg['mutants_total'])}{_W}(?:proof\s+)?mutants?\b)",
@@ -178,26 +197,27 @@ def _collect_occurrences_by_metric(sm: dict) -> dict[str, list[Occurrence]]:
 def _collect_occurrences(sm: dict) -> list[Occurrence]:
     by_metric = _collect_occurrences_by_metric(sm)
 
-    # Round-robin across metrics so the 20 selected edits are spread across metrics
+    # Round-robin across metrics so the selected edits are spread across all keywords
     selected: list[Occurrence] = []
     idx = 0
     metric_names = list(by_metric.keys())
-    while len(selected) < 20:
+    target_count = 32
+    while len(selected) < target_count:
         added_in_round = False
         for metric in metric_names:
             occs = by_metric[metric]
             if idx < len(occs):
                 selected.append(occs[idx])
                 added_in_round = True
-                if len(selected) == 20:
+                if len(selected) == target_count:
                     break
         if not added_in_round:
             break
         idx += 1
 
-    assert len(selected) == 20, f"Expected 20 stated occurrences, found {len(selected)}"
+    assert len(selected) >= 29, f"Expected >= 29 stated occurrences, found {len(selected)}"
     distinct_metrics = {o.metric for o in selected}
-    assert len(distinct_metrics) >= 6, f"Expected >= 6 distinct metrics, got {len(distinct_metrics)}: {distinct_metrics}"
+    assert len(distinct_metrics) >= 20, f"Expected >= 20 distinct metrics, got {len(distinct_metrics)}: {distinct_metrics}"
     return selected
 
 
@@ -239,8 +259,8 @@ def test_20_deliberate_single_number_edits_flagged() -> None:
             flagged += 1
 
     distinct_metrics = len({o.metric for o in occurrences})
-    assert flagged == 20, f"Expected 20 flagged edits, got {flagged}"
-    print(f"STATED NUMBERS CONTROLS PASSED: {flagged}/20 single-number (+1) edits flagged across {distinct_metrics} metrics.")
+    assert flagged == len(occurrences) and flagged >= 29, f"Expected >= 29 flagged edits, got {flagged}/{len(occurrences)}"
+    print(f"STATED NUMBERS CONTROLS PASSED: {flagged}/{len(occurrences)} single-number (+1) edits flagged across {distinct_metrics} metrics.")
 
 
 def test_new_category_control_edits_flagged() -> None:

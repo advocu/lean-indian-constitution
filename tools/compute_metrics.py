@@ -245,11 +245,11 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
     nodes = refs_data["nodes"]
     level_counts = dict(Counter(n["level"] for n in nodes))
 
-    # Schedule unit: any Schedule-level subdivision node in references_and_nodes.json
-    # with level in ("scheduleEntry", "schedulePara", "scheduleForm", "scheduleSection")
-    # (excludes top-level "schedule" containers and nested "item"/"subClause" nodes).
-    schedule_unit_levels = ("scheduleEntry", "schedulePara", "scheduleForm", "scheduleSection")
-    schedule_units = sum(level_counts.get(lvl, 0) for lvl in schedule_unit_levels)
+    # Schedule unit: count from constitution_ast.json schedules[].units (703 units),
+    # excluding the three Seventh Schedule List container nodes (sch/7/list/I, II, III).
+    seventh_schedule_list_ids = {"sch/7/list/I", "sch/7/list/II", "sch/7/list/III"}
+    seventh_schedule_lists = sum(1 for n in nodes if n["id"] in seventh_schedule_list_ids)
+    schedule_units = sum(len(s["units"]) for s in ast["schedules"])
 
     footnotes_parsed = sum(len(p.get("footnotes", [])) for p in pages_clean)
 
@@ -342,6 +342,7 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
             "explanations": level_counts.get("explanation", 0),
             "schedules": level_counts.get("schedule", 0),
             "schedule_units": schedule_units,
+            "seventh_schedule_lists": seventh_schedule_lists,
             "appendices": level_counts.get("appendix", 0),
             "total_lean_provision_nodes": len(nodes),
             "nodes_by_level": level_counts,

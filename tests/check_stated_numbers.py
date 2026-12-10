@@ -227,23 +227,30 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
     level_counts = tq["pdf_quote_level_counts"]
 
     expected = {
+        "parts": sc["parts"],
+        "chapters": sc["chapters"],
         "nodes": sc["total_lean_provision_nodes"],
         "articles": sc["articles"],
         "clauses": sc["clauses"],
         "sub_clauses": sc["sub_clauses"],
         "provisos": sc["provisos"],
         "explanations": sc["explanations"],
+        "schedules": sc["schedules"],
         "schedule_units": sc["schedule_units"],
+        "appendices": sc["appendices"],
         "footnotes": sc["footnotes_parsed"],
         "sharded_structural": sc.get("sharded_structural_modules"),
         "rules": tq["total_typed_rules"],
         "override_edges": tq["total_override_edges"],
         "sharded_rules": tq.get("sharded_rules_modules"),
         "theorems": vg["lean_theorems_count"],
+        "amendments_scored": vg["amendments_scored"],
         "proved_faults": cr["kernel_proved_structural_ref_faults"],
         "total_refs": cr["total_extracted_refs"],
         "internal_refs": cr["internal_refs"],
+        "self_or_relative_refs": cr.get("self_or_relative_refs"),
         "external_statute_refs": cr["external_statute_refs"],
+        "historical_refs": cr.get("historical_refs"),
         "valid_internal_refs": cr["valid_internal_refs_proved_in_lean"],
         "valid_refs_total": cr["valid_refs_total_in_lean"],
         "l0": tq["pdf_quote_strict_verbatim_L0"],
@@ -253,8 +260,10 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
         "quote_matched": tq["pdf_quote_total_matched"],
         "quote_not_found": tq["pdf_quote_not_found_count"],
         "total_faults": fs["catalogued_findings_total"],
+        "pass2_rejected": fs["pass2_rejected_candidates"],
         "active_faults": sum(tiers[k] for k in ("T1", "T2", "T3", "T4")),
         "mutants_total": vg["mutants_total"],
+        "mutants_distinct": vg.get("mutants_distinct"),
         "mutants_distinct_non_vacuous": vg.get("mutants_distinct_non_vacuous"),
         "mutants_rejected": vg["mutants_rejected"],
         "controls": vg["controls_passed"],
@@ -264,8 +273,11 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
     }
 
     for lineno, line in enumerate(content.splitlines(), start=1):
-        # Historical WORKLOG lines explicitly marked "(at that time)" are allowed to keep old numbers
-        if is_worklog and "at that time" in line:
+        # Historical note exemption:
+        # Lines explicitly marked "(at that time)" in WORKLOG.md or containing a git commit
+        # reference ("at <7-40 hex>") are exempted from current-metric checks so dated
+        # historical logs can preserve their point-in-time figures.
+        if (is_worklog and "at that time" in line) or re.search(r"\bat\s+[0-9a-f]{7,40}\b", line):
             continue
 
         # 1. Forbidden claims
@@ -315,6 +327,16 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["rules"]:
                 errors.append(f"{rel}:{lineno}: rules={val} != {expected['rules']}")
 
+        for m in re.finditer(r"\b" + _NUM + _W + r"Parts\b", line):
+            val = _parse_int(m.group(1))
+            if val != expected["parts"]:
+                errors.append(f"{rel}:{lineno}: parts={val} != {expected['parts']}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"Chapters\b", line):
+            val = _parse_int(m.group(1))
+            if val != expected["chapters"]:
+                errors.append(f"{rel}:{lineno}: chapters={val} != {expected['chapters']}")
+
         for m in re.finditer(r"\b" + _NUM + _W + r"Articles?\b", line):
             val = _parse_int(m.group(1))
             if (
@@ -340,6 +362,23 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             val = _parse_int(m.group(1))
             if val != expected["provisos"]:
                 errors.append(f"{rel}:{lineno}: provisos={val} != {expected['provisos']}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"Explanations\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["explanations"]:
+                errors.append(f"{rel}:{lineno}: explanations={val} != {expected['explanations']}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"Schedules\b", line):
+            val = _parse_int(m.group(1))
+            if val == 8 and "395 Articles and 8 Schedules" in line:
+                continue
+            if val != expected["schedules"]:
+                errors.append(f"{rel}:{lineno}: schedules={val} != {expected['schedules']}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"Appendices\b", line):
+            val = _parse_int(m.group(1))
+            if val != expected["appendices"]:
+                errors.append(f"{rel}:{lineno}: appendices={val} != {expected['appendices']}")
 
         for m in re.finditer(r"\b" + _NUM + _W + r"schedule\s+units\b", line, re.I):
             val = _parse_int(m.group(1))
@@ -397,10 +436,29 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["internal_refs"]:
                 errors.append(f"{rel}:{lineno}: internal_refs={val} != {expected['internal_refs']}")
 
+        for m in re.finditer(_NUM + _W + r"internal\s+refs?\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["internal_refs"]:
+                errors.append(f"{rel}:{lineno}: internal_refs={val} != {expected['internal_refs']}")
+
+        if expected["self_or_relative_refs"] is not None:
+            for m in re.finditer(_NUM + _W + r"self(?:/|\s+or\s+)relative\b", line, re.I):
+                val = _parse_int(m.group(1))
+                if val != expected["self_or_relative_refs"]:
+                    errors.append(
+                        f"{rel}:{lineno}: self_or_relative_refs={val} != {expected['self_or_relative_refs']}"
+                    )
+
         for m in re.finditer(_NUM + _W + r"(?:typed\s+)?(?:`?ExternalStatuteRef`?|external\s+statute)", line, re.I):
             val = _parse_int(m.group(1))
             if val != expected["external_statute_refs"]:
                 errors.append(f"{rel}:{lineno}: external_statute_refs={val} != {expected['external_statute_refs']}")
+
+        if expected["historical_refs"] is not None:
+            for m in re.finditer(_NUM + _W + r"historical(?:\s+baselines?)?\b", line, re.I):
+                val = _parse_int(m.group(1))
+                if val != expected["historical_refs"]:
+                    errors.append(f"{rel}:{lineno}: historical_refs={val} != {expected['historical_refs']}")
 
         for m in re.finditer(_NUM + _W + r"override\s+edges\b", line, re.I):
             val = _parse_int(m.group(1))
@@ -425,6 +483,16 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             val = _parse_int(m.group(1))
             if val != expected["total_faults"]:
                 errors.append(f"{rel}:{lineno}: total_faults={val} != {expected['total_faults']}")
+
+        for m in re.finditer(_NUM + _W + r"Pass[- ]2\s+refuted\s+candidates\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["pass2_rejected"]:
+                errors.append(f"{rel}:{lineno}: pass2_rejected={val} != {expected['pass2_rejected']}")
+
+        for m in re.finditer(_NUM + _W + r"(?:Constitutional\s+Amendments|amendments\s+scored)\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["amendments_scored"]:
+                errors.append(f"{rel}:{lineno}: amendments_scored={val} != {expected['amendments_scored']}")
 
         # Quote audit figures
         for m in re.finditer(_NUM + _W + r"of" + _W + _NUM + _W + r"strict\s+verbatim", line, re.I):
@@ -476,12 +544,17 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
                 errors.append(f"{rel}:{lineno}: mutants_rejected={val} != {expected['mutants_rejected']}")
 
         if expected["mutants_distinct_non_vacuous"] is not None:
-            for m in re.finditer(_NUM + _W + r"distinct,?\s+non-vacuous\s+checker-input\s+mutants?\b", line, re.I):
+            for m in re.finditer(_NUM + _W + r"distinct,?\s+non-vacuous\s+(?:checker-input\s+)?mutants?\b", line, re.I):
                 val = _parse_int(m.group(1))
                 if val != expected["mutants_distinct_non_vacuous"]:
                     errors.append(
                         f"{rel}:{lineno}: mutants_distinct_non_vacuous={val} != {expected['mutants_distinct_non_vacuous']}"
                     )
+
+        for m in re.finditer(r"\bof" + _W + _NUM + _W + r"runs\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["mutants_total"]:
+                errors.append(f"{rel}:{lineno}: mutants_total={val} != {expected['mutants_total']}")
 
         for m in re.finditer(_NUM + _W + r"/" + _W + _NUM + _W + r"controls\b", line, re.I):
             got = f"{_parse_int(m.group(1))}/{_parse_int(m.group(2))}"
