@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_nodes": 3124,
-    "total_refs": 1235,
+    "total_refs": 1247,
     "refs_by_kind": {
-      "internal": 732,
+      "internal": 730,
       "selfOrRelative": 335,
-      "externalStatute": 54,
+      "externalStatute": 68,
       "historical": 114
     },
     "candidate_faults_count": 15,
@@ -78762,6 +78762,14 @@
       "cited_level": null
     },
     {
+      "ref_id": "sch/1/states/entry/2::ref_4",
+      "source_provision": "sch/1/states/entry/2",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part I of the Second Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
       "ref_id": "sch/1/states/entry/3::ref_1",
       "source_provision": "sch/1/states/entry/3",
       "target_provision": "ext/bihar_reorganisation_act_2000",
@@ -78818,6 +78826,14 @@
       "cited_level": null
     },
     {
+      "ref_id": "sch/1/states/entry/6::ref_3",
+      "source_provision": "sch/1/states/entry/6",
+      "target_provision": "ext/rajasthan_and_madhya_pradesh_transfer_of_territo",
+      "raw_text": "First Schedule to the Rajasthan and Madhya Pradesh (Transfer of Territories) Act, 1959",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
       "ref_id": "sch/1/states/entry/7::ref_1",
       "source_provision": "sch/1/states/entry/7",
       "target_provision": "ext/states_reorganisation_act_1956",
@@ -78847,6 +78863,14 @@
       "target_provision": "hist/before_the_commencement_of_this_constitution",
       "raw_text": "before the commencement of this Constitution",
       "ref_kind": "historical",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/7::ref_5",
+      "source_provision": "sch/1/states/entry/7",
+      "target_provision": "ext/andhra_pradesh_and_madras_alteration_of_boundari",
+      "raw_text": "Second Schedule to the Andhra Pradesh and Madras (Alteration of Boundaries) Act, 1959",
+      "ref_kind": "externalStatute",
       "cited_level": null
     },
     {
@@ -78906,10 +78930,34 @@
       "cited_level": null
     },
     {
+      "ref_id": "sch/1/states/entry/11::ref_3",
+      "source_provision": "sch/1/states/entry/11",
+      "target_provision": "ext/acquired_territories_merger_act_1960",
+      "raw_text": "Part II of the First Schedule to the Acquired Territories (Merger) Act, 1960",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/11::ref_4",
+      "source_provision": "sch/1/states/entry/11",
+      "target_provision": "ext/constitution_ninth_amendment_act_1960",
+      "raw_text": "Part II of the First Schedule to the Constitution (Ninth Amendment) Act, 1960",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
       "ref_id": "sch/1/states/entry/12::ref_1",
       "source_provision": "sch/1/states/entry/12",
       "target_provision": "ext/states_reorganisation_act_1956",
       "raw_text": "States Reorganisation Act, 1956",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/1/states/entry/12::ref_2",
+      "source_provision": "sch/1/states/entry/12",
+      "target_provision": "ext/rajasthan_and_madhya_pradesh_transfer_of_territo",
+      "raw_text": "First Schedule to the Rajasthan and Madhya Pradesh (Transfer of Territories) Act, 1959",
       "ref_kind": "externalStatute",
       "cited_level": null
     },
@@ -78956,10 +79004,10 @@
     {
       "ref_id": "sch/1/states/entry/14::ref_3",
       "source_provision": "sch/1/states/entry/14",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part III of the First Schedule but excluding the territories referred to in Part III of the Second Schedule to the Constitution (One Hundred",
+      "ref_kind": "externalStatute",
+      "cited_level": null
     },
     {
       "ref_id": "sch/1/states/entry/15::ref_1",
@@ -79034,12 +79082,20 @@
       "cited_level": null
     },
     {
+      "ref_id": "sch/1/states/entry/19::ref_3",
+      "source_provision": "sch/1/states/entry/19",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part II of the First Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
       "ref_id": "sch/1/states/entry/20::ref_1",
       "source_provision": "sch/1/states/entry/20",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part I of the First Schedule but excluding the territories referred to in Part II of the Second Schedule to the Constitution (One Hundredth ",
+      "ref_kind": "externalStatute",
+      "cited_level": null
     },
     {
       "ref_id": "sch/1/states/entry/21::ref_1",
@@ -79684,15 +79740,15 @@
     {
       "ref_id": "sch/6/para/20::ref_3",
       "source_provision": "sch/6/para/20",
-      "target_provision": "rel/table_part_i",
-      "raw_text": "Part I, Part II or Part III of the table",
-      "ref_kind": "selfOrRelative",
+      "target_provision": "ext/tripura_tribal_areas_autonomous_district_council",
+      "raw_text": "First Schedule to the Tripura Tribal Areas Autonomous District Council Act, 1979",
+      "ref_kind": "externalStatute",
       "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20::ref_4",
       "source_provision": "sch/6/para/20",
-      "target_provision": "rel/table_part_ii",
+      "target_provision": "rel/table_part_i",
       "raw_text": "Part I, Part II or Part III of the table",
       "ref_kind": "selfOrRelative",
       "cited_level": null
@@ -79700,13 +79756,21 @@
     {
       "ref_id": "sch/6/para/20::ref_5",
       "source_provision": "sch/6/para/20",
-      "target_provision": "rel/table_part_iii",
+      "target_provision": "rel/table_part_ii",
       "raw_text": "Part I, Part II or Part III of the table",
       "ref_kind": "selfOrRelative",
       "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20::ref_6",
+      "source_provision": "sch/6/para/20",
+      "target_provision": "rel/table_part_iii",
+      "raw_text": "Part I, Part II or Part III of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/20::ref_7",
       "source_provision": "sch/6/para/20",
       "target_provision": "rel/table_part_iia",
       "raw_text": "Part IIA in the table",
@@ -80172,13 +80236,45 @@
     {
       "ref_id": "app/I::ref_1",
       "source_provision": "app/I",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part I of the Second Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_2",
+      "source_provision": "app/I",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part III of the First Schedule but excluding the territories referred to in Part III of the Second Schedule to the Constitution (One Hundred",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_3",
+      "source_provision": "app/I",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part I of the First Schedule but excluding the territories referred to in Part II of the Second Schedule to the Constitution (One Hundredth ",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_4",
+      "source_provision": "app/I",
+      "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
+      "raw_text": "Part II of the First Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_5",
+      "source_provision": "app/I",
       "target_provision": "art/2",
       "raw_text": "Article 2",
       "ref_kind": "internal",
       "cited_level": "article"
     },
     {
-      "ref_id": "app/I::ref_2",
+      "ref_id": "app/I::ref_6",
       "source_provision": "app/I",
       "target_provision": "art/1",
       "raw_text": "Article 1",
@@ -80186,7 +80282,7 @@
       "cited_level": "article"
     },
     {
-      "ref_id": "app/I::ref_3",
+      "ref_id": "app/I::ref_7",
       "source_provision": "app/I",
       "target_provision": "art/3",
       "raw_text": "Article 3",
@@ -80194,7 +80290,7 @@
       "cited_level": "article"
     },
     {
-      "ref_id": "app/I::ref_4",
+      "ref_id": "app/I::ref_8",
       "source_provision": "app/I",
       "target_provision": "sch/1",
       "raw_text": "First Schedule",
@@ -80202,7 +80298,7 @@
       "cited_level": "schedule"
     },
     {
-      "ref_id": "app/I::ref_5",
+      "ref_id": "app/I::ref_9",
       "source_provision": "app/I",
       "target_provision": "sch/2",
       "raw_text": "Second Schedule",
@@ -80210,7 +80306,7 @@
       "cited_level": "schedule"
     },
     {
-      "ref_id": "app/I::ref_6",
+      "ref_id": "app/I::ref_10",
       "source_provision": "app/I",
       "target_provision": "sch/3",
       "raw_text": "Third Schedule",

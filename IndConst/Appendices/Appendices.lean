@@ -14,12 +14,16 @@ def nodes : List ProvisionNode := [
 ]
 
 def validRefs : List CrossRef := [
-  { refId := "app/I::ref_1", sourceProvision := "app/I", targetProvision := "art/2", rawText := "Article 2", refKind := .internal, citedLevel := some .article },
-  { refId := "app/I::ref_2", sourceProvision := "app/I", targetProvision := "art/1", rawText := "Article 1", refKind := .internal, citedLevel := some .article },
-  { refId := "app/I::ref_3", sourceProvision := "app/I", targetProvision := "art/3", rawText := "Article 3", refKind := .internal, citedLevel := some .article },
-  { refId := "app/I::ref_4", sourceProvision := "app/I", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
-  { refId := "app/I::ref_5", sourceProvision := "app/I", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
-  { refId := "app/I::ref_6", sourceProvision := "app/I", targetProvision := "sch/3", rawText := "Third Schedule", refKind := .internal, citedLevel := some .schedule },
+  { refId := "app/I::ref_1", sourceProvision := "app/I", targetProvision := "ext/constitution_one_hundredth_amendment_act_2015", rawText := "Part I of the Second Schedule to the Constitution (One Hundredth Amendment) Act, 2015", refKind := .externalStatute, citedLevel := none },
+  { refId := "app/I::ref_2", sourceProvision := "app/I", targetProvision := "ext/constitution_one_hundredth_amendment_act_2015", rawText := "Part III of the First Schedule but excluding the territories referred to in Part III of the Second Schedule to the Constitution (One Hundred", refKind := .externalStatute, citedLevel := none },
+  { refId := "app/I::ref_3", sourceProvision := "app/I", targetProvision := "ext/constitution_one_hundredth_amendment_act_2015", rawText := "Part I of the First Schedule but excluding the territories referred to in Part II of the Second Schedule to the Constitution (One Hundredth ", refKind := .externalStatute, citedLevel := none },
+  { refId := "app/I::ref_4", sourceProvision := "app/I", targetProvision := "ext/constitution_one_hundredth_amendment_act_2015", rawText := "Part II of the First Schedule to the Constitution (One Hundredth Amendment) Act, 2015", refKind := .externalStatute, citedLevel := none },
+  { refId := "app/I::ref_5", sourceProvision := "app/I", targetProvision := "art/2", rawText := "Article 2", refKind := .internal, citedLevel := some .article },
+  { refId := "app/I::ref_6", sourceProvision := "app/I", targetProvision := "art/1", rawText := "Article 1", refKind := .internal, citedLevel := some .article },
+  { refId := "app/I::ref_7", sourceProvision := "app/I", targetProvision := "art/3", rawText := "Article 3", refKind := .internal, citedLevel := some .article },
+  { refId := "app/I::ref_8", sourceProvision := "app/I", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
+  { refId := "app/I::ref_9", sourceProvision := "app/I", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
+  { refId := "app/I::ref_10", sourceProvision := "app/I", targetProvision := "sch/3", rawText := "Third Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "app/II::ref_1", sourceProvision := "app/II", targetProvision := "ext/constitution_application_to_jammu_and_kashmir_or", rawText := "Constitution (Application to Jammu and Kashmir) Order, 1954", refKind := .externalStatute, citedLevel := none },
   { refId := "app/II::ref_2", sourceProvision := "app/II", targetProvision := "art/370/cl/1", rawText := "clause (1) of article 370", refKind := .historical, citedLevel := some .clause },
   { refId := "app/II::ref_3", sourceProvision := "app/II", targetProvision := "art/370/cl/3", rawText := "clause (3) of article 370", refKind := .historical, citedLevel := some .clause },

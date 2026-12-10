@@ -293,6 +293,11 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
     return nodes, node_map
 
 
+def _slug(s: str) -> str:
+    """Return normalized 48-char lowercase underscore slug for external/historical ids."""
+    return re.sub(r"[^a-zA-Z0-9]+", "_", s).strip("_").lower()[:48]
+
+
 def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], node_map: dict[str, dict], skip_art_refs: bool = False) -> list[dict]:
     refs: list[dict] = []
     seen_keys: set[tuple[str, str, str]] = set()
@@ -304,7 +309,7 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
         # power under which C.O. 272 and C.O. 273 were issued prior to cessation (PDF p262, p401).
         if source_id in ("app/II", "app/III") and target.startswith("art/370/cl/") and kind == "internal":
             kind = "historical"
-        key = (source_id, target, kind)
+        key = (source_id, target, kind, raw[:140]) if kind == "externalStatute" else (source_id, target, kind)
         if key in seen_keys:
             return
         seen_keys.add(key)
@@ -321,14 +326,12 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     # 1. External statutes
     for pat in EXTERNAL_STATUTE_PATTERNS:
         for m in re.finditer(pat, text):
-            slug = re.sub(r"[^a-zA-Z0-9]+", "_", m.group(0)).strip("_").lower()[:48]
-            add_ref(f"ext/{slug}", m.group(0), "externalStatute", None)
+            add_ref(f"ext/{_slug(m.group(0))}", m.group(0), "externalStatute", None)
 
     # 2. Historical baseline markers
     for pat in HISTORICAL_PATTERNS:
         for m in re.finditer(pat, text, re.IGNORECASE):
-            slug = re.sub(r"[^a-zA-Z0-9]+", "_", m.group(0)).strip("_").lower()[:48]
-            add_ref(f"hist/{slug}", m.group(0), "historical", None)
+            add_ref(f"hist/{_slug(m.group(0))}", m.group(0), "historical", None)
 
     # 3. Relative / self pointers
     for m in re.finditer(r"\b(this\s+(?:article|clause|sub-clause|Part|Chapter|Schedule|paragraph)|the\s+(?:preceding|said)\s+(?:clause|sub-clause|article|paragraph))\b", text):
@@ -339,11 +342,17 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     masked = text
     masked = re.sub(r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:agreement|protocol)|:\s*ENCLAVES)\b", "EXT_AGREEMENT_ART", masked, flags=re.IGNORECASE)
     masked = re.sub(r"\b(?:sub-)?sections?\s+[\d\(\)a-zA-Z,\s]+of\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}", "EXT_STATUTE_SEC", masked)
-    masked = re.sub(
-        r"\b(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:(?:and|or)\s+)?(?:Part\s+)?[IVX]+[A-Z]*|\s+(?:and|or)\s+(?:Part\s+)?[IVX]+[A-Z]*)*\s+of\s+the\s+)?(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)\s+Schedule\s+(?:to|of)\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}",
-        "EXT_STATUTE_SCH",
-        masked,
+    _sch_ref_pat = (
+        r"(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:(?:and|or)\s+)?(?:Part\s+)?[IVX]+[A-Z]*|\s+(?:and|or)\s+(?:Part\s+)?[IVX]+[A-Z]*)*\s+of\s+the\s+)?"
+        r"(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)\s+Schedule"
     )
+    _ext_sch_pat = (
+        rf"\b{_sch_ref_pat}(?:\s+(?:but\s+excluding|and|or)\s+the\s+territories\s+referred\s+to\s+in\s+{_sch_ref_pat})*"
+        r"\s+(?:to|of)\s+(?:the\s+)?([A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4})"
+    )
+    for m in re.finditer(_ext_sch_pat, masked):
+        add_ref(f"ext/{_slug(m.group(1))}", m.group(0), "externalStatute", None)
+    masked = re.sub(_ext_sch_pat, "EXT_STATUTE_SCH", masked)
 
     table_part_pat = r"\b(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:\[\s*)?(?:Part\s+)?[IVX]+[A-Z]*|[\]\s]+(?:and|or)\s+(?:in\s+)?(?:Part\s+)?[IVX]+[A-Z]*)*)[\]\s]*(?:of|in)\s+the\s+table\b"
     has_table_part = False
