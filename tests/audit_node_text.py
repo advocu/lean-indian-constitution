@@ -44,13 +44,9 @@ from tests.audit_quotes import (
 # Explicit allowlist of nodes that cannot be matched under the PDF text/layout rules.
 KNOWN_UNMATCHED: dict[str, str] = {
     "art/16": "Multi-page article container (pp. 39-40) with reordered line layout across footnote; all child clauses match",
-    "art/81": "Multi-page article container (pp. 68-69) with 670-char footnote block exceeding L5 max_gap=400; all child clauses match",
-    "art/124": "Multi-page article container (pp. 88-89) with 1,124-char footnote block exceeding L5 max_gap=400; all child clauses match",
-    "art/226": "Multi-page article container (pp. 135-136) with 627-char footnote block exceeding L5 max_gap=400; all child clauses match",
     "art/238": "Omitted article heading not printed in body of 2026 PDF p. 142 (only Part VII heading and omission footnote appear)",
     "art/368": "Article container (pp. 259-260) where PyMuPDF y0 sorting orders title before '368.'; all child clauses match",
     "sch/1": "Multi-page two-column table container (First Schedule, pp. 284-294) with Name | Territories columns and >400-char footnotes",
-    "sch/1/states/entry/14": "Two-column table entry ('[14.] West Bengal') in First Schedule split by inline amendment markup",
     "sch/2": "Multi-page schedule container (Second Schedule, pp. 294-300) with page headers and footnote markers",
     "sch/2/part/B": "Omitted Part B heading not printed in body of 2026 PDF (only in footnote on p. 294)",
     "sch/4": "Two-column table container (Fourth Schedule, pp. 304-307) interleaving State and Seat Count columns",
@@ -58,7 +54,7 @@ KNOWN_UNMATCHED: dict[str, str] = {
     "sch/7": "Multi-page schedule container (Seventh Schedule, pp. 341-356) with page headers and footnote markers",
     "sch/9": "Multi-page schedule container (Ninth Schedule, pp. 358-376) with page headers and footnote blocks",
     "sch/10/para/3": "Omitted paragraph heading not printed in body of 2026 PDF",
-    "app/I": "Multi-page Appendix I container (pp. 382-400) with two-column enclave tables and >400-char footnote blocks",
+    "app/I": "Multi-page Appendix I container (pp. 382-400) with six-column enclave tables and >400-char footnote blocks",
 }
 
 

@@ -86,7 +86,13 @@ def squash_alnum(s: str) -> str:
 def strip_markup(s: str, strip_clause_fn: bool = False) -> str:
     """Remove amendment brackets and footnote markers attached to brackets or star runs."""
     s = re.sub(r"(?<![\w.])\d{1,3}\s*\[", "[", s)
-    s = re.sub(r"(?<![\w.])\d{1,3}(?=\s*\*)", "", s)
+    s = re.sub(
+        r"(?<![\w.])\d{1,3}(?=\s*\*)",
+        lambda m: m.group(0)
+        if re.search(r"(?i)(?:article|clause|section)\s+$", s[: m.start()])
+        else "",
+        s,
+    )
     s = re.sub(r"(?<=\*)\s*\d{1,3}(?![\w.])", "", s)
     s = s.replace("[", "").replace("]", "")
     if strip_clause_fn:
@@ -204,7 +210,7 @@ def build_pdf_pages(pdf_path: Path, pages_clean: list[dict] | None = None) -> di
                         l5_segments.append((sq_h, True))
                     continue
 
-                is_fn_block = (y_cut is not None and y0 >= y_cut) or (y0 > 480 and sz < 13.5)
+                is_fn_block = (y_cut is not None and y0 >= y_cut) or (y0 > 480 and sz < 12.6)
                 is_small_inline = sz < 13.5
 
                 cleaned_parts: list[str] = []

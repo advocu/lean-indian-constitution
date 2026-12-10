@@ -1,16 +1,16 @@
 {
   "total_nodes": 3084,
-  "matched_nodes": 3068,
+  "matched_nodes": 3072,
   "level_counts": {
     "L0": 2386,
     "L1": 0,
     "L2": 87,
     "L3": 292,
-    "L4": 303,
+    "L4": 307,
     "L5": 0,
-    "unmatched": 16
+    "unmatched": 12
   },
-  "known_unmatched_count": 16,
+  "known_unmatched_count": 12,
   "unexpected_unmatched_count": 0,
   "position_violations_count": 0,
   "truncation_failures_count": 0,
@@ -22,33 +22,6 @@
         40
       ],
       "reason": "Multi-page article container (pp. 39-40) with reordered line layout across footnote; all child clauses match",
-      "known": true
-    },
-    {
-      "node_id": "art/81",
-      "page_span": [
-        68,
-        69
-      ],
-      "reason": "Multi-page article container (pp. 68-69) with 670-char footnote block exceeding L5 max_gap=400; all child clauses match",
-      "known": true
-    },
-    {
-      "node_id": "art/124",
-      "page_span": [
-        88,
-        89
-      ],
-      "reason": "Multi-page article container (pp. 88-89) with 1,124-char footnote block exceeding L5 max_gap=400; all child clauses match",
-      "known": true
-    },
-    {
-      "node_id": "art/226",
-      "page_span": [
-        135,
-        136
-      ],
-      "reason": "Multi-page article container (pp. 135-136) with 627-char footnote block exceeding L5 max_gap=400; all child clauses match",
       "known": true
     },
     {
@@ -129,16 +102,7 @@
         382,
         400
       ],
-      "reason": "Multi-page Appendix I container (pp. 382-400) with two-column enclave tables and >400-char footnote blocks",
-      "known": true
-    },
-    {
-      "node_id": "sch/1/states/entry/14",
-      "page_span": [
-        284,
-        294
-      ],
-      "reason": "Two-column table entry ('[14.] West Bengal') in First Schedule split by inline amendment markup",
+      "reason": "Multi-page Appendix I container (pp. 382-400) with six-column enclave tables and >400-char footnote blocks",
       "known": true
     },
     {
@@ -256,7 +220,7 @@
     "art/78": "L0",
     "art/79": "L0",
     "art/80": "L4",
-    "art/81": "unmatched",
+    "art/81": "L4",
     "art/82": "L4",
     "art/83": "L3",
     "art/84": "L3",
@@ -299,7 +263,7 @@
     "art/121": "L0",
     "art/122": "L0",
     "art/123": "L4",
-    "art/124": "unmatched",
+    "art/124": "L4",
     "art/124A": "L4",
     "art/124B": "L0",
     "art/124C": "L0",
@@ -409,7 +373,7 @@
     "art/224": "L4",
     "art/224A": "L3",
     "art/225": "L3",
-    "art/226": "unmatched",
+    "art/226": "L4",
     "art/226A": "L2",
     "art/227": "L4",
     "art/228": "L3",
@@ -2555,7 +2519,7 @@
     "sch/1/states/entry/11": "L3",
     "sch/1/states/entry/12": "L3",
     "sch/1/states/entry/13": "L4",
-    "sch/1/states/entry/14": "unmatched",
+    "sch/1/states/entry/14": "L4",
     "sch/1/states/deleted/15": "L0",
     "sch/1/states/entry/15": "L4",
     "sch/1/states/entry/16": "L4",
