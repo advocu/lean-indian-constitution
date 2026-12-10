@@ -64,6 +64,67 @@ def count_lean_theorems() -> int:
     return len(collect_lean_theorems())
 
 
+def parse_lean_axioms_output(output: str, expected_count: int | None = None) -> dict:
+    """
+    Parse `#print axioms` output (including multi-line wrapped axiom lists)
+    and return counts of declared theorems using Classical.choice and any custom axioms.
+    """
+    classical_count = 0
+    checked_count = 0
+    custom_axioms: set[str] = set()
+    pending_line: str | None = None
+
+    def _record_deps(joined_line: str) -> None:
+        nonlocal checked_count, classical_count
+        m_deps = re.match(r"^'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]", joined_line)
+        if not m_deps:
+            raise ValueError(f"Malformed '#print axioms' dependency line: {joined_line!r}")
+        checked_count += 1
+        axioms = [a.strip() for a in m_deps.group(2).split(",") if a.strip()]
+        if "Classical.choice" in axioms:
+            classical_count += 1
+        for ax in axioms:
+            if ax not in _STANDARD_AXIOMS:
+                custom_axioms.add(ax)
+
+    for raw_line in output.splitlines():
+        stripped = raw_line.strip()
+        if pending_line is not None:
+            pending_line = f"{pending_line} {stripped}" if stripped else pending_line
+            if "]" in stripped:
+                _record_deps(pending_line)
+                pending_line = None
+            continue
+
+        if re.match(r"^'([^']+)'\s+depends on axioms:\s*\[", stripped):
+            if "]" in stripped.split("[", 1)[1]:
+                _record_deps(stripped)
+            else:
+                pending_line = stripped
+            continue
+
+        if re.match(r"^'([^']+)'\s+does not depend on any axioms", stripped):
+            checked_count += 1
+
+    if pending_line is not None:
+        raise ValueError(f"Unterminated '#print axioms' list: {pending_line!r}")
+
+    if expected_count is not None and checked_count != expected_count:
+        raise AssertionError(
+            f"Expected {expected_count} '#print axioms' outputs, parsed {checked_count}"
+        )
+
+    result = {
+        "theorems_using_classical_choice": classical_count,
+        "theorems_total": checked_count,
+        "theorems_axiom_check_scope": "theorem declarations under IndConst/",
+        "custom_axioms_found": sorted(custom_axioms),
+    }
+    if expected_count is not None:
+        result["theorems_declared_total"] = expected_count
+    return result
+
+
 def scan_lean_axioms(theorem_names: list[str]) -> dict:
     """
     Run `lake env lean` on a generated file with `#print axioms` for every theorem.
@@ -93,28 +154,7 @@ def scan_lean_axioms(theorem_names: list[str]) -> dict:
         tmp_path.unlink(missing_ok=True)
 
     output = (proc.stdout or "") + "\n" + (proc.stderr or "")
-    classical_count = 0
-    checked_count = 0
-    custom_axioms: set[str] = set()
-    for line in output.splitlines():
-        m_deps = re.match(r"^'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]", line.strip())
-        if m_deps:
-            checked_count += 1
-            axioms = [a.strip() for a in m_deps.group(2).split(",") if a.strip()]
-            if "Classical.choice" in axioms:
-                classical_count += 1
-            for ax in axioms:
-                if ax not in _STANDARD_AXIOMS:
-                    custom_axioms.add(ax)
-            continue
-        if re.match(r"^'([^']+)'\s+does not depend on any axioms", line.strip()):
-            checked_count += 1
-
-    return {
-        "theorems_using_classical_choice": classical_count,
-        "theorems_total": checked_count or len(theorem_names),
-        "custom_axioms_found": sorted(custom_axioms),
-    }
+    return parse_lean_axioms_output(output, expected_count=len(theorem_names))
 
 
 def count_lean_valid_refs() -> tuple[int, dict[str, int]]:
@@ -255,7 +295,9 @@ def compute_metrics(no_rerun: bool = False, check_axioms: bool = False) -> dict:
         verification_gates.update(axiom_info)
     else:
         verification_gates["theorems_using_classical_choice"] = prev_vg.get("theorems_using_classical_choice")
+        verification_gates["theorems_declared_total"] = lean_theorems_count
         verification_gates["theorems_total"] = prev_vg.get("theorems_total", lean_theorems_count)
+        verification_gates["theorems_axiom_check_scope"] = "theorem declarations under IndConst/"
         verification_gates["custom_axioms_found"] = prev_vg.get("custom_axioms_found", [])
 
     mut_path = NORM_DIR / "mutation_results.json"
