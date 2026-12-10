@@ -7,6 +7,8 @@ import IndConst.Core.StateMachines
 import IndConst.Core.IndexData
 import IndConst.Core.Rules
 import IndConst.Rules.RulesBatch08
+import IndConst.Rules.RulesBatch22
+import IndConst.Schedules.Sch01
 
 namespace IndConst.Proofs
 
@@ -278,5 +280,57 @@ theorem art171_threshold_unsatisfiable_from_text :
   subst hDenomEq
   subst hFloorEq
   omega
+
+private def art171StartsWith (haystack pfx : String) : Bool :=
+  art171PrefixChars pfx.toList haystack.toList
+
+private def sch1Ut8Node? : Option ProvisionNode :=
+  IndConst.Schedules.Sch01.nodes.find? (fun n => n.id == "sch/1/uts/entry/8")
+
+private def sch1Ut8Rule? : Option TypedRule :=
+  IndConst.Rules.RulesBatch22.rules.find?
+    (fun r => r.ruleId == "R-1109" && r.sourceProvision == "sch/1/uts/entry/8")
+
+private theorem sch1_ut_entry8_status :
+    constitutionIndex.lookupStatus "sch/1/uts/entry/8" = some .inForce := by
+  decide
+
+private theorem sch1_ut_entry8_node_ok :
+    (match sch1Ut8Node? with
+     | some n =>
+       n.designation == "8" &&
+       n.status == .inForce &&
+       art171ContainsSubstr n.provenance.rawFootnote "Jammu and Kashmir Reorganisation Act, 2019"
+     | none => false) = true := by
+  decide
+
+private theorem sch1_ut_entry8_rule_ok :
+    (match sch1Ut8Rule? with
+     | some r =>
+       art171StartsWith r.verbatimQuote "[8. Jammu and Kashmir" &&
+       art171ContainsSubstr r.verbatimQuote "section 4 of the Jammu and Kashmir Reorganisation Act, 2019"
+     | none => false) = true := by
+  decide
+
+/-- First Schedule, Union territories, entry 8 is Jammu and Kashmir
+    (verified against official English PDF `sources/official/constitution_of_india_2026_en.pdf`,
+    physical p. 293 / printed p. 262: `"[8. Jammu and Kashmir | The territories specified in section 4 of the Jammu and Kashmir Reorganisation Act, 2019."`,
+    fn. 2: `"Ins. by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019) s. 6 (w.e.f. 31-10-2019)."`).
+    Note: the `Sch01` node's `title` field is its `id` (`"sch/1/uts/entry/8"`, not the name), so the
+    Union territory name is taken from the verbatim text of `R-1109`. -/
+theorem sch1_ut_entry8_is_jammu_and_kashmir :
+    constitutionIndex.lookupStatus "sch/1/uts/entry/8" = some .inForce ∧
+    (match sch1Ut8Node? with
+     | some n =>
+       n.designation == "8" &&
+       n.status == .inForce &&
+       art171ContainsSubstr n.provenance.rawFootnote "Jammu and Kashmir Reorganisation Act, 2019"
+     | none => false) = true ∧
+    (match sch1Ut8Rule? with
+     | some r =>
+       art171StartsWith r.verbatimQuote "[8. Jammu and Kashmir" &&
+       art171ContainsSubstr r.verbatimQuote "section 4 of the Jammu and Kashmir Reorganisation Act, 2019"
+     | none => false) = true :=
+  ⟨sch1_ut_entry8_status, sch1_ut_entry8_node_ok, sch1_ut_entry8_rule_ok⟩
 
 end IndConst.Proofs
