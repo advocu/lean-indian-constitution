@@ -1,6 +1,6 @@
 {
   "nodes_count": 547,
-  "citation_edges_count": 409,
+  "citation_edges_count": 404,
   "override_edges_count": 310,
   "nodes": [
     {
@@ -6218,37 +6218,7 @@
     },
     {
       "source": "app/I",
-      "target": "art/2",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/I",
-      "target": "art/1",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/I",
-      "target": "art/3",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/I",
       "target": "sch/1",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/I",
-      "target": "sch/2",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/I",
-      "target": "sch/3",
       "kind": "citation",
       "target_status": "inForce"
     },

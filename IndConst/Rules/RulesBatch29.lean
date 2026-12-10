@@ -12,7 +12,6 @@ namespace IndConst.Rules.RulesBatch29
 set_option maxRecDepth 2048
 
 def rules : List TypedRule := [
-  { ruleId := "R-1417", sourceProvision := "sch/8/entry/13", actor := .otherActor, modality := .definition, actionSummary := "[13.] Marathi.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[13.] Marathi." },
   { ruleId := "R-1418", sourceProvision := "sch/8/entry/14", actor := .otherActor, modality := .definition, actionSummary := "[[14.] Nepali.]", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[[14.] Nepali.]" },
   { ruleId := "R-1419", sourceProvision := "sch/8/entry/15", actor := .otherActor, modality := .definition, actionSummary := "[15.] [Odia].", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[15.] [Odia]." },
   { ruleId := "R-1420", sourceProvision := "sch/8/entry/16", actor := .otherActor, modality := .definition, actionSummary := "[16.] Punjabi.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[16.] Punjabi." },
@@ -61,13 +60,14 @@ def rules : List TypedRule := [
   { ruleId := "R-1463", sourceProvision := "sch/9/entry/37", actor := .otherActor, modality := .definition, actionSummary := "37. The Jenmikaram Payment (Abolition) Act, 1960 (Kerala Act III of 1961).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "37. The Jenmikaram Payment (Abolition) Act, 1960 (Kerala Act III of 1961)." },
   { ruleId := "R-1464", sourceProvision := "sch/9/entry/38", actor := .otherActor, modality := .definition, actionSummary := "38. The Kerala Land Tax Act, 1961 (Kerala Act XIII of 1961).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "38. The Kerala Land Tax Act, 1961 (Kerala Act XIII of 1961)." },
   { ruleId := "R-1465", sourceProvision := "sch/9/entry/39", actor := .otherActor, modality := .definition, actionSummary := "39. The Kerala Land Reforms Act, 1963 (Kerala Act I of 1964).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "39. The Kerala Land Reforms Act, 1963 (Kerala Act I of 1964)." },
-  { ruleId := "R-1466", sourceProvision := "sch/9/entry/40", actor := .otherActor, modality := .definition, actionSummary := "40. The Madhya Pradesh Land Revenue Code, 1959 (Madhya Pradesh Act XX of 1959).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "40. The Madhya Pradesh Land Revenue Code, 1959 (Madhya Pradesh Act XX of 1959)." }
+  { ruleId := "R-1466", sourceProvision := "sch/9/entry/40", actor := .otherActor, modality := .definition, actionSummary := "40. The Madhya Pradesh Land Revenue Code, 1959 (Madhya Pradesh Act XX of 1959).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "40. The Madhya Pradesh Land Revenue Code, 1959 (Madhya Pradesh Act XX of 1959)." },
+  { ruleId := "R-1467", sourceProvision := "sch/9/entry/41", actor := .otherActor, modality := .definition, actionSummary := "41. The Madhya Pradesh Ceiling on Agricultural Holdings Act, 1960 (Madhya Pradesh Act XX of 1960).", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "41. The Madhya Pradesh Ceiling on Agricultural Holdings Act, 1960 (Madhya Pradesh Act XX of 1960)." }
 ]
 
 def rulesValid (idx : IndexTree) (rs : List TypedRule) : Bool :=
   rs.all (fun r => idx.contains r.sourceProvision && r.verbatimQuote != "")
 
 /-- each rule's sourceProvision exists in the index and its verbatimQuote is non-empty; nothing about quote fidelity, actor or modality -/
-theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide
+theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide +kernel
 
 end IndConst.Rules.RulesBatch29

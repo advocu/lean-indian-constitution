@@ -2,96 +2,24 @@
   "summary": {
     "closed_pdf_bracket_markers": 588,
     "unclosed_pdf_bracket_markers": 26,
-    "located_nodes": 3018,
-    "total_nodes": 3069,
-    "unlocated_nodes": 51,
+    "located_nodes": 3027,
+    "total_nodes": 3079,
+    "unlocated_nodes": 52,
     "unlocated_by_reason": {
       "other": 13,
+      "table cell": 1,
       "text not in PDF body": 3,
       "too short": 35
     },
-    "missing_violations": 2,
-    "extra_violations": 7,
-    "real_data_errors": 9,
+    "missing_violations": 0,
+    "extra_violations": 0,
+    "real_data_errors": 0,
     "unexpected_violations": 0,
-    "backward_total_node_held_notes": 1941,
-    "backward_checked": 1890,
-    "backward_unchecked": 51
+    "backward_total_node_held_notes": 1945,
+    "backward_checked": 1893,
+    "backward_unchecked": 52
   },
-  "real_data_errors": [
-    {
-      "kind": "MISSING",
-      "node_id": "art/31",
-      "page": 47,
-      "marker": "2",
-      "reason": "Sub-heading 'Right to Property' footnote (p47 fn2) at art/31 boundary not attached to art/31",
-      "pdf_context": "31compulsoryacquisitionofpropertyomittedbytheconstitutionfortyfourthamendmentact"
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "part/VI",
-      "page": 101,
-      "marker": "1",
-      "reason": "PART VI heading footnote (p101 fn1) missing from part/VI provenance",
-      "pdf_context": ""
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/304/scl/a",
-      "page": 202,
-      "marker": "1",
-      "reason": "raw_footnote_text has stray printed page number '171' appended",
-      "pdf_context": "er States [or the Union territories] any tax to which similar goods manufactured"
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/332A",
-      "page": 223,
-      "marker": "1",
-      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/332A/cl/1",
-      "page": 223,
-      "marker": "1",
-      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/332A/cl/2",
-      "page": 223,
-      "marker": "1",
-      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/332A/cl/3",
-      "page": 223,
-      "marker": "1",
-      "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-      "pdf_context": "tained.] [332A. Reservation of seats for women in the Legislative Assemblies of "
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/366/cl/25",
-      "page": 257,
-      "marker": "4",
-      "reason": "p257 fn4 ('Cl. (29A) ins. by...') attached to art/366/cl/25 outside unit range",
-      "pdf_context": "its tax; [(29A) “tax on the sale or purchase of goods” includes— (a) a tax on th"
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/370",
-      "page": 262,
-      "marker": "1",
-      "reason": "raw_footnote_text includes separate '*' footnote ('*Now \"Governor\".')",
-      "pdf_context": "370temporaryprovisionswithrespecttothestateofjammuandkashmir1notwithstandinganyt"
-    }
-  ],
+  "real_data_errors": [],
   "unexpected_violations": [],
   "backward_unchecked_notes": [
     {
@@ -236,6 +164,12 @@
       "node_id": "art/77/cl/4",
       "page": 66,
       "marker": "2",
+      "reason": "node unlocated"
+    },
+    {
+      "node_id": "sch/1/states/deleted/15",
+      "page": 289,
+      "marker": "1",
       "reason": "node unlocated"
     },
     {
@@ -404,6 +338,7 @@
   "unlocated": {
     "counts": {
       "other": 13,
+      "table cell": 1,
       "text not in PDF body": 3,
       "too short": 35
     },
@@ -575,6 +510,12 @@
         "reason_category": "too short",
         "alnum_len": 1,
         "text_preview": "(4) * * * *"
+      },
+      {
+        "node_id": "sch/1/states/deleted/15",
+        "reason_category": "table cell",
+        "alnum_len": 101,
+        "text_preview": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorga"
       },
       {
         "node_id": "sch/10/para/3",

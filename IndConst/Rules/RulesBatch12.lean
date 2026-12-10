@@ -68,6 +68,6 @@ def rulesValid (idx : IndexTree) (rs : List TypedRule) : Bool :=
   rs.all (fun r => idx.contains r.sourceProvision && r.verbatimQuote != "")
 
 /-- each rule's sourceProvision exists in the index and its verbatimQuote is non-empty; nothing about quote fidelity, actor or modality -/
-theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide
+theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide +kernel
 
 end IndConst.Rules.RulesBatch12

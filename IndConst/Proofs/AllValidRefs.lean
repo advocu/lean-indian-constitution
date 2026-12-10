@@ -106,6 +106,7 @@ def allFailingRefIds : List String := [
   "art/370/cl/2::ref_1",
   "art/370/cl/2::ref_2",
   "art/370/cl/3::ref_2",
+  "art/371D/cl/6::ref_1",
   "art/372/cl/3::ref_6",
   "art/372/cl/3::ref_7",
   "art/392/cl/3::ref_6",
@@ -242,7 +243,7 @@ theorem allFailingRefIds_count :
      (IndConst.Schedules.Sch10.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId) ++
      (IndConst.Schedules.Sch11.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId) ++
      (IndConst.Schedules.Sch12.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId) ++
-     (IndConst.Appendices.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId)).length = 19 := by
+     (IndConst.Appendices.allRefs.filter (fun r => !isValidActiveRef constitutionIndex r)).map (·.refId)).length = 20 := by
   rw [allFailingRefIds_exact]
   rfl
 

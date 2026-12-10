@@ -57,7 +57,7 @@ def is_header_or_footer(line_y: float, line_text: str, page_num: int) -> bool:
         if re.match(r"^\d{1,3}$", s):
             return True
     # Running footer page number at bottom of page
-    if line_y > 730.0 and re.match(r"^\d{1,3}$", s):
+    if line_y > 725.0 and re.match(r"^\d{1,3}$", s):
         return True
     return False
 
@@ -79,9 +79,9 @@ def parse_footnotes_block(fn_lines: list[str]) -> list[dict]:
             pending_prefix.append(s)
             continue
         m = fn_start_re.match(s) or fn_nodot_re.match(s)
-        # Also match "* Omitted by..." or "* Article ..." (no period after *)
+        # Also match "* Omitted by..." or "*Now..." (optional space after *)
         if not m:
-            m = re.match(r"^(\*+)\s+(.*)$", s)
+            m = re.match(r"^(\*+)\s*(.*)$", s)
         # Distinguish "1. Subs. by..." from wrapped continuation lines starting with a year/number
         if m and (m.group(1).startswith("*") or int(m.group(1)) <= 30) and not re.match(r"^\d{4}\b", s):
             if current_marker is not None:
@@ -90,11 +90,12 @@ def parse_footnotes_block(fn_lines: list[str]) -> list[dict]:
                     "text": re.sub(r"\s+", " ", " ".join(current_parts)).strip(),
                 })
             current_marker = m.group(1)
-            prefix = (" ".join(pending_prefix) + " ") if pending_prefix else ""
-            pending_prefix = []
-            current_parts = [prefix + m.group(2)]
+            current_parts = [m.group(2)]
         else:
             if current_marker is not None:
+                if pending_prefix and s.startswith("notified)"):
+                    current_parts.extend(pending_prefix)
+                    pending_prefix = []
                 current_parts.append(s)
             else:
                 current_marker = "?"
@@ -207,7 +208,7 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
             min_h = min(ry1 - ry0, l["bbox"][3] - l["bbox"][1])
             if (min_h > 0 and overlap / min_h >= 0.45) or abs(yb - ryb) <= 3.0:
                 x_overlap = l["bbox"][1] >= y_cut - 1.5 and any(
-                    min(x["bbox"][2] - x["bbox"][0], l["bbox"][2] - l["bbox"][0]) > 100.0
+                    min(x["bbox"][2] - x["bbox"][0], l["bbox"][2] - l["bbox"][0]) > 20.0
                     and (min(x["bbox"][2], l["bbox"][2]) - max(x["bbox"][0], l["bbox"][0]))
                     > 0.5 * min(x["bbox"][2] - x["bbox"][0], l["bbox"][2] - l["bbox"][0])
                     for x in row
@@ -268,7 +269,7 @@ def extract_page(page: pymupdf.Page, page_num: int) -> dict:
 
         if y0 >= y_cut - 1.5:
             # Skip standalone page numbers embedded below footnotes
-            if y0 > 730.0 and re.match(r"^\s*\d{1,3}\s*$", raw_text):
+            if y0 > 725.0 and re.match(r"^\s*\d{1,3}\s*$", raw_text):
                 continue
             fn_lines.append(raw_text)
             continue

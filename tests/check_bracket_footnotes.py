@@ -42,35 +42,7 @@ MIN_LOCATE_ALNUM = 5
 
 # Known real data errors in constitution_ast.json (each with page and reason).
 # The test exits 0 only when all remaining violations are in this allowlist.
-KNOWN_DATA_ERRORS: dict[tuple[str, str, int, str], dict[str, object]] = {
-    ("MISSING", "art/31", 47, "2"): {
-        "reason": "Sub-heading 'Right to Property' footnote (p47 fn2) at art/31 boundary not attached to art/31",
-    },
-    ("MISSING", "part/VI", 101, "1"): {
-        "reason": "PART VI heading footnote (p101 fn1) missing from part/VI provenance",
-    },
-    ("EXTRA", "art/304/scl/a", 202, "1"): {
-        "reason": "raw_footnote_text has stray printed page number '171' appended",
-    },
-    ("EXTRA", "art/332A", 223, "1"): {
-        "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-    },
-    ("EXTRA", "art/332A/cl/1", 223, "1"): {
-        "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-    },
-    ("EXTRA", "art/332A/cl/2", 223, "1"): {
-        "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-    },
-    ("EXTRA", "art/332A/cl/3", 223, "1"): {
-        "reason": "raw_footnote_text has scrambled trailing line 'notified). (date yet to be'",
-    },
-    ("EXTRA", "art/366/cl/25", 257, "4"): {
-        "reason": "p257 fn4 ('Cl. (29A) ins. by...') attached to art/366/cl/25 outside unit range",
-    },
-    ("EXTRA", "art/370", 262, "1"): {
-        "reason": "raw_footnote_text includes separate '*' footnote ('*Now \"Governor\".')",
-    },
-}
+KNOWN_DATA_ERRORS: dict[tuple[str, str, int, str], dict[str, object]] = {}
 
 
 def _squash_alnum(s: str) -> str:
@@ -170,12 +142,16 @@ def _extract_page_body_marked(
             r"Bracket|Certain|Added|Section|Schedule|First|Second|Third|Fourth|Fifth|"
             r"Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth).*)"
         )
+        pending_prefix: list[str] = []
         for y0, x0, _sz, min_sz, _spans, t in lines:
             if y0 < fn_start_y - 1:
                 continue
             if y0 > 725 and x0 > 200 and re.fullmatch(r"\d+", t.strip()):
                 continue
             t_norm = t.replace("\uf02a", "*")
+            if t_norm.strip().startswith("(date yet to be") and "1.Ins." not in t_norm:
+                pending_prefix.append(t_norm.strip())
+                continue
             m_fn = re.match(r"^\s*(\d+)\.\s*(.*)", t_norm)
             if not m_fn:
                 m_fn = fn_kw_pat.match(t_norm)
@@ -187,6 +163,9 @@ def _extract_page_body_marked(
                 cur_mk = m_fn.group(1)
                 cur_parts = [m_fn.group(2).strip()]
             elif cur_mk is not None:
+                if pending_prefix and t_norm.strip().startswith("notified)"):
+                    cur_parts.extend(pending_prefix)
+                    pending_prefix = []
                 cur_parts.append(t_norm.strip())
         if cur_mk is not None:
             fn_texts[(page_num, cur_mk)] = " ".join(cur_parts)

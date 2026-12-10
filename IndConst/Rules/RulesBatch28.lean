@@ -12,7 +12,6 @@ namespace IndConst.Rules.RulesBatch28
 set_option maxRecDepth 2048
 
 def rules : List TypedRule := [
-  { ruleId := "R-1367", sourceProvision := "sch/7/list/III/entry/14", actor := .supremeCourt, modality := .definition, actionSummary := "14. Contempt of court, but not including contempt of the Supreme Court.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "14. Contempt of court, but not including contempt of the Supreme Court." },
   { ruleId := "R-1368", sourceProvision := "sch/7/list/III/entry/15", actor := .otherActor, modality := .definition, actionSummary := "15. Vagrancy; nomadic and migratory tribes.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "15. Vagrancy; nomadic and migratory tribes." },
   { ruleId := "R-1369", sourceProvision := "sch/7/list/III/entry/16", actor := .otherActor, modality := .definition, actionSummary := "16. Lunacy and mental deficiency, including places for the reception or treatment of lunatics and mental deficients.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "16. Lunacy and mental deficiency, including places for the reception or treatment of lunatics and mental deficients." },
   { ruleId := "R-1370", sourceProvision := "sch/7/list/III/entry/17", actor := .otherActor, modality := .definition, actionSummary := "17. Prevention of cruelty to animals.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "17. Prevention of cruelty to animals." },
@@ -61,13 +60,14 @@ def rules : List TypedRule := [
   { ruleId := "R-1413", sourceProvision := "sch/8/entry/9", actor := .otherActor, modality := .definition, actionSummary := "[[9.] Konkani.]", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[[9.] Konkani.]" },
   { ruleId := "R-1414", sourceProvision := "sch/8/entry/10", actor := .otherActor, modality := .definition, actionSummary := "[10. Maithili.]", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[10. Maithili.]" },
   { ruleId := "R-1415", sourceProvision := "sch/8/entry/11", actor := .otherActor, modality := .definition, actionSummary := "[11.] Malayalam.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[11.] Malayalam." },
-  { ruleId := "R-1416", sourceProvision := "sch/8/entry/12", actor := .otherActor, modality := .definition, actionSummary := "[[12.] Manipuri.]", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[[12.] Manipuri.]" }
+  { ruleId := "R-1416", sourceProvision := "sch/8/entry/12", actor := .otherActor, modality := .definition, actionSummary := "[[12.] Manipuri.]", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[[12.] Manipuri.]" },
+  { ruleId := "R-1417", sourceProvision := "sch/8/entry/13", actor := .otherActor, modality := .definition, actionSummary := "[13.] Marathi.", condition := none, temporalBound := none, numericParams := [], overrideEdges := [], definitionTerm := none, definitionScope := none, verbatimQuote := "[13.] Marathi." }
 ]
 
 def rulesValid (idx : IndexTree) (rs : List TypedRule) : Bool :=
   rs.all (fun r => idx.contains r.sourceProvision && r.verbatimQuote != "")
 
 /-- each rule's sourceProvision exists in the index and its verbatimQuote is non-empty; nothing about quote fidelity, actor or modality -/
-theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide
+theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide +kernel
 
 end IndConst.Rules.RulesBatch28

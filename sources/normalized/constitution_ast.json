@@ -8,7 +8,7 @@
       "articles": 506,
       "schedules": 12,
       "appendices": 3,
-      "total_footnotes_linked": 818
+      "total_footnotes_linked": 819
     }
   },
   "preamble": {
@@ -66,19 +66,7 @@
       "title": "Fundamental Rights",
       "status": "inForce",
       "page": 37,
-      "provenance": [
-        {
-          "page": 47,
-          "marker": "2",
-          "origin_kind": "amendmentAct",
-          "amendment_number": 44,
-          "amendment_year": 1979,
-          "amending_section": "s. 5",
-          "action_type": "omitted",
-          "effective_date": "20-6-1979",
-          "raw_footnote_text": "Sub-heading “Right to Property” omitted by s. 5, ibid. (w.e.f. 20-6-1979)."
-        }
-      ]
+      "provenance": []
     },
     {
       "id": "part/IV",
@@ -122,7 +110,19 @@
       "title": "The States",
       "status": "inForce",
       "page": 101,
-      "provenance": []
+      "provenance": [
+        {
+          "page": 101,
+          "marker": "1",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 7,
+          "amendment_year": 1956,
+          "amending_section": "s. 29 and Sch.",
+          "action_type": "omitted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "The words “IN PART A OF THE FIRST SCHEDULE” omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "part/VII",
@@ -150,7 +150,19 @@
       "title": "The Union Territories",
       "status": "inForce",
       "page": 143,
-      "provenance": []
+      "provenance": [
+        {
+          "page": 143,
+          "marker": "1",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 7,
+          "amendment_year": 1956,
+          "amending_section": "s. 17",
+          "action_type": "substituted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 17, for the heading “THE STATES IN PART C OF THE FIRST SCHEDULE” (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "part/IX",
@@ -326,7 +338,19 @@
       "title": "Temporary, Transitional and Special Provisions",
       "status": "inForce",
       "page": 261,
-      "provenance": []
+      "provenance": [
+        {
+          "page": 261,
+          "marker": "1",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 13,
+          "amendment_year": 1962,
+          "amending_section": "s. 2",
+          "action_type": "substituted",
+          "effective_date": "1-12-1963",
+          "raw_footnote_text": "Subs. by the Constitution (Thirteenth Amendment) Act, 1962, s. 2, for “TEMPORARY AND TRANSITIONAL PROVISIONS” (w.e.f. 1-12-1963)."
+        }
+      ]
     },
     {
       "id": "part/XXII",
@@ -334,7 +358,19 @@
       "title": "Short Title, Commencement, Authoritative Text in Hindi and Repeals",
       "status": "inForce",
       "page": 283,
-      "provenance": []
+      "provenance": [
+        {
+          "page": 283,
+          "marker": "1",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 58,
+          "amendment_year": 1987,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "9-12-1987",
+          "raw_footnote_text": "Ins. by the Constitution (Fifty-eighth Amendment) Act, 1987, s. 2 (w.e.f. 9-12-1987)."
+        }
+      ]
     }
   ],
   "chapters": [
@@ -3017,8 +3053,32 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": [],
+      "provenance": [
+        {
+          "page": 47,
+          "marker": "2",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 44,
+          "amendment_year": 1979,
+          "amending_section": "s. 5",
+          "action_type": "omitted",
+          "effective_date": "20-6-1979",
+          "raw_footnote_text": "Sub-heading “Right to Property” omitted by s. 5, ibid. (w.e.f. 20-6-1979)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 47,
+          "marker": "2",
+          "origin_kind": "amendmentAct",
+          "amendment_number": 44,
+          "amendment_year": 1979,
+          "amending_section": "s. 5",
+          "action_type": "omitted",
+          "effective_date": "20-6-1979",
+          "raw_footnote_text": "Sub-heading “Right to Property” omitted by s. 5, ibid. (w.e.f. 20-6-1979)."
+        }
+      ],
       "omitting_provenance": {
         "page": 47,
         "marker": "",
@@ -6272,9 +6332,9 @@
                 "page": 63,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 39,
-                "amendment_year": 1975,
-                "amending_section": "s. 2",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 10",
                 "action_type": "substituted",
                 "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -6295,9 +6355,9 @@
                 "page": 63,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 39,
-                "amendment_year": 1975,
-                "amending_section": "s. 2",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 10",
                 "action_type": "substituted",
                 "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -6318,9 +6378,9 @@
                 "page": 63,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 39,
-                "amendment_year": 1975,
-                "amending_section": "s. 2",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 10",
                 "action_type": "substituted",
                 "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -6341,9 +6401,9 @@
                 "page": 63,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 39,
-                "amendment_year": 1975,
-                "amending_section": "s. 2",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 10",
                 "action_type": "substituted",
                 "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -6362,9 +6422,9 @@
           "page": 63,
           "marker": "1",
           "origin_kind": "amendmentAct",
-          "amendment_number": 39,
-          "amendment_year": 1975,
-          "amending_section": "s. 2",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 10",
           "action_type": "substituted",
           "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -6375,9 +6435,9 @@
           "page": 63,
           "marker": "1",
           "origin_kind": "amendmentAct",
-          "amendment_number": 39,
-          "amendment_year": 1975,
-          "amending_section": "s. 2",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 10",
           "action_type": "substituted",
           "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Thirty-ninth Amendment) Act, 1975, s. 2 (w.e.f 10-8-1975) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 10 (w.e.f. 20-6-1979)."
@@ -7949,11 +8009,11 @@
                 "page": 70,
                 "marker": "2",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 17",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 13",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 17, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 13, for “six years” (w.e.f. 20-6-1979)."
               }
             ],
@@ -7970,11 +8030,11 @@
           "page": 70,
           "marker": "2",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 17",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 13",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 17, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 13, for “six years” (w.e.f. 20-6-1979)."
         }
       ],
@@ -9358,11 +9418,11 @@
                 "page": 77,
                 "marker": "4",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 20",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 14",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 20, for art. 103 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 14, for art. 103 (w.e.f. 20-6-1979)."
               }
             ],
@@ -9381,11 +9441,11 @@
                 "page": 77,
                 "marker": "4",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 20",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 14",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 20, for art. 103 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 14, for art. 103 (w.e.f. 20-6-1979)."
               }
             ],
@@ -9402,11 +9462,11 @@
           "page": 77,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 20",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 14",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 20, for art. 103 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 14, for art. 103 (w.e.f. 20-6-1979)."
         }
       ],
@@ -9415,11 +9475,11 @@
           "page": 77,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 20",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 14",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 20, for art. 103 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 14, for art. 103 (w.e.f. 20-6-1979)."
         }
       ]
@@ -14531,7 +14591,7 @@
                     "origin_kind": "amendmentAct",
                     "amendment_number": 7,
                     "amendment_year": 1956,
-                    "amending_section": "s. 4",
+                    "amending_section": "s. 8(1)",
                     "action_type": "substituted",
                     "effective_date": "1-11-1973",
                     "raw_footnote_text": "Subs. by the Mysore State (Alteration of Name) Act, 1973 (31 of 1973), s. 4, for “Mysore” (w.e.f. 1-11-1973), which was inserted by the Constitution (Seventh Amendment) Act, 1956, s. 8(1) (w.e.f. 1-11-1956)."
@@ -14688,7 +14748,7 @@
           "origin_kind": "amendmentAct",
           "amendment_number": 7,
           "amendment_year": 1956,
-          "amending_section": "s. 4",
+          "amending_section": "s. 8(1)",
           "action_type": "substituted",
           "effective_date": "1-11-1973",
           "raw_footnote_text": "Subs. by the Mysore State (Alteration of Name) Act, 1973 (31 of 1973), s. 4, for “Mysore” (w.e.f. 1-11-1973), which was inserted by the Constitution (Seventh Amendment) Act, 1956, s. 8(1) (w.e.f. 1-11-1956)."
@@ -15344,11 +15404,11 @@
                 "page": 110,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 30",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 24",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "6-9-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 30, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 24, for “six years” (w.e.f. 6-9-1979)."
               }
             ],
@@ -15376,11 +15436,11 @@
           "page": 110,
           "marker": "1",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 30",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 24",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "6-9-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 30, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 24, for “six years” (w.e.f. 6-9-1979)."
         }
       ],
@@ -16697,11 +16757,11 @@
                 "page": 117,
                 "marker": "4",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 33",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 25",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 33, for art. 192 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 25, for art. 192 (w.e.f. 20-6-1979)."
               }
             ],
@@ -16720,11 +16780,11 @@
                 "page": 117,
                 "marker": "4",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 33",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 25",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 33, for art. 192 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 25, for art. 192 (w.e.f. 20-6-1979)."
               }
             ],
@@ -16741,11 +16801,11 @@
           "page": 117,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 33",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 25",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 33, for art. 192 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 25, for art. 192 (w.e.f. 20-6-1979)."
         }
       ],
@@ -16754,11 +16814,11 @@
           "page": 117,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 33",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 25",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 33, for art. 192 (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 25, for art. 192 (w.e.f. 20-6-1979)."
         }
       ]
@@ -19880,11 +19940,11 @@
                 "page": 136,
                 "marker": "4",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 40",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 31",
                 "action_type": "substituted",
-                "effective_date": "1-2-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 40, for cl. (1) (w.e.f. 1-2-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 31, for cl. (1) (w.e.f. 20-6-1979)."
               }
             ],
@@ -19990,11 +20050,11 @@
           "page": 136,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 40",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 31",
           "action_type": "substituted",
-          "effective_date": "1-2-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 40, for cl. (1) (w.e.f. 1-2-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 31, for cl. (1) (w.e.f. 20-6-1979)."
         },
         {
@@ -20544,7 +20604,18 @@
         "explanations": []
       },
       "provenance": [],
-      "own_footnotes": []
+      "own_footnotes": [],
+      "omitting_provenance": {
+        "page": 139,
+        "marker": "",
+        "origin_kind": "amendmentAct",
+        "amendment_number": 7,
+        "amendment_year": 1956,
+        "amending_section": "s. 16",
+        "action_type": "substituted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "subs. by articles 230 and 231 by the Constitution (Seventh Amendment) Act, 1956, s. 16 (w.e.f. 1-11-1956)]."
+      }
     },
     {
       "id": "art/233",
@@ -22100,7 +22171,7 @@
                     "origin_kind": "amendmentAct",
                     "amendment_number": 10,
                     "amendment_year": 1961,
-                    "amending_section": "s. 4(i)",
+                    "amending_section": "s. 3",
                     "action_type": "inserted",
                     "effective_date": "26-1-2020",
                     "raw_footnote_text": "Subs. by the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019), s. 4(i) (w.e.f. 26-1-2020) for entry (c) which was ins. by the Constitution (Tenth Amendment) Act, 1961, s. 3 (w.e.f. 11-8-1961)."
@@ -22337,7 +22408,7 @@
           "origin_kind": "amendmentAct",
           "amendment_number": 10,
           "amendment_year": 1961,
-          "amending_section": "s. 4(i)",
+          "amending_section": "s. 3",
           "action_type": "inserted",
           "effective_date": "26-1-2020",
           "raw_footnote_text": "Subs. by the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (44 of 2019), s. 4(i) (w.e.f. 26-1-2020) for entry (c) which was ins. by the Constitution (Tenth Amendment) Act, 1961, s. 3 (w.e.f. 11-8-1961)."
@@ -32445,9 +32516,9 @@
                 "page": 186,
                 "marker": "2",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 88,
-                "amendment_year": 2003,
-                "amending_section": "s. 3",
+                "amendment_number": 101,
+                "amendment_year": 2016,
+                "amending_section": "s. 10",
                 "action_type": "substituted",
                 "effective_date": "16-9-2016",
                 "raw_footnote_text": "Subs. by the Constitution (Eighty-eighth Amendment) Act, 2003, s. 3, for “articles 268 and 269” (not enforced) and further subs. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 10, for “articles 268, 268A and 269” (w.e.f. 16-9-2016)."
@@ -32468,7 +32539,7 @@
                 "page": 186,
                 "marker": "3",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 88,
+                "amendment_number": 101,
                 "amendment_year": 2016,
                 "amending_section": "s. 10",
                 "action_type": "inserted",
@@ -32491,7 +32562,7 @@
                 "page": 186,
                 "marker": "3",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 88,
+                "amendment_number": 101,
                 "amendment_year": 2016,
                 "amending_section": "s. 10",
                 "action_type": "inserted",
@@ -32608,9 +32679,9 @@
           "page": 186,
           "marker": "2",
           "origin_kind": "amendmentAct",
-          "amendment_number": 88,
-          "amendment_year": 2003,
-          "amending_section": "s. 3",
+          "amendment_number": 101,
+          "amendment_year": 2016,
+          "amending_section": "s. 10",
           "action_type": "substituted",
           "effective_date": "16-9-2016",
           "raw_footnote_text": "Subs. by the Constitution (Eighty-eighth Amendment) Act, 2003, s. 3, for “articles 268 and 269” (not enforced) and further subs. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 10, for “articles 268, 268A and 269” (w.e.f. 16-9-2016)."
@@ -32619,7 +32690,7 @@
           "page": 186,
           "marker": "3",
           "origin_kind": "amendmentAct",
-          "amendment_number": 88,
+          "amendment_number": 101,
           "amendment_year": 2016,
           "amending_section": "s. 10",
           "action_type": "inserted",
@@ -35598,7 +35669,7 @@
                 "amending_section": "s. 29 and Sch.",
                 "action_type": "inserted",
                 "effective_date": "1-11-1956",
-                "raw_footnote_text": "Ins. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956). 171"
+                "raw_footnote_text": "Ins. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
               }
             ]
           },
@@ -35632,7 +35703,7 @@
           "amending_section": "s. 29 and Sch.",
           "action_type": "inserted",
           "effective_date": "1-11-1956",
-          "raw_footnote_text": "Ins. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956). 171"
+          "raw_footnote_text": "Ins. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956)."
         }
       ],
       "own_footnotes": []
@@ -38997,7 +39068,7 @@
                 "amending_section": "s.3",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39020,7 +39091,7 @@
                 "amending_section": "s.3",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39043,7 +39114,7 @@
                 "amending_section": "s.3",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39064,7 +39135,7 @@
           "amending_section": "s.3",
           "action_type": "inserted",
           "effective_date": "16-4-2026",
-          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
+          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). (date yet to be notified)."
         }
       ],
       "own_footnotes": [
@@ -39077,7 +39148,7 @@
           "amending_section": "s.3",
           "action_type": "inserted",
           "effective_date": "16-4-2026",
-          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (date yet to be (w.e.f. 16-4-2026). notified)."
+          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.3 (w.e.f. 16-4-2026). (date yet to be notified)."
         }
       ]
     },
@@ -39468,7 +39539,7 @@
                 "amending_section": "s.4",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39491,7 +39562,7 @@
                 "amending_section": "s.4",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39514,7 +39585,7 @@
                 "amending_section": "s.4",
                 "action_type": "inserted",
                 "effective_date": "16-4-2026",
-                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). (date yet to be notified)."
               }
             ],
             "status": "inForce"
@@ -39535,7 +39606,7 @@
           "amending_section": "s.4",
           "action_type": "inserted",
           "effective_date": "16-4-2026",
-          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
+          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). (date yet to be notified)."
         }
       ],
       "own_footnotes": [
@@ -39548,7 +39619,7 @@
           "amending_section": "s.4",
           "action_type": "inserted",
           "effective_date": "16-4-2026",
-          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). notified). (date yet to be"
+          "raw_footnote_text": "Ins. by the Constitution (One Hundred and Sixth Amendment) Act, 2023, s.4 (w.e.f. 16-4-2026). (date yet to be notified)."
         }
       ]
     },
@@ -43828,11 +43899,11 @@
                     "page": 244,
                     "marker": "2",
                     "origin_kind": "amendmentAct",
-                    "amendment_number": 42,
-                    "amendment_year": 1977,
-                    "amending_section": "s. 50",
+                    "amendment_number": 44,
+                    "amendment_year": 1979,
+                    "amending_section": "s. 38",
                     "action_type": "substituted",
-                    "effective_date": "3-1-1977",
+                    "effective_date": "20-6-1979",
                     "raw_footnote_text": "Subs. by s. 50, ibid., for “six months” (w.e.f. 3-1-1977) and further subs. by s. 38, ibid., for “one year”, respectively (w.e.f. 20-6-1979)."
                   }
                 ],
@@ -43847,11 +43918,11 @@
                     "page": 244,
                     "marker": "2",
                     "origin_kind": "amendmentAct",
-                    "amendment_number": 42,
-                    "amendment_year": 1977,
-                    "amending_section": "s. 50",
+                    "amendment_number": 44,
+                    "amendment_year": 1979,
+                    "amending_section": "s. 38",
                     "action_type": "substituted",
-                    "effective_date": "3-1-1977",
+                    "effective_date": "20-6-1979",
                     "raw_footnote_text": "Subs. by s. 50, ibid., for “six months” (w.e.f. 3-1-1977) and further subs. by s. 38, ibid., for “one year”, respectively (w.e.f. 20-6-1979)."
                   }
                 ],
@@ -43877,11 +43948,11 @@
                     "page": 244,
                     "marker": "4",
                     "origin_kind": "amendmentAct",
-                    "amendment_number": 67,
-                    "amendment_year": 1990,
+                    "amendment_number": 68,
+                    "amendment_year": 1991,
                     "amending_section": "s. 2",
                     "action_type": "substituted",
-                    "effective_date": "4-10-1990",
+                    "effective_date": "12-3-1991",
                     "raw_footnote_text": "Subs. by the Constitution (Sixty-seventh Amendment) Act, 1990, s. 2 (w.e.f. 4-10-1990) and further subs. by the Constitution (Sixty-eighth Amendment) Act, 1991, s. 2 (w.e.f. 12-3-1991)."
                   }
                 ],
@@ -43894,11 +43965,11 @@
                 "page": 244,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 50",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 38",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "20-6-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 50, for “six months” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 38, for “one year from the date of the passing of the second of the resolutions approving the Proclamation under clause (3)” (w.e.f. 20-6-1979)."
               }
             ],
@@ -43997,22 +44068,22 @@
           "page": 244,
           "marker": "1",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 50",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 38",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 50, for “six months” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 38, for “one year from the date of the passing of the second of the resolutions approving the Proclamation under clause (3)” (w.e.f. 20-6-1979)."
         },
         {
           "page": 244,
           "marker": "2",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1977,
-          "amending_section": "s. 50",
+          "amendment_number": 44,
+          "amendment_year": 1979,
+          "amending_section": "s. 38",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "20-6-1979",
           "raw_footnote_text": "Subs. by s. 50, ibid., for “six months” (w.e.f. 3-1-1977) and further subs. by s. 38, ibid., for “one year”, respectively (w.e.f. 20-6-1979)."
         },
         {
@@ -44030,11 +44101,11 @@
           "page": 244,
           "marker": "4",
           "origin_kind": "amendmentAct",
-          "amendment_number": 67,
-          "amendment_year": 1990,
+          "amendment_number": 68,
+          "amendment_year": 1991,
           "amending_section": "s. 2",
           "action_type": "substituted",
-          "effective_date": "4-10-1990",
+          "effective_date": "12-3-1991",
           "raw_footnote_text": "Subs. by the Constitution (Sixty-seventh Amendment) Act, 1990, s. 2 (w.e.f. 4-10-1990) and further subs. by the Constitution (Sixty-eighth Amendment) Act, 1991, s. 2 (w.e.f. 12-3-1991)."
         },
         {
@@ -45934,69 +46005,30 @@
           {
             "id": "art/366/cl/25",
             "label": "(25)",
-            "text": "(25) “Scheduled Tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed under article 342 to be Scheduled Tribes for the purposes of this Constitution; (26) “securities” includes stock; * * * (26A) “Services” means anything other than goods; (26B) “State” with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature; (26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the Central Government or the State or Union territory, as the case may be; (27) “sub-clause” means a sub-clause of the clause in which the expression occurs; (28) “taxation” includes the imposition of any tax or impost, whether general or local or special, and “tax” shall be construed accordingly; (29) “tax on income” includes a tax in the nature of an excess profits tax; (29A) “tax on the sale or purchase of goods” includes— (a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration; (b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract; (c) a tax on the delivery of goods on hire-purchase or any system of payment by instalments; (d) a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration; (e) a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration; (f) a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service, is for cash, deferred payment or other valuable consideration, and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made; (30) “Union territory” means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule.",
-            "sub_clauses": [
-              {
-                "id": "art/366/cl/25/scl/a",
-                "label": "(a)",
-                "text": "(a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration;",
-                "items": [],
-                "footnotes": [],
-                "status": "inForce"
-              },
-              {
-                "id": "art/366/cl/25/scl/b",
-                "label": "(b)",
-                "text": "(b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract;",
-                "items": [],
-                "footnotes": [],
-                "status": "inForce"
-              },
-              {
-                "id": "art/366/cl/25/scl/c",
-                "label": "(c)",
-                "text": "(c) a tax on the delivery of goods on hire-purchase or any system of payment by instalments;",
-                "items": [],
-                "footnotes": [],
-                "status": "inForce"
-              },
-              {
-                "id": "art/366/cl/25/scl/d",
-                "label": "(d)",
-                "text": "(d) a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration;",
-                "items": [],
-                "footnotes": [],
-                "status": "inForce"
-              },
-              {
-                "id": "art/366/cl/25/scl/e",
-                "label": "(e)",
-                "text": "(e) a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration;",
-                "items": [],
-                "footnotes": [],
-                "status": "inForce"
-              },
-              {
-                "id": "art/366/cl/25/scl/f",
-                "label": "(f)",
-                "text": "(f) a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service, is for cash, deferred payment or other valuable consideration, and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made; (30) “Union territory” means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule.",
-                "items": [],
-                "footnotes": [
-                  {
-                    "page": 258,
-                    "marker": "1",
-                    "origin_kind": "amendmentAct",
-                    "amendment_number": 7,
-                    "amendment_year": 1956,
-                    "amending_section": "s. 29 and Sch.",
-                    "action_type": "substituted",
-                    "effective_date": "1-11-1956",
-                    "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. for cl. (30) (w.e.f. 1-11-1956)."
-                  }
-                ],
-                "status": "inForce"
-              }
-            ],
+            "text": "(25) “Scheduled Tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed under article 342 to be Scheduled Tribes for the purposes of this Constitution;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/26",
+            "label": "(26)",
+            "text": "(26) “securities” includes stock; * * *",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/26A",
+            "label": "(26A)",
+            "text": "(26A) “Services” means anything other than goods;",
+            "sub_clauses": [],
             "items": [],
             "provisos": [],
             "explanations": [],
@@ -46011,7 +46043,42 @@
                 "action_type": "inserted",
                 "effective_date": "16-9-2016",
                 "raw_footnote_text": "Ins. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 14(ii) (w.e.f. 16-9-2016)."
-              },
+              }
+            ],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/26B",
+            "label": "(26B)",
+            "text": "(26B) “State” with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [
+              {
+                "page": 257,
+                "marker": "2",
+                "origin_kind": "amendmentAct",
+                "amendment_number": 101,
+                "amendment_year": 2016,
+                "amending_section": "s. 14(ii)",
+                "action_type": "inserted",
+                "effective_date": "16-9-2016",
+                "raw_footnote_text": "Ins. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 14(ii) (w.e.f. 16-9-2016)."
+              }
+            ],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/26C",
+            "label": "(26C)",
+            "text": "(26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the Central Government or the State or Union territory, as the case may be;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [
               {
                 "page": 257,
                 "marker": "3",
@@ -46022,7 +46089,101 @@
                 "action_type": "substituted",
                 "effective_date": "15-9-2021",
                 "raw_footnote_text": "Cl. (26C) was ins. by the Constitution (One Hundred and Second Amendment) Act, 2018, s. 5 (w.e.f. 14-8-2018), and subsequently subs. by the Constitution (One Hundred and Fifth Amendment) Act, 2021, s. 4 (w.e.f. 15-9-2021)."
+              }
+            ],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/27",
+            "label": "(27)",
+            "text": "(27) “sub-clause” means a sub-clause of the clause in which the expression occurs;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/28",
+            "label": "(28)",
+            "text": "(28) “taxation” includes the imposition of any tax or impost, whether general or local or special, and “tax” shall be construed accordingly;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/29",
+            "label": "(29)",
+            "text": "(29) “tax on income” includes a tax in the nature of an excess profits tax;",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/29A",
+            "label": "(29A)",
+            "text": "(29A) “tax on the sale or purchase of goods” includes— (a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration; (b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract; (c) a tax on the delivery of goods on hire-purchase or any system of payment by instalments; (d) a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration; (e) a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration; (f) a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service, is for cash, deferred payment or other valuable consideration, and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made;",
+            "sub_clauses": [
+              {
+                "id": "art/366/cl/29A/scl/a",
+                "label": "(a)",
+                "text": "(a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
               },
+              {
+                "id": "art/366/cl/29A/scl/b",
+                "label": "(b)",
+                "text": "(b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the execution of a works contract;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/366/cl/29A/scl/c",
+                "label": "(c)",
+                "text": "(c) a tax on the delivery of goods on hire-purchase or any system of payment by instalments;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/366/cl/29A/scl/d",
+                "label": "(d)",
+                "text": "(d) a tax on the transfer of the right to use any goods for any purpose (whether or not for a specified period) for cash, deferred payment or other valuable consideration;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/366/cl/29A/scl/e",
+                "label": "(e)",
+                "text": "(e) a tax on the supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
+              },
+              {
+                "id": "art/366/cl/29A/scl/f",
+                "label": "(f)",
+                "text": "(f) a tax on the supply, by way of or as part of any service or in any other manner whatsoever, of goods, being food or any other article for human consumption or any drink (whether or not intoxicating), where such supply or service, is for cash, deferred payment or other valuable consideration, and such transfer, delivery or supply of any goods shall be deemed to be a sale of those goods by the person making the transfer, delivery or supply and a purchase of those goods by the person to whom such transfer, delivery or supply is made;",
+                "items": [],
+                "footnotes": [],
+                "status": "inForce"
+              }
+            ],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [
               {
                 "page": 257,
                 "marker": "4",
@@ -46033,6 +46194,29 @@
                 "action_type": "inserted",
                 "effective_date": "2-2-1983",
                 "raw_footnote_text": "Cl. (29A) ins. by the Constitution (Forty-sixth Amendment) Act, 1982, s. 4 (w.e.f. 2-2-1983)."
+              }
+            ],
+            "status": "inForce"
+          },
+          {
+            "id": "art/366/cl/30",
+            "label": "(30)",
+            "text": "(30) “Union territory” means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule.",
+            "sub_clauses": [],
+            "items": [],
+            "provisos": [],
+            "explanations": [],
+            "footnotes": [
+              {
+                "page": 258,
+                "marker": "1",
+                "origin_kind": "amendmentAct",
+                "amendment_number": 7,
+                "amendment_year": 1956,
+                "amending_section": "s. 29 and Sch.",
+                "action_type": "substituted",
+                "effective_date": "1-11-1956",
+                "raw_footnote_text": "Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. for cl. (30) (w.e.f. 1-11-1956)."
               }
             ],
             "status": "inForce"
@@ -46882,7 +47066,7 @@
           "amending_section": "",
           "action_type": "presidential_order",
           "effective_date": "",
-          "raw_footnote_text": "In exercise of the powers conferred by clause (3) of the Constitution of India, the President, on the recommendation of the Constituent Assembly of the State of Jammu and Kashmir, declared that, as from the 17th day of November, 1952, the said art. 370 shall be operative with the modification that for the Explanation in cl. (1) thereof, the following Explanation is substituted, namely:— “Explanation.–For the purposes of this article, the Government of the State means the person for the time being recognised by the President on the recommendation of the Legislative Assembly of the State as the *Sadar-I-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office.”. (C.O. 44, dated the 15th November, 1952). *Now “Governor”."
+          "raw_footnote_text": "In exercise of the powers conferred by clause (3) of the Constitution of India, the President, on the recommendation of the Constituent Assembly of the State of Jammu and Kashmir, declared that, as from the 17th day of November, 1952, the said art. 370 shall be operative with the modification that for the Explanation in cl. (1) thereof, the following Explanation is substituted, namely:— “Explanation.–For the purposes of this article, the Government of the State means the person for the time being recognised by the President on the recommendation of the Legislative Assembly of the State as the *Sadar-I-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office.”. (C.O. 44, dated the 15th November, 1952)."
         },
         {
           "page": 263,
@@ -46928,7 +47112,7 @@
           "amending_section": "",
           "action_type": "presidential_order",
           "effective_date": "",
-          "raw_footnote_text": "In exercise of the powers conferred by clause (3) of the Constitution of India, the President, on the recommendation of the Constituent Assembly of the State of Jammu and Kashmir, declared that, as from the 17th day of November, 1952, the said art. 370 shall be operative with the modification that for the Explanation in cl. (1) thereof, the following Explanation is substituted, namely:— “Explanation.–For the purposes of this article, the Government of the State means the person for the time being recognised by the President on the recommendation of the Legislative Assembly of the State as the *Sadar-I-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office.”. (C.O. 44, dated the 15th November, 1952). *Now “Governor”."
+          "raw_footnote_text": "In exercise of the powers conferred by clause (3) of the Constitution of India, the President, on the recommendation of the Constituent Assembly of the State of Jammu and Kashmir, declared that, as from the 17th day of November, 1952, the said art. 370 shall be operative with the modification that for the Explanation in cl. (1) thereof, the following Explanation is substituted, namely:— “Explanation.–For the purposes of this article, the Government of the State means the person for the time being recognised by the President on the recommendation of the Legislative Assembly of the State as the *Sadar-I-Riyasat of Jammu and Kashmir, acting on the advice of the Council of Ministers of the State for the time being in office.”. (C.O. 44, dated the 15th November, 1952)."
         }
       ]
     },
@@ -48562,9 +48746,20 @@
                     "action_type": "inserted",
                     "effective_date": "1-7-1974",
                     "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
+                  },
+                  {
+                    "page": 271,
+                    "marker": "*",
+                    "origin_kind": "judicialInvalidation",
+                    "amendment_number": null,
+                    "amendment_year": 1987,
+                    "amending_section": "",
+                    "action_type": "judicially_invalidated",
+                    "effective_date": "",
+                    "raw_footnote_text": "In P. Sambamurthy and Others Vs. State of Andhra Pradesh and Others (1987) 1 S.C.C. 362, the Supreme Court declared cl. (5) of art. 371D along with the proviso to be unconstitutional and void."
                   }
                 ],
-                "status": "inForce"
+                "status": "judiciallyStruckDown"
               }
             ],
             "explanations": [],
@@ -48572,11 +48767,11 @@
               {
                 "page": 271,
                 "marker": "*",
-                "origin_kind": null,
+                "origin_kind": "judicialInvalidation",
                 "amendment_number": null,
                 "amendment_year": 1987,
                 "amending_section": "",
-                "action_type": "editorial_note",
+                "action_type": "judicially_invalidated",
                 "effective_date": "",
                 "raw_footnote_text": "In P. Sambamurthy and Others Vs. State of Andhra Pradesh and Others (1987) 1 S.C.C. 362, the Supreme Court declared cl. (5) of art. 371D along with the proviso to be unconstitutional and void."
               },
@@ -48592,7 +48787,7 @@
                 "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
               }
             ],
-            "status": "inForce"
+            "status": "judiciallyStruckDown"
           },
           {
             "id": "art/371D/cl/6",
@@ -48843,11 +49038,11 @@
         {
           "page": 271,
           "marker": "*",
-          "origin_kind": null,
+          "origin_kind": "judicialInvalidation",
           "amendment_number": null,
           "amendment_year": 1987,
           "amending_section": "",
-          "action_type": "editorial_note",
+          "action_type": "judicially_invalidated",
           "effective_date": "",
           "raw_footnote_text": "In P. Sambamurthy and Others Vs. State of Andhra Pradesh and Others (1987) 1 S.C.C. 362, the Supreme Court declared cl. (5) of art. 371D along with the proviso to be unconstitutional and void."
         }
@@ -49043,22 +49238,22 @@
                 "page": 273,
                 "marker": "1",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1976,
-                "amending_section": "s. 56",
+                "amendment_number": 44,
+                "amendment_year": 1978,
+                "amending_section": "s. 43",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "6-9-1979",
                 "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 56, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 43, for “six years” (w.e.f. 6-9-1979)."
               },
               {
                 "page": 273,
                 "marker": "2",
                 "origin_kind": "amendmentAct",
-                "amendment_number": 42,
-                "amendment_year": 1977,
-                "amending_section": "s. 56",
+                "amendment_number": 44,
+                "amendment_year": 1979,
+                "amending_section": "s. 43",
                 "action_type": "substituted",
-                "effective_date": "3-1-1977",
+                "effective_date": "6-9-1979",
                 "raw_footnote_text": "Subs. by s. 56, ibid., for “four years” (w.e.f. 3-1-1977) and further subs. by s. 43, ibid., for “five years”, respectively (w.e.f. 6-9-1979)."
               }
             ]
@@ -49381,22 +49576,22 @@
           "page": 273,
           "marker": "1",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1976,
-          "amending_section": "s. 56",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 43",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "6-9-1979",
           "raw_footnote_text": "Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 56, for “five years” (w.e.f. 3-1-1977) and further subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 43, for “six years” (w.e.f. 6-9-1979)."
         },
         {
           "page": 273,
           "marker": "2",
           "origin_kind": "amendmentAct",
-          "amendment_number": 42,
-          "amendment_year": 1977,
-          "amending_section": "s. 56",
+          "amendment_number": 44,
+          "amendment_year": 1979,
+          "amending_section": "s. 43",
           "action_type": "substituted",
-          "effective_date": "3-1-1977",
+          "effective_date": "6-9-1979",
           "raw_footnote_text": "Subs. by s. 56, ibid., for “four years” (w.e.f. 3-1-1977) and further subs. by s. 43, ibid., for “five years”, respectively (w.e.f. 6-9-1979)."
         },
         {
@@ -51940,6 +52135,28 @@
           "title": "West Bengal The territories which immediately before the commencement of this"
         },
         {
+          "id": "sch/1/states/deleted/15",
+          "section": "states",
+          "entry": "15",
+          "title": "Jammu and Kashmir",
+          "status": "omitted",
+          "page": 289,
+          "text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019).",
+          "footnotes": [
+            {
+              "page": 289,
+              "marker": "1",
+              "origin_kind": "statutoryReorganisation",
+              "amendment_number": null,
+              "amendment_year": 2019,
+              "amending_section": "s. 6",
+              "action_type": "omitted",
+              "effective_date": "31-10-2019",
+              "raw_footnote_text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
+            }
+          ]
+        },
+        {
           "id": "sch/1/states/entry/15",
           "section": "states",
           "entry": "15",
@@ -52018,7 +52235,7 @@
               "amendment_number": null,
               "amendment_year": 1979,
               "amending_section": "s. 5",
-              "action_type": "editorial_note",
+              "action_type": "substituted",
               "effective_date": "15-9-1983",
               "raw_footnote_text": "Ins. by the Punjab Reorganisation Act, 1966 (31 of 1966), s. 7 (w.e.f. 1-11-1966) and the entry therein subsequently amended by the Haryana and Uttar Pradesh (Alteration of Boundaries) Act, 1979 (31 of 1979), s. 5 (w.e.f. 15-9-1983)."
             },
@@ -52706,7 +52923,7 @@
           "amendment_number": null,
           "amendment_year": 2019,
           "amending_section": "s. 6",
-          "action_type": "editorial_note",
+          "action_type": "omitted",
           "effective_date": "31-10-2019",
           "raw_footnote_text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
         },
@@ -53107,7 +53324,7 @@
           "amendment_number": null,
           "amendment_year": 2019,
           "amending_section": "s. 6",
-          "action_type": "editorial_note",
+          "action_type": "omitted",
           "effective_date": "31-10-2019",
           "raw_footnote_text": "**Entry 15 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 6 (w.e.f. 31-10-2019)."
         },
@@ -53151,7 +53368,7 @@
           "amendment_number": null,
           "amendment_year": 1979,
           "amending_section": "s. 5",
-          "action_type": "editorial_note",
+          "action_type": "substituted",
           "effective_date": "15-9-1983",
           "raw_footnote_text": "Ins. by the Punjab Reorganisation Act, 1966 (31 of 1966), s. 7 (w.e.f. 1-11-1966) and the entry therein subsequently amended by the Haryana and Uttar Pradesh (Alteration of Boundaries) Act, 1979 (31 of 1979), s. 5 (w.e.f. 15-9-1983)."
         },
@@ -55065,7 +55282,7 @@
               "amendment_number": null,
               "amendment_year": 2019,
               "amending_section": "s. 8",
-              "action_type": "editorial_note",
+              "action_type": "omitted",
               "effective_date": "31-10-2019",
               "raw_footnote_text": "** Entry 21 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 8 (w.e.f. 31-10-2019)."
             }
@@ -55912,7 +56129,7 @@
           "amendment_number": null,
           "amendment_year": 2019,
           "amending_section": "s. 8",
-          "action_type": "editorial_note",
+          "action_type": "omitted",
           "effective_date": "31-10-2019",
           "raw_footnote_text": "** Entry 21 relating to Jammu and Kashmir deleted by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 8 (w.e.f. 31-10-2019)."
         },
@@ -57348,9 +57565,9 @@
               "origin_kind": "statutoryReorganisation",
               "amendment_number": null,
               "amendment_year": 1971,
-              "amending_section": "s. 71(i) and Eighth Sch.",
+              "amending_section": "s. 13",
               "action_type": "substituted",
-              "effective_date": "21-1-1972",
+              "effective_date": "16-2-1972",
               "raw_footnote_text": "Subs. by the North-Eastern Areas (Recognisation) Act, 1971 (81 of 1971), s. 71(i) and Eighth Sch., for paragraph 20 (w.e.f. 21-1-1972) and further subs. by the Government of Union Territory (Amendment) Act, 1971 (83 of 1971), s. 13, for paragraph 20A (w.e.f. 16-2-1972)."
             }
           ],
@@ -58162,9 +58379,9 @@
           "origin_kind": "statutoryReorganisation",
           "amendment_number": null,
           "amendment_year": 1971,
-          "amending_section": "s. 71(i) and Eighth Sch.",
+          "amending_section": "s. 13",
           "action_type": "substituted",
-          "effective_date": "21-1-1972",
+          "effective_date": "16-2-1972",
           "raw_footnote_text": "Subs. by the North-Eastern Areas (Recognisation) Act, 1971 (81 of 1971), s. 71(i) and Eighth Sch., for paragraph 20 (w.e.f. 21-1-1972) and further subs. by the Government of Union Territory (Amendment) Act, 1971 (83 of 1971), s. 13, for paragraph 20A (w.e.f. 16-2-1972)."
         },
         {
@@ -59894,11 +60111,11 @@
               "page": 351,
               "marker": "2",
               "origin_kind": "amendmentAct",
-              "amendment_number": 6,
-              "amendment_year": 1956,
-              "amending_section": "s. 2",
+              "amendment_number": 101,
+              "amendment_year": 2016,
+              "amending_section": "s. 17(b)(ii)",
               "action_type": "substituted",
-              "effective_date": "11-9-1956",
+              "effective_date": "16-9-2016",
               "raw_footnote_text": "Subs. by the Constitution (Sixth Amendment) Act, 1956, s. 2 (w.e.f. 11-9-1956) and further subs. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 17(b)(ii) (w.e.f. 16-9-2016)."
             }
           ],
@@ -60864,11 +61081,11 @@
           "page": 351,
           "marker": "2",
           "origin_kind": "amendmentAct",
-          "amendment_number": 6,
-          "amendment_year": 1956,
-          "amending_section": "s. 2",
+          "amendment_number": 101,
+          "amendment_year": 2016,
+          "amending_section": "s. 17(b)(ii)",
           "action_type": "substituted",
-          "effective_date": "11-9-1956",
+          "effective_date": "16-9-2016",
           "raw_footnote_text": "Subs. by the Constitution (Sixth Amendment) Act, 1956, s. 2 (w.e.f. 11-9-1956) and further subs. by the Constitution (One Hundred and First Amendment) Act, 2016, s. 17(b)(ii) (w.e.f. 16-9-2016)."
         },
         {

@@ -2,8 +2,32 @@
   "module_01_proof_mutations": {
     "summary": {
       "total_runs": 304,
-      "total_wall_seconds": 19.39,
+      "total_wall_seconds": 81.12,
       "mutants_total": 240,
+      "mutants_distinct": 197,
+      "mutants_distinct_non_vacuous": 182,
+      "mutants_by_class": {
+        "mutated_cited_path": {
+          "mutants_total": 60,
+          "mutants_distinct": 60,
+          "mutants_distinct_non_vacuous": 45
+        },
+        "flipped_provision_status": {
+          "mutants_total": 60,
+          "mutants_distinct": 60,
+          "mutants_distinct_non_vacuous": 60
+        },
+        "dropped_cited_subdivision": {
+          "mutants_total": 60,
+          "mutants_distinct": 60,
+          "mutants_distinct_non_vacuous": 60
+        },
+        "altered_fault_evidence": {
+          "mutants_total": 60,
+          "mutants_distinct": 17,
+          "mutants_distinct_non_vacuous": 17
+        }
+      },
       "mutants_rejected": 240,
       "mutant_rejection_rate_pct": 100.0,
       "controls_total": 32,
@@ -23,7 +47,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.717
+        "seconds": 0.457
       },
       {
         "run_id": "MUT-PATH-002",
@@ -33,7 +57,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.813
+        "seconds": 0.539
       },
       {
         "run_id": "MUT-PATH-003",
@@ -43,7 +67,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.703
+        "seconds": 0.445
       },
       {
         "run_id": "MUT-PATH-004",
@@ -53,7 +77,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.923
+        "seconds": 0.496
       },
       {
         "run_id": "MUT-PATH-005",
@@ -63,7 +87,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.677
+        "seconds": 0.475
       },
       {
         "run_id": "MUT-PATH-006",
@@ -73,397 +97,397 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.964
+        "seconds": 0.623
       },
       {
         "run_id": "MUT-PATH-007",
         "module": "art/25/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/25/cl/2 -> art/9996",
+        "change": "art/25/cl/2/scl/b -> art/9996",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.721
+        "seconds": 0.481
       },
       {
         "run_id": "MUT-PATH-008",
         "module": "art/31B",
         "class": "mutated_cited_path",
-        "change": "sch/9 -> sch/99/entry/7",
+        "change": "art/31A -> sch/99/entry/7",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.044
+        "seconds": 0.57
       },
       {
         "run_id": "MUT-PATH-009",
         "module": "art/35",
         "class": "mutated_cited_path",
-        "change": "art/32/cl/3 -> art/9998",
+        "change": "art/16/cl/3 -> art/9998",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.669
+        "seconds": 0.508
       },
       {
         "run_id": "MUT-PATH-010",
-        "module": "art/54",
+        "module": "art/36",
         "class": "mutated_cited_path",
-        "change": "art/55 -> sch/99/entry/9",
+        "change": "part/III -> sch/99/entry/9",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.848
+        "seconds": 0.534
       },
       {
         "run_id": "MUT-PATH-011",
-        "module": "art/65/cl/3",
+        "module": "art/64",
         "class": "mutated_cited_path",
-        "change": "sch/2 -> art/99910",
+        "change": "art/97 -> art/99910",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.697
+        "seconds": 0.43
       },
       {
         "run_id": "MUT-PATH-012",
         "module": "art/75/cl/1B",
         "class": "mutated_cited_path",
-        "change": "sch/10 -> sch/99/entry/11",
+        "change": "art/75/cl/1 -> sch/99/entry/11",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.893
+        "seconds": 0.529
       },
       {
         "run_id": "MUT-PATH-013",
         "module": "art/80/cl/3",
         "class": "mutated_cited_path",
-        "change": "art/80/cl/1 -> art/99912",
+        "change": "art/80/cl/1/scl/a -> art/99912",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.697
+        "seconds": 0.427
       },
       {
         "run_id": "MUT-PATH-014",
-        "module": "art/84",
+        "module": "art/81/cl/3",
         "class": "mutated_cited_path",
-        "change": "sch/3 -> sch/99/entry/13",
+        "change": "art/81/cl/2 -> sch/99/entry/13",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.993
+        "seconds": 0.538
       },
       {
         "run_id": "MUT-PATH-015",
-        "module": "art/97",
+        "module": "art/96/cl/2",
         "class": "mutated_cited_path",
-        "change": "sch/2 -> art/99914",
+        "change": "art/100 -> art/99914",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.659
+        "seconds": 0.501
       },
       {
         "run_id": "MUT-PATH-016",
         "module": "art/103/cl/1",
         "class": "mutated_cited_path",
-        "change": "art/102 -> sch/99/entry/15",
+        "change": "art/102/cl/1 -> sch/99/entry/15",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.937
+        "seconds": 0.521
       },
       {
         "run_id": "MUT-PATH-017",
-        "module": "art/108/cl/2",
+        "module": "art/107/cl/5",
         "class": "mutated_cited_path",
-        "change": "art/108/cl/1 -> art/99916",
+        "change": "art/108 -> art/99916",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.832
+        "seconds": 0.478
       },
       {
         "run_id": "MUT-PATH-018",
-        "module": "art/115/cl/1",
+        "module": "art/114/cl/3",
         "class": "mutated_cited_path",
-        "change": "art/114 -> sch/99/entry/17",
+        "change": "art/116 -> sch/99/entry/17",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.892
+        "seconds": 0.625
       },
       {
         "run_id": "MUT-PATH-019",
         "module": "art/116/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/114 -> art/99918",
+        "change": "art/113 -> art/99918",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.684
+        "seconds": 0.432
       },
       {
         "run_id": "MUT-PATH-020",
         "module": "art/119",
         "class": "mutated_cited_path",
-        "change": "art/118 -> sch/99/entry/19",
+        "change": "art/118/cl/1 -> sch/99/entry/19",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.881
+        "seconds": 0.592
       },
       {
         "run_id": "MUT-PATH-021",
-        "module": "art/125/cl/1",
+        "module": "art/124/cl/6",
         "class": "mutated_cited_path",
-        "change": "sch/2 -> art/99920",
+        "change": "sch/3 -> art/99920",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.723
+        "seconds": 0.466
       },
       {
         "run_id": "MUT-PATH-022",
         "module": "art/134/cl/1",
         "class": "mutated_cited_path",
-        "change": "art/134A -> sch/99/entry/21",
+        "change": "art/145/cl/1 -> sch/99/entry/21",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.01
+        "seconds": 0.584
       },
       {
         "run_id": "MUT-PATH-023",
         "module": "art/134A",
         "class": "mutated_cited_path",
-        "change": "art/133 -> art/99922",
+        "change": "art/132 -> art/99922",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.683
+        "seconds": 0.485
       },
       {
         "run_id": "MUT-PATH-024",
         "module": "art/139",
         "class": "mutated_cited_path",
-        "change": "art/32 -> sch/99/entry/23",
+        "change": "art/32/cl/2 -> sch/99/entry/23",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.9
+        "seconds": 0.512
       },
       {
         "run_id": "MUT-PATH-025",
         "module": "art/145/cl/1",
         "class": "mutated_cited_path",
-        "change": "art/317 -> art/99924",
+        "change": "art/134 -> art/99924",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.675
+        "seconds": 0.4
       },
       {
         "run_id": "MUT-PATH-026",
-        "module": "art/148/cl/2",
+        "module": "art/147",
         "class": "mutated_cited_path",
-        "change": "sch/3 -> sch/99/entry/25",
+        "change": "part/VI -> sch/99/entry/25",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.841
+        "seconds": 0.496
       },
       {
         "run_id": "MUT-PATH-027",
-        "module": "art/164/cl/3",
+        "module": "art/164/cl/1B",
         "class": "mutated_cited_path",
-        "change": "sch/3 -> art/99926",
+        "change": "sch/10/para/2 -> art/99926",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.739
+        "seconds": 0.427
       },
       {
         "run_id": "MUT-PATH-028",
-        "module": "art/171/cl/2",
+        "module": "art/170/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/171/cl/3 -> sch/99/entry/27",
+        "change": "art/170/cl/1 -> sch/99/entry/27",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.9
+        "seconds": 0.527
       },
       {
         "run_id": "MUT-PATH-029",
         "module": "art/181/cl/1",
         "class": "mutated_cited_path",
-        "change": "art/180 -> art/99928",
+        "change": "art/180/cl/2 -> art/99928",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.738
+        "seconds": 0.429
       },
       {
         "run_id": "MUT-PATH-030",
-        "module": "art/188",
+        "module": "art/187/cl/3",
         "class": "mutated_cited_path",
-        "change": "sch/3 -> sch/99/entry/29",
+        "change": "art/187/cl/2 -> sch/99/entry/29",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.864
+        "seconds": 0.519
       },
       {
         "run_id": "MUT-PATH-031",
         "module": "art/192/cl/1",
         "class": "mutated_cited_path",
-        "change": "art/191 -> art/99930",
+        "change": "art/191/cl/1 -> art/99930",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.686
+        "seconds": 0.417
       },
       {
         "run_id": "MUT-PATH-032",
         "module": "art/199/cl/4",
         "class": "mutated_cited_path",
-        "change": "art/200 -> sch/99/entry/31",
+        "change": "art/198 -> sch/99/entry/31",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.955
+        "seconds": 0.509
       },
       {
         "run_id": "MUT-PATH-033",
         "module": "art/205/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/203 -> art/99932",
+        "change": "art/202 -> art/99932",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.695
+        "seconds": 0.422
       },
       {
         "run_id": "MUT-PATH-034",
-        "module": "art/207/cl/1",
+        "module": "art/206/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/199/cl/1 -> sch/99/entry/33",
+        "change": "art/206/cl/1 -> sch/99/entry/33",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.888
+        "seconds": 0.533
       },
       {
         "run_id": "MUT-PATH-035",
         "module": "art/210/cl/1",
         "class": "mutated_cited_path",
-        "change": "part/XVII -> art/99934",
+        "change": "art/348 -> art/99934",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.671
+        "seconds": 0.435
       },
       {
         "run_id": "MUT-PATH-036",
-        "module": "art/221/cl/1",
+        "module": "art/220",
         "class": "mutated_cited_path",
-        "change": "sch/2 -> sch/99/entry/35",
+        "change": "sch/1 -> sch/99/entry/35",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.856
+        "seconds": 0.505
       },
       {
         "run_id": "MUT-PATH-037",
         "module": "art/226/cl/4",
         "class": "mutated_cited_path",
-        "change": "art/32 -> art/99936",
+        "change": "art/32/cl/2 -> art/99936",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.763
+        "seconds": 0.416
       },
       {
         "run_id": "MUT-PATH-038",
-        "module": "art/233A",
+        "module": "art/231/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/233 -> sch/99/entry/37",
+        "change": "art/229 -> sch/99/entry/37",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.885
+        "seconds": 0.506
       },
       {
         "run_id": "MUT-PATH-039",
         "module": "art/239AA/cl/2",
         "class": "mutated_cited_path",
-        "change": "art/326 -> art/99938",
+        "change": "art/324 -> art/99938",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.866
+        "seconds": 0.452
       },
       {
         "run_id": "MUT-PATH-040",
-        "module": "art/239AB",
+        "module": "art/239AA/cl/8",
         "class": "mutated_cited_path",
-        "change": "art/239AA -> sch/99/entry/39",
+        "change": "art/239AB -> sch/99/entry/39",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.875
+        "seconds": 0.504
       },
       {
         "run_id": "MUT-PATH-041",
         "module": "art/239B/cl/3",
         "class": "mutated_cited_path",
-        "change": "art/239A -> art/99940",
+        "change": "art/239A/cl/1 -> art/99940",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.712
+        "seconds": 0.412
       },
       {
         "run_id": "MUT-PATH-042",
-        "module": "art/243B/cl/2",
+        "module": "art/243",
         "class": "mutated_cited_path",
-        "change": "art/243B/cl/1 -> sch/99/entry/41",
+        "change": "art/243B -> sch/99/entry/41",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.884
+        "seconds": 0.511
       },
       {
         "run_id": "MUT-PATH-043",
-        "module": "art/243F/cl/2",
+        "module": "art/243E/cl/4",
         "class": "mutated_cited_path",
-        "change": "art/243F/cl/1 -> art/99942",
+        "change": "art/243E/cl/1 -> art/99942",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.775
+        "seconds": 0.42
       },
       {
         "run_id": "MUT-PATH-044",
-        "module": "art/243M/cl/4",
+        "module": "art/243M/cl/3A",
         "class": "mutated_cited_path",
-        "change": "art/368 -> sch/99/entry/43",
+        "change": "art/243D -> sch/99/entry/43",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.919
+        "seconds": 0.56
       },
       {
         "run_id": "MUT-PATH-045",
         "module": "art/243P",
         "class": "mutated_cited_path",
-        "change": "art/243B -> art/99944",
+        "change": "art/243Q -> art/99944",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.692
+        "seconds": 0.468
       },
       {
         "run_id": "MUT-PATH-046",
@@ -473,7 +497,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.772
+        "seconds": 0.514
       },
       {
         "run_id": "MUT-PATH-047",
@@ -483,7 +507,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.777
+        "seconds": 0.484
       },
       {
         "run_id": "MUT-PATH-048",
@@ -493,7 +517,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.703
+        "seconds": 0.469
       },
       {
         "run_id": "MUT-PATH-049",
@@ -503,7 +527,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.78
+        "seconds": 0.459
       },
       {
         "run_id": "MUT-PATH-050",
@@ -513,107 +537,107 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.742
+        "seconds": 0.467
       },
       {
         "run_id": "MUT-PATH-051",
-        "module": "R-0206",
+        "module": "R-0207",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/97 -> art/985/cl/1",
+        "change": "TypedRule art/98/cl/1 -> art/985/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.733
+        "seconds": 0.457
       },
       {
         "run_id": "MUT-PATH-052",
-        "module": "R-0247",
+        "module": "R-0248",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/110/cl/4 -> art/986/cl/1",
+        "change": "TypedRule art/111 -> art/986/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.801
+        "seconds": 0.473
       },
       {
         "run_id": "MUT-PATH-053",
-        "module": "R-0288",
+        "module": "R-0292",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/124C -> art/987/cl/1",
+        "change": "TypedRule art/127/cl/1 -> art/987/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.78
+        "seconds": 0.478
       },
       {
         "run_id": "MUT-PATH-054",
-        "module": "R-0329",
+        "module": "R-0333",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/146/cl/3 -> art/988/cl/1",
+        "change": "TypedRule art/148/cl/3 -> art/988/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.758
+        "seconds": 0.538
       },
       {
         "run_id": "MUT-PATH-055",
-        "module": "R-0370",
+        "module": "R-0374",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/165/cl/2 -> art/989/cl/1",
+        "change": "TypedRule art/166/cl/3 -> art/989/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.79
+        "seconds": 0.512
       },
       {
         "run_id": "MUT-PATH-056",
-        "module": "R-0411",
+        "module": "R-0415",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/186 -> art/9810/cl/1",
+        "change": "TypedRule art/188 -> art/9810/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.768
+        "seconds": 0.517
       },
       {
         "run_id": "MUT-PATH-057",
-        "module": "R-0452",
+        "module": "R-0456",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/201 -> art/9811/cl/1",
+        "change": "TypedRule art/203/cl/1 -> art/9811/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.81
+        "seconds": 0.512
       },
       {
         "run_id": "MUT-PATH-058",
-        "module": "R-0493",
+        "module": "R-0497",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/222/cl/2 -> art/9812/cl/1",
+        "change": "TypedRule art/224/cl/3 -> art/9812/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.717
+        "seconds": 0.491
       },
       {
         "run_id": "MUT-PATH-059",
-        "module": "R-0534",
+        "module": "R-0538",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/239AA/cl/8 -> art/9813/cl/1",
+        "change": "TypedRule art/239B/cl/3 -> art/9813/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.76
+        "seconds": 0.484
       },
       {
         "run_id": "MUT-PATH-060",
-        "module": "R-0575",
+        "module": "R-0579",
         "class": "mutated_cited_path",
-        "change": "TypedRule art/243K/cl/3 -> art/9814/cl/1",
+        "change": "TypedRule art/243M/cl/2 -> art/9814/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.809
+        "seconds": 0.517
       },
       {
         "run_id": "MUT-STAT-001",
@@ -623,7 +647,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.826
+        "seconds": 0.565
       },
       {
         "run_id": "MUT-STAT-002",
@@ -633,7 +657,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.732
+        "seconds": 0.435
       },
       {
         "run_id": "MUT-STAT-003",
@@ -643,7 +667,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.117
+        "seconds": 0.432
       },
       {
         "run_id": "MUT-STAT-004",
@@ -653,97 +677,97 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.771
+        "seconds": 0.381
       },
       {
         "run_id": "MUT-STAT-005",
-        "module": "art/30/cl/1",
+        "module": "art/28/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/30/cl/1: inForce -> omitted",
+        "change": "art/28/cl/1: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.825
+        "seconds": 0.561
       },
       {
         "run_id": "MUT-STAT-006",
-        "module": "art/16/cl/3",
+        "module": "art/32/cl/2",
         "class": "flipped_provision_status",
-        "change": "art/16/cl/3: inForce -> repealed",
+        "change": "art/32/cl/2: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.12
+        "seconds": 0.57
       },
       {
         "run_id": "MUT-STAT-007",
-        "module": "sch/2",
+        "module": "art/56/cl/1",
         "class": "flipped_provision_status",
-        "change": "sch/2: inForce -> notYetCommenced",
+        "change": "art/56/cl/1: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.91
+        "seconds": 0.546
       },
       {
         "run_id": "MUT-STAT-008",
-        "module": "sch/10",
+        "module": "art/75/cl/1",
         "class": "flipped_provision_status",
-        "change": "sch/10: inForce -> judiciallyStruckDown",
+        "change": "art/75/cl/1: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.929
+        "seconds": 0.533
       },
       {
         "run_id": "MUT-STAT-009",
-        "module": "art/81/cl/2/scl/a",
+        "module": "art/81/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/81/cl/2/scl/a: inForce -> omitted",
+        "change": "art/81/cl/1: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.852
+        "seconds": 0.543
       },
       {
         "run_id": "MUT-STAT-010",
-        "module": "art/98/cl/2",
+        "module": "sch/2",
         "class": "flipped_provision_status",
-        "change": "art/98/cl/2: inForce -> repealed",
+        "change": "sch/2: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.827
+        "seconds": 0.564
       },
       {
         "run_id": "MUT-STAT-011",
-        "module": "art/109",
+        "module": "art/108",
         "class": "flipped_provision_status",
-        "change": "art/109: inForce -> notYetCommenced",
+        "change": "art/108: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.073
+        "seconds": 0.515
       },
       {
         "run_id": "MUT-STAT-012",
-        "module": "art/113",
+        "module": "art/112",
         "class": "flipped_provision_status",
-        "change": "art/113: inForce -> judiciallyStruckDown",
+        "change": "art/112: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.928
+        "seconds": 0.447
       },
       {
         "run_id": "MUT-STAT-013",
-        "module": "art/118/cl/1",
+        "module": "art/118/cl/3",
         "class": "flipped_provision_status",
-        "change": "art/118/cl/1: inForce -> omitted",
+        "change": "art/118/cl/3: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.997
+        "seconds": 0.495
       },
       {
         "run_id": "MUT-STAT-014",
@@ -753,87 +777,87 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.24
+        "seconds": 0.522
       },
       {
         "run_id": "MUT-STAT-015",
-        "module": "art/133",
+        "module": "art/132",
         "class": "flipped_provision_status",
-        "change": "art/133: inForce -> notYetCommenced",
+        "change": "art/132: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.991
+        "seconds": 0.315
       },
       {
         "run_id": "MUT-STAT-016",
-        "module": "art/317/cl/1",
+        "module": "art/134/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/317/cl/1: inForce -> judiciallyStruckDown",
+        "change": "art/134/cl/1: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.696
+        "seconds": 0.493
       },
       {
         "run_id": "MUT-STAT-017",
-        "module": "sch/2",
+        "module": "sch/3",
         "class": "flipped_provision_status",
-        "change": "sch/2: inForce -> omitted",
+        "change": "sch/3: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.933
+        "seconds": 0.512
       },
       {
         "run_id": "MUT-STAT-018",
-        "module": "art/333",
+        "module": "art/368",
         "class": "flipped_provision_status",
-        "change": "art/333: inForce -> repealed",
+        "change": "art/368: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.053
+        "seconds": 0.441
       },
       {
         "run_id": "MUT-STAT-019",
-        "module": "art/184/cl/2",
+        "module": "art/189",
         "class": "flipped_provision_status",
-        "change": "art/184/cl/2: inForce -> notYetCommenced",
+        "change": "art/189: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.976
+        "seconds": 0.37
       },
       {
         "run_id": "MUT-STAT-020",
-        "module": "art/191/cl/1",
+        "module": "sch/10",
         "class": "flipped_provision_status",
-        "change": "art/191/cl/1: inForce -> judiciallyStruckDown",
+        "change": "sch/10: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.004
+        "seconds": 0.489
       },
       {
         "run_id": "MUT-STAT-021",
-        "module": "art/205",
+        "module": "art/203",
         "class": "flipped_provision_status",
-        "change": "art/205: inForce -> omitted",
+        "change": "art/203: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.985
+        "seconds": 0.448
       },
       {
         "run_id": "MUT-STAT-022",
-        "module": "art/199/cl/1",
+        "module": "art/206/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/199/cl/1: inForce -> repealed",
+        "change": "art/206/cl/1: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.246
+        "seconds": 0.45
       },
       {
         "run_id": "MUT-STAT-023",
@@ -843,87 +867,87 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.136
+        "seconds": 0.514
       },
       {
         "run_id": "MUT-STAT-024",
-        "module": "art/227/cl/2",
+        "module": "art/32",
         "class": "flipped_provision_status",
-        "change": "art/227/cl/2: inForce -> judiciallyStruckDown",
+        "change": "art/32: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.141
+        "seconds": 0.51
       },
       {
         "run_id": "MUT-STAT-025",
-        "module": "art/239",
+        "module": "art/239A/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/239: inForce -> omitted",
+        "change": "art/239A/cl/1: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.149
+        "seconds": 0.53
       },
       {
         "run_id": "MUT-STAT-026",
-        "module": "art/239A/cl/1",
+        "module": "art/239",
         "class": "flipped_provision_status",
-        "change": "art/239A/cl/1: inForce -> repealed",
+        "change": "art/239: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.293
+        "seconds": 0.485
       },
       {
         "run_id": "MUT-STAT-027",
-        "module": "art/243B",
+        "module": "part/VI",
         "class": "flipped_provision_status",
-        "change": "art/243B: inForce -> notYetCommenced",
+        "change": "part/VI: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.067
+        "seconds": 0.487
       },
       {
         "run_id": "MUT-STAT-028",
-        "module": "art/239",
+        "module": "art/243K/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/239: inForce -> judiciallyStruckDown",
+        "change": "art/243K/cl/1: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.66
+        "seconds": 0.532
       },
       {
         "run_id": "MUT-STAT-029",
-        "module": "art/243B",
+        "module": "art/243Q",
         "class": "flipped_provision_status",
-        "change": "art/243B: inForce -> omitted",
+        "change": "art/243Q: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.996
+        "seconds": 0.542
       },
       {
         "run_id": "MUT-STAT-030",
-        "module": "sch/12",
+        "module": "art/243V/cl/1",
         "class": "flipped_provision_status",
-        "change": "sch/12: inForce -> repealed",
+        "change": "art/243V/cl/1: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.677
+        "seconds": 0.692
       },
       {
         "run_id": "MUT-STAT-031",
-        "module": "art/243ZJ/cl/1",
+        "module": "art/243ZQ",
         "class": "flipped_provision_status",
-        "change": "art/243ZJ/cl/1: inForce -> notYetCommenced",
+        "change": "art/243ZQ: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.304
+        "seconds": 0.551
       },
       {
         "run_id": "MUT-STAT-032",
@@ -933,7 +957,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.019
+        "seconds": 0.527
       },
       {
         "run_id": "MUT-STAT-033",
@@ -943,7 +967,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.126
+        "seconds": 0.481
       },
       {
         "run_id": "MUT-STAT-034",
@@ -953,7 +977,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.03
+        "seconds": 0.495
       },
       {
         "run_id": "MUT-STAT-035",
@@ -963,7 +987,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.019
+        "seconds": 0.374
       },
       {
         "run_id": "MUT-STAT-036",
@@ -973,7 +997,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.851
+        "seconds": 0.542
       },
       {
         "run_id": "MUT-STAT-037",
@@ -983,47 +1007,47 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.862
+        "seconds": 0.522
       },
       {
         "run_id": "MUT-STAT-038",
-        "module": "art/275/cl/1",
+        "module": "art/246",
         "class": "flipped_provision_status",
-        "change": "art/275/cl/1: inForce -> repealed",
+        "change": "art/246: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.985
+        "seconds": 0.501
       },
       {
         "run_id": "MUT-STAT-039",
-        "module": "art/293/cl/3",
+        "module": "sch/1",
         "class": "flipped_provision_status",
-        "change": "art/293/cl/3: inForce -> notYetCommenced",
+        "change": "sch/1: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.979
+        "seconds": 0.517
       },
       {
         "run_id": "MUT-STAT-040",
-        "module": "art/301",
+        "module": "art/303",
         "class": "flipped_provision_status",
-        "change": "art/301: inForce -> judiciallyStruckDown",
+        "change": "art/303: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.734
+        "seconds": 0.426
       },
       {
         "run_id": "MUT-STAT-041",
-        "module": "art/312/cl/1",
+        "module": "art/368",
         "class": "flipped_provision_status",
-        "change": "art/312/cl/1: inForce -> omitted",
+        "change": "art/368: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.977
+        "seconds": 0.456
       },
       {
         "run_id": "MUT-STAT-042",
@@ -1033,187 +1057,187 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.769
+        "seconds": 0.496
       },
       {
         "run_id": "MUT-STAT-043",
-        "module": "art/323B/cl/2",
+        "module": "art/31A",
         "class": "flipped_provision_status",
-        "change": "art/323B/cl/2: inForce -> notYetCommenced",
+        "change": "art/31A: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.031
+        "seconds": 0.58
       },
       {
         "run_id": "MUT-STAT-044",
-        "module": "art/330/cl/1",
+        "module": "art/332",
         "class": "flipped_provision_status",
-        "change": "art/330/cl/1: inForce -> judiciallyStruckDown",
+        "change": "art/332: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.984
+        "seconds": 0.561
       },
       {
         "run_id": "MUT-STAT-045",
-        "module": "art/332/cl/3",
+        "module": "art/332",
         "class": "flipped_provision_status",
-        "change": "art/332/cl/3: inForce -> omitted",
+        "change": "art/332: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.115
+        "seconds": 0.566
       },
       {
         "run_id": "MUT-STAT-046",
-        "module": "art/338A/cl/5",
+        "module": "art/338B/cl/5/scl/b",
         "class": "flipped_provision_status",
-        "change": "art/338A/cl/5: inForce -> repealed",
+        "change": "art/338B/cl/5/scl/b: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.947
+        "seconds": 0.688
       },
       {
         "run_id": "MUT-STAT-047",
-        "module": "art/344/cl/2",
+        "module": "art/344/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/344/cl/2: inForce -> notYetCommenced",
+        "change": "art/344/cl/1: inForce -> notYetCommenced",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.982
+        "seconds": 0.603
       },
       {
         "run_id": "MUT-STAT-048",
-        "module": "art/344/cl/1",
+        "module": "art/348",
         "class": "flipped_provision_status",
-        "change": "art/344/cl/1: inForce -> judiciallyStruckDown",
+        "change": "art/348: inForce -> judiciallyStruckDown",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.963
+        "seconds": 0.523
       },
       {
         "run_id": "MUT-STAT-049",
-        "module": "art/352/cl/1",
+        "module": "art/268",
         "class": "flipped_provision_status",
-        "change": "art/352/cl/1: inForce -> omitted",
+        "change": "art/268: inForce -> omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.717
+        "seconds": 0.532
       },
       {
         "run_id": "MUT-STAT-050",
-        "module": "art/357/cl/1/scl/a",
+        "module": "art/357/cl/1",
         "class": "flipped_provision_status",
-        "change": "art/357/cl/1/scl/a: inForce -> repealed",
+        "change": "art/357/cl/1: inForce -> repealed",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.026
+        "seconds": 0.58
       },
       {
         "run_id": "MUT-STAT-051",
-        "module": "F-0002",
-        "class": "flipped_provision_status",
-        "change": "art/22/cl/4: notYetCommenced -> inForce",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 1.88
-      },
-      {
-        "run_id": "MUT-STAT-052",
         "module": "F-0003",
         "class": "flipped_provision_status",
         "change": "art/124A: judiciallyStruckDown -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.23
+        "seconds": 0.588
       },
       {
-        "run_id": "MUT-STAT-053",
+        "run_id": "MUT-STAT-052",
         "module": "F-0004",
         "class": "flipped_provision_status",
         "change": "art/124A: judiciallyStruckDown -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.54
+        "seconds": 0.641
       },
       {
-        "run_id": "MUT-STAT-054",
+        "run_id": "MUT-STAT-053",
         "module": "F-0005",
         "class": "flipped_provision_status",
         "change": "art/124A: judiciallyStruckDown -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.282
+        "seconds": 0.663
       },
       {
-        "run_id": "MUT-STAT-055",
+        "run_id": "MUT-STAT-054",
         "module": "F-0007",
         "class": "flipped_provision_status",
         "change": "art/314: omitted -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.074
+        "seconds": 0.517
       },
       {
-        "run_id": "MUT-STAT-056",
+        "run_id": "MUT-STAT-055",
         "module": "F-0008",
         "class": "flipped_provision_status",
         "change": "art/314: omitted -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.141
+        "seconds": 0.533
       },
       {
-        "run_id": "MUT-STAT-057",
+        "run_id": "MUT-STAT-056",
         "module": "F-0009",
         "class": "flipped_provision_status",
         "change": "art/329A: omitted -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.222
+        "seconds": 0.599
       },
       {
-        "run_id": "MUT-STAT-058",
-        "module": "F-0010",
-        "class": "flipped_provision_status",
-        "change": "art/238: repealed -> inForce",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 1.645
-      },
-      {
-        "run_id": "MUT-STAT-059",
+        "run_id": "MUT-STAT-057",
         "module": "F-0012",
         "class": "flipped_provision_status",
         "change": "art/382: omitted -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.961
+        "seconds": 0.717
       },
       {
-        "run_id": "MUT-STAT-060",
+        "run_id": "MUT-STAT-058",
         "module": "F-0013",
         "class": "flipped_provision_status",
         "change": "art/391: omitted -> inForce",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.923
+        "seconds": 0.537
+      },
+      {
+        "run_id": "MUT-STAT-059",
+        "module": "F-0014",
+        "class": "flipped_provision_status",
+        "change": "art/379: omitted -> inForce",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.578
+      },
+      {
+        "run_id": "MUT-STAT-060",
+        "module": "F-0015",
+        "class": "flipped_provision_status",
+        "change": "art/380: omitted -> inForce",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.487
       },
       {
         "run_id": "MUT-DROP-001",
@@ -1223,7 +1247,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.913
+        "seconds": 0.492
       },
       {
         "run_id": "MUT-DROP-002",
@@ -1233,7 +1257,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.985
+        "seconds": 0.521
       },
       {
         "run_id": "MUT-DROP-003",
@@ -1243,7 +1267,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.898
+        "seconds": 0.574
       },
       {
         "run_id": "MUT-DROP-004",
@@ -1253,7 +1277,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.978
+        "seconds": 0.5
       },
       {
         "run_id": "MUT-DROP-005",
@@ -1263,7 +1287,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.094
+        "seconds": 0.491
       },
       {
         "run_id": "MUT-DROP-006",
@@ -1273,547 +1297,547 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.354
+        "seconds": 0.588
       },
       {
         "run_id": "MUT-DROP-007",
         "module": "art/25/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/25/cl/2",
+        "change": "Dropped cited subdivision art/25/cl/2/scl/b",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.272
+        "seconds": 0.585
       },
       {
         "run_id": "MUT-DROP-008",
-        "module": "art/32/cl/3",
+        "module": "art/30/cl/1A",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/32/cl/2",
+        "change": "Dropped cited subdivision art/30/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.085
+        "seconds": 0.535
       },
       {
         "run_id": "MUT-DROP-009",
-        "module": "art/56/cl/2",
+        "module": "art/35",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/56/cl/1",
+        "change": "Dropped cited subdivision art/32/cl/3",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.897
+        "seconds": 0.598
       },
       {
         "run_id": "MUT-DROP-010",
-        "module": "art/72/cl/3",
+        "module": "art/72/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/72/cl/1/scl/c",
+        "change": "Dropped cited subdivision art/72/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.827
+        "seconds": 0.568
       },
       {
         "run_id": "MUT-DROP-011",
         "module": "art/75/cl/1B",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision sch/10/para/2",
+        "change": "Dropped cited subdivision art/75/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.062
+        "seconds": 0.566
       },
       {
         "run_id": "MUT-DROP-012",
         "module": "art/80/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/80/cl/1",
+        "change": "Dropped cited subdivision art/80/cl/1/scl/a",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.867
+        "seconds": 0.607
       },
       {
         "run_id": "MUT-DROP-013",
-        "module": "art/81/cl/3",
+        "module": "art/81/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/81/cl/2/scl/a",
+        "change": "Dropped cited subdivision art/81/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.117
+        "seconds": 0.619
       },
       {
         "run_id": "MUT-DROP-014",
-        "module": "art/92/cl/1",
+        "module": "art/81/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/91/cl/2",
+        "change": "Dropped cited subdivision art/81/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.893
+        "seconds": 0.581
       },
       {
         "run_id": "MUT-DROP-015",
-        "module": "art/101/cl/3",
+        "module": "art/98/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/102/cl/2",
+        "change": "Dropped cited subdivision art/98/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.151
+        "seconds": 0.514
       },
       {
         "run_id": "MUT-DROP-016",
-        "module": "art/108/cl/3",
+        "module": "art/108/cl/2",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/108/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.213
+        "seconds": 0.589
       },
       {
         "run_id": "MUT-DROP-017",
-        "module": "art/118/cl/2",
+        "module": "art/117/cl/1",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/118/cl/1",
+        "change": "Dropped cited subdivision art/110/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.998
+        "seconds": 0.595
       },
       {
         "run_id": "MUT-DROP-018",
         "module": "art/119",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/118/cl/2",
+        "change": "Dropped cited subdivision art/118/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.123
+        "seconds": 0.55
       },
       {
         "run_id": "MUT-DROP-019",
-        "module": "art/133/cl/2",
+        "module": "art/124/cl/5",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/133/cl/1",
+        "change": "Dropped cited subdivision art/124/cl/4",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.103
+        "seconds": 0.603
       },
       {
         "run_id": "MUT-DROP-020",
         "module": "art/134A",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/132/cl/1",
+        "change": "Dropped cited subdivision art/134/cl/1/scl/c",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.098
+        "seconds": 0.785
       },
       {
         "run_id": "MUT-DROP-021",
-        "module": "art/136/cl/2",
-        "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/136/cl/1",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 1.148
-      },
-      {
-        "run_id": "MUT-DROP-022",
-        "module": "art/145/cl/1",
+        "module": "art/134A",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/134/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.253
+        "seconds": 0.553
+      },
+      {
+        "run_id": "MUT-DROP-022",
+        "module": "art/145/cl/1",
+        "class": "dropped_cited_subdivision",
+        "change": "Dropped cited subdivision art/134/cl/1/scl/c",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.653
       },
       {
         "run_id": "MUT-DROP-023",
-        "module": "art/164/cl/1B",
+        "module": "art/145/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/164/cl/1",
+        "change": "Dropped cited subdivision art/145/cl/3",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.216
+        "seconds": 0.68
       },
       {
         "run_id": "MUT-DROP-024",
-        "module": "art/170/cl/2",
+        "module": "art/169/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/170/cl/1",
+        "change": "Dropped cited subdivision art/169/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.198
+        "seconds": 0.498
       },
       {
         "run_id": "MUT-DROP-025",
-        "module": "art/171/cl/4",
+        "module": "art/171/cl/3",
+        "class": "dropped_cited_subdivision",
+        "change": "Dropped cited subdivision art/171/cl/5",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.649
+      },
+      {
+        "run_id": "MUT-DROP-026",
+        "module": "art/171/cl/5",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/171/cl/3",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.13
-      },
-      {
-        "run_id": "MUT-DROP-026",
-        "module": "art/181/cl/1",
-        "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/180/cl/2",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 0.953
+        "seconds": 0.58
       },
       {
         "run_id": "MUT-DROP-027",
-        "module": "art/190/cl/3",
+        "module": "art/187/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/191/cl/2",
+        "change": "Dropped cited subdivision art/187/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.135
+        "seconds": 0.58
       },
       {
         "run_id": "MUT-DROP-028",
-        "module": "art/207/cl/1",
+        "module": "art/206/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/199/cl/1",
+        "change": "Dropped cited subdivision art/206/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.197
+        "seconds": 0.521
       },
       {
         "run_id": "MUT-DROP-029",
         "module": "art/209",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/208/cl/2",
+        "change": "Dropped cited subdivision art/208/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.087
+        "seconds": 0.591
       },
       {
         "run_id": "MUT-DROP-030",
-        "module": "art/226/cl/3",
+        "module": "art/226/cl/2",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/226/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.089
+        "seconds": 0.593
       },
       {
         "run_id": "MUT-DROP-031",
         "module": "art/227/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/227/cl/3",
+        "change": "Dropped cited subdivision art/227/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.241
+        "seconds": 0.632
       },
       {
         "run_id": "MUT-DROP-032",
-        "module": "art/239B/cl/1",
+        "module": "art/239AA/cl/8",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/239A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.173
+        "seconds": 0.698
       },
       {
         "run_id": "MUT-DROP-033",
-        "module": "art/240/cl/1",
+        "module": "art/239B/cl/3",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/239A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.27
+        "seconds": 0.608
       },
       {
         "run_id": "MUT-DROP-034",
-        "module": "art/243D/cl/2",
+        "module": "art/243B/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243D/cl/1",
+        "change": "Dropped cited subdivision art/243B/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.259
+        "seconds": 0.712
       },
       {
         "run_id": "MUT-DROP-035",
-        "module": "art/243E/cl/3",
+        "module": "art/243E/cl/2",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/243E/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.22
+        "seconds": 0.604
       },
       {
         "run_id": "MUT-DROP-036",
-        "module": "art/243K/cl/3",
+        "module": "art/243F/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243K/cl/1",
+        "change": "Dropped cited subdivision art/243F/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.211
+        "seconds": 0.642
       },
       {
         "run_id": "MUT-DROP-037",
         "module": "art/243M/cl/4",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243M/cl/2",
+        "change": "Dropped cited subdivision art/243M/cl/2/scl/a",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.243
+        "seconds": 0.627
       },
       {
         "run_id": "MUT-DROP-038",
-        "module": "art/243R/cl/2",
+        "module": "art/243R/cl/1",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243S/cl/5",
+        "change": "Dropped cited subdivision art/243R/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.351
+        "seconds": 0.736
       },
       {
         "run_id": "MUT-DROP-039",
-        "module": "art/243U/cl/2",
+        "module": "art/243T/cl/5",
+        "class": "dropped_cited_subdivision",
+        "change": "Dropped cited subdivision art/243T/cl/4",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.661
+      },
+      {
+        "run_id": "MUT-DROP-040",
+        "module": "art/243U/cl/4",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/243U/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.255
-      },
-      {
-        "run_id": "MUT-DROP-040",
-        "module": "art/243V/cl/2",
-        "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243V/cl/1",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 1.532
+        "seconds": 0.66
       },
       {
         "run_id": "MUT-DROP-041",
-        "module": "art/243ZC/cl/3",
+        "module": "art/243ZC/cl/1",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/243ZC/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.457
+        "seconds": 0.648
       },
       {
         "run_id": "MUT-DROP-042",
-        "module": "art/243ZL/cl/2",
+        "module": "art/243ZL/cl/1",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/243ZL/cl/1",
+        "change": "Dropped cited subdivision art/243ZK/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.359
+        "seconds": 0.684
       },
       {
         "run_id": "MUT-DROP-043",
-        "module": "art/244A/cl/1",
+        "module": "art/243ZQ/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision sch/6/para/20",
+        "change": "Dropped cited subdivision art/243ZQ/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.002
+        "seconds": 0.644
       },
       {
         "run_id": "MUT-DROP-044",
         "module": "art/244A/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/244A/cl/2",
+        "change": "Dropped cited subdivision art/244A/cl/2/scl/b",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.316
+        "seconds": 0.68
       },
       {
         "run_id": "MUT-DROP-045",
-        "module": "art/246A/cl/1",
+        "module": "art/246/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/246A/cl/2",
+        "change": "Dropped cited subdivision art/246/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.22
+        "seconds": 0.519
       },
       {
         "run_id": "MUT-DROP-046",
-        "module": "art/249/cl/3",
+        "module": "art/249/cl/2",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/249/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.119
+        "seconds": 0.61
       },
       {
         "run_id": "MUT-DROP-047",
         "module": "art/257/cl/4",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/257/cl/3",
+        "change": "Dropped cited subdivision art/257/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.207
+        "seconds": 0.556
       },
       {
         "run_id": "MUT-DROP-048",
-        "module": "art/269/cl/1",
+        "module": "art/262/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/269/cl/2",
+        "change": "Dropped cited subdivision art/262/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.979
+        "seconds": 0.604
       },
       {
         "run_id": "MUT-DROP-049",
-        "module": "art/269A/cl/4",
+        "module": "art/269A/cl/3",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/269A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.924
+        "seconds": 0.631
       },
       {
         "run_id": "MUT-DROP-050",
         "module": "art/270/cl/1A",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/270/cl/2",
+        "change": "Dropped cited subdivision art/246A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.035
+        "seconds": 0.609
       },
       {
         "run_id": "MUT-DROP-051",
         "module": "art/270/cl/1B",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/269A/cl/1",
+        "change": "Dropped cited subdivision art/246A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.899
+        "seconds": 0.587
       },
       {
         "run_id": "MUT-DROP-052",
-        "module": "art/275/cl/1",
+        "module": "art/270/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision sch/6/para/20",
+        "change": "Dropped cited subdivision art/270/cl/3",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.168
+        "seconds": 0.585
       },
       {
         "run_id": "MUT-DROP-053",
-        "module": "art/279A/cl/3",
+        "module": "art/275/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/279A/cl/2/scl/c",
+        "change": "Dropped cited subdivision art/275/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.269
+        "seconds": 0.595
       },
       {
         "run_id": "MUT-DROP-054",
-        "module": "art/286/cl/2",
+        "module": "art/285/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/286/cl/1",
+        "change": "Dropped cited subdivision art/285/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.957
+        "seconds": 0.66
       },
       {
         "run_id": "MUT-DROP-055",
-        "module": "art/289/cl/3",
+        "module": "art/289/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/289/cl/2",
+        "change": "Dropped cited subdivision art/289/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.055
+        "seconds": 0.525
       },
       {
         "run_id": "MUT-DROP-056",
-        "module": "art/303/cl/2",
+        "module": "art/295/cl/2",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/303/cl/1",
+        "change": "Dropped cited subdivision art/295/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.06
+        "seconds": 0.541
       },
       {
         "run_id": "MUT-DROP-057",
-        "module": "art/312/cl/3",
+        "module": "art/311/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/312/cl/1",
+        "change": "Dropped cited subdivision art/311/cl/2",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.18
+        "seconds": 0.578
       },
       {
         "run_id": "MUT-DROP-058",
-        "module": "art/316/cl/1A",
+        "module": "art/312A/cl/3",
         "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/316/cl/1",
+        "change": "Dropped cited subdivision art/312A/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.073
+        "seconds": 0.591
       },
       {
         "run_id": "MUT-DROP-059",
-        "module": "art/317/cl/2",
+        "module": "art/317/cl/1",
+        "class": "dropped_cited_subdivision",
+        "change": "Dropped cited subdivision art/317/cl/3",
+        "expected": "reject",
+        "result": "reject",
+        "ok": true,
+        "seconds": 0.577
+      },
+      {
+        "run_id": "MUT-DROP-060",
+        "module": "art/317/cl/4",
         "class": "dropped_cited_subdivision",
         "change": "Dropped cited subdivision art/317/cl/1",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.1
-      },
-      {
-        "run_id": "MUT-DROP-060",
-        "module": "art/320/cl/4",
-        "class": "dropped_cited_subdivision",
-        "change": "Dropped cited subdivision art/16/cl/4",
-        "expected": "reject",
-        "result": "reject",
-        "ok": true,
-        "seconds": 0.964
+        "seconds": 0.659
       },
       {
         "run_id": "MUT-EVID-001",
@@ -1823,7 +1847,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.381
+        "seconds": 0.589
       },
       {
         "run_id": "MUT-EVID-002",
@@ -1833,7 +1857,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.663
+        "seconds": 0.464
       },
       {
         "run_id": "MUT-EVID-003",
@@ -1843,17 +1867,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.28
+        "seconds": 0.589
       },
       {
         "run_id": "MUT-EVID-004",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs repealed",
+        "change": "inactiveTarget wrong status repealed vs omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.684
+        "seconds": 0.708
       },
       {
         "run_id": "MUT-EVID-005",
@@ -1863,17 +1887,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.142
+        "seconds": 0.601
       },
       {
         "run_id": "MUT-EVID-006",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs notYetCommenced",
+        "change": "inactiveTarget wrong status notYetCommenced vs omitted",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.551
+        "seconds": 0.663
       },
       {
         "run_id": "MUT-EVID-007",
@@ -1883,7 +1907,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.23
+        "seconds": 0.683
       },
       {
         "run_id": "MUT-EVID-008",
@@ -1893,7 +1917,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.182
+        "seconds": 0.676
       },
       {
         "run_id": "MUT-EVID-009",
@@ -1903,7 +1927,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.943
+        "seconds": 0.478
       },
       {
         "run_id": "MUT-EVID-010",
@@ -1913,7 +1937,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.435
+        "seconds": 0.667
       },
       {
         "run_id": "MUT-EVID-011",
@@ -1923,7 +1947,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.086
+        "seconds": 0.504
       },
       {
         "run_id": "MUT-EVID-012",
@@ -1933,7 +1957,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.723
+        "seconds": 0.42
       },
       {
         "run_id": "MUT-EVID-013",
@@ -1943,7 +1967,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.754
+        "seconds": 0.494
       },
       {
         "run_id": "MUT-EVID-014",
@@ -1953,7 +1977,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.401
+        "seconds": 0.662
       },
       {
         "run_id": "MUT-EVID-015",
@@ -1963,7 +1987,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.416
+        "seconds": 0.694
       },
       {
         "run_id": "MUT-EVID-016",
@@ -1973,7 +1997,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.841
+        "seconds": 0.582
       },
       {
         "run_id": "MUT-EVID-017",
@@ -1983,7 +2007,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.688
+        "seconds": 0.425
       },
       {
         "run_id": "MUT-EVID-018",
@@ -1993,7 +2017,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.298
+        "seconds": 0.595
       },
       {
         "run_id": "MUT-EVID-019",
@@ -2003,7 +2027,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.673
+        "seconds": 0.431
       },
       {
         "run_id": "MUT-EVID-020",
@@ -2013,17 +2037,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.405
+        "seconds": 0.596
       },
       {
         "run_id": "MUT-EVID-021",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs repealed [variant 20]",
+        "change": "inactiveTarget wrong status repealed vs omitted [variant 20]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.638
+        "seconds": 0.676
       },
       {
         "run_id": "MUT-EVID-022",
@@ -2033,17 +2057,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.151
+        "seconds": 0.612
       },
       {
         "run_id": "MUT-EVID-023",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 22]",
+        "change": "inactiveTarget wrong status notYetCommenced vs omitted [variant 22]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.91
+        "seconds": 0.72
       },
       {
         "run_id": "MUT-EVID-024",
@@ -2053,7 +2077,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.13
+        "seconds": 0.641
       },
       {
         "run_id": "MUT-EVID-025",
@@ -2063,7 +2087,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.486
+        "seconds": 0.65
       },
       {
         "run_id": "MUT-EVID-026",
@@ -2073,7 +2097,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.945
+        "seconds": 0.463
       },
       {
         "run_id": "MUT-EVID-027",
@@ -2083,7 +2107,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.36
+        "seconds": 0.663
       },
       {
         "run_id": "MUT-EVID-028",
@@ -2093,7 +2117,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.938
+        "seconds": 0.455
       },
       {
         "run_id": "MUT-EVID-029",
@@ -2103,7 +2127,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.704
+        "seconds": 0.432
       },
       {
         "run_id": "MUT-EVID-030",
@@ -2113,7 +2137,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.818
+        "seconds": 0.508
       },
       {
         "run_id": "MUT-EVID-031",
@@ -2123,7 +2147,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.422
+        "seconds": 0.703
       },
       {
         "run_id": "MUT-EVID-032",
@@ -2133,7 +2157,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.329
+        "seconds": 0.788
       },
       {
         "run_id": "MUT-EVID-033",
@@ -2143,7 +2167,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.816
+        "seconds": 0.506
       },
       {
         "run_id": "MUT-EVID-034",
@@ -2153,7 +2177,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.716
+        "seconds": 0.447
       },
       {
         "run_id": "MUT-EVID-035",
@@ -2163,7 +2187,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.275
+        "seconds": 0.618
       },
       {
         "run_id": "MUT-EVID-036",
@@ -2173,7 +2197,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.662
+        "seconds": 0.492
       },
       {
         "run_id": "MUT-EVID-037",
@@ -2183,17 +2207,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.283
+        "seconds": 0.605
       },
       {
         "run_id": "MUT-EVID-038",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs repealed [variant 37]",
+        "change": "inactiveTarget wrong status repealed vs omitted [variant 37]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.722
+        "seconds": 0.687
       },
       {
         "run_id": "MUT-EVID-039",
@@ -2203,17 +2227,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.168
+        "seconds": 0.576
       },
       {
         "run_id": "MUT-EVID-040",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 39]",
+        "change": "inactiveTarget wrong status notYetCommenced vs omitted [variant 39]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.543
+        "seconds": 0.676
       },
       {
         "run_id": "MUT-EVID-041",
@@ -2223,7 +2247,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.067
+        "seconds": 0.695
       },
       {
         "run_id": "MUT-EVID-042",
@@ -2233,7 +2257,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.484
+        "seconds": 0.728
       },
       {
         "run_id": "MUT-EVID-043",
@@ -2243,7 +2267,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.967
+        "seconds": 0.495
       },
       {
         "run_id": "MUT-EVID-044",
@@ -2253,7 +2277,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.324
+        "seconds": 0.734
       },
       {
         "run_id": "MUT-EVID-045",
@@ -2263,7 +2287,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.051
+        "seconds": 0.565
       },
       {
         "run_id": "MUT-EVID-046",
@@ -2273,7 +2297,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.681
+        "seconds": 0.477
       },
       {
         "run_id": "MUT-EVID-047",
@@ -2283,7 +2307,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.856
+        "seconds": 0.524
       },
       {
         "run_id": "MUT-EVID-048",
@@ -2293,7 +2317,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.448
+        "seconds": 0.738
       },
       {
         "run_id": "MUT-EVID-049",
@@ -2303,7 +2327,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.439
+        "seconds": 0.872
       },
       {
         "run_id": "MUT-EVID-050",
@@ -2313,7 +2337,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.814
+        "seconds": 0.676
       },
       {
         "run_id": "MUT-EVID-051",
@@ -2323,7 +2347,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.658
+        "seconds": 0.467
       },
       {
         "run_id": "MUT-EVID-052",
@@ -2333,7 +2357,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.218
+        "seconds": 0.651
       },
       {
         "run_id": "MUT-EVID-053",
@@ -2343,7 +2367,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.651
+        "seconds": 0.434
       },
       {
         "run_id": "MUT-EVID-054",
@@ -2353,17 +2377,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.411
+        "seconds": 0.637
       },
       {
         "run_id": "MUT-EVID-055",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs repealed [variant 54]",
+        "change": "inactiveTarget wrong status repealed vs omitted [variant 54]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.645
+        "seconds": 0.643
       },
       {
         "run_id": "MUT-EVID-056",
@@ -2373,17 +2397,17 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.219
+        "seconds": 0.565
       },
       {
         "run_id": "MUT-EVID-057",
         "module": "ProvedFaults/inactiveTarget",
         "class": "altered_fault_evidence",
-        "change": "inactiveTarget wrong status omitted vs notYetCommenced [variant 56]",
+        "change": "inactiveTarget wrong status notYetCommenced vs omitted [variant 56]",
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.855
+        "seconds": 0.676
       },
       {
         "run_id": "MUT-EVID-058",
@@ -2393,7 +2417,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.069
+        "seconds": 0.697
       },
       {
         "run_id": "MUT-EVID-059",
@@ -2403,7 +2427,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 1.391
+        "seconds": 0.606
       },
       {
         "run_id": "MUT-EVID-060",
@@ -2413,7 +2437,7 @@
         "expected": "reject",
         "result": "reject",
         "ok": true,
-        "seconds": 0.921
+        "seconds": 0.436
       },
       {
         "run_id": "CTRL-001",
@@ -2423,7 +2447,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.257
+        "seconds": 0.214
       },
       {
         "run_id": "CTRL-002",
@@ -2433,7 +2457,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.245
+        "seconds": 0.187
       },
       {
         "run_id": "CTRL-003",
@@ -2443,7 +2467,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.258
+        "seconds": 0.216
       },
       {
         "run_id": "CTRL-004",
@@ -2453,7 +2477,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.259
+        "seconds": 0.183
       },
       {
         "run_id": "CTRL-005",
@@ -2463,7 +2487,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.254
+        "seconds": 0.26
       },
       {
         "run_id": "CTRL-006",
@@ -2473,7 +2497,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.25
+        "seconds": 0.204
       },
       {
         "run_id": "CTRL-007",
@@ -2483,7 +2507,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.255
+        "seconds": 0.188
       },
       {
         "run_id": "CTRL-008",
@@ -2493,7 +2517,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.24
+        "seconds": 0.18
       },
       {
         "run_id": "CTRL-009",
@@ -2503,7 +2527,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.25
+        "seconds": 0.199
       },
       {
         "run_id": "CTRL-010",
@@ -2513,7 +2537,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.257
+        "seconds": 0.16
       },
       {
         "run_id": "CTRL-011",
@@ -2523,7 +2547,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.346
+        "seconds": 0.227
       },
       {
         "run_id": "CTRL-012",
@@ -2533,7 +2557,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.25
+        "seconds": 0.175
       },
       {
         "run_id": "CTRL-013",
@@ -2543,7 +2567,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.347
+        "seconds": 0.197
       },
       {
         "run_id": "CTRL-014",
@@ -2553,7 +2577,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.248
+        "seconds": 0.185
       },
       {
         "run_id": "CTRL-015",
@@ -2563,7 +2587,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.244
+        "seconds": 0.181
       },
       {
         "run_id": "CTRL-016",
@@ -2573,7 +2597,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.239
+        "seconds": 0.169
       },
       {
         "run_id": "CTRL-017",
@@ -2583,7 +2607,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.248
+        "seconds": 0.174
       },
       {
         "run_id": "CTRL-018",
@@ -2593,7 +2617,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.26
+        "seconds": 0.167
       },
       {
         "run_id": "CTRL-019",
@@ -2603,7 +2627,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.265
+        "seconds": 0.177
       },
       {
         "run_id": "CTRL-020",
@@ -2613,7 +2637,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.27
+        "seconds": 0.174
       },
       {
         "run_id": "CTRL-021",
@@ -2623,7 +2647,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.251
+        "seconds": 0.178
       },
       {
         "run_id": "CTRL-022",
@@ -2633,7 +2657,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.246
+        "seconds": 0.18
       },
       {
         "run_id": "CTRL-023",
@@ -2643,7 +2667,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.279
+        "seconds": 0.173
       },
       {
         "run_id": "CTRL-024",
@@ -2653,7 +2677,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.268
+        "seconds": 0.171
       },
       {
         "run_id": "CTRL-025",
@@ -2663,7 +2687,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.265
+        "seconds": 0.17
       },
       {
         "run_id": "CTRL-026",
@@ -2673,7 +2697,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.235
+        "seconds": 0.169
       },
       {
         "run_id": "CTRL-027",
@@ -2683,7 +2707,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.251
+        "seconds": 0.179
       },
       {
         "run_id": "CTRL-028",
@@ -2693,7 +2717,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.328
+        "seconds": 0.178
       },
       {
         "run_id": "CTRL-029",
@@ -2703,7 +2727,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.292
+        "seconds": 0.179
       },
       {
         "run_id": "CTRL-030",
@@ -2713,7 +2737,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.261
+        "seconds": 0.179
       },
       {
         "run_id": "CTRL-031",
@@ -2723,7 +2747,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.271
+        "seconds": 0.18
       },
       {
         "run_id": "CTRL-032",
@@ -2733,7 +2757,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.248
+        "seconds": 0.18
       },
       {
         "run_id": "NEUT-001",
@@ -2743,7 +2767,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.341
+        "seconds": 0.852
       },
       {
         "run_id": "NEUT-002",
@@ -2753,7 +2777,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.391
+        "seconds": 0.643
       },
       {
         "run_id": "NEUT-003",
@@ -2763,7 +2787,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.992
+        "seconds": 0.651
       },
       {
         "run_id": "NEUT-004",
@@ -2773,7 +2797,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.928
+        "seconds": 0.722
       },
       {
         "run_id": "NEUT-005",
@@ -2783,7 +2807,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.789
+        "seconds": 0.587
       },
       {
         "run_id": "NEUT-006",
@@ -2793,7 +2817,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.813
+        "seconds": 0.634
       },
       {
         "run_id": "NEUT-007",
@@ -2803,7 +2827,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.421
+        "seconds": 0.647
       },
       {
         "run_id": "NEUT-008",
@@ -2813,7 +2837,7 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.405
+        "seconds": 0.867
       },
       {
         "run_id": "NEUT-009",
@@ -2823,245 +2847,262 @@
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.874
+        "seconds": 0.78
       },
       {
         "run_id": "NEUT-010",
-        "module": "art/81/cl/3",
+        "module": "art/81/cl/3/item/i",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/81/cl/3",
+        "change": "Neutral drop of uncited tail node art/81/cl/3/item/i",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.679
+        "seconds": 0.828
       },
       {
         "run_id": "NEUT-011",
-        "module": "art/92/cl/2",
+        "module": "art/95/cl/1",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/92/cl/2",
+        "change": "Neutral status flip on uncited art/95/cl/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.833
+        "seconds": 0.688
       },
       {
         "run_id": "NEUT-012",
-        "module": "art/102/cl/1/scl/a",
+        "module": "art/102/cl/1/scl/b",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/102/cl/1/scl/a",
+        "change": "Neutral drop of uncited tail node art/102/cl/1/scl/b",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.696
+        "seconds": 0.824
       },
       {
         "run_id": "NEUT-013",
-        "module": "art/108/cl/1/scl/c",
+        "module": "art/108/cl/1/proviso/1",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/108/cl/1/scl/c",
+        "change": "Neutral status flip on uncited art/108/cl/1/proviso/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.32
+        "seconds": 0.679
       },
       {
         "run_id": "NEUT-014",
-        "module": "art/110/cl/1/scl/f",
+        "module": "art/110/cl/1/scl/g",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/110/cl/1/scl/f",
+        "change": "Neutral drop of uncited tail node art/110/cl/1/scl/g",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 0.895
+        "seconds": 0.585
       },
       {
         "run_id": "NEUT-015",
-        "module": "art/112/cl/3/scl/g",
+        "module": "art/113/cl/1",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/112/cl/3/scl/g",
+        "change": "Neutral status flip on uncited art/113/cl/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.581
+        "seconds": 0.567
       },
       {
         "run_id": "NEUT-016",
-        "module": "art/117/cl/1/proviso/1",
+        "module": "art/117/cl/2",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/117/cl/1/proviso/1",
+        "change": "Neutral drop of uncited tail node art/117/cl/2",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.111
+        "seconds": 0.795
       },
       {
         "run_id": "NEUT-017",
-        "module": "art/124/cl/2/proviso/1",
+        "module": "art/124/cl/2A",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/124/cl/2/proviso/1",
+        "change": "Neutral status flip on uncited art/124/cl/2A",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.569
+        "seconds": 0.857
       },
       {
         "run_id": "NEUT-018",
-        "module": "art/133/cl/1/scl/b",
+        "module": "art/133/cl/2",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/133/cl/1/scl/b",
+        "change": "Neutral drop of uncited tail node art/133/cl/2",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.533
+        "seconds": 0.712
       },
       {
         "run_id": "NEUT-019",
-        "module": "art/145/cl/1/scl/c",
+        "module": "art/145/cl/1/scl/cc",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/145/cl/1/scl/c",
+        "change": "Neutral status flip on uncited art/145/cl/1/scl/cc",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.71
+        "seconds": 0.865
       },
       {
         "run_id": "NEUT-020",
-        "module": "art/148/cl/1",
+        "module": "art/148/cl/2",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/148/cl/1",
+        "change": "Neutral drop of uncited tail node art/148/cl/2",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.14
+        "seconds": 0.793
       },
       {
         "run_id": "NEUT-021",
-        "module": "art/158/cl/3A",
+        "module": "art/158/cl/4",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/158/cl/3A",
+        "change": "Neutral status flip on uncited art/158/cl/4",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.689
+        "seconds": 0.769
       },
       {
         "run_id": "NEUT-022",
-        "module": "art/166/cl/3",
+        "module": "art/168/cl/1",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/166/cl/3",
+        "change": "Neutral drop of uncited tail node art/168/cl/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.645
+        "seconds": 0.941
       },
       {
         "run_id": "NEUT-023",
-        "module": "art/171/cl/3/scl/a",
+        "module": "art/171/cl/3/scl/b",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/171/cl/3/scl/a",
+        "change": "Neutral status flip on uncited art/171/cl/3/scl/b",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.599
+        "seconds": 0.857
       },
       {
         "run_id": "NEUT-024",
-        "module": "art/181/cl/2",
+        "module": "art/184/cl/1",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/181/cl/2",
+        "change": "Neutral drop of uncited tail node art/184/cl/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.618
+        "seconds": 0.722
       },
       {
         "run_id": "NEUT-025",
-        "module": "art/191/cl/1/scl/a",
+        "module": "art/191/cl/1/scl/b",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/191/cl/1/scl/a",
+        "change": "Neutral status flip on uncited art/191/cl/1/scl/b",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.441
+        "seconds": 0.647
       },
       {
         "run_id": "NEUT-026",
-        "module": "art/197/cl/1/scl/b",
+        "module": "art/197/cl/1/scl/c",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/197/cl/1/scl/b",
+        "change": "Neutral drop of uncited tail node art/197/cl/1/scl/c",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.614
+        "seconds": 0.65
       },
       {
         "run_id": "NEUT-027",
-        "module": "art/199/cl/2",
+        "module": "art/199/cl/3",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/199/cl/2",
+        "change": "Neutral status flip on uncited art/199/cl/3",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.394
+        "seconds": 0.696
       },
       {
         "run_id": "NEUT-028",
-        "module": "art/204/cl/1/scl/b",
+        "module": "art/204/cl/2",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/204/cl/1/scl/b",
+        "change": "Neutral drop of uncited tail node art/204/cl/2",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.474
+        "seconds": 0.741
       },
       {
         "run_id": "NEUT-029",
-        "module": "art/210/cl/2",
+        "module": "art/210/cl/2/proviso/1",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/210/cl/2",
+        "change": "Neutral status flip on uncited art/210/cl/2/proviso/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.428
+        "seconds": 0.875
       },
       {
         "run_id": "NEUT-030",
-        "module": "art/217/cl/1/proviso/1",
+        "module": "art/217/cl/2/scl/a",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/217/cl/1/proviso/1",
+        "change": "Neutral drop of uncited tail node art/217/cl/2/scl/a",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.601
+        "seconds": 0.403
       },
       {
         "run_id": "NEUT-031",
-        "module": "art/227/cl/1",
+        "module": "art/227/cl/2/scl/a",
         "class": "neutral_edit",
-        "change": "Neutral status flip on uncited art/227/cl/1",
+        "change": "Neutral status flip on uncited art/227/cl/2/scl/a",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.467
+        "seconds": 0.732
       },
       {
         "run_id": "NEUT-032",
-        "module": "art/231/cl/2/proviso/1",
+        "module": "art/233/cl/1",
         "class": "neutral_edit",
-        "change": "Neutral drop of uncited tail node art/231/cl/2/proviso/1",
+        "change": "Neutral drop of uncited tail node art/233/cl/1",
         "expected": "pass",
         "result": "pass",
         "ok": true,
-        "seconds": 1.238
+        "seconds": 0.827
       }
     ]
   },
   "module_02_proved_faults_recheck": {
-    "lean_kernel_faults_count": 15,
-    "cleanroom_recomputed_count": 15,
-    "exact_matches": 15,
+    "lean_kernel_faults_count": 16,
+    "cleanroom_recomputed_count": 16,
+    "exact_matches": 16,
     "agreement_pct": 100.0,
+    "counts_by_kind": {
+      "inactiveRef": {
+        "lean": 13,
+        "cleanroom": 13,
+        "matched": 13
+      },
+      "levelSlip": {
+        "lean": 2,
+        "cleanroom": 2,
+        "matched": 2
+      },
+      "missingSubdivision": {
+        "lean": 1,
+        "cleanroom": 1,
+        "matched": 1
+      }
+    },
     "only_in_lean": [],
     "only_in_cleanroom": [],
     "gate_passed": true
@@ -3072,68 +3113,109 @@
     "raw_pdf_body_chapters": 22,
     "ast_verified_counts": {
       "parts": 26,
-      "chapters": 22,
+      "chapters": 23,
       "articles": 506,
-      "clauses": 868,
+      "clauses": 877,
       "sub_clauses": 670,
       "provisos": 177,
       "explanations": 38,
       "schedules": 12,
-      "schedule_units": 703,
+      "schedule_units": 704,
       "appendices": 3
     },
     "parts_match": true,
-    "chapters_match": true,
+    "chapters_match": false,
     "schedules_match": true,
     "misnested_or_malformed_units": 0
   },
   "module_04_quote_fidelity": {
-    "total_rules": 1765,
-    "exact_verbatim_matches": 1759,
-    "verbatim_match_pct": 99.6601,
-    "placeholders": 0,
-    "mismatches_count": 6,
-    "mismatches": [
-      {
-        "rule_id": "R-0277",
-        "source_provision": "art/123/cl/3",
-        "quote": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut",
-        "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which Parliament would not under this Constitut"
+    "total_rules": 1761,
+    "ast_check": {
+      "ast_exact_matches": 1760,
+      "ast_match_in_node_footnote": 1,
+      "placeholders": 0,
+      "ast_mismatches_count": 0,
+      "ast_mismatches": []
+    },
+    "lean_check": {
+      "lean_quotes_checked": 1761,
+      "lean_mismatches_count": 0,
+      "lean_mismatches": []
+    },
+    "pdf_check": {
+      "pdf_path": "sources/official/constitution_of_india_2026_en.pdf",
+      "pdf_sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+      "strict_verbatim_L0": 1435,
+      "words_in_order_L1_to_L5": 318,
+      "short_whole_unit_count": 7,
+      "flagged_unverifiable_count": 1,
+      "scope_fallback_pages_count": 0,
+      "scope_fallback_rule_ids": [],
+      "unallowed_scope_fallback_count": 0,
+      "total_matched": 1760,
+      "unverifiable_short_count": 0,
+      "not_found_count": 0,
+      "level_counts": {
+        "L0": 1435,
+        "L1": 0,
+        "L2": 60,
+        "L3": 184,
+        "L4": 74,
+        "L5": 0,
+        "short_whole_unit": 7,
+        "flagged_unverifiable": 1,
+        "unverifiable_short": 0,
+        "not_found": 0
       },
-      {
-        "rule_id": "R-0374",
-        "source_provision": "art/166/cl/3",
-        "quote": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an",
-        "source_preview": "(3) The Governor shall make rules for the more convenient transaction of the business of the Government of the State, an"
-      },
-      {
-        "rule_id": "R-0507",
-        "source_provision": "art/227/cl/4",
-        "quote": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun",
-        "source_preview": "(4) Nothing in this article shall be deemed to confer on a High Court powers of superintendence over any court or tribun"
-      },
-      {
-        "rule_id": "R-0538",
-        "source_provision": "art/239B/cl/3",
-        "quote": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o",
-        "source_preview": "(3) If and so far as an Ordinance under this article makes any provision which would not be valid if enacted in an Act o"
-      },
-      {
-        "rule_id": "R-0988",
-        "source_provision": "art/366/cl/4",
-        "quote": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly; (4A)* *",
-        "source_preview": "(4) “borrow” includes the raising of money by the grant of annuities, and “loan” shall be construed accordingly;"
-      },
-      {
-        "rule_id": "R-1005",
-        "source_provision": "art/366/cl/20",
-        "quote": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh",
-        "source_preview": "(20) “railway” does not include— (a) a tramway wholly within a municipal area; or (b) any other line of communication wh"
-      }
-    ],
-    "lean_quotes_checked": 1765,
-    "lean_mismatches": 0,
-    "gate_passed": false
+      "short_whole_unit": [
+        {
+          "rule_id": "R-1264",
+          "source_provision": "sch/7/list/I/entry/69",
+          "quote": "69. Census."
+        },
+        {
+          "rule_id": "R-1345",
+          "source_provision": "sch/7/list/II/entry/59",
+          "quote": "59. Tolls."
+        },
+        {
+          "rule_id": "R-1406",
+          "source_provision": "sch/8/entry/2",
+          "quote": "2. Bengali."
+        },
+        {
+          "rule_id": "R-1407",
+          "source_provision": "sch/8/entry/3",
+          "quote": "[3. Bodo."
+        },
+        {
+          "rule_id": "R-1408",
+          "source_provision": "sch/8/entry/4",
+          "quote": "4. Dogri.]"
+        },
+        {
+          "rule_id": "R-1410",
+          "source_provision": "sch/8/entry/6",
+          "quote": "[6.] Hindi."
+        },
+        {
+          "rule_id": "R-1426",
+          "source_provision": "sch/8/entry/22",
+          "quote": "[22.] Urdu."
+        }
+      ],
+      "flagged_unverifiable": [
+        {
+          "rule_id": "R-1013",
+          "source_provision": "art/367/cl/4",
+          "quote": "(4) * * * *"
+        }
+      ],
+      "scope_fallback_pages": [],
+      "unverifiable_short": [],
+      "not_found": []
+    },
+    "gate_passed": true
   },
   "module_05_broken_refs_clustering": {
     "total_broken_or_inactive_ref_findings": 16,
@@ -3160,6 +3242,10 @@
       },
       {
         "target": "art/329A",
+        "citation_count": 1
+      },
+      {
+        "target": "art/371D/cl/5",
         "citation_count": 1
       },
       {
@@ -3743,7 +3829,7 @@
   },
   "module_07_cycles_and_chains": {
     "graph_nodes": 509,
-    "graph_edges": 396,
+    "graph_edges": 388,
     "strongly_connected_components_count": 17,
     "largest_scc_size": 19,
     "strongly_connected_components": [
@@ -3796,9 +3882,9 @@
         "art/279A"
       ],
       [
-        "art/204",
-        "art/205",
-        "art/206"
+        "art/114",
+        "art/115",
+        "art/116"
       ],
       [
         "art/344",
@@ -3806,9 +3892,9 @@
         "sch/8"
       ],
       [
-        "art/114",
-        "art/115",
-        "art/116"
+        "art/204",
+        "art/205",
+        "art/206"
       ],
       [
         "art/246",
@@ -3819,28 +3905,28 @@
         "art/368"
       ],
       [
-        "art/243G",
-        "sch/11"
-      ],
-      [
-        "art/239AA",
-        "art/239AB"
-      ],
-      [
         "art/170",
         "art/333"
+      ],
+      [
+        "art/31B",
+        "sch/9"
       ],
       [
         "art/270",
         "art/271"
       ],
       [
-        "art/331",
-        "art/81"
+        "art/239AA",
+        "art/239AB"
       ],
       [
-        "art/31B",
-        "sch/9"
+        "art/243G",
+        "sch/11"
+      ],
+      [
+        "art/331",
+        "art/81"
       ],
       [
         "art/243W",
@@ -3853,56 +3939,56 @@
         "art/243W"
       ],
       [
-        "sch/9",
-        "art/31B"
+        "art/81",
+        "art/331"
       ],
       [
-        "art/331",
-        "art/81"
-      ],
-      [
-        "art/116",
-        "art/114"
-      ],
-      [
-        "art/114",
-        "art/115"
-      ],
-      [
-        "art/344",
-        "sch/8"
-      ],
-      [
-        "art/351",
-        "sch/8"
-      ],
-      [
-        "art/205",
-        "art/204"
-      ],
-      [
-        "art/204",
-        "art/206"
-      ],
-      [
-        "art/270",
-        "art/271"
-      ],
-      [
-        "art/170",
-        "art/333"
+        "art/243G",
+        "sch/11"
       ],
       [
         "art/239AB",
         "art/239AA"
       ],
       [
-        "art/244",
-        "sch/5"
+        "art/204",
+        "art/205"
       ],
       [
-        "art/244",
-        "sch/6"
+        "art/204",
+        "art/206"
+      ],
+      [
+        "sch/8",
+        "art/344"
+      ],
+      [
+        "sch/8",
+        "art/351"
+      ],
+      [
+        "art/270",
+        "art/271"
+      ],
+      [
+        "art/31B",
+        "sch/9"
+      ],
+      [
+        "art/115",
+        "art/114"
+      ],
+      [
+        "art/116",
+        "art/114"
+      ],
+      [
+        "sch/5",
+        "art/244"
+      ],
+      [
+        "sch/6",
+        "art/244"
       ],
       [
         "sch/6",
@@ -3960,7 +4046,7 @@
       {
         "id": "art/18",
         "part": "part/III",
-        "title": "Abolition of titles. Right to Freedom",
+        "title": "Abolition of titles.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -3978,7 +4064,7 @@
       {
         "id": "art/24",
         "part": "part/III",
-        "title": "Prohibition of employment of children in factories, etc. Right to Freedom of Religion",
+        "title": "Prohibition of employment of children in factories, etc.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4230,7 +4316,7 @@
       {
         "id": "art/76",
         "part": "part/V",
-        "title": "Attorney-General for India. Conduct of Government Business",
+        "title": "Attorney-General for India.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4242,7 +4328,7 @@
       {
         "id": "art/78",
         "part": "part/V",
-        "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc. ",
+        "title": "Duties of Prime Minister as respects the furnishing of information to the President, etc.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4290,7 +4376,7 @@
       {
         "id": "art/88",
         "part": "part/V",
-        "title": "Rights of Ministers and Attorney-General as respects Houses. Officers of Parliament",
+        "title": "Rights of Ministers and Attorney-General as respects Houses.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4332,7 +4418,7 @@
       {
         "id": "art/98",
         "part": "part/V",
-        "title": "Secretariat of Parliament. Conduct of Business",
+        "title": "Secretariat of Parliament.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4356,7 +4442,7 @@
       {
         "id": "art/106",
         "part": "part/V",
-        "title": "Salaries and allowances of members. Legislative Procedure",
+        "title": "Salaries and allowances of members.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4386,7 +4472,7 @@
       {
         "id": "art/123",
         "part": "part/V",
-        "title": "Power of President to promulgate Ordinances during recess of Parliament. CHAPTER IV.⎯ THE ",
+        "title": "Power of President to promulgate Ordinances during recess of Parliament.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4476,7 +4562,7 @@
       {
         "id": "art/147",
         "part": "part/V",
-        "title": "Interpretation. CHAPTER V.⎯COMPTROLLER AND AUDITOR- GENERAL OF INDIA",
+        "title": "Interpretation.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4554,7 +4640,7 @@
       {
         "id": "art/165",
         "part": "part/VI",
-        "title": "Advocate-General for the State. Conduct of Government Business",
+        "title": "Advocate-General for the State.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4566,7 +4652,7 @@
       {
         "id": "art/167",
         "part": "part/VI",
-        "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc. CHAPT",
+        "title": "Duties of Chief Minister as respects the furnishing of information to Governor, etc.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4608,7 +4694,7 @@
       {
         "id": "art/177",
         "part": "part/VI",
-        "title": "Rights of Ministers and Advocate-General as respects the Houses. Officers of the State Leg",
+        "title": "Rights of Ministers and Advocate-General as respects the Houses.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4650,7 +4736,7 @@
       {
         "id": "art/187",
         "part": "part/VI",
-        "title": "Secretariat of State Legislature. Conduct of Business",
+        "title": "Secretariat of State Legislature.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4674,7 +4760,7 @@
       {
         "id": "art/195",
         "part": "part/VI",
-        "title": "Salaries and allowances of members. Legislative Procedure",
+        "title": "Salaries and allowances of members.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4686,7 +4772,7 @@
       {
         "id": "art/201",
         "part": "part/VI",
-        "title": "Bills reserved for consideration. Procedure in Financial Matters",
+        "title": "Bills reserved for consideration.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4710,7 +4796,7 @@
       {
         "id": "art/213",
         "part": "part/VI",
-        "title": "Power of Governor to promulgate Ordinances during recess of Legislature. CHAPTER V.⎯THE HI",
+        "title": "Power of Governor to promulgate Ordinances during recess of Legislature.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -4728,7 +4814,7 @@
       {
         "id": "art/218",
         "part": "part/VI",
-        "title": "",
+        "title": "Application of certain provisions relating to Supreme Court to High Courts.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5100,13 +5186,13 @@
       {
         "id": "art/261",
         "part": "part/XI",
-        "title": "Public acts, records and judicial proceedings. Disputes relating to Waters",
+        "title": "Public acts, records and judicial proceedings.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
         "id": "art/262",
         "part": "part/XI",
-        "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys. Co-ord",
+        "title": "Adjudication of disputes relating to waters of inter-State rivers or river valleys.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5166,7 +5252,7 @@
       {
         "id": "art/281",
         "part": "part/XII",
-        "title": "Recommendations of the Finance Commission. Miscellaneous Financial Provisions",
+        "title": "Recommendations of the Finance Commission.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5232,7 +5318,7 @@
       {
         "id": "art/293",
         "part": "part/XII",
-        "title": "Borrowing by States. CHAPTER III.⎯ PROPERTY, CONTRACTS, RIGHTS, LIABILITIES, OBLIGATIONS A",
+        "title": "Borrowing by States.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5274,7 +5360,7 @@
       {
         "id": "art/300",
         "part": "part/XII",
-        "title": "Suits and proceedings. CHAPTER IV.⎯ RIGHT TO PROPERTY",
+        "title": "Suits and proceedings.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5292,7 +5378,7 @@
       {
         "id": "art/307",
         "part": "part/XIII",
-        "title": "Appointment of authority for carrying out the  purposes of articles 301 to 304.",
+        "title": "Appointment of authority for carrying out the purposes of articles 301 to 304.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5394,7 +5480,7 @@
       {
         "id": "art/334A",
         "part": "part/XVI",
-        "title": "Reservation of seats and special representation to cease after certain period. Reservation",
+        "title": "Reservation of seats for women take effect.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5448,7 +5534,7 @@
       {
         "id": "art/349",
         "part": "part/XVII",
-        "title": "Special procedure for enactment of certain laws relating to language. CHAPTER IV.⎯SPECIAL ",
+        "title": "Special procedure for enactment of certain laws relating to language.",
         "classification": "standalone_substantive_or_institutional"
       },
       {
@@ -5675,40 +5761,40 @@
       {
         "actor": "president",
         "mandatoryDuty": 72,
-        "discretionaryPower": 39,
+        "discretionaryPower": 38,
         "prohibition": 36,
         "fundamentalRight": 0,
-        "immunity": 2,
+        "immunity": 1,
         "definition": 3,
         "other": 32,
-        "total": 184
+        "total": 182
       },
       {
         "actor": "otherActor",
         "mandatoryDuty": 45,
         "discretionaryPower": 8,
-        "prohibition": 24,
+        "prohibition": 23,
         "fundamentalRight": 2,
         "immunity": 1,
-        "definition": 591,
+        "definition": 585,
         "other": 22,
-        "total": 693
+        "total": 686
       },
       {
         "actor": "state",
-        "mandatoryDuty": 40,
-        "discretionaryPower": 9,
+        "mandatoryDuty": 41,
+        "discretionaryPower": 10,
         "prohibition": 8,
         "fundamentalRight": 2,
         "immunity": 0,
-        "definition": 11,
-        "other": 14,
-        "total": 84
+        "definition": 13,
+        "other": 16,
+        "total": 90
       },
       {
         "actor": "parliament",
-        "mandatoryDuty": 38,
-        "discretionaryPower": 38,
+        "mandatoryDuty": 37,
+        "discretionaryPower": 39,
         "prohibition": 29,
         "fundamentalRight": 0,
         "immunity": 3,
@@ -5718,25 +5804,25 @@
       },
       {
         "actor": "supremeCourt",
-        "mandatoryDuty": 30,
-        "discretionaryPower": 22,
-        "prohibition": 13,
+        "mandatoryDuty": 29,
+        "discretionaryPower": 21,
+        "prohibition": 12,
         "fundamentalRight": 1,
         "immunity": 1,
         "definition": 2,
-        "other": 21,
-        "total": 90
+        "other": 22,
+        "total": 88
       },
       {
         "actor": "governor",
-        "mandatoryDuty": 28,
-        "discretionaryPower": 11,
+        "mandatoryDuty": 29,
+        "discretionaryPower": 12,
         "prohibition": 16,
         "fundamentalRight": 0,
         "immunity": 1,
         "definition": 3,
         "other": 5,
-        "total": 64
+        "total": 66
       },
       {
         "actor": "highCourt",
@@ -5746,8 +5832,8 @@
         "fundamentalRight": 0,
         "immunity": 0,
         "definition": 1,
-        "other": 6,
-        "total": 50
+        "other": 7,
+        "total": 51
       },
       {
         "actor": "speaker",
@@ -5763,13 +5849,13 @@
       {
         "actor": "unionOfIndia",
         "mandatoryDuty": 14,
-        "discretionaryPower": 5,
+        "discretionaryPower": 6,
         "prohibition": 1,
         "fundamentalRight": 0,
         "immunity": 1,
         "definition": 10,
-        "other": 4,
-        "total": 35
+        "other": 5,
+        "total": 37
       },
       {
         "actor": "legislativeAssembly",
@@ -5779,19 +5865,19 @@
         "fundamentalRight": 0,
         "immunity": 1,
         "definition": 0,
-        "other": 12,
-        "total": 32
+        "other": 13,
+        "total": 33
       },
       {
         "actor": "stateLegislature",
-        "mandatoryDuty": 10,
+        "mandatoryDuty": 11,
         "discretionaryPower": 29,
         "prohibition": 13,
         "fundamentalRight": 0,
         "immunity": 1,
         "definition": 0,
         "other": 10,
-        "total": 63
+        "total": 64
       },
       {
         "actor": "gstCouncil",
@@ -5812,8 +5898,8 @@
         "fundamentalRight": 0,
         "immunity": 0,
         "definition": 0,
-        "other": 13,
-        "total": 31
+        "other": 14,
+        "total": 32
       },
       {
         "actor": "electionCommission",
@@ -5955,8 +6041,8 @@
         "fundamentalRight": 2,
         "immunity": 0,
         "definition": 5,
-        "other": 2,
-        "total": 20
+        "other": 3,
+        "total": 21
       },
       {
         "actor": "tribunal",
@@ -5966,8 +6052,8 @@
         "fundamentalRight": 0,
         "immunity": 0,
         "definition": 0,
-        "other": 2,
-        "total": 6
+        "other": 1,
+        "total": 5
       },
       {
         "actor": "primeMinister",
@@ -6140,10 +6226,10 @@
     "actor_duty_prohibition_matrix": {
       "otherActor": {
         "duty_or_power": 53,
-        "prohibition": 24
+        "prohibition": 23
       },
       "unionOfIndia": {
-        "duty_or_power": 19,
+        "duty_or_power": 20,
         "prohibition": 1
       },
       "parliament": {
@@ -6151,7 +6237,7 @@
         "prohibition": 29
       },
       "president": {
-        "duty_or_power": 111,
+        "duty_or_power": 110,
         "prohibition": 36
       },
       "citizen": {
@@ -6159,7 +6245,7 @@
         "prohibition": 8
       },
       "state": {
-        "duty_or_power": 49,
+        "duty_or_power": 51,
         "prohibition": 8
       },
       "person": {
@@ -6171,8 +6257,8 @@
         "prohibition": 6
       },
       "supremeCourt": {
-        "duty_or_power": 52,
-        "prohibition": 13
+        "duty_or_power": 50,
+        "prohibition": 12
       },
       "panchayat": {
         "duty_or_power": 10,
@@ -6191,7 +6277,7 @@
         "prohibition": 4
       },
       "governor": {
-        "duty_or_power": 39,
+        "duty_or_power": 41,
         "prohibition": 16
       },
       "primeMinister": {
@@ -6223,7 +6309,7 @@
         "prohibition": 1
       },
       "stateLegislature": {
-        "duty_or_power": 39,
+        "duty_or_power": 40,
         "prohibition": 13
       },
       "advocateGeneral": {

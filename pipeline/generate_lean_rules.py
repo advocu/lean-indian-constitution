@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Emit all 1,753 TypedRules into sharded Lean 4 modules under IndConst/Rules/
+Emit all 1,761 TypedRules into sharded Lean 4 modules under IndConst/Rules/
 with kernel-checked coverage & non-empty quote theorems in IndConst/Proofs/RulesCoverage.lean.
 """
 
@@ -84,7 +84,7 @@ def main() -> None:
             "  rs.all (fun r => idx.contains r.sourceProvision && r.verbatimQuote != \"\")",
             "",
             "/-- each rule's sourceProvision exists in the index and its verbatimQuote is non-empty; nothing about quote fidelity, actor or modality -/",
-            "theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide",
+            "theorem rules_valid_hold : rulesValid constitutionIndex rules = true := by decide +kernel",
             "",
             f"end {ns}",
             "",

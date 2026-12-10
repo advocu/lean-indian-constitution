@@ -344,12 +344,24 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     masked = text
     _ext_agreement_pat = r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:\d{4}\s+)?(?:agreement|protocol)|:\s*ENCLAVES)\b"
     for m in re.finditer(_ext_agreement_pat, masked, re.IGNORECASE):
-        add_ref("ext/agreement", m.group(0), "externalStatute", None)
+        target_ext = (
+            "ext/india_bangladesh_protocol_2011"
+            if re.search(r"\bprotocol\b", m.group(0), re.IGNORECASE)
+            else "ext/india_bangladesh_agreement_1974"
+        )
+        add_ref(target_ext, m.group(0), "externalStatute", None)
     masked = re.sub(_ext_agreement_pat, "EXT_AGREEMENT_ART", masked, flags=re.IGNORECASE)
     if is_reproduced_act:
+        m_proto_sec = re.search(r"EXTRACTS\s+FROM\s+THE\s+PROTOCOL\b", masked, re.IGNORECASE)
+        proto_start = m_proto_sec.start() if m_proto_sec else len(masked)
         _ext_agreement_hdr_pat = r"\bArticle\s+\d+(?:\s*\([^)]+\))?:\s*(?:\([IVX]+\)|[A-Z][a-z]+)"
         for m in re.finditer(_ext_agreement_hdr_pat, masked):
-            add_ref("ext/agreement", m.group(0), "externalStatute", None)
+            target_ext = (
+                "ext/india_bangladesh_protocol_2011"
+                if m.start() >= proto_start
+                else "ext/india_bangladesh_agreement_1974"
+            )
+            add_ref(target_ext, m.group(0), "externalStatute", None)
         masked = re.sub(_ext_agreement_hdr_pat, "EXT_AGREEMENT_ART", masked)
     masked = re.sub(r"\b(?:sub-)?sections?\s+[\d\(\)a-zA-Z,\s]+of\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}", "EXT_STATUTE_SEC", masked)
     _sch_ref_pat = (

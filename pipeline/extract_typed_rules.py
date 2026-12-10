@@ -202,13 +202,14 @@ def make_rule(
     part_id: str | None,
     *,
     notes: str | None = None,
+    max_quote_len: int | None = 320,
 ) -> dict:
     clean_text = re.sub(r"\s+", " ", text).strip()
-    if len(clean_text) <= 320:
+    if max_quote_len is None or len(clean_text) <= max_quote_len:
         quote = clean_text
     else:
-        cut = clean_text.rfind(" ", 0, 321)
-        quote = (clean_text[:cut] if cut > 0 else clean_text[:320]).rstrip()
+        cut = clean_text.rfind(" ", 0, max_quote_len + 1)
+        quote = (clean_text[:cut] if cut > 0 else clean_text[:max_quote_len]).rstrip()
     def_term, def_scope = extract_definition_info(clean_text)
     rule = {
         "rule_id": rule_id,
@@ -260,9 +261,15 @@ def main() -> None:
         "art/77/cl/4", "art/286/cl/3", "art/360/cl/5", "art/367/cl/4",
         "art/368/cl/4", "art/368/cl/5",
         "art/370/cl/1", "art/370/cl/2", "art/370/cl/3",
+        "art/371D/cl/5",
     }
     inactive_statuses = ("omitted", "repealed", "ceasedToOperate", "judiciallyStruckDown")
     preserved_article_level = {"371"}
+    deferred_art_clauses: list[tuple[str, str, str]] = []
+    deferred_366_cls = {
+        "art/366/cl/26", "art/366/cl/26A", "art/366/cl/26B", "art/366/cl/26C",
+        "art/366/cl/27", "art/366/cl/28", "art/366/cl/29", "art/366/cl/29A", "art/366/cl/30",
+    }
     for a in ast["articles"]:
         if a["status"] in inactive_statuses:
             if a["id"] in id_slot_articles:
@@ -271,6 +278,10 @@ def main() -> None:
         cls = [] if a["article"] in preserved_article_level else a["subdivisions"]["clauses"]
         kept_cls: list[dict] = []
         for cl in cls:
+            if cl["id"] in deferred_366_cls:
+                if cl.get("status") not in inactive_statuses and not is_star_only_clause(cl["text"]):
+                    deferred_art_clauses.append((cl["id"], cl["text"], a["part"]))
+                continue
             if (cl.get("status") in inactive_statuses or is_star_only_clause(cl["text"])) and cl["id"] not in id_slot_clauses:
                 continue
             kept_cls.append(dict(cl))
@@ -317,7 +328,15 @@ def main() -> None:
 
     # Every Appendix
     for ap in ast["appendices"]:
-        rules.append(make_rule(next_id(), ap["id"], ap["operative_text"], None))
+        rules.append(
+            make_rule(
+                next_id(),
+                ap["id"],
+                ap["operative_text"],
+                None,
+                max_quote_len=None if ap["id"] == "app/III" else 320,
+            )
+        )
 
     # Live Art. 370 text from C.O. 273 (2019) declaration in art/370 footnote "**",
     # appended at the end so no existing rule IDs are shifted.
@@ -343,6 +362,9 @@ def main() -> None:
         u = deferred_units.get(uid)
         if u is not None:
             rules.append(make_rule(next_id(), u["id"], u["text"], None))
+
+    for cid, ctext, cpart in deferred_art_clauses:
+        rules.append(make_rule(next_id(), cid, ctext, cpart))
 
     by_mod: dict[str, int] = {}
     by_actor: dict[str, int] = {}

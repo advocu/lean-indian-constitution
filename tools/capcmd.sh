@@ -7,7 +7,7 @@ export WATCHDOG_CAPPED=1
 export WATCHDOG_PID=$$
 cd "$ROOT_DIR"
 START=$(date +%s)
-( exec nice -n 10 setsid "$@" ) > "$LOG" 2>&1 &
+( LEAN_NUM_THREADS=${LEAN_NUM_THREADS:-1} exec nice -n 10 setsid "$@" ) > "$LOG" 2>&1 &
 PID=$!
 PEAK=0
 while kill -0 $PID 2>/dev/null; do

@@ -1,31 +1,31 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1753,
+    "total_typed_rules": 1761,
     "by_modality": {
-      "definition": 660,
-      "mandatoryDuty": 436,
+      "definition": 667,
+      "mandatoryDuty": 437,
       "discretionaryPower": 224,
       "prohibition": 203,
-      "procedure": 90,
+      "procedure": 91,
       "exception": 55,
       "fundamentalRight": 9,
       "qualification": 8,
       "immunity": 12,
       "disqualification": 8,
-      "transitional": 48
+      "transitional": 47
     },
     "by_actor": {
       "citizen": 24,
-      "otherActor": 678,
+      "otherActor": 686,
       "unionOfIndia": 37,
       "parliament": 156,
       "president": 182,
       "state": 90,
-      "person": 20,
+      "person": 21,
       "cooperativeSociety": 10,
       "highCourt": 51,
-      "tribunal": 6,
+      "tribunal": 5,
       "supremeCourt": 88,
       "panchayat": 14,
       "vicePresident": 18,
@@ -16115,8 +16115,8 @@
     {
       "rule_id": "R-1009",
       "source_provision": "art/366/cl/25",
-      "actor": "state",
-      "modality": "discretionaryPower",
+      "actor": "otherActor",
+      "modality": "definition",
       "action_summary": "(25) “Scheduled Tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed",
       "condition": null,
       "temporal_bound": null,
@@ -16124,7 +16124,7 @@
       "override_edges": [],
       "definition_term": "Scheduled Tribes",
       "definition_scope": "clause",
-      "verbatim_quote": "(25) “Scheduled Tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed under article 342 to be Scheduled Tribes for the purposes of this Constitution; (26) “securities” includes stock; * * * (26A) “Services” means anything other than goods; (26B)"
+      "verbatim_quote": "(25) “Scheduled Tribes” means such tribes or tribal communities or parts of or groups within such tribes or tribal communities as are deemed under article 342 to be Scheduled Tribes for the purposes of this Constitution;"
     },
     {
       "rule_id": "R-1010",
@@ -16492,26 +16492,6 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "(4) An order made under clause (3) may— (a) authorise the Administrative Tribunal to receive representations for the redress of grievances relating to any matter within its jurisdiction as the President may specify in the order and to make such orders thereon as the Administrative Tribunal deems fit; (b) contain such"
-    },
-    {
-      "rule_id": "R-1034",
-      "source_provision": "art/371D/cl/5",
-      "actor": "tribunal",
-      "modality": "transitional",
-      "action_summary": "(5) The Order of the Administrative Tribunal finally disposing of any case shall become effective upon its confirmation by the State Governm",
-      "condition": "Provided that the State Government may, by special order made in writing and for reasons to be specified therein, modify or annul any",
-      "temporal_bound": null,
-      "numeric_parameters": [
-        {
-          "param_kind": "duration",
-          "value": 3,
-          "unit": "month"
-        }
-      ],
-      "override_edges": [],
-      "definition_term": null,
-      "definition_scope": null,
-      "verbatim_quote": "(5) The Order of the Administrative Tribunal finally disposing of any case shall become effective upon its confirmation by the State Government or on the expiry of three months from the date on which the order is made, whichever is earlier: Provided that the State Government may, by special order made in writing and"
     },
     {
       "rule_id": "R-1035",
@@ -27168,7 +27148,7 @@
       "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "APPENDIX III DECLARATION UNDER ARTICLE 370(3) OF THE CONSTITUTION C.O. 273 In exercise of the powers conferred by clause (3) of article 370 read with clause (1) of article 370 of the Constitution of India, the President, on the recommendation of Parliament, is pleased to declare that, as from the 6th August, 2019, all"
+      "verbatim_quote": "APPENDIX III DECLARATION UNDER ARTICLE 370(3) OF THE CONSTITUTION C.O. 273 In exercise of the powers conferred by clause (3) of article 370 read with clause (1) of article 370 of the Constitution of India, the President, on the recommendation of Parliament, is pleased to declare that, as from the 6th August, 2019, all clauses of the said article 370 shall cease to be operative except the following which shall read as under, namely:— “370. All provisions of this Constitution, as amended from time to time, without any modifications or exceptions, shall apply to the State of Jammu and Kashmir notwithstanding anything contrary contained in article 152 or article 308 or any other article of this Constitution or any other provision of the Constitution of Jammu and Kashmir or any law, document, judgement, ordinance, order, by-law, rule, regulation, notification, custom or usage having the force of law in the territory of India, or any other instrument, treaty or agreement as envisaged under article 363 or otherwise.”."
     },
     {
       "rule_id": "R-1766",
@@ -27253,6 +27233,132 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "12. [Application of Acts of Parliament and of the Legislature of the State of Assam to autonomous districts and autonomous regions in the State of Assam].— (1) Notwithstanding anything in this Constitution,— (a) no Act of the [Legislature of the State of Assam] in respect of any of the matters specified in paragraph 3"
+    },
+    {
+      "rule_id": "R-1771",
+      "source_provision": "art/366/cl/26",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(26) “securities” includes stock; * * *",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "securities",
+      "definition_scope": "clause",
+      "verbatim_quote": "(26) “securities” includes stock; * * *"
+    },
+    {
+      "rule_id": "R-1772",
+      "source_provision": "art/366/cl/26A",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(26A) “Services” means anything other than goods;",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "Services",
+      "definition_scope": "clause",
+      "verbatim_quote": "(26A) “Services” means anything other than goods;"
+    },
+    {
+      "rule_id": "R-1773",
+      "source_provision": "art/366/cl/26B",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(26B) “State” with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature;",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "(26B) “State” with reference to articles 246A, 268, 269, 269A and article 279A includes a Union territory with Legislature;"
+    },
+    {
+      "rule_id": "R-1774",
+      "source_provision": "art/366/cl/26C",
+      "actor": "state",
+      "modality": "discretionaryPower",
+      "action_summary": "(26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the ",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "(26C) \"socially and educationally backward classes\" means such backward classes as are so deemed under article 342A for the purposes of the Central Government or the State or Union territory, as the case may be;"
+    },
+    {
+      "rule_id": "R-1775",
+      "source_provision": "art/366/cl/27",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(27) “sub-clause” means a sub-clause of the clause in which the expression occurs;",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "sub-clause",
+      "definition_scope": "clause",
+      "verbatim_quote": "(27) “sub-clause” means a sub-clause of the clause in which the expression occurs;"
+    },
+    {
+      "rule_id": "R-1776",
+      "source_provision": "art/366/cl/28",
+      "actor": "otherActor",
+      "modality": "mandatoryDuty",
+      "action_summary": "(28) “taxation” includes the imposition of any tax or impost, whether general or local or special, and “tax” shall be construed accordingly;",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "taxation",
+      "definition_scope": "clause",
+      "verbatim_quote": "(28) “taxation” includes the imposition of any tax or impost, whether general or local or special, and “tax” shall be construed accordingly;"
+    },
+    {
+      "rule_id": "R-1777",
+      "source_provision": "art/366/cl/29",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(29) “tax on income” includes a tax in the nature of an excess profits tax;",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "tax on income",
+      "definition_scope": "clause",
+      "verbatim_quote": "(29) “tax on income” includes a tax in the nature of an excess profits tax;"
+    },
+    {
+      "rule_id": "R-1778",
+      "source_provision": "art/366/cl/29A",
+      "actor": "person",
+      "modality": "procedure",
+      "action_summary": "(29A) “tax on the sale or purchase of goods” includes— (a) a tax on the transfer, otherwise than in pursuance of a contract, of property in ",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "tax on the sale or purchase of goods",
+      "definition_scope": "clause",
+      "verbatim_quote": "(29A) “tax on the sale or purchase of goods” includes— (a) a tax on the transfer, otherwise than in pursuance of a contract, of property in any goods for cash, deferred payment or other valuable consideration; (b) a tax on the transfer of property in goods (whether as goods or in some other form) involved in the"
+    },
+    {
+      "rule_id": "R-1779",
+      "source_provision": "art/366/cl/30",
+      "actor": "otherActor",
+      "modality": "definition",
+      "action_summary": "(30) “Union territory” means any Union territory specified in the First Schedule and includes any other territory comprised within the terri",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [],
+      "definition_term": "Union territory",
+      "definition_scope": "clause",
+      "verbatim_quote": "(30) “Union territory” means any Union territory specified in the First Schedule and includes any other territory comprised within the territory of India but not specified in that Schedule."
     }
   ]
 }

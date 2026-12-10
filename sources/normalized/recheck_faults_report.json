@@ -1,13 +1,13 @@
 {
-  "lean_kernel_faults_count": 15,
-  "cleanroom_recomputed_count": 15,
-  "exact_matches": 15,
+  "lean_kernel_faults_count": 16,
+  "cleanroom_recomputed_count": 16,
+  "exact_matches": 16,
   "agreement_pct": 100.0,
   "counts_by_kind": {
     "inactiveRef": {
-      "lean": 12,
-      "cleanroom": 12,
-      "matched": 12
+      "lean": 13,
+      "cleanroom": 13,
+      "matched": 13
     },
     "levelSlip": {
       "lean": 2,
