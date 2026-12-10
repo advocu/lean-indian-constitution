@@ -30,6 +30,7 @@ PDF normalization levels (first hit wins):
 
 from __future__ import annotations
 
+import difflib
 import hashlib
 import json
 import re
@@ -325,6 +326,37 @@ def build_prov_page_map(
     return prov_pages, prov_note_pages, prov_fn_text
 
 
+def build_prov_text_maps(
+    ast: dict,
+) -> tuple[dict[str, str], dict[str, str], dict[str, str]]:
+    """Build ProvisionId -> (operative text, node footnotes, parent ProvisionId) maps."""
+    prov_text_map: dict[str, str] = {}
+    prov_footnote_map: dict[str, str] = {}
+    prov_parent_map: dict[str, str] = {}
+
+    def register_node(node_id: str, text: str, node: dict, parent_id: str = "") -> None:
+        prov_text_map[node_id] = norm_ws(text)
+        prov_footnote_map[node_id] = _collect_node_footnotes(node)
+        if parent_id:
+            prov_parent_map[node_id] = parent_id
+
+    register_node("preamble", ast["preamble"]["operative_text"], ast["preamble"])
+    for a in ast["articles"]:
+        register_node(a["id"], a["operative_text"], a)
+        for cl in a["subdivisions"]["clauses"]:
+            register_node(cl["id"], cl["text"], cl, a["id"])
+            for scl in cl["sub_clauses"]:
+                register_node(scl["id"], scl["text"], scl, cl["id"])
+    for s in ast["schedules"]:
+        register_node(s["id"], s["operative_text"], s)
+        for u in s["units"]:
+            register_node(u["id"], u["text"], u, s["id"])
+    for ap in ast["appendices"]:
+        register_node(ap["id"], ap["operative_text"], ap)
+
+    return prov_text_map, prov_footnote_map, prov_parent_map
+
+
 def _longest_prefix_in(s: str, corpus: str) -> int:
     lo, hi = 0, len(s)
     while lo < hi:
@@ -412,6 +444,82 @@ def _build_l5_corpus(pages_data: dict[int, dict], pgs: list[int]) -> tuple[str, 
     return "".join(parts), mask
 
 
+def _locate_window_bounds(
+    node_norm: str,
+    corpus_norm: str,
+    parent_norm: str = "",
+) -> tuple[int, int] | None:
+    """Locate [start, end) of node_norm inside corpus_norm, optionally anchored after parent_norm."""
+    if not node_norm or not corpus_norm:
+        return None
+
+    min_start = 0
+    if parent_norm and parent_norm != node_norm:
+        for plen in (60, 40, 25):
+            if len(parent_norm) >= plen:
+                p_idx = corpus_norm.find(parent_norm[:plen])
+                if p_idx >= 0:
+                    min_start = p_idx
+                    break
+        else:
+            p_idx = corpus_norm.find(parent_norm)
+            if p_idx >= 0:
+                min_start = p_idx
+
+    if len(node_norm) <= 120:
+        idx = corpus_norm.find(node_norm, min_start)
+        if idx >= 0:
+            return idx, idx + len(node_norm)
+        if min_start > 0:
+            idx = corpus_norm.find(node_norm)
+            if idx >= 0:
+                return idx, idx + len(node_norm)
+
+    for anchor_len in (60, 40):
+        if len(node_norm) < anchor_len:
+            continue
+        head = node_norm[:anchor_len]
+        tail = node_norm[-anchor_len:]
+        start = corpus_norm.find(head, min_start)
+        if start < 0 and min_start > 0:
+            start = corpus_norm.find(head)
+        if start < 0:
+            continue
+        search_from = start + max(0, len(head) - anchor_len)
+        best_end: int | None = None
+        best_diff: int | None = None
+        pos = search_from
+        max_span = max(len(node_norm) * 3, len(node_norm) + 2000)
+        while True:
+            end_idx = corpus_norm.find(tail, pos)
+            if end_idx < 0:
+                break
+            span = end_idx + len(tail) - start
+            if span > max_span and best_end is not None:
+                break
+            diff = abs(span - len(node_norm))
+            if best_diff is None or diff < best_diff:
+                best_diff = diff
+                best_end = end_idx + len(tail)
+            pos = end_idx + 1
+        if best_end is not None:
+            return start, best_end
+
+    return None
+
+
+def _unmask_node_text(node_sq: str, l5_win: str, l5_mask_win: bytearray) -> bytearray:
+    """Clear PDF-only mask bits on characters aligned to the node's own text."""
+    if not node_sq or not l5_win:
+        return l5_mask_win
+    out = bytearray(l5_mask_win)
+    sm = difflib.SequenceMatcher(None, node_sq, l5_win, autojunk=False)
+    for _, j, n in sm.get_matching_blocks():
+        if n >= 6:
+            out[j : j + n] = b"\x00" * n
+    return out
+
+
 def _match_l0_to_l3(q: str, raw: str) -> str | None:
     """Return the first matching level in L0..L3 on raw PDF text, or None."""
     if q in norm_ws(raw):
@@ -428,6 +536,43 @@ def _match_l0_to_l3(q: str, raw: str) -> str | None:
     return None
 
 
+def _match_page_span(
+    q: str,
+    sq: str,
+    is_short: bool,
+    is_note_quote: bool,
+    pgs: list[int],
+    pdf_pages: dict[int, dict],
+) -> str:
+    """Match quote against the full page span (unscoped fallback)."""
+    raw = "\n".join(pdf_pages[p]["raw_text"] for p in pgs)
+    lv = _match_l0_to_l3(q, raw)
+    if is_short:
+        return "short_whole_unit" if lv is not None else "unverifiable_short"
+    if lv is not None:
+        return lv
+
+    body = "\n".join(pdf_pages[p]["body_nofn"] for p in pgs)
+    if sq in squash_alnum(strip_markup(norm_ws(body))):
+        return "L4"
+
+    if is_note_quote:
+        all_s = "\n".join(pdf_pages[p]["all_sorted"] for p in pgs)
+        if sq in squash_alnum(strip_markup(norm_ws(all_s))):
+            return "L4"
+
+    if any(284 <= p <= 293 for p in pgs):
+        sch1_text = "\n".join(pdf_pages[p]["sch1_rows"] for p in pgs if pdf_pages[p]["sch1_rows"])
+        if sq in squash_alnum(strip_markup(norm_ws(sch1_text))):
+            return "L4"
+
+    l5_corpus, l5_mask = _build_l5_corpus(pdf_pages, pgs)
+    if _gap_tolerant_match(sq, l5_corpus, max_gap=400, pdf_only_mask=l5_mask):
+        return "L5"
+
+    return "not_found"
+
+
 def match_quote(
     quote: str,
     source_provision: str,
@@ -437,8 +582,10 @@ def match_quote(
     prov_fn_text: dict[str, str] | None = None,
     prov_text_map: dict[str, str] | None = None,
     quote_unverifiable: bool = False,
+    prov_parent_map: dict[str, str] | None = None,
+    scope_fallback_out: list[bool] | None = None,
 ) -> str:
-    """Classify a quote against the PDF within its source node's page span."""
+    """Classify a quote against the PDF, scoped to its source node's own text window."""
     if quote_unverifiable:
         return "flagged_unverifiable"
 
@@ -463,36 +610,113 @@ def match_quote(
             if np not in pgs:
                 pgs.append(np)
 
-    raw = "\n".join(pdf_pages[p]["raw_text"] for p in pgs)
-    lv = _match_l0_to_l3(q, raw)
-    if is_short:
-        return "short_whole_unit" if lv is not None else "unverifiable_short"
-    if lv is not None:
-        return lv
-
     sq = squash_alnum(q)
-    if not sq:
+    if not sq and not is_short:
         return "unverifiable_short"
 
-    body = "\n".join(pdf_pages[p]["body_nofn"] for p in pgs)
-    if sq in squash_alnum(strip_markup(norm_ws(body))):
-        return "L4"
+    node_text = prov_text_map.get(source_provision, "") if prov_text_map else ""
+    if not node_text:
+        if scope_fallback_out is not None:
+            scope_fallback_out.append(True)
+        return _match_page_span(q, sq, is_short, is_note_quote, pgs, pdf_pages)
 
-    if is_note_quote:
-        all_s = "\n".join(pdf_pages[p]["all_sorted"] for p in pgs)
-        if sq in squash_alnum(strip_markup(norm_ws(all_s))):
-            return "L4"
+    parent_id = prov_parent_map.get(source_provision, "") if prov_parent_map else ""
+    parent_text = prov_text_map.get(parent_id, "") if (prov_text_map and parent_id) else ""
+    fn_text = prov_fn_text.get(source_provision, "") if (is_note_quote and prov_fn_text) else ""
 
-    if any(284 <= p <= 293 for p in pgs):
-        sch1_text = "\n".join(pdf_pages[p]["sch1_rows"] for p in pgs if pdf_pages[p]["sch1_rows"])
-        if sq in squash_alnum(strip_markup(norm_ws(sch1_text))):
-            return "L4"
+    raw = "\n".join(pdf_pages[p]["raw_text"] for p in pgs)
+    any_window_located = False
 
-    l5_corpus, l5_mask = _build_l5_corpus(pdf_pages, pgs)
-    if _gap_tolerant_match(sq, l5_corpus, max_gap=400, pdf_only_mask=l5_mask):
-        return "L5"
+    def _check_window(level: str, q_n: str, c_n: str, n_n: str, p_n: str, f_n: str) -> str | None:
+        nonlocal any_window_located
+        bounds = _locate_window_bounds(n_n, c_n, p_n)
+        fn_bounds = _locate_window_bounds(f_n, c_n) if f_n else None
+        if bounds is None and fn_bounds is None:
+            return None
+        any_window_located = True
+        if bounds is not None and q_n in c_n[bounds[0] : bounds[1]]:
+            return level
+        if fn_bounds is not None and q_n in c_n[fn_bounds[0] : fn_bounds[1]]:
+            return level
+        return None
 
-    return "not_found"
+    # L0
+    res = _check_window("L0", q, norm_ws(raw), norm_ws(node_text), norm_ws(parent_text), norm_ws(fn_text))
+    if res is not None:
+        return "short_whole_unit" if is_short else res
+
+    # L1
+    res = _check_window("L1", fold_unicode(q), fold_unicode(raw), fold_unicode(node_text), fold_unicode(parent_text), fold_unicode(fn_text))
+    if res is not None:
+        return "short_whole_unit" if is_short else res
+
+    if sq:
+        node_sq = squash_alnum(node_text)
+        parent_sq = squash_alnum(parent_text)
+        fn_sq = squash_alnum(fn_text)
+
+        # L2
+        res = _check_window("L2", sq, squash_alnum(raw), node_sq, parent_sq, fn_sq)
+        if res is not None:
+            return "short_whole_unit" if is_short else res
+
+        # L3
+        res = _check_window("L3", sq, squash_alnum(strip_markup(norm_ws(raw))), node_sq, parent_sq, fn_sq)
+        if res is not None:
+            return "short_whole_unit" if is_short else res
+
+        if is_short:
+            if any_window_located:
+                return "unverifiable_short"
+            if scope_fallback_out is not None:
+                scope_fallback_out.append(True)
+            return _match_page_span(q, sq, is_short, is_note_quote, pgs, pdf_pages)
+
+        # L4
+        body = "\n".join(pdf_pages[p]["body_nofn"] for p in pgs)
+        res = _check_window("L4", sq, squash_alnum(strip_markup(norm_ws(body))), node_sq, parent_sq, fn_sq)
+        if res is not None:
+            return res
+
+        if is_note_quote:
+            all_s = "\n".join(pdf_pages[p]["all_sorted"] for p in pgs)
+            res = _check_window("L4", sq, squash_alnum(strip_markup(norm_ws(all_s))), node_sq, parent_sq, fn_sq)
+            if res is not None:
+                return res
+
+        if any(284 <= p <= 293 for p in pgs):
+            sch1_text = "\n".join(pdf_pages[p]["sch1_rows"] for p in pgs if pdf_pages[p]["sch1_rows"])
+            res = _check_window("L4", sq, squash_alnum(strip_markup(norm_ws(sch1_text))), node_sq, parent_sq, fn_sq)
+            if res is not None:
+                return res
+
+        # L5 (scoped to node window, with node's own text unmasked)
+        l5_corpus, l5_mask = _build_l5_corpus(pdf_pages, pgs)
+        bounds = _locate_window_bounds(node_sq, l5_corpus, parent_sq)
+        if bounds is not None:
+            any_window_located = True
+            l5_win = l5_corpus[bounds[0] : bounds[1]]
+            l5_mask_win = _unmask_node_text(node_sq, l5_win, l5_mask[bounds[0] : bounds[1]])
+            all_fn_sq = squash_alnum(prov_fn_text.get(source_provision, "")) if prov_fn_text else ""
+            if all_fn_sq:
+                l5_mask_win = _unmask_node_text(all_fn_sq, l5_win, l5_mask_win)
+            if _gap_tolerant_match(sq, l5_win, max_gap=400, pdf_only_mask=l5_mask_win):
+                return "L5"
+        if is_note_quote and fn_sq:
+            fn_bounds = _locate_window_bounds(fn_sq, l5_corpus)
+            if fn_bounds is not None:
+                any_window_located = True
+                l5_win = l5_corpus[fn_bounds[0] : fn_bounds[1]]
+                l5_mask_win = _unmask_node_text(fn_sq, l5_win, l5_mask[fn_bounds[0] : fn_bounds[1]])
+                if _gap_tolerant_match(sq, l5_win, max_gap=400, pdf_only_mask=l5_mask_win):
+                    return "L5"
+
+    if any_window_located:
+        return "unverifiable_short" if is_short else "not_found"
+
+    if scope_fallback_out is not None:
+        scope_fallback_out.append(True)
+    return _match_page_span(q, sq, is_short, is_note_quote, pgs, pdf_pages)
 
 
 def main() -> None:
@@ -516,27 +740,8 @@ def main() -> None:
     rules_data = json.loads((NORM_DIR / "typed_rules.json").read_text())
     rules = rules_data["rules"]
 
-    # Build lookup maps from ProvisionId -> authoritative operative text & node footnotes
-    prov_text_map: dict[str, str] = {}
-    prov_footnote_map: dict[str, str] = {}
-
-    def register_node(node_id: str, text: str, node: dict) -> None:
-        prov_text_map[node_id] = norm_ws(text)
-        prov_footnote_map[node_id] = _collect_node_footnotes(node)
-
-    register_node("preamble", ast["preamble"]["operative_text"], ast["preamble"])
-    for a in ast["articles"]:
-        register_node(a["id"], a["operative_text"], a)
-        for cl in a["subdivisions"]["clauses"]:
-            register_node(cl["id"], cl["text"], cl)
-            for scl in cl["sub_clauses"]:
-                register_node(scl["id"], scl["text"], scl)
-    for s in ast["schedules"]:
-        register_node(s["id"], s["operative_text"], s)
-        for u in s["units"]:
-            register_node(u["id"], u["text"], u)
-    for ap in ast["appendices"]:
-        register_node(ap["id"], ap["operative_text"], ap)
+    # Build lookup maps from ProvisionId -> authoritative operative text, footnotes, parent
+    prov_text_map, prov_footnote_map, prov_parent_map = build_prov_text_maps(ast)
 
     # 1. AST check
     ast_exact_matches = 0
@@ -591,10 +796,12 @@ def main() -> None:
     level_counts["not_found"] = 0
     short_whole_unit: list[dict] = []
     flagged_unverifiable: list[dict] = []
+    scope_fallback_pages: list[dict] = []
     not_found: list[dict] = []
     unverifiable_short: list[dict] = []
 
     for r in rules:
+        fb_flag: list[bool] = []
         lv = match_quote(
             r["verbatim_quote"],
             r["source_provision"],
@@ -604,6 +811,8 @@ def main() -> None:
             prov_fn_text,
             prov_text_map=prov_text_map,
             quote_unverifiable=bool(r.get("quote_unverifiable")),
+            prov_parent_map=prov_parent_map,
+            scope_fallback_out=fb_flag,
         )
         level_counts[lv] = level_counts.get(lv, 0) + 1
         entry = {
@@ -611,6 +820,8 @@ def main() -> None:
             "source_provision": r["source_provision"],
             "quote": norm_ws(r["verbatim_quote"])[:160],
         }
+        if fb_flag:
+            scope_fallback_pages.append({**entry, "level": lv})
         if lv == "short_whole_unit":
             short_whole_unit.append(entry)
         elif lv == "flagged_unverifiable":
@@ -654,12 +865,14 @@ def main() -> None:
             "words_in_order_L1_to_L5": words_in_order_looser,
             "short_whole_unit_count": len(short_whole_unit),
             "flagged_unverifiable_count": len(flagged_unverifiable),
+            "scope_fallback_pages_count": len(scope_fallback_pages),
             "total_matched": total_matched,
             "unverifiable_short_count": len(unverifiable_short),
             "not_found_count": len(not_found),
             "level_counts": level_counts,
             "short_whole_unit": short_whole_unit,
             "flagged_unverifiable": flagged_unverifiable,
+            "scope_fallback_pages": scope_fallback_pages,
             "unverifiable_short": unverifiable_short,
             "not_found": not_found,
         },
@@ -690,10 +903,16 @@ def main() -> None:
     print(f"  L5 (words in order, PDF-only skips):   {level_counts['L5']}")
     print(f"  short_whole_unit:                      {level_counts['short_whole_unit']}")
     print(f"  flagged_unverifiable:                  {level_counts['flagged_unverifiable']}")
+    print(f"  scope_fallback_pages:                  {len(scope_fallback_pages)}")
     print(f"  unverifiable_short:                    {level_counts['unverifiable_short']}")
     print(f"  not_found:                             {level_counts['not_found']}")
     print("=" * 64)
     print(f"Gate passed: {gate_passed}")
+
+    if scope_fallback_pages:
+        print("PDF scope_fallback_pages (disclosed):")
+        for item in scope_fallback_pages:
+            print(f"  {item['rule_id']} ({item['source_provision']}, {item['level']}): {item['quote']}")
 
     if flagged_unverifiable:
         print("PDF flagged_unverifiable (disclosed):")
