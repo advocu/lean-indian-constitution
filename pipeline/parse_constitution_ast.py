@@ -557,6 +557,13 @@ def parse_subdivisions(art_id: str, body_text: str, base_offset: int = 0) -> dic
                 s_end = min(valid_scl[si + 1].start(), next_expl)
             else:
                 s_end = cuts[0][0] if cuts and cuts[0][0] > s_start else len(seg_text)
+            # In art/368/cl/2 (printed p228-229 / phys p259-260), the proviso contains (a)-(e)
+            # followed by the main ratification sentence ("the amendment shall also require...");
+            # keep (e) to its own clause and leave the ratification tail on proviso/1 and cl/2.
+            if parent_id == "art/368/cl/2" and lbl == "e":
+                tail_m = re.search(r",\s+the amendment shall also require\b", seg_text[s_start:s_end])
+                if tail_m:
+                    s_end = s_start + tail_m.start() + 1
             s_raw = seg_text[s_start:s_end]
             s_text = s_raw.strip()
             s_text_offset = seg_offset + s_start + (len(s_raw) - len(s_raw.lstrip()))

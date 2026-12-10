@@ -2,11 +2,11 @@
   "total_nodes": 3084,
   "matched_nodes": 3072,
   "level_counts": {
-    "L0": 2386,
+    "L0": 2387,
     "L1": 0,
     "L2": 87,
     "L3": 292,
-    "L4": 306,
+    "L4": 305,
     "L5": 1,
     "unmatched": 12
   },
@@ -2343,7 +2343,7 @@
     "art/368/cl/2/scl/b": "L0",
     "art/368/cl/2/scl/c": "L0",
     "art/368/cl/2/scl/d": "L0",
-    "art/368/cl/2/scl/e": "L4",
+    "art/368/cl/2/scl/e": "L0",
     "art/368/cl/2/proviso/1": "L4",
     "art/369/scl/a": "L0",
     "art/369/scl/b": "L0",

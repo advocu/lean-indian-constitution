@@ -261,7 +261,7 @@ def _has_unexpected_alpha(gap_str: str, allowed_snippets: tuple[str, ...] = ()) 
     if not re.search(r"[a-zA-Z]", gap_str):
         return False
     for snip in allowed_snippets:
-        if snip and (snip[:30] in gap_str or gap_str.startswith(snip)):
+        if snip and (snip[:30] in gap_str or gap_str.startswith(snip) or snip.endswith(gap_str)):
             return False
     return True
 
