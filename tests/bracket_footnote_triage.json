@@ -1,0 +1,328 @@
+{
+  "summary": {
+    "closed_pdf_bracket_markers": 587,
+    "unclosed_pdf_bracket_markers": 26,
+    "located_nodes": 3031,
+    "total_nodes": 3069,
+    "unlocated_nodes": 38,
+    "unlocated_by_reason": {
+      "text not in PDF body": 3,
+      "too short": 35
+    },
+    "missing_violations": 7,
+    "extra_violations": 2,
+    "real_data_errors": 9,
+    "unexpected_violations": 0
+  },
+  "real_data_errors": [
+    {
+      "kind": "MISSING",
+      "node_id": "art/124B",
+      "page": 89,
+      "marker": "2",
+      "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
+      "pdf_context": "f India. [124A. National Judicial Appointments Commission.—(1) There shall be a "
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/124C",
+      "page": 89,
+      "marker": "2",
+      "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
+      "pdf_context": "f India. [124A. National Judicial Appointments Commission.—(1) There shall be a "
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/231",
+      "page": 138,
+      "marker": "3",
+      "reason": "Multi-article bracket p138 fn3 (Subs. for arts. 230, 231 and 232) only attached to art/230 in AST.",
+      "pdf_context": "at Fund. [230. Extension of jurisdiction of High Courts to Union territories.—(1"
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/239AB",
+      "page": 144,
+      "marker": "1",
+      "reason": "Multi-article bracket p144 fn1 (Arts. 239AA and 239AB ins.) only attached to art/239AA in AST.",
+      "pdf_context": "tution.] [239AA. Special provisions with respect to Delhi.—(1) As from the date "
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/300A",
+      "page": 201,
+      "marker": "3",
+      "reason": "p201 fn3 (Ch. IV / Art. 300A ins.) misattached to art/300/cl/2/scl/b instead of art/300A in AST.",
+      "pdf_context": "eedings. [CHAPTER IV.—RIGHT TO PROPERTY 300A. Persons not to be deprived of prop"
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/350B",
+      "page": 237,
+      "marker": "2",
+      "reason": "Multi-article bracket p237 fn2 (Arts. 350A and 350B ins.) only attached to art/350A in AST.",
+      "pdf_context": "may be. [350A. Facilities for instruction in mother-tongue at primary stage.—It "
+    },
+    {
+      "kind": "MISSING",
+      "node_id": "art/371E",
+      "page": 268,
+      "marker": "3",
+      "reason": "Multi-article bracket p268 fn3 (Art. 371D and Art. 371E ins.) only attached to art/371D in AST.",
+      "pdf_context": "areas.] [371D. Special provisions with respect to [the State of Andhra Pradesh o"
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "art/300/cl/2/scl/b",
+      "page": 201,
+      "marker": "3",
+      "reason": "art/300/cl/2/scl/b swallowed 'CHAPTER IV.—RIGHT TO PROPERTY' and captured p201 fn3 from art/300A.",
+      "pdf_context": "eedings. [CHAPTER IV.—RIGHT TO PROPERTY 300A. Persons not to be deprived of prop"
+    },
+    {
+      "kind": "EXTRA",
+      "node_id": "sch/4/entry/31",
+      "page": 306,
+      "marker": "10",
+      "reason": "sch/4/entry/31 carries p306 fn10 ('Total 10[233]') from the Total row outside entry 31.",
+      "pdf_context": "] Total [233] FIFTH SCHEDULE [Article 244(1)] Provisions as to the Administratio"
+    }
+  ],
+  "unexpected_violations": [],
+  "unlocated": {
+    "counts": {
+      "text not in PDF body": 3,
+      "too short": 35
+    },
+    "nodes": [
+      {
+        "node_id": "art/123/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4)* * * * *"
+      },
+      {
+        "node_id": "art/132/cl/2",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(2)* * * * *"
+      },
+      {
+        "node_id": "art/166/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4)* * * * *"
+      },
+      {
+        "node_id": "art/19/cl/1/scl/f",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(f)* * * * *"
+      },
+      {
+        "node_id": "art/213/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4)* * * *"
+      },
+      {
+        "node_id": "art/214/cl/2",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(2)* * * *"
+      },
+      {
+        "node_id": "art/214/cl/3",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(3)* * * *"
+      },
+      {
+        "node_id": "art/217/cl/2/scl/c",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(c)* * * * *"
+      },
+      {
+        "node_id": "art/227/cl/5",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(5)* * * *"
+      },
+      {
+        "node_id": "art/231/cl/2/scl/a",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(a)* * * * *"
+      },
+      {
+        "node_id": "art/238",
+        "reason_category": "text not in PDF body",
+        "alnum_len": 104,
+        "text_preview": "[238. Provisions in Part B of the First Schedule.—Omitted by the Constitution (S"
+      },
+      {
+        "node_id": "art/239B/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4)* * * *"
+      },
+      {
+        "node_id": "art/240/cl/1/scl/d",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(d) *** ;"
+      },
+      {
+        "node_id": "art/240/cl/1/scl/f",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(f) * * *"
+      },
+      {
+        "node_id": "art/240/cl/1/scl/g",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(g) * * *"
+      },
+      {
+        "node_id": "art/286/cl/3",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(3) * * * *"
+      },
+      {
+        "node_id": "art/360/cl/5",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(5) * * * * *"
+      },
+      {
+        "node_id": "art/366/cl/21",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "(21)* * * *"
+      },
+      {
+        "node_id": "art/366/cl/4A",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "(4A)* * * *"
+      },
+      {
+        "node_id": "art/367/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4) * * * *"
+      },
+      {
+        "node_id": "art/371/cl/1",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(1)* * * * *"
+      },
+      {
+        "node_id": "art/77/cl/4",
+        "reason_category": "too short",
+        "alnum_len": 1,
+        "text_preview": "(4) * * * *"
+      },
+      {
+        "node_id": "sch/10/para/3",
+        "reason_category": "text not in PDF body",
+        "alnum_len": 112,
+        "text_preview": "[3. Disqualification on ground of defection not to apply in case of split.]—Omit"
+      },
+      {
+        "node_id": "sch/2/part/B",
+        "reason_category": "text not in PDF body",
+        "alnum_len": 61,
+        "text_preview": "PART B.—[Omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sc"
+      },
+      {
+        "node_id": "sch/6/para/18",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[18.* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/I/entry/33",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[33* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/I/entry/92",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[92. * * * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/I/entry/92C",
+        "reason_category": "too short",
+        "alnum_len": 3,
+        "text_preview": "[92C. * * * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/11",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[11* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/19",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[19* * * * *"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/20",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "20* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/29",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[29* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/36",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[36* * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/52",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[52. * * * * * *]"
+      },
+      {
+        "node_id": "sch/7/list/II/entry/55",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[55. * * * * * *]"
+      },
+      {
+        "node_id": "sch/9/entry/130",
+        "reason_category": "too short",
+        "alnum_len": 3,
+        "text_preview": "130* * * * *"
+      },
+      {
+        "node_id": "sch/9/entry/87",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[87* * * * *]"
+      },
+      {
+        "node_id": "sch/9/entry/92",
+        "reason_category": "too short",
+        "alnum_len": 2,
+        "text_preview": "[92* * * * *]"
+      }
+    ]
+  }
+}
