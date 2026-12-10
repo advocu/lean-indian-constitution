@@ -256,12 +256,27 @@ def match_node_text(
     return None, None, ""
 
 
-def _has_unexpected_alpha(gap_str: str, allowed_snippets: tuple[str, ...] = ()) -> bool:
+# Art. 368(2) proviso ratification tail (printed pp. 228-229 / physical pp. 259-260)
+# shared after sub-clause (e) when checking end-of-parent gap on art/368/cl/2/scl/e.
+_ART368_CL2_RATIFICATION_TAIL = (
+    "theamendmentshallalsorequiretoberatifiedbythelegislaturesofnotlessthanonehalfofthestates"
+    "byresolutionstothateffectpassedbythoselegislaturesbeforethebillmakingprovisionforsuch"
+    "amendmentispresentedtothepresidentforassent"
+)
+
+
+def _has_unexpected_alpha(
+    gap_str: str,
+    allowed_snippets: tuple[str, ...] = (),
+    exact_allowed: tuple[str, ...] = (),
+) -> bool:
     """Return True if gap_str contains alphabetic text not explained by allowed_snippets."""
     if not re.search(r"[a-zA-Z]", gap_str):
         return False
+    if gap_str in exact_allowed:
+        return False
     for snip in allowed_snippets:
-        if snip and (snip[:30] in gap_str or gap_str.startswith(snip) or snip.endswith(gap_str)):
+        if snip and (snip[:30] in gap_str or gap_str.startswith(snip)):
             return False
     return True
 
@@ -566,7 +581,14 @@ def audit_ast(
                                 })
                         elif idx == len(pairs) - 1:
                             if p_end is not None:
-                                if _has_unexpected_alpha(body_sq[e_idx:p_end], interps):
+                                exact_tail = (
+                                    (_ART368_CL2_RATIFICATION_TAIL,)
+                                    if nid == "art/368/cl/2/scl/e"
+                                    else ()
+                                )
+                                if _has_unexpected_alpha(
+                                    body_sq[e_idx:p_end], interps, exact_allowed=exact_tail
+                                ):
                                     truncation_failures.append({
                                         "node_id": nid,
                                         "group": gname,

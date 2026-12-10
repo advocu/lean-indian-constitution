@@ -115,6 +115,25 @@ def run_controls() -> dict[str, int]:
         if _flag_check(rep):
             start2_flagged += 1
 
+    # Targeted end-cut controls on art/368/cl/2 and art/368/cl/2/scl/e (SW-034)
+    art368_idx, art368 = next(
+        (i, a) for i, a in enumerate(ast["articles"]) if a["id"] == "art/368"
+    )
+    art368_flagged = 0
+    art368_total = 2
+
+    mut_cl2 = copy.deepcopy(art368)
+    cl2_words = norm_ws(mut_cl2["subdivisions"]["clauses"][1]["text"]).split()
+    mut_cl2["subdivisions"]["clauses"][1]["text"] = " ".join(cl2_words[:-2])
+    if _flag_check(audit_ast(_make_article_slice(ast, art368_idx, mut_cl2), pages_clean, pdf_pages)):
+        art368_flagged += 1
+
+    mut_scle = copy.deepcopy(art368)
+    scle_words = norm_ws(mut_scle["subdivisions"]["clauses"][1]["sub_clauses"][4]["text"]).split()
+    mut_scle["subdivisions"]["clauses"][1]["sub_clauses"][4]["text"] = " ".join(scle_words[:-2])
+    if _flag_check(audit_ast(_make_article_slice(ast, art368_idx, mut_scle), pages_clean, pdf_pages)):
+        art368_flagged += 1
+
     return {
         "last_total": len(sampled_last),
         "last_flagged": last_flagged,
@@ -124,6 +143,8 @@ def run_controls() -> dict[str, int]:
         "end3_flagged": end3_flagged,
         "start2_total": len(sampled_start2),
         "start2_flagged": start2_flagged,
+        "art368_total": art368_total,
+        "art368_flagged": art368_flagged,
     }
 
 
@@ -133,6 +154,7 @@ def test_sw087_controls() -> None:
     assert res["end1_flagged"] == res["end1_total"], res
     assert res["end3_flagged"] == res["end3_total"], res
     assert res["start2_flagged"] == res["start2_total"], res
+    assert res["art368_flagged"] == res["art368_total"], res
 
 
 def main() -> None:
@@ -143,12 +165,14 @@ def main() -> None:
     print(f"(b) 1-word end cut:              {res['end1_flagged']}/{res['end1_total']} flagged")
     print(f"(c) 3-word end cut:              {res['end3_flagged']}/{res['end3_total']} flagged")
     print(f"(d) 2-word start cut:            {res['start2_flagged']}/{res['start2_total']} flagged")
+    print(f"(e) art/368/cl/2 & scl/e cuts:   {res['art368_flagged']}/{res['art368_total']} flagged")
     print("=" * 64)
     if not (
         res["last_flagged"] == res["last_total"]
         and res["end1_flagged"] == res["end1_total"]
         and res["end3_flagged"] == res["end3_total"]
         and res["start2_flagged"] == res["start2_total"]
+        and res["art368_flagged"] == res["art368_total"]
     ):
         raise SystemExit(1)
 
