@@ -202,7 +202,8 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                         select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
             for pv in cl["provisos"]:
                 pv_fns = pv.get("footnotes", [])
-                add(pv["id"], "proviso", cl["id"], pv["label"], pv["label"], pv.get("status", cl_st), a["part"],
+                pv_title = f"{pv['label']}: {pv['text'][:60].strip()}" if pv.get("text") else pv["label"]
+                add(pv["id"], "proviso", cl["id"], pv["label"], pv_title, pv.get("status", cl_st), a["part"],
                     select_provenance(pv_fns, has_any_footnote_in_scope=art_has_any_fn), pv_fns)
             for ex in cl["explanations"]:
                 ex_fns = ex.get("footnotes", [])
@@ -222,7 +223,8 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                     select_provenance(it_fns, has_any_footnote_in_scope=art_has_any_fn), it_fns)
         for pv in subs["provisos"]:
             pv_fns = pv.get("footnotes", [])
-            add(pv["id"], "proviso", a["id"], pv["label"], pv["label"], pv.get("status", a["status"]), a["part"],
+            pv_title = f"{pv['label']}: {pv['text'][:60].strip()}" if pv.get("text") else pv["label"]
+            add(pv["id"], "proviso", a["id"], pv["label"], pv_title, pv.get("status", a["status"]), a["part"],
                 select_provenance(pv_fns, has_any_footnote_in_scope=art_has_any_fn), pv_fns)
         for ex in subs["explanations"]:
             ex_fns = ex.get("footnotes", [])
@@ -269,7 +271,7 @@ def build_nodes(ast: dict) -> tuple[list[dict], dict[str, dict]]:
                 desig = uid.rsplit("/", 1)[-1]
             u_fns = u.get("footnotes", [])
             add(
-                uid, lvl, parent, desig, uid, u.get("status", "inForce"), None,
+                uid, lvl, parent, desig, u.get("title") or uid, u.get("status", "inForce"), None,
                 select_provenance(u_fns, has_any_footnote_in_scope=sch_has_any_fn),
                 u_fns,
             )

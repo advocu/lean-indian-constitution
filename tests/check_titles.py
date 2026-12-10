@@ -52,7 +52,7 @@ def main() -> None:
             continue
         if ntitle.endswith("Omitted.]") or ntitle.endswith("Omitted]"):
             errors.append(f"{nid}: title ends with Omitted bracket: {ntitle!r}")
-        if n["level"] not in SCHEDULE_UNIT_LEVELS and ntitle == nid:
+        if ntitle == nid:
             errors.append(f"{nid}: title equals node id: {ntitle!r}")
 
     # Schedule-unit title checks on constitution_ast.json (title != id, literal substring of text)
