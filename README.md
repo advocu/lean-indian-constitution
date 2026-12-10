@@ -27,15 +27,37 @@ An open-source, kernel-checked structural and logical audit of the **Constitutio
 
 ## Build & Verification
 
+### Building on a fresh clone
+
+1. Install `elan` and the Lean toolchain pinned in [`lean-toolchain`](lean-toolchain) (`leanprover/lean4:v4.33.0`).
+2. Set up the Python virtual environment (`.venv`) with the packages used by the pipeline and test suite (`pytest`, `jsonschema`, `pymupdf`, `networkx`, `psutil`, `pyyaml`, `tabulate`):
+
 ```bash
-# 1. Build all 96 Lean 4 targets and verify zero sorry/admit/axiom
-./tools/build-all.sh
+python3 -m venv .venv
+.venv/bin/pip install pytest jsonschema pymupdf networkx psutil pyyaml tabulate
+```
+
+3. Run Lean builds and guarded Python scripts through the memory-cap watchdogs in `tools/`:
+
+```bash
+# Capped Lean build (6 GB RSS limit, LEAN_NUM_THREADS=2, nice -n 10)
+tools/capbuild.sh /tmp/capbuild.log 600
+
+# Capped command wrapper for build-all.sh, metrics, mutation harness, or bundle compilation
+tools/capcmd.sh /tmp/metrics.log 120 .venv/bin/python tools/compute_metrics.py --axioms
+```
+
+`tools/capbuild.sh` and `tools/capcmd.sh` export `WATCHDOG_CAPPED=1` and `WATCHDOG_PID=$$` (the watchdog shell's PID). Guarded Lean build and harness/metrics entrypoints (`tools/build-all.sh`, `tests/mutation_harness.py`, `tools/compute_metrics.py`, `pipeline/compile_grokbot_bundle.py`) verify both variables—including that `WATCHDOG_PID` is a live `capcmd.sh` or `capbuild.sh` ancestor process—and refuse to run (exit code `3`) otherwise.
+
+```bash
+# 1. Build all 96 Lean 4 targets and verify zero sorry/admit/axiom (under capcmd.sh)
+tools/capcmd.sh /tmp/build-all.log 600 ./tools/build-all.sh
 
 # 2. Run quote fidelity, clean-room fault recheck, and JSON Schema / .olean symbol validation
 .venv/bin/pytest -v
 
 # 3. Run the 304-run Lean kernel checker-input mutation harness (240 mutant runs, 182 distinct non-vacuous + 32 controls + 32 neutral edits)
-.venv/bin/python tests/mutation_harness.py
+tools/capcmd.sh /tmp/mutation.log 600 .venv/bin/python tests/mutation_harness.py
 ```
 
 ## Key Deliverables (`dist/grokbot_bundle/`)

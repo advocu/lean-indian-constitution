@@ -2,9 +2,30 @@
 set -euo pipefail
 
 if [ "${WATCHDOG_CAPPED:-}" != "1" ]; then
-  echo "REFUSED: tools/build-all.sh must run under lemma-work/capcmd.sh or capbuild.sh (WATCHDOG_CAPPED=1 not set)" >&2
+  echo "REFUSED: tools/build-all.sh must run under tools/capcmd.sh or tools/capbuild.sh (WATCHDOG_CAPPED=1 not set)" >&2
   exit 3
 fi
+
+case "${WATCHDOG_PID:-}" in
+  ""|*[!0-9]*)
+    echo "REFUSED: tools/build-all.sh must run under tools/capcmd.sh or tools/capbuild.sh (WATCHDOG_PID not set or invalid)" >&2
+    exit 3
+    ;;
+esac
+
+if [ ! -r "/proc/${WATCHDOG_PID}/cmdline" ]; then
+  echo "REFUSED: tools/build-all.sh must run under tools/capcmd.sh or tools/capbuild.sh (WATCHDOG_PID=${WATCHDOG_PID} does not exist)" >&2
+  exit 3
+fi
+
+WATCHDOG_CMDLINE="$(tr '\0' ' ' < "/proc/${WATCHDOG_PID}/cmdline")"
+case "$WATCHDOG_CMDLINE" in
+  *capcmd.sh*|*capbuild.sh*) ;;
+  *)
+    echo "REFUSED: tools/build-all.sh must run under tools/capcmd.sh or tools/capbuild.sh (WATCHDOG_PID=${WATCHDOG_PID} is not capcmd.sh or capbuild.sh)" >&2
+    exit 3
+    ;;
+esac
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
