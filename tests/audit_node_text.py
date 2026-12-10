@@ -18,6 +18,7 @@ unmatched nodes, position violations, or truncated matches.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -74,7 +75,14 @@ class PageSpanCache:
             raw_sq = squash_alnum(raw)
             l3_sq = squash_alnum(strip_markup(raw_ws))
             body = "\n".join(self.pdf_pages[p]["body_nofn"] for p in pgs)
-            body_sq = squash_alnum(strip_markup(norm_ws(body)))
+            body_ws = fold_unicode(strip_markup(norm_ws(body)))
+            body_sq_chars: list[str] = []
+            body_ws_map: list[int] = []
+            for idx, ch in enumerate(body_ws):
+                if ch.isalnum():
+                    body_sq_chars.append(ch.lower())
+                    body_ws_map.append(idx)
+            body_sq = "".join(body_sq_chars)
             sch1_sq = ""
             if any(284 <= p <= 293 for p in pgs):
                 sch1_text = "\n".join(
@@ -87,7 +95,9 @@ class PageSpanCache:
                 "raw_fold": raw_fold,
                 "raw_sq": raw_sq,
                 "l3_sq": l3_sq,
+                "body_ws": body_ws,
                 "body_sq": body_sq,
+                "body_ws_map": body_ws_map,
                 "sch1_sq": sch1_sq,
                 "l5_corpus": l5_corpus,
                 "l5_mask": l5_mask,
@@ -246,6 +256,31 @@ def match_node_text(
     return None, None, ""
 
 
+def _has_unexpected_alpha(gap_str: str, allowed_snippets: tuple[str, ...] = ()) -> bool:
+    """Return True if gap_str contains alphabetic text not explained by allowed_snippets."""
+    if not re.search(r"[a-zA-Z]", gap_str):
+        return False
+    for snip in allowed_snippets:
+        if snip and (snip[:30] in gap_str or gap_str.startswith(snip)):
+            return False
+    return True
+
+
+def _check_start_boundary(txt: str, body_ws: str, ws_idx: int, min_ws_idx: int = 0) -> bool:
+    """Return False if body_ws immediately before ws_idx indicates a cut start."""
+    if ws_idx <= min_ws_idx:
+        return True
+    before = body_ws[min_ws_idx:ws_idx].rstrip()
+    if not before:
+        return True
+    if before[-1].isalpha():
+        return False
+    t_clean = norm_ws(strip_markup(txt))
+    if not t_clean.startswith("(") and re.search(r"\([0-9a-zA-Z]+\)$", before):
+        return False
+    return True
+
+
 def _check_body_gap(
     text: str,
     pgs: list[int],
@@ -372,9 +407,22 @@ def audit_ast(
         else:
             level_counts[lv] += 1
             node_levels[nid] = lv
+            if "*" not in txt and nid.startswith("art/"):
+                art_num = nid.split("/", 1)[1]
+                t_clean = norm_ws(strip_markup(txt))
+                if not t_clean.startswith((f"{art_num}.", f"{art_num.replace('-', '')}.")):
+                    truncation_failures.append({
+                        "node_id": nid,
+                        "page_span": [pgs[0], pgs[-1]],
+                        "reason": "cut_start_before_node",
+                    })
             if nid in next_art_text:
                 ok_gap, _ = _check_body_gap(
-                    txt, pgs, cache, next_text=next_art_text[nid], max_allowed=65
+                    txt,
+                    pgs,
+                    cache,
+                    next_text=next_art_text[nid],
+                    max_allowed=65,
                 )
                 if not ok_gap:
                     truncation_failures.append({
@@ -383,31 +431,62 @@ def audit_ast(
                         "reason": "unconsumed_body_text_after_node",
                     })
 
-    # Precompute parent clause body_sq offsets for sub_clauses so repeated labels
-    # (e.g., art/197/cl/2/scl/a) do not match inside an earlier clause.
-    clause_body_start: dict[str, int] = {}
-    clause_has_interp: set[str] = set()
+    # Precompute parent body_sq spans and interleaved proviso/explanation snippets
+    # so repeated labels (e.g., art/197/cl/2/scl/a) and last siblings anchor cleanly.
+    parent_body_span: dict[str, tuple[int, int]] = {}
+    parent_interp_sqs: dict[str, tuple[str, ...]] = {}
     for a in articles:
         ps = list(range(a["page_start"], a["page_end"] + 1))
         body_sq = cache.get(ps)["body_sq"]
-        pos = 0
-        for cl in a["subdivisions"].get("clauses", []):
-            sq = squash_alnum(cl.get("text") or "")
-            idx = body_sq.find(sq, pos) if sq else -1
-            if idx >= 0:
-                clause_body_start[cl["id"]] = idx
-                pos = idx + len(sq)
-            if cl.get("provisos") or cl.get("explanations"):
-                clause_has_interp.add(cl["id"])
+        sub = a["subdivisions"]
+        a_sq = squash_alnum(a.get("operative_text") or "")
+        a_idx = body_sq.find(a_sq) if a_sq else -1
+        if a_idx >= 0:
+            parent_body_span[a["id"]] = (a_idx, a_idx + len(a_sq))
+        parent_interp_sqs[a["id"]] = tuple(
+            squash_alnum(x.get("text") or "")
+            for k in ("provisos", "explanations")
+            for x in sub.get(k, [])
+            if x.get("text")
+        )
+        pos = a_idx if a_idx >= 0 else 0
+        for cl in sub.get("clauses", []):
+            cl_sq = squash_alnum(cl.get("text") or "")
+            cl_idx = body_sq.find(cl_sq, pos) if cl_sq else -1
+            if cl_idx >= 0:
+                parent_body_span[cl["id"]] = (cl_idx, cl_idx + len(cl_sq))
+                pos = cl_idx + len(cl_sq)
+            parent_interp_sqs[cl["id"]] = tuple(
+                squash_alnum(x.get("text") or "")
+                for k in ("provisos", "explanations")
+                for x in cl.get(k, [])
+                if x.get("text")
+            )
+            scl_pos = cl_idx if cl_idx >= 0 else pos
+            for scl in cl.get("sub_clauses", []):
+                scl_sq = squash_alnum(scl.get("text") or "")
+                scl_idx = body_sq.find(scl_sq, scl_pos) if scl_sq else -1
+                if scl_idx >= 0:
+                    parent_body_span[scl["id"]] = (scl_idx, scl_idx + len(scl_sq))
+                    scl_pos = scl_idx + len(scl_sq)
+        scl_pos = a_idx if a_idx >= 0 else 0
+        for scl in sub.get("sub_clauses", []):
+            scl_sq = squash_alnum(scl.get("text") or "")
+            scl_idx = body_sq.find(scl_sq, scl_pos) if scl_sq else -1
+            if scl_idx >= 0:
+                parent_body_span[scl["id"]] = (scl_idx, scl_idx + len(scl_sq))
+                scl_pos = scl_idx + len(scl_sq)
 
     for gname, pgs, pairs in groups:
         prev_end = 0
         prev_sch1_end = 0
         parent_id = gname.rsplit(".", 1)[0]
-        min_body_start = clause_body_start.get(parent_id, 0)
+        p_span = parent_body_span.get(parent_id)
+        min_body_start = p_span[0] if p_span else 0
+        p_end = p_span[1] if p_span else None
+        interps = parent_interp_sqs.get(parent_id, ())
         is_schedule_group = gname.startswith("sch/")
-        is_clause_group = gname.endswith(".clauses")
-        has_interp = parent_id in clause_has_interp
+        prev_body_end: int | None = None
         for idx, (nid, txt) in enumerate(pairs):
             lv, span, coord = match_node_text(
                 txt, pgs, cache, min_l3_start=prev_end, min_sch1_start=prev_sch1_end
@@ -437,6 +516,7 @@ def audit_ast(
                     ),
                     "known": nid in KNOWN_UNMATCHED,
                 })
+                prev_body_end = None
             else:
                 level_counts[lv] += 1
                 node_levels[nid] = lv
@@ -444,24 +524,73 @@ def audit_ast(
                     prev_sch1_end = span[1]
                 else:
                     prev_end = span[1]
-                # Check full-length coverage against next sibling (non-schedule groups, non-omitted nodes)
-                if not is_schedule_group and idx + 1 < len(pairs) and "*" not in txt:
-                    limit = 20 if (is_clause_group or not has_interp) else 400
-                    ok_gap, min_body_start = _check_body_gap(
-                        txt,
-                        pgs,
-                        cache,
-                        next_text=pairs[idx + 1][1],
-                        min_body_start=min_body_start,
-                        max_allowed=limit,
-                    )
-                    if not ok_gap:
-                        truncation_failures.append({
-                            "node_id": nid,
-                            "group": gname,
-                            "page_span": [pgs[0], pgs[-1]],
-                            "reason": "unconsumed_body_text_before_next_sibling",
-                        })
+                # Start & end anchoring in body_sq (non-schedule groups, non-omitted nodes)
+                if not is_schedule_group and "*" not in txt:
+                    data = cache.get(pgs)
+                    body_sq = data["body_sq"]
+                    sq = squash_alnum(txt)
+                    s_idx = body_sq.find(sq, min_body_start) if sq else -1
+                    if s_idx >= 0:
+                        e_idx = s_idx + len(sq)
+                        if idx > 0 and prev_body_end is not None:
+                            if _has_unexpected_alpha(body_sq[prev_body_end:s_idx], interps):
+                                truncation_failures.append({
+                                    "node_id": nid,
+                                    "group": gname,
+                                    "page_span": [pgs[0], pgs[-1]],
+                                    "reason": "unconsumed_body_text_before_node",
+                                })
+                        else:
+                            p_ws_idx = data["body_ws_map"][p_span[0]] if p_span else 0
+                            if not _check_start_boundary(
+                                txt, data["body_ws"], data["body_ws_map"][s_idx], p_ws_idx
+                            ):
+                                truncation_failures.append({
+                                    "node_id": nid,
+                                    "group": gname,
+                                    "page_span": [pgs[0], pgs[-1]],
+                                    "reason": "cut_start_before_node",
+                                })
+
+                        if idx + 1 < len(pairs) and "*" not in pairs[idx + 1][1]:
+                            next_sq = squash_alnum(pairs[idx + 1][1])
+                            n_idx = body_sq.find(next_sq[: min(30, len(next_sq))], e_idx)
+                            if n_idx >= 0 and _has_unexpected_alpha(
+                                body_sq[e_idx:n_idx], interps
+                            ):
+                                truncation_failures.append({
+                                    "node_id": nid,
+                                    "group": gname,
+                                    "page_span": [pgs[0], pgs[-1]],
+                                    "reason": "unconsumed_body_text_before_next_sibling",
+                                })
+                        elif idx == len(pairs) - 1:
+                            if p_end is not None:
+                                if _has_unexpected_alpha(body_sq[e_idx:p_end], interps):
+                                    truncation_failures.append({
+                                        "node_id": nid,
+                                        "group": gname,
+                                        "page_span": [pgs[0], pgs[-1]],
+                                        "reason": "unconsumed_body_text_before_parent_end",
+                                    })
+                            elif parent_id in next_art_text and next_art_text[parent_id]:
+                                next_sq = squash_alnum(next_art_text[parent_id])
+                                n_idx = body_sq.find(next_sq[: min(30, len(next_sq))], e_idx)
+                                if n_idx >= 0 and _has_unexpected_alpha(
+                                    body_sq[e_idx:n_idx], ("part", "chapter")
+                                ):
+                                    truncation_failures.append({
+                                        "node_id": nid,
+                                        "group": gname,
+                                        "page_span": [pgs[0], pgs[-1]],
+                                        "reason": "unconsumed_body_text_before_next_article",
+                                    })
+                        prev_body_end = e_idx
+                        min_body_start = e_idx
+                    else:
+                        prev_body_end = None
+                else:
+                    prev_body_end = None
 
     unexpected_unmatched = [u for u in unmatched if not u["known"]]
     gate_passed = len(unexpected_unmatched) == 0 and len(truncation_failures) == 0
