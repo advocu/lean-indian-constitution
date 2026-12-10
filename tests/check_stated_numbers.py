@@ -226,6 +226,12 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
     tiers = fs["by_tier_short"]
     level_counts = tq["pdf_quote_level_counts"]
 
+    faults_by_kind = cr.get("proved_faults_by_kind", {})
+    ctrl_total = int(vg["controls_passed"].split("/")[1])
+    neut_total = int(vg["neutral_edits_passed"].split("/")[1])
+    total_harness_runs = vg["mutants_total"] + ctrl_total + neut_total
+    json_schemas_count = len(list((DIST_DIR / "schemas").glob("*.schema.json")))
+
     expected = {
         "parts": sc["parts"],
         "chapters": sc["chapters"],
@@ -484,7 +490,7 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["total_faults"]:
                 errors.append(f"{rel}:{lineno}: total_faults={val} != {expected['total_faults']}")
 
-        for m in re.finditer(_NUM + _W + r"Pass[- ]2\s+refuted\s+candidates\b", line, re.I):
+        for m in re.finditer(_NUM + _W + r"Pass[- ]2\s+refuted(?:\s+candidates)?\b", line, re.I):
             val = _parse_int(m.group(1))
             if val != expected["pass2_rejected"]:
                 errors.append(f"{rel}:{lineno}: pass2_rejected={val} != {expected['pass2_rejected']}")
@@ -515,7 +521,7 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
             if val != expected["short_whole_unit"]:
                 errors.append(f"{rel}:{lineno}: short_whole_unit={val} != {expected['short_whole_unit']}")
 
-        for m in re.finditer(_NUM + _W + r"(?:quote\s+)?flagged\s+unverifiable\b", line, re.I):
+        for m in re.finditer(_NUM + _W + r"(?:quotes?\s+flagged(?:\s+unverifiable)?|flagged\s+unverifiable)\b", line, re.I):
             val = _parse_int(m.group(1))
             if val != expected["flagged"]:
                 errors.append(f"{rel}:{lineno}: flagged_unverifiable={val} != {expected['flagged']}")
@@ -550,6 +556,27 @@ def check_text_content(content: str, rel: str, sm: dict, is_worklog: bool = Fals
                     errors.append(
                         f"{rel}:{lineno}: mutants_distinct_non_vacuous={val} != {expected['mutants_distinct_non_vacuous']}"
                     )
+
+        for kind, kind_exp in faults_by_kind.items():
+            for m in re.finditer(r"\b" + _NUM + _W + r"`?" + re.escape(kind) + r"`?\b", line):
+                val = _parse_int(m.group(1))
+                if val != kind_exp:
+                    errors.append(f"{rel}:{lineno}: proved_faults[{kind}]={val} != {kind_exp}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"(?:strict\s+)?JSON\s+Schemas?\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != json_schemas_count:
+                errors.append(f"{rel}:{lineno}: json_schemas={val} != {json_schemas_count}")
+
+        for m in re.finditer(r"\b" + _NUM + r"(?:-run\b|\s+live\s+Lean\s+4\s+kernel\s+runs\b)", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != total_harness_runs:
+                errors.append(f"{rel}:{lineno}: total_harness_runs={val} != {total_harness_runs}")
+
+        for m in re.finditer(r"\b" + _NUM + _W + r"mutant\s+runs\b", line, re.I):
+            val = _parse_int(m.group(1))
+            if val != expected["mutants_total"]:
+                errors.append(f"{rel}:{lineno}: mutants_total={val} != {expected['mutants_total']}")
 
         for m in re.finditer(r"\bof" + _W + _NUM + _W + r"runs\b", line, re.I):
             val = _parse_int(m.group(1))
