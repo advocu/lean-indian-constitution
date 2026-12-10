@@ -33,6 +33,8 @@ def amendment106ActualOps : List PatchOp := [
   .insertNode "art/330A" .inForce .article,
   .insertNode "art/332A" .inForce .article,
   .insertNode "art/334A" .inForce .article,
+  -- Target pages: art/330/cl/2 is at printed p189 / phys p220 (cited by art/330A(2) at printed p190 / phys p221);
+  -- art/332/cl/3 is at printed p190 / phys p221 (cited by art/332A(2) at printed p192 / phys p223).
   .addRef { refId := "M1", sourceProvision := "art/330A", targetProvision := "art/330/cl/2", rawText := "clause (2) of article 330", refKind := .internal, citedLevel := some .clause },
   .addRef { refId := "M2", sourceProvision := "art/332A", targetProvision := "art/332/cl/3", rawText := "clause (3) of article 332", refKind := .internal, citedLevel := some .clause },
   .addRef { refId := "M3", sourceProvision := "art/239AA", targetProvision := "art/334A", rawText := "article 334A", refKind := .internal, citedLevel := some .article },
