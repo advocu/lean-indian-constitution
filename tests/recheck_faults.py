@@ -192,6 +192,18 @@ def main() -> None:
                     if scl_tgt in status_of:
                         recomputed.add(("levelSlip", src_id, scl_tgt))
 
+            # clause (X) of that article -> resolve to last cited article in same text
+            for m in re.finditer(r"\bclause\s*\((\d+[A-Z]*)\)\s+of\s+that\s+article\b", masked, re.I):
+                preceding = masked[: m.start()]
+                prev_arts = list(re.finditer(r"\barticle\s+(\d{1,3}[A-Z]*(?:-[A-Z]+)?)\b", preceding, re.I))
+                if prev_arts:
+                    target_art = norm_art(prev_arts[-1].group(1))
+                    tgt = f"art/{target_art}/cl/{m.group(1)}"
+                    if tgt not in status_of:
+                        recomputed.add(("missingSubdivision", src_id, tgt))
+                    elif status_of[tgt] != "inForce":
+                        recomputed.add(("inactiveRef", src_id, tgt))
+
             # articles lists
             for m in re.finditer(r"\barticles?\s+((?:\d{1,3}[A-Z]*(?:-[A-Z]+)?(?:\s*\([^)]+\))?(?:\s*,\s*|\s+and\s+|\s+or\s+)?)+)", masked, re.I):
                 span = re.sub(r"\([^)]*\)", "", m.group(1))
