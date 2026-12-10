@@ -40,12 +40,12 @@ def validRefs : List CrossRef := [
   { refId := "app/II::ref_1", sourceProvision := "app/II", targetProvision := "ext/constitution_application_to_jammu_and_kashmir_or", rawText := "Constitution (Application to Jammu and Kashmir) Order, 1954", refKind := .externalStatute, citedLevel := none },
   { refId := "app/II::ref_2", sourceProvision := "app/II", targetProvision := "art/370/cl/1", rawText := "clause (1) of article 370", refKind := .historical, citedLevel := some .clause },
   { refId := "app/II::ref_3", sourceProvision := "app/II", targetProvision := "art/370/cl/3", rawText := "clause (3) of article 370", refKind := .historical, citedLevel := some .clause },
-  { refId := "app/II::ref_4", sourceProvision := "app/II", targetProvision := "art/370", rawText := "article 370", refKind := .internal, citedLevel := some .article },
+  { refId := "app/II::ref_4", sourceProvision := "app/II", targetProvision := "art/370", rawText := "article 370", refKind := .historical, citedLevel := some .article },
   { refId := "app/II::ref_5", sourceProvision := "app/II", targetProvision := "art/367", rawText := "article 367, ", refKind := .internal, citedLevel := some .article },
   { refId := "app/III::ref_1", sourceProvision := "app/III", targetProvision := "rel/the_said_article", rawText := "the said article", refKind := .selfOrRelative, citedLevel := none },
   { refId := "app/III::ref_2", sourceProvision := "app/III", targetProvision := "art/370/cl/3", rawText := "clause (3) of article 370", refKind := .historical, citedLevel := some .clause },
   { refId := "app/III::ref_3", sourceProvision := "app/III", targetProvision := "art/370/cl/1", rawText := "clause (1) of article 370", refKind := .historical, citedLevel := some .clause },
-  { refId := "app/III::ref_4", sourceProvision := "app/III", targetProvision := "art/370", rawText := "ARTICLE 370(3)", refKind := .internal, citedLevel := some .article },
+  { refId := "app/III::ref_4", sourceProvision := "app/III", targetProvision := "art/370", rawText := "ARTICLE 370(3)", refKind := .historical, citedLevel := some .article },
   { refId := "app/III::ref_5", sourceProvision := "app/III", targetProvision := "art/152", rawText := "article 152 or ", refKind := .internal, citedLevel := some .article },
   { refId := "app/III::ref_6", sourceProvision := "app/III", targetProvision := "art/308", rawText := "article 308 or ", refKind := .internal, citedLevel := some .article },
   { refId := "app/III::ref_7", sourceProvision := "app/III", targetProvision := "art/363", rawText := "article 363 or ", refKind := .internal, citedLevel := some .article }
@@ -69,7 +69,7 @@ theorem refs_exceptions_exact :
 
 /-- Exact count of internal refs in `allRefs`. -/
 theorem internalRefs_count :
-    (allRefs.filter (fun r => r.refKind == .internal)).length = 7 := by
+    (allRefs.filter (fun r => r.refKind == .internal)).length = 5 := by
   decide
 
 end IndConst.Appendices

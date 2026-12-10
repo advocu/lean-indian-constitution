@@ -17,8 +17,8 @@ We converted the **official English text of the Constitution of India (as on 10t
 | Corpus Structure (`references_and_nodes.json`) | Preamble, 26 Parts, 23 Chapters, 506 Articles, 877 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 704 schedule units (`scheduleEntry` 641, `schedulePara` 54, `scheduleForm` 8, `scheduleSection` 4, minus 3 Seventh Schedule List containers), 3 Appendices |
 | Canonical Lean 4 `ProvisionNode`s | **3,135** (indexed in `IndConst.constitutionIndex`, balanced BST) |
 | Official Footnotes Parsed | **783** bottom-of-page provenance notes |
-| Extracted Cross-References | **1,260** (**725** internal, **338** self/relative, **114** historical baselines, **83** typed `ExternalStatuteRef`) |
-| Lean Valid Refs & Proved Ref-Graph Faults | **705** valid internal refs in `AllValidRefs` (**1,240** total valid refs); **16** proved reference-graph faults in `ProvedFaults.lean` (13 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) |
+| Extracted Cross-References | **1,260** (**723** internal, **338** self/relative, **116** historical baselines, **83** typed `ExternalStatuteRef`) |
+| Lean Valid Refs & Proved Ref-Graph Faults | **703** valid internal refs in `AllValidRefs` (**1,240** total valid refs); **16** proved reference-graph faults in `ProvedFaults.lean` (13 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) |
 | Typed Semantic Rules (`TypedRule`) | **1,759** across 36 sharded Lean modules (**310** override edges) |
 | PDF Quote Check (`quote_audit_report.json`) | **1,435 of 1,759** strict verbatim (`L0`); **317** words-in-order (`L2`: 59, `L3`: 184, `L4`: 74); **7** short whole-unit entries; **0** quotes flagged unverifiable; **1,759** total matched; **0** `not_found` (scoped to the source node's own text window in the PDF, with a counted page-span fallback; seeded controls—100 one-word deletions, 55 adjacent splices—all fail to match) |
 | Cataloged Entries (Independent Audit) | **50** total (**37** active T1–T4: **1** T1, **22** T2, **10** T3, **4** T4; **13** Withdrawn) |

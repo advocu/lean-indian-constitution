@@ -1,6 +1,6 @@
 {
   "nodes_count": 547,
-  "citation_edges_count": 404,
+  "citation_edges_count": 402,
   "override_edges_count": 310,
   "nodes": [
     {
@@ -6224,19 +6224,7 @@
     },
     {
       "source": "app/II",
-      "target": "art/370",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/II",
       "target": "art/367",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "app/III",
-      "target": "art/370",
       "kind": "citation",
       "target_status": "inForce"
     },

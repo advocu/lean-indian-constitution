@@ -3,10 +3,10 @@
     "total_nodes": 3135,
     "total_refs": 1260,
     "refs_by_kind": {
-      "internal": 725,
+      "internal": 723,
       "selfOrRelative": 338,
       "externalStatute": 83,
-      "historical": 114
+      "historical": 116
     },
     "candidate_faults_count": 16,
     "faults_by_kind": {
@@ -93598,7 +93598,7 @@
       "source_provision": "app/II",
       "target_provision": "art/370",
       "raw_text": "article 370",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "article"
     },
     {
@@ -93638,7 +93638,7 @@
       "source_provision": "app/III",
       "target_provision": "art/370",
       "raw_text": "ARTICLE 370(3)",
-      "ref_kind": "internal",
+      "ref_kind": "historical",
       "cited_level": "article"
     },
     {

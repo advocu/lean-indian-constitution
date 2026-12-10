@@ -308,9 +308,9 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
 
     def add_ref(target: str, raw: str, kind: str, cited_level: str | None = None):
         nonlocal ref_counter
-        # References from Appendix II / III to clauses of art 370 describe the 2019 enabling
+        # References from Appendix II / III to art 370 (or its clauses) describe the 2019 enabling
         # power under which C.O. 272 and C.O. 273 were issued prior to cessation (PDF p262, p401).
-        if source_id in ("app/II", "app/III") and target.startswith("art/370/cl/") and kind == "internal":
+        if source_id in ("app/II", "app/III") and (target == "art/370" or target.startswith("art/370/")) and kind == "internal":
             kind = "historical"
         key = (source_id, target, kind, raw[:140]) if kind == "externalStatute" else (source_id, target, kind)
         if key in seen_keys:

@@ -36,11 +36,11 @@
   },
   "cross_reference_counts": {
     "total_extracted_refs": 1260,
-    "internal_refs": 725,
+    "internal_refs": 723,
     "self_or_relative_refs": 338,
     "external_statute_refs": 83,
-    "historical_refs": 114,
-    "valid_internal_refs_proved_in_lean": 705,
+    "historical_refs": 116,
+    "valid_internal_refs_proved_in_lean": 703,
     "valid_refs_total_in_lean": 1240,
     "kernel_proved_structural_ref_faults": 16,
     "proved_faults_by_kind": {
@@ -121,7 +121,7 @@
     "mutants_distinct_non_vacuous": 182,
     "mutants_rejected": 240,
     "mutant_kill_rate_pct": 100.0,
-    "mutants_wall_seconds": 89.04,
+    "mutants_wall_seconds": 92.99,
     "controls_passed": "32/32",
     "neutral_edits_passed": "32/32",
     "cleanroom_fault_agreement_pct": 100.0,
