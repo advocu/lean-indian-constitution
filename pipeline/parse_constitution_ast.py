@@ -301,10 +301,28 @@ def join_wrapped_lines(lines: list[str]) -> str:
     return re.sub(r"\s+", " ", buf).strip()
 
 
+def _normalize_letter_spacing(text: str) -> str:
+    """Collapse letter-spaced runs (e.g. 'i n s .', 'A c t', 'K a s h m i r') in PDF footnotes."""
+    s = re.sub(
+        r"(?<![A-Za-z0-9])[A-Za-z](?:\s+[a-z])+(?![A-Za-z0-9])",
+        lambda m: m.group(0).replace(" ", ""),
+        text,
+    )
+    s = re.sub(
+        r"(?<![A-Za-z0-9])[A-Z](?:\s+[A-Z]){2,}(?![A-Za-z0-9])",
+        lambda m: m.group(0).replace(" ", ""),
+        s,
+    )
+    s = re.sub(r"\(\s+", "(", s)
+    s = re.sub(r"\s+([,\.])", r"\1", s)
+    return s
+
+
 def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
     """Parse an official Legislative Department footnote into structured provenance metadata."""
     t = fn_text.strip()
-    tl = t.lower()
+    norm_t = _normalize_letter_spacing(t)
+    tl = norm_t.lower()
     # PDF p262 / printed p231, C.O. 273: Art. 370 substituted w.e.f. 6-8-2019
     if page == 262 and "c.o. 273" in tl and "article 370" in tl:
         return {
@@ -321,23 +339,24 @@ def parse_footnote_provenance(fn_text: str, marker: str, page: int) -> dict:
 
     # If the footnote describes an earlier action followed by "subsequently ...",
     # parse the operative (latest) clause while keeping the full raw_footnote_text.
-    m_subseq = re.search(r"\bsubsequently\b", t, re.IGNORECASE)
-    parse_t = t[m_subseq.end() :].strip() if m_subseq else t
+    m_subseq = re.search(r"\bsubsequently\b", norm_t, re.IGNORECASE)
+    parse_t = norm_t[m_subseq.end() :].strip() if m_subseq else norm_t
     parse_tl = parse_t.lower()
 
     action = "editorial_note"
-    if parse_tl.startswith(("ins.", "added", "part ")) or " ins. by" in parse_tl or " added by" in parse_tl:
-        action = "inserted"
-    elif parse_tl.startswith(("subs.", "for ")) or " subs. by" in parse_tl or " amended by" in parse_tl:
-        action = "substituted"
-    elif "omitted" in parse_tl:
-        action = "omitted"
-    elif "repealed" in parse_tl or parse_tl.startswith("rep."):
-        action = "repealed"
-    elif "renumbered" in parse_tl or "re-lettered" in parse_tl:
-        action = "renumbered"
-    elif "c.o." in parse_tl or "constitution (application" in parse_tl:
-        action = "presidential_order"
+    if not parse_tl.startswith("see "):
+        if parse_tl.startswith(("ins.", "added", "part ")) or " ins. by" in parse_tl or " added by" in parse_tl:
+            action = "inserted"
+        elif parse_tl.startswith(("subs.", "for ")) or " subs. by" in parse_tl or " amended by" in parse_tl:
+            action = "substituted"
+        elif "omitted" in parse_tl:
+            action = "omitted"
+        elif "repealed" in parse_tl or parse_tl.startswith("rep."):
+            action = "repealed"
+        elif "renumbered" in parse_tl or "re-lettered" in parse_tl:
+            action = "renumbered"
+        elif "c.o." in parse_tl or "constitution (application" in parse_tl:
+            action = "presidential_order"
 
     if "struck down" in tl:
         action = "judicially_invalidated"
@@ -1475,17 +1494,36 @@ def main() -> None:
                 if p_fn not in art_obj["provenance"]:
                     art_obj["provenance"].append(p_fn)
 
-    # Propagate whole-article / whole-clause / whole-subclause insertion footnotes
-    # to child subdivisions that have no own footnote.
+    # Propagate whole-article / whole-clause / whole-subclause insertion or whole-article substitution
+    # footnotes to child subdivisions that have no own amendment footnote.
+    _AMEND_ACTIONS = ("inserted", "substituted", "omitted", "repealed", "renumbered")
+
+    def _has_amend_fn(fns: list[dict]) -> bool:
+        return any(f.get("action_type") in _AMEND_ACTIONS for f in fns)
+
     def _is_whole_unit_insertion(fn: dict, art_obj: dict, in_inserted_part: bool) -> bool:
-        if fn.get("action_type") != "inserted":
+        act = fn.get("action_type")
+        if act not in ("inserted", "substituted"):
             return False
+        raw_l = fn.get("raw_footnote_text", "").lower()
+        if act == "substituted":
+            if re.search(r"\bfor\s+[“\"]", raw_l):
+                return False
+            if re.search(r"\b(?:word|words|cl\.|cls\.|clause|sub-clause|proviso|explanation|item)\b", raw_l):
+                return False
+            return art_obj["raw_clean_text"].lstrip().startswith("[")
         if in_inserted_part or art_obj.get("_in_inserted_bracket"):
             return True
-        raw_l = fn.get("raw_footnote_text", "").lower()
         if re.search(r"\b(?:word|words|cl\.|cls\.|clause|sub-clause|proviso|explanation|item)\b", raw_l):
             return False
         return art_obj["raw_clean_text"].lstrip().startswith("[")
+
+    def _mark_editorial_see_original(fns: list[dict]) -> None:
+        if fns and all(f.get("origin_kind") is None for f in fns):
+            for f in fns:
+                if f.get("action_type") == "editorial_note" and f.get("raw_footnote_text", "").strip().lower().startswith("see "):
+                    f["origin_kind"] = "original1950"
+                    f["amendment_year"] = 1950
 
     for art_obj in articles:
         in_ins_part = art_obj["part"] in inserted_part_fn
@@ -1500,7 +1538,7 @@ def main() -> None:
         art_obj.pop("_in_inserted_bracket", None)
         subs = art_obj["subdivisions"]
         for cl in subs["clauses"]:
-            if art_ins_fn is not None and not cl["footnotes"]:
+            if art_ins_fn is not None and not _has_amend_fn(cl["footnotes"]):
                 cl["footnotes"].append(art_ins_fn)
             cl_fn = next(
                 (
@@ -1520,36 +1558,58 @@ def main() -> None:
             child_fn = cl_fn if cl_fn is not None else art_ins_fn
             if child_fn is not None:
                 for it in cl.get("items", []):
-                    if not it["footnotes"]:
+                    if not _has_amend_fn(it["footnotes"]):
                         it["footnotes"].append(child_fn)
                 for scl in cl["sub_clauses"]:
-                    if not scl["footnotes"]:
+                    if not _has_amend_fn(scl["footnotes"]):
                         scl["footnotes"].append(child_fn)
                     for it in scl.get("items", []):
-                        if not it["footnotes"]:
+                        if not _has_amend_fn(it["footnotes"]):
                             it["footnotes"].append(child_fn)
                 for pv in cl["provisos"]:
-                    if not pv["footnotes"]:
+                    if not _has_amend_fn(pv["footnotes"]):
                         pv["footnotes"].append(child_fn)
                 for ex in cl["explanations"]:
-                    if not ex["footnotes"]:
+                    if not _has_amend_fn(ex["footnotes"]):
                         ex["footnotes"].append(child_fn)
+            _mark_editorial_see_original(cl["footnotes"])
+            for it in cl.get("items", []):
+                _mark_editorial_see_original(it["footnotes"])
+            for scl in cl["sub_clauses"]:
+                _mark_editorial_see_original(scl["footnotes"])
+                for it in scl.get("items", []):
+                    _mark_editorial_see_original(it["footnotes"])
+            for pv in cl["provisos"]:
+                _mark_editorial_see_original(pv["footnotes"])
+            for ex in cl["explanations"]:
+                _mark_editorial_see_original(ex["footnotes"])
         if art_ins_fn is not None:
             for it in subs.get("items", []):
-                if not it["footnotes"]:
+                if not _has_amend_fn(it["footnotes"]):
                     it["footnotes"].append(art_ins_fn)
             for scl in subs["sub_clauses"]:
-                if not scl["footnotes"]:
+                if not _has_amend_fn(scl["footnotes"]):
                     scl["footnotes"].append(art_ins_fn)
                 for it in scl.get("items", []):
-                    if not it["footnotes"]:
+                    if not _has_amend_fn(it["footnotes"]):
                         it["footnotes"].append(art_ins_fn)
             for pv in subs["provisos"]:
-                if not pv["footnotes"]:
+                if not _has_amend_fn(pv["footnotes"]):
                     pv["footnotes"].append(art_ins_fn)
             for ex in subs["explanations"]:
-                if not ex["footnotes"]:
+                if not _has_amend_fn(ex["footnotes"]):
                     ex["footnotes"].append(art_ins_fn)
+        for it in subs.get("items", []):
+            _mark_editorial_see_original(it["footnotes"])
+        for scl in subs["sub_clauses"]:
+            _mark_editorial_see_original(scl["footnotes"])
+            for it in scl.get("items", []):
+                _mark_editorial_see_original(it["footnotes"])
+        for pv in subs["provisos"]:
+            _mark_editorial_see_original(pv["footnotes"])
+        for ex in subs["explanations"]:
+            _mark_editorial_see_original(ex["footnotes"])
+        _mark_editorial_see_original(art_obj["own_footnotes"])
 
     # Schedules region: pages 284..381
     sch_region = [l for l in all_body_lines if 284 <= l["page"] <= 381]
@@ -1577,6 +1637,7 @@ def main() -> None:
                     seen_fn.add((pg, m))
                     prov.append(page_fn_map[pg][m])
         sch_obj["provenance"] = prov
+        _mark_editorial_see_original(sch_obj.get("own_footnotes", []))
         schedules.append(sch_obj)
 
     # Appendices region: pages 382..402
@@ -1596,17 +1657,38 @@ def main() -> None:
         e_idx = app_starts[i + 1][0] if i + 1 < len(app_starts) else len(app_region)
         a_lines = app_region[a_idx:e_idx]
         annot = join_wrapped_lines([l["annotated"] for l in a_lines])
+        clean_txt = join_wrapped_lines([l["clean"] for l in a_lines])
+        app_title = toc_app_map.get(roman, "")
+        app_prov = [page_fn_map[l["page"]][m] for l in a_lines for m in l["markers"] if m in page_fn_map[l["page"]]]
+        # Derive container origin for Appendices from their own official headings/C.O. numbers
+        m_am_app = re.search(r"Constitution\s*\(([^)]+?)\s+Amendment\)\s*Act,\s*(\d{4})", app_title, re.IGNORECASE)
+        m_co_app = re.search(r"\b(C\.O\.\s*\d+)\b", clean_txt)
+        if m_am_app:
+            w_num = re.sub(r"\s+", " ", m_am_app.group(1)).strip().lower()
+            am_num = WORDS_TO_INT_LOWER.get(w_num) or WORDS_TO_INT_LOWER.get(w_num.replace("-", " "))
+            am_yr = int(m_am_app.group(2))
+            if am_num is not None and app_prov:
+                app_prov[0]["origin_kind"] = "amendmentAct"
+                app_prov[0]["amendment_number"] = am_num
+                app_prov[0]["amendment_year"] = am_yr
+                app_prov[0]["action_type"] = "inserted"
+        elif m_co_app:
+            co_num = re.sub(r"\s+", " ", m_co_app.group(1)).strip()
+            if app_prov:
+                app_prov[0]["origin_kind"] = "presidentialOrder"
+                app_prov[0]["amending_section"] = co_num
+                app_prov[0]["action_type"] = "presidential_order"
         appendices.append({
             "id": f"app/{roman}",
             "appendix": roman,
-            "title": toc_app_map.get(roman, ""),
+            "title": app_title,
             "status": "inForce",
             "page_start": a_lines[0]["page"],
             "page_end": a_lines[-1]["page"],
             "operative_text": strip_editorial_brackets(annot),
-            "raw_clean_text": join_wrapped_lines([l["clean"] for l in a_lines]),
+            "raw_clean_text": clean_txt,
             "annotated_text": annot,
-            "provenance": [page_fn_map[l["page"]][m] for l in a_lines for m in l["markers"] if m in page_fn_map[l["page"]]],
+            "provenance": app_prov,
         })
 
     ast = {
