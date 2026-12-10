@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_nodes": 3124,
-    "total_refs": 1247,
+    "total_refs": 1260,
     "refs_by_kind": {
-      "internal": 730,
-      "selfOrRelative": 335,
-      "externalStatute": 68,
+      "internal": 725,
+      "selfOrRelative": 338,
+      "externalStatute": 83,
       "historical": 114
     },
     "candidate_faults_count": 15,
@@ -80236,13 +80236,133 @@
     {
       "ref_id": "app/I::ref_1",
       "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 2 of the agreement",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_2",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 3 (I) (b) (ii) (iii) (iv) (v) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_3",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 3 (I) (c) (i) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_4",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Articles 1(12) and 2 of the agreement",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_5",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Articles 2 (II), 3 (I) (a) (iii) (iv) (v) (vi) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_6",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 3 (I) (d) (i) (ii) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_7",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 3 (I) (b) (i) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_8",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Articles 2 (II), 3 (I) (a) (i) (ii) (vi) of the protocol",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_9",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 1 (12): ENCLAVES",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_10",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 1 Clause 12 of the 1974 Agreement",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_11",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 2 of the 1974 Agreement",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_12",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "ARTICLE 1 (12) OF THE AGREEMENT",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_13",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 2: The",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_14",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 2: (II)",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_15",
+      "source_provision": "app/I",
+      "target_provision": "ext/agreement",
+      "raw_text": "Article 3: (I)",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "app/I::ref_16",
+      "source_provision": "app/I",
       "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
       "raw_text": "Part I of the Second Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
       "ref_kind": "externalStatute",
       "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_2",
+      "ref_id": "app/I::ref_17",
       "source_provision": "app/I",
       "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
       "raw_text": "Part III of the First Schedule but excluding the territories referred to in Part III of the Second Schedule to the Constitution (One Hundred",
@@ -80250,7 +80370,7 @@
       "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_3",
+      "ref_id": "app/I::ref_18",
       "source_provision": "app/I",
       "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
       "raw_text": "Part I of the First Schedule but excluding the territories referred to in Part II of the Second Schedule to the Constitution (One Hundredth ",
@@ -80258,7 +80378,7 @@
       "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_4",
+      "ref_id": "app/I::ref_19",
       "source_provision": "app/I",
       "target_provision": "ext/constitution_one_hundredth_amendment_act_2015",
       "raw_text": "Part II of the First Schedule to the Constitution (One Hundredth Amendment) Act, 2015",
@@ -80266,50 +80386,34 @@
       "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_5",
+      "ref_id": "app/I::ref_20",
       "source_provision": "app/I",
-      "target_provision": "art/2",
-      "raw_text": "Article 2",
-      "ref_kind": "internal",
-      "cited_level": "article"
+      "target_provision": "rel/act_schedule_1",
+      "raw_text": "First Schedule",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_6",
+      "ref_id": "app/I::ref_21",
       "source_provision": "app/I",
-      "target_provision": "art/1",
-      "raw_text": "Article 1",
-      "ref_kind": "internal",
-      "cited_level": "article"
+      "target_provision": "rel/act_schedule_2",
+      "raw_text": "Second Schedule",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_7",
+      "ref_id": "app/I::ref_22",
       "source_provision": "app/I",
-      "target_provision": "art/3",
-      "raw_text": "Article 3",
-      "ref_kind": "internal",
-      "cited_level": "article"
+      "target_provision": "rel/act_schedule_3",
+      "raw_text": "Third Schedule",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
-      "ref_id": "app/I::ref_8",
+      "ref_id": "app/I::ref_23",
       "source_provision": "app/I",
       "target_provision": "sch/1",
       "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "app/I::ref_9",
-      "source_provision": "app/I",
-      "target_provision": "sch/2",
-      "raw_text": "Second Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "app/I::ref_10",
-      "source_provision": "app/I",
-      "target_provision": "sch/3",
-      "raw_text": "Third Schedule",
       "ref_kind": "internal",
       "cited_level": "schedule"
     },

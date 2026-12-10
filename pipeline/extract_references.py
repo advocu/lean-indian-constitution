@@ -338,9 +338,19 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
         slug = re.sub(r"\s+", "_", m.group(1).lower())
         add_ref(f"rel/{slug}", m.group(0), "selfOrRelative", None)
 
+    is_reproduced_act = source_id.startswith("app/") and bool(re.search(r"\bBE it enacted by Parliament\b", text, re.IGNORECASE))
+
     # Mask external statute / agreement citations so e.g. "section 3 of the ... Act" or "Article 2 of the agreement" isn't treated as Constitution art/2
     masked = text
-    masked = re.sub(r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:agreement|protocol)|:\s*ENCLAVES)\b", "EXT_AGREEMENT_ART", masked, flags=re.IGNORECASE)
+    _ext_agreement_pat = r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:\d{4}\s+)?(?:agreement|protocol)|:\s*ENCLAVES)\b"
+    for m in re.finditer(_ext_agreement_pat, masked, re.IGNORECASE):
+        add_ref("ext/agreement", m.group(0), "externalStatute", None)
+    masked = re.sub(_ext_agreement_pat, "EXT_AGREEMENT_ART", masked, flags=re.IGNORECASE)
+    if is_reproduced_act:
+        _ext_agreement_hdr_pat = r"\bArticle\s+\d+(?:\s*\([^)]+\))?:\s*(?:\([IVX]+\)|[A-Z][a-z]+)"
+        for m in re.finditer(_ext_agreement_hdr_pat, masked):
+            add_ref("ext/agreement", m.group(0), "externalStatute", None)
+        masked = re.sub(_ext_agreement_hdr_pat, "EXT_AGREEMENT_ART", masked)
     masked = re.sub(r"\b(?:sub-)?sections?\s+[\d\(\)a-zA-Z,\s]+of\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}", "EXT_STATUTE_SEC", masked)
     _sch_ref_pat = (
         r"(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:(?:and|or)\s+)?(?:Part\s+)?[IVX]+[A-Z]*|\s+(?:and|or)\s+(?:Part\s+)?[IVX]+[A-Z]*)*\s+of\s+the\s+)?"
@@ -454,7 +464,14 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     # 6. Schedule references
     for m in re.finditer(r"\b(First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)\s+Schedule\b", masked, re.IGNORECASE):
         s_num = ORDINAL_WORDS[m.group(1).lower()]
-        add_ref(f"sch/{s_num}", m.group(0), "internal", "schedule")
+        if is_reproduced_act:
+            tail = masked[m.end() : m.end() + 25]
+            if re.match(r"^\s+to\s+(?:the\s+)?Constitution\b(?!\s*\()", tail, re.IGNORECASE):
+                add_ref(f"sch/{s_num}", m.group(0), "internal", "schedule")
+            else:
+                add_ref(f"rel/act_schedule_{s_num}", m.group(0), "selfOrRelative", None)
+        else:
+            add_ref(f"sch/{s_num}", m.group(0), "internal", "schedule")
 
     # 7. Seventh Schedule List / Entry references
     for m in re.finditer(r"\bentry\s+(\d+[A-Z]*)\s+of\s+List\s+(I|II|III)\b", masked, re.IGNORECASE):
