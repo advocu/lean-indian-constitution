@@ -1,6 +1,6 @@
 {
   "stats": {
-    "total_nodes": 3124,
+    "total_nodes": 3125,
     "total_refs": 1260,
     "refs_by_kind": {
       "internal": 725,
@@ -926,6 +926,25 @@
       "parent_id": "part/XII",
       "designation": "III",
       "title": "PROPERTY, CONTRACTS, RIGHTS, LIABILITIES,",
+      "status": "inForce",
+      "part_id": "part/XII",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "part/XII/ch/IV",
+      "level": "chapter",
+      "parent_id": "part/XII",
+      "designation": "IV",
+      "title": "RIGHT TO PROPERTY",
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
@@ -5395,15 +5414,27 @@
       "status": "inForce",
       "part_id": "part/IVA",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "page": 56,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 11",
+        "action_type": "inserted",
+        "effective_date": "3-1-1977",
+        "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 56,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 11",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/51A/scl/a",
@@ -12544,11 +12575,27 @@
       "status": "judiciallyStruckDown",
       "part_id": "part/V",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 89,
+        "marker": "2",
+        "amendment_number": 99,
+        "amendment_year": 2014,
+        "amending_section": "s. 3",
+        "action_type": "judicially_invalidated",
+        "effective_date": "13-4-2015",
+        "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ]
     },
     {
       "id": "art/124C",
@@ -12559,11 +12606,27 @@
       "status": "judiciallyStruckDown",
       "part_id": "part/V",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 89,
+        "marker": "2",
+        "amendment_number": 99,
+        "amendment_year": 2014,
+        "amending_section": "s. 3",
+        "action_type": "judicially_invalidated",
+        "effective_date": "13-4-2015",
+        "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ]
     },
     {
       "id": "art/125",
@@ -21835,15 +21898,27 @@
       "status": "inForce",
       "part_id": "part/VI",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
+        "page": 138,
+        "marker": "3",
         "amendment_number": null,
-        "amendment_year": 0,
+        "amendment_year": 1956,
         "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "action_type": "substituted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "Subs. by s. 16, ibid., for arts. 230, 231 and 232 (w.e.f. 1-11-1956)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 138,
+          "marker": "3",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "substituted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Subs. by s. 16, ibid., for arts. 230, 231 and 232 (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "art/231/cl/1",
@@ -22968,11 +23043,27 @@
       "status": "inForce",
       "part_id": "part/VIII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 144,
+        "marker": "1",
+        "amendment_number": 69,
+        "amendment_year": 1991,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-2-1992",
+        "raw_footnote_text": "Arts 239AA and 239 AB ins. by the Constitution (Sixty-ninth Amendment) Act, 1991, s. 2 (w.e.f. 1-2-1992)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 144,
+          "marker": "1",
+          "amendment_number": 69,
+          "amendment_year": 1991,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-2-1992",
+          "raw_footnote_text": "Arts 239AA and 239 AB ins. by the Constitution (Sixty-ninth Amendment) Act, 1991, s. 2 (w.e.f. 1-2-1992)."
+        }
+      ]
     },
     {
       "id": "art/239AB/scl/a",
@@ -22983,9 +23074,13 @@
       "status": "inForce",
       "part_id": "part/VIII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -22998,9 +23093,13 @@
       "status": "inForce",
       "part_id": "part/VIII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25299,11 +25398,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243P/scl/a",
@@ -25314,9 +25429,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25329,9 +25448,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25344,9 +25467,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25359,9 +25486,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25374,9 +25505,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25389,9 +25524,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25404,9 +25543,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25419,11 +25562,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243Q/cl/1",
@@ -25434,9 +25593,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25449,9 +25612,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25464,9 +25631,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25479,9 +25650,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25494,9 +25669,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25509,9 +25688,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25524,11 +25707,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243R/cl/1",
@@ -25539,9 +25738,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25554,9 +25757,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25569,9 +25776,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25584,9 +25795,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25599,9 +25814,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25614,9 +25833,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25629,9 +25852,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25644,9 +25871,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25659,9 +25890,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25674,11 +25909,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243S/cl/1",
@@ -25689,9 +25940,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25704,9 +25959,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25719,9 +25978,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25734,9 +25997,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25749,9 +26016,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25764,9 +26035,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25779,9 +26054,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25794,9 +26073,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25809,9 +26092,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25824,11 +26111,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243T/cl/1",
@@ -25839,9 +26142,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25854,9 +26161,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25869,9 +26180,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25884,9 +26199,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25899,9 +26218,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25914,9 +26237,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25929,11 +26256,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243U/cl/1",
@@ -25944,9 +26287,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25959,9 +26306,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25974,9 +26325,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -25989,9 +26344,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26004,9 +26363,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26019,9 +26382,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26034,9 +26401,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26049,9 +26420,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26064,11 +26439,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243V/cl/1",
@@ -26079,9 +26470,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26094,9 +26489,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26109,9 +26508,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26124,9 +26527,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26139,9 +26546,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26154,11 +26565,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243W/scl/a",
@@ -26169,9 +26596,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26184,9 +26615,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26199,9 +26634,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26214,9 +26653,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26229,11 +26672,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243X/scl/a",
@@ -26244,9 +26703,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26259,9 +26722,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26274,9 +26741,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26289,9 +26760,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26304,11 +26779,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243Y/cl/1",
@@ -26319,9 +26810,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26334,9 +26829,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26349,9 +26848,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26364,9 +26867,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26379,9 +26886,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26394,9 +26905,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26409,9 +26924,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26424,9 +26943,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26439,11 +26962,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZA",
@@ -26454,11 +26993,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZA/cl/1",
@@ -26469,9 +27024,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26484,9 +27043,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26499,11 +27062,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZB/proviso/1",
@@ -26514,9 +27093,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26529,11 +27112,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZC/cl/1",
@@ -26544,9 +27143,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26559,9 +27162,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26574,9 +27181,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26589,11 +27200,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZD/cl/1",
@@ -26604,9 +27231,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26619,9 +27250,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26634,9 +27269,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26649,9 +27288,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26664,9 +27307,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26679,9 +27326,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26694,9 +27345,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26709,9 +27364,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26724,9 +27383,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26739,9 +27402,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26754,9 +27421,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26769,9 +27440,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26784,9 +27459,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26799,11 +27478,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZE/cl/1",
@@ -26814,9 +27509,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26829,9 +27528,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26844,9 +27547,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26859,9 +27566,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26874,9 +27585,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26889,9 +27604,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26904,9 +27623,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26919,9 +27642,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26934,9 +27661,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26949,9 +27680,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26964,9 +27699,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26979,9 +27718,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -26994,9 +27737,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27009,9 +27756,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27024,9 +27775,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27039,9 +27794,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27054,11 +27813,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZF/proviso/1",
@@ -27069,9 +27844,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27084,11 +27863,27 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 158,
+        "marker": "1",
+        "amendment_number": 74,
+        "amendment_year": 1992,
+        "amending_section": "s. 2",
+        "action_type": "inserted",
+        "effective_date": "1-6-1993",
+        "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZG/scl/a",
@@ -27099,9 +27894,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27114,9 +27913,13 @@
       "status": "inForce",
       "part_id": "part/IXA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27129,11 +27932,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZH/scl/a",
@@ -27144,9 +27963,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27159,9 +27982,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27174,9 +28001,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27189,9 +28020,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27204,9 +28039,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27219,9 +28058,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27234,9 +28077,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27249,9 +28096,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27264,11 +28115,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZJ",
@@ -27279,11 +28146,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZJ/cl/1",
@@ -27294,9 +28177,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27309,9 +28196,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27324,9 +28215,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27339,9 +28234,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27354,9 +28253,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27369,9 +28272,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27384,9 +28291,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27399,9 +28310,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27414,9 +28329,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27429,11 +28348,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZK/cl/1",
@@ -27444,9 +28379,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27459,9 +28398,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27474,9 +28417,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27489,11 +28436,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZL/cl/1",
@@ -27504,9 +28467,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27519,9 +28486,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27534,9 +28505,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27549,9 +28524,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27564,9 +28543,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27579,9 +28562,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27594,9 +28581,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27609,9 +28600,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27624,9 +28619,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27639,9 +28638,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27654,9 +28657,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27669,9 +28676,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27684,11 +28695,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZM/cl/1",
@@ -27699,9 +28726,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27714,9 +28745,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27729,9 +28764,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27744,9 +28783,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27759,9 +28802,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27774,9 +28821,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27789,11 +28840,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243Z-O",
@@ -27804,11 +28871,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243Z-O/cl/1",
@@ -27819,9 +28902,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27834,9 +28921,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27849,9 +28940,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27864,11 +28959,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZP/scl/a",
@@ -27879,9 +28990,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27894,9 +29009,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27909,9 +29028,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27924,9 +29047,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27939,9 +29066,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27954,9 +29085,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27969,11 +29104,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZQ/cl/1",
@@ -27984,9 +29135,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -27999,9 +29154,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28014,9 +29173,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28029,9 +29192,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28044,9 +29211,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28059,9 +29230,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28074,9 +29249,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28089,11 +29268,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZS",
@@ -28104,11 +29299,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZS/proviso/1",
@@ -28119,9 +29330,13 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -28134,11 +29349,27 @@
       "status": "inForce",
       "part_id": "part/IXB",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 168,
+        "marker": "1",
+        "amendment_number": 97,
+        "amendment_year": 2011,
+        "amending_section": "s. 4",
+        "action_type": "inserted",
+        "effective_date": "15-2-2012",
+        "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/244",
@@ -33245,13 +34476,9 @@
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
       },
       "footnotes": []
     },
@@ -33264,13 +34491,9 @@
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
       },
       "footnotes": []
     },
@@ -33283,13 +34506,9 @@
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
       },
       "footnotes": []
     },
@@ -33302,13 +34521,9 @@
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
-        "origin_kind": "noOwnFootnote",
-        "amendment_number": null,
-        "amendment_year": 0,
-        "amending_section": "",
-        "action_type": "original",
-        "effective_date": "",
-        "raw_footnote_text": ""
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
       },
       "footnotes": []
     },
@@ -33318,6 +34533,21 @@
       "parent_id": "art/300/cl/2",
       "designation": "b",
       "title": "(b)",
+      "status": "inForce",
+      "part_id": "part/XII",
+      "provenance": {
+        "origin_kind": "original1950",
+        "year": 1950,
+        "action_type": "original"
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/300A",
+      "level": "article",
+      "parent_id": "part/XII/ch/IV",
+      "designation": "300A",
+      "title": "Persons not to be deprived of property save by authority of law.",
       "status": "inForce",
       "part_id": "part/XII",
       "provenance": {
@@ -33342,21 +34572,6 @@
           "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
         }
       ]
-    },
-    {
-      "id": "art/300A",
-      "level": "article",
-      "parent_id": "part/XII/ch/III",
-      "designation": "300A",
-      "title": "Persons not to be deprived of property save by authority of law.",
-      "status": "inForce",
-      "part_id": "part/XII",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
     },
     {
       "id": "art/301",
@@ -35454,11 +36669,27 @@
       "status": "inForce",
       "part_id": "part/XIVA",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 214,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 46",
+        "action_type": "inserted",
+        "effective_date": "3-1-1977",
+        "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/323A/cl/1",
@@ -35466,156 +36697,6 @@
       "parent_id": "art/323A",
       "designation": "1",
       "title": "(1)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2",
-      "level": "clause",
-      "parent_id": "art/323A",
-      "designation": "2",
-      "title": "(2)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/a",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "a",
-      "title": "(a)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/b",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "b",
-      "title": "(b)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/c",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "c",
-      "title": "(c)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/d",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "d",
-      "title": "(d)",
-      "status": "judiciallyStruckDown",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/e",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "e",
-      "title": "(e)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/f",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "f",
-      "title": "(f)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/2/scl/g",
-      "level": "subClause",
-      "parent_id": "art/323A/cl/2",
-      "designation": "g",
-      "title": "(g)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323A/cl/3",
-      "level": "clause",
-      "parent_id": "art/323A",
-      "designation": "3",
-      "title": "(3)",
-      "status": "inForce",
-      "part_id": "part/XIVA",
-      "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
-      },
-      "footnotes": []
-    },
-    {
-      "id": "art/323B",
-      "level": "article",
-      "parent_id": "part/XIVA",
-      "designation": "323B",
-      "title": "Tribunals for other matters.",
       "status": "inForce",
       "part_id": "part/XIVA",
       "provenance": {
@@ -35628,6 +36709,208 @@
         "raw_footnote_text": ""
       },
       "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2",
+      "level": "clause",
+      "parent_id": "art/323A",
+      "designation": "2",
+      "title": "(2)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/a",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "a",
+      "title": "(a)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/b",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "b",
+      "title": "(b)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/c",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "c",
+      "title": "(c)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/d",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "d",
+      "title": "(d)",
+      "status": "judiciallyStruckDown",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/e",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "e",
+      "title": "(e)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/f",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "f",
+      "title": "(f)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/2/scl/g",
+      "level": "subClause",
+      "parent_id": "art/323A/cl/2",
+      "designation": "g",
+      "title": "(g)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323A/cl/3",
+      "level": "clause",
+      "parent_id": "art/323A",
+      "designation": "3",
+      "title": "(3)",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "art/323B",
+      "level": "article",
+      "parent_id": "part/XIVA",
+      "designation": "323B",
+      "title": "Tribunals for other matters.",
+      "status": "inForce",
+      "part_id": "part/XIVA",
+      "provenance": {
+        "page": 214,
+        "marker": "1",
+        "amendment_number": 42,
+        "amendment_year": 1976,
+        "amending_section": "s. 46",
+        "action_type": "inserted",
+        "effective_date": "3-1-1977",
+        "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+      },
+      "footnotes": [
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/323B/cl/1",
@@ -40626,11 +41909,27 @@
       "status": "inForce",
       "part_id": "part/XVII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 237,
+        "marker": "2",
+        "amendment_number": null,
+        "amendment_year": 1956,
+        "amending_section": "",
+        "action_type": "inserted",
+        "effective_date": "1-11-1956",
+        "raw_footnote_text": "Arts. 350A and 350B ins. by s. 21, ibid. (w.e.f. 1-11-1956)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 237,
+          "marker": "2",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "inserted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Arts. 350A and 350B ins. by s. 21, ibid. (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "art/350B/cl/1",
@@ -40641,9 +41940,13 @@
       "status": "inForce",
       "part_id": "part/XVII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -40656,9 +41959,13 @@
       "status": "inForce",
       "part_id": "part/XVII",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
       },
       "footnotes": []
     },
@@ -46810,11 +48117,27 @@
       "status": "inForce",
       "part_id": "part/XXI",
       "provenance": {
-        "origin_kind": "original1950",
-        "year": 1950,
-        "action_type": "original"
+        "page": 268,
+        "marker": "3",
+        "amendment_number": 32,
+        "amendment_year": 1973,
+        "amending_section": "s. 3",
+        "action_type": "inserted",
+        "effective_date": "1-7-1974",
+        "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
       },
-      "footnotes": []
+      "footnotes": [
+        {
+          "page": 268,
+          "marker": "3",
+          "amendment_number": 32,
+          "amendment_year": 1973,
+          "amending_section": "s. 3",
+          "action_type": "inserted",
+          "effective_date": "1-7-1974",
+          "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
+        }
+      ]
     },
     {
       "id": "art/371F",
@@ -51388,6 +52711,16 @@
           "action_type": "substituted",
           "effective_date": "1-11-1956",
           "raw_footnote_text": "Fourth Schedule Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 3(2), for ‘Fourth Schedule’ (w.e.f. 1-11-1956)."
+        },
+        {
+          "page": 306,
+          "marker": "10",
+          "amendment_number": null,
+          "amendment_year": 1987,
+          "amending_section": "s. 6",
+          "action_type": "substituted",
+          "effective_date": "30-5-1987",
+          "raw_footnote_text": "Subs. by the Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 6, for “232” (w.e.f. 30-5-1987)."
         }
       ]
     },
@@ -52969,16 +54302,6 @@
           "action_type": "renumbered",
           "effective_date": "31-10-2019",
           "raw_footnote_text": "Entries 22 to 31 renumbered as entries 21 to 30 respectively by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 8 (w.e.f. 31-10-2019)."
-        },
-        {
-          "page": 306,
-          "marker": "10",
-          "amendment_number": null,
-          "amendment_year": 1987,
-          "amending_section": "s. 6",
-          "action_type": "substituted",
-          "effective_date": "30-5-1987",
-          "raw_footnote_text": "Subs. by the Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 6, for “232” (w.e.f. 30-5-1987)."
         }
       ]
     },

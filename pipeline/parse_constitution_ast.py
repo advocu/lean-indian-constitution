@@ -736,12 +736,16 @@ def parse_schedule(
         cur_unit = None
         for i, l in enumerate(clean_lines):
             s = l.strip()
-            m = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
-            if m and int(m.group(1)) <= 40:
-                eid = m.group(1)
-                if not any(u["entry"] == eid for u in units):
-                    cur_unit = {"id": f"sch/4/entry/{eid}", "entry": eid, "text": s}
-                    units.append(cur_unit)
+            # PDF p306 / printed p275: "Total 10[233]" row is outside entry 31; attach to sch/4 own_footnotes.
+            if re.match(r"^Total\b", s):
+                cur_unit = None
+            else:
+                m = re.match(r"^(?:\[)*(\d+)\.\s*\]?\s*(.*)$", s)
+                if m and int(m.group(1)) <= 40:
+                    eid = m.group(1)
+                    if not any(u["entry"] == eid for u in units):
+                        cur_unit = {"id": f"sch/4/entry/{eid}", "entry": eid, "text": s}
+                        units.append(cur_unit)
             line_owner[i] = cur_unit
     elif sch_num in (5, 6, 10):
         part = "A"
@@ -1053,7 +1057,7 @@ def main() -> None:
     current_part = "I"
     current_chapter: str | None = None
     part_re = re.compile(r"^\[?\*?PART\s+([IVX]+[A-Z]*)\b")
-    chap_re = re.compile(r"^CHAPTER\s+([IVX]+)\.[—\-]\s*(.*)$")
+    chap_re = re.compile(r"^\[?\*?CHAPTER\s+([IVX]+)\.[—\-]\s*(.*)$")
     art_start_re = re.compile(r"^\s*\[?\*?\[?(\d{1,3}[A-Z]*(?:-[A-Z]+)?)\s*\.\s*(.*)$")
 
     # Identify exact line indices for each Article start in art_region
@@ -1117,6 +1121,7 @@ def main() -> None:
                         toc_idx += 1
 
     # Extract each article's lines
+    art_line_ranges: list[tuple[int, dict]] = []
     for i, (line_idx, art_id, part_id, chap_id) in enumerate(art_starts):
         if art_id == "238":
             # PDF p142 / printed p111: Omitted Part VII / Art. 238 tombstone (7th Amendment Act, 1956, s. 29 and Sch., w.e.f. 1-11-1956)
@@ -1340,6 +1345,74 @@ def main() -> None:
         if omitting_prov is not None:
             art_obj["omitting_provenance"] = omitting_prov
         articles.append(art_obj)
+        art_line_ranges.append((line_idx, art_obj))
+
+    # Multi-article (and chapter-heading + article) editorial bracket sharing across art_region:
+    # For each ⟪fn:mk⟫[ in art_region, scan forward until matching ']' (depth == 0) and
+    # attach fn to any subsequent article whose start line lies inside (open_line, close_line].
+    for open_idx, l_obj in enumerate(art_region):
+        ann = l_obj["annotated"]
+        open_pg = l_obj["page"]
+        pos = 0
+        while True:
+            tag_pos = ann.find("⟪fn:", pos)
+            if tag_pos == -1:
+                break
+            tag_end = ann.find("⟫", tag_pos)
+            if tag_end == -1:
+                break
+            mk = ann[tag_pos + 4 : tag_end]
+            pos = tag_end + 1
+            if pos >= len(ann) or ann[pos] != "[":
+                continue
+            pg_fns = page_fn_map.get(open_pg, {})
+            fn = pg_fns.get(mk) or pg_fns.get(mk.rstrip("*"))
+            if not fn:
+                continue
+            # Scan forward from '[' until matching ']' within 25 pages
+            depth = 1
+            cur_line = open_idx
+            cur_char = pos + 1
+            close_idx: int | None = None
+            close_char: int | None = None
+            while cur_line < len(art_region):
+                cur_l = art_region[cur_line]
+                if cur_l["page"] > open_pg + 25:
+                    break
+                c_ann = cur_l["annotated"]
+                c_len = len(c_ann)
+                while cur_char < c_len:
+                    if c_ann.startswith("⟪fn:", cur_char):
+                        t_end = c_ann.find("⟫", cur_char)
+                        if t_end != -1:
+                            cur_char = t_end + 1
+                            continue
+                    ch = c_ann[cur_char]
+                    if ch == "[":
+                        depth += 1
+                    elif ch == "]":
+                        depth -= 1
+                        if depth == 0:
+                            close_idx = cur_line
+                            close_char = cur_char
+                            break
+                    cur_char += 1
+                if close_idx is not None:
+                    break
+                cur_line += 1
+                cur_char = 0
+            if close_idx is None or close_idx <= open_idx:
+                continue
+            for start_idx, art_obj in art_line_ranges:
+                if open_idx < start_idx <= close_idx:
+                    if start_idx == close_idx and close_char is not None:
+                        prefix = strip_editorial_brackets(art_region[close_idx]["annotated"][:close_char])
+                        if not re.search(r"[A-Za-z0-9]", prefix):
+                            continue
+                    if fn not in art_obj["own_footnotes"]:
+                        art_obj["own_footnotes"].append(fn)
+                    if fn not in art_obj["provenance"]:
+                        art_obj["provenance"].append(fn)
 
     # Schedules region: pages 284..381
     sch_region = [l for l in all_body_lines if 284 <= l["page"] <= 381]

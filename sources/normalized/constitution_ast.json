@@ -4,11 +4,11 @@
     "edition": "As on 10th September, 2026 (incorporating up to 106th Amendment Act, 2023)",
     "counts": {
       "parts": 26,
-      "chapters": 22,
+      "chapters": 23,
       "articles": 506,
       "schedules": 12,
       "appendices": 3,
-      "total_footnotes_linked": 762
+      "total_footnotes_linked": 802
     }
   },
   "preamble": {
@@ -440,6 +440,13 @@
       "chapter": "III",
       "title": "PROPERTY, CONTRACTS, RIGHTS, LIABILITIES,",
       "page": 198
+    },
+    {
+      "id": "part/XII/ch/IV",
+      "part": "XII",
+      "chapter": "IV",
+      "title": "RIGHT TO PROPERTY",
+      "page": 201
     },
     {
       "id": "part/XIV/ch/I",
@@ -4642,9 +4649,30 @@
           "action_type": "inserted",
           "effective_date": "1-4-2010",
           "raw_footnote_text": "Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 4 (w.e.f. 1-4-2010)."
+        },
+        {
+          "page": 56,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 11",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)."
         }
       ],
-      "own_footnotes": []
+      "own_footnotes": [
+        {
+          "page": 56,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 11",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/52",
@@ -10513,8 +10541,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ]
     },
     {
       "id": "art/124C",
@@ -10536,8 +10586,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 89,
+          "marker": "2",
+          "amendment_number": 99,
+          "amendment_year": 2014,
+          "amending_section": "s. 3",
+          "action_type": "judicially_invalidated",
+          "effective_date": "13-4-2015",
+          "raw_footnote_text": "Ins. by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 3 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court in the case of Supreme Court Advocates- on-Record Association and another vs. Union of India in its judgment dated 16-10-2015, AIR 2016 SC 117."
+        }
+      ]
     },
     {
       "id": "art/125",
@@ -19141,9 +19213,30 @@
           "action_type": "judicially_invalidated",
           "effective_date": "13-4-2015",
           "raw_footnote_text": "Sub-clause (a) was omitted by the Constitution (Ninety-ninth Amendment) Act, 2014, s. 10 (w.e.f. 13-4-2015). This amendment has been struck down by the Supreme Court vide its order the 16-10-2015 in the case of Supreme Court Advocates-on-Record Association and Another vs. Union of India reported AIR 2016 SC 117. Before amendment, sub-clause (a) was as under:— “(a) the reference in article 217 to the Governor of the State shall be construed as reference to the Governors of all the States in relation to which the High Court exercises jurisdiction”."
+        },
+        {
+          "page": 138,
+          "marker": "3",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "substituted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Subs. by s. 16, ibid., for arts. 230, 231 and 232 (w.e.f. 1-11-1956)."
         }
       ],
-      "own_footnotes": []
+      "own_footnotes": [
+        {
+          "page": 138,
+          "marker": "3",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "substituted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Subs. by s. 16, ibid., for arts. 230, 231 and 232 (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "art/232",
@@ -20022,8 +20115,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 144,
+          "marker": "1",
+          "amendment_number": 69,
+          "amendment_year": 1991,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-2-1992",
+          "raw_footnote_text": "Arts 239AA and 239 AB ins. by the Constitution (Sixty-ninth Amendment) Act, 1991, s. 2 (w.e.f. 1-2-1992)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 144,
+          "marker": "1",
+          "amendment_number": 69,
+          "amendment_year": 1991,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-2-1992",
+          "raw_footnote_text": "Arts 239AA and 239 AB ins. by the Constitution (Sixty-ninth Amendment) Act, 1991, s. 2 (w.e.f. 1-2-1992)."
+        }
+      ]
     },
     {
       "id": "art/239B",
@@ -21976,8 +22091,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243Q",
@@ -22055,8 +22192,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243R",
@@ -22162,8 +22321,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243S",
@@ -22275,8 +22456,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243T",
@@ -22365,8 +22568,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243U",
@@ -22466,8 +22691,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243V",
@@ -22537,8 +22784,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243W",
@@ -22588,8 +22857,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243X",
@@ -22640,8 +22931,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243Y",
@@ -22733,8 +23046,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243Z",
@@ -22756,8 +23091,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZA",
@@ -22802,8 +23159,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZB",
@@ -22833,8 +23212,30 @@
         ],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZC",
@@ -22890,8 +23291,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZD",
@@ -23031,8 +23454,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZE",
@@ -23194,8 +23639,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZF",
@@ -23225,8 +23692,30 @@
         ],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZG",
@@ -23263,8 +23752,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 158,
+          "marker": "1",
+          "amendment_number": 74,
+          "amendment_year": 1992,
+          "amending_section": "s. 2",
+          "action_type": "inserted",
+          "effective_date": "1-6-1993",
+          "raw_footnote_text": "Part IXA ins. by the Constitution (Seventy-fourth Amendment) Act, 1992, s. 2 (w.e.f. 1-6-1993)."
+        }
+      ]
     },
     {
       "id": "art/243ZH",
@@ -23343,8 +23854,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243Z-I",
@@ -23366,8 +23899,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZJ",
@@ -23468,8 +24023,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZK",
@@ -23522,8 +24099,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZL",
@@ -23644,8 +24243,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZM",
@@ -23731,8 +24352,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZN",
@@ -23754,8 +24397,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243Z-O",
@@ -23811,8 +24476,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZP",
@@ -23877,8 +24564,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZQ",
@@ -23964,8 +24673,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZR",
@@ -23987,8 +24718,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZS",
@@ -24018,8 +24771,30 @@
         ],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/243ZT",
@@ -24041,8 +24816,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 168,
+          "marker": "1",
+          "amendment_number": 97,
+          "amendment_year": 2011,
+          "amending_section": "s. 4",
+          "action_type": "inserted",
+          "effective_date": "15-2-2012",
+          "raw_footnote_text": "Part IXB ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 4 (w.e.f. 15-2-2012)."
+        }
+      ]
     },
     {
       "id": "art/244",
@@ -28649,9 +29446,9 @@
       "partially_struck_down": false,
       "page_start": 201,
       "page_end": 201,
-      "operative_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings. CHAPTER IV.—RIGHT TO PROPERTY",
-      "raw_clean_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings. [CHAPTER IV.—RIGHT TO PROPERTY",
-      "annotated_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings. ⟪fn:3⟫[CHAPTER IV.—RIGHT TO PROPERTY",
+      "operative_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings.",
+      "raw_clean_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings.",
+      "annotated_text": "300. Suits and proceedings.—(1) The Government of India may sue or be sued by the name of the Union of India and the Government of a State may sue or be sued by the name of the State and may, subject to any provisions which may be made by Act of Parliament or of the Legislature of such State enacted by virtue of powers conferred by this Constitution, sue or be sued in relation to their respective affairs in the like cases as the Dominion of India and the corresponding Provinces or the corresponding Indian States might have sued or been sued if this Constitution had not been enacted. (2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings.",
       "subdivisions": {
         "clauses": [
           {
@@ -28668,7 +29465,7 @@
           {
             "id": "art/300/cl/2",
             "label": "(2)",
-            "text": "(2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings. CHAPTER IV.—RIGHT TO PROPERTY",
+            "text": "(2) If at the commencement of this Constitution— (a) any legal proceedings are pending to which the Dominion of India is a party, the Union of India shall be deemed to be substituted for the Dominion in those proceedings; and (b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings.",
             "sub_clauses": [
               {
                 "id": "art/300/cl/2/scl/a",
@@ -28681,20 +29478,9 @@
               {
                 "id": "art/300/cl/2/scl/b",
                 "label": "(b)",
-                "text": "(b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings. CHAPTER IV.—RIGHT TO PROPERTY",
+                "text": "(b) any legal proceedings are pending to which a Province or an Indian State is a party, the corresponding State shall be deemed to be substituted for the Province or the Indian State in those proceedings.",
                 "items": [],
-                "footnotes": [
-                  {
-                    "page": 201,
-                    "marker": "3",
-                    "amendment_number": 44,
-                    "amendment_year": 1978,
-                    "amending_section": "s. 34",
-                    "action_type": "inserted",
-                    "effective_date": "20-6-1979",
-                    "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
-                  }
-                ],
+                "footnotes": [],
                 "status": "inForce"
               }
             ],
@@ -28705,6 +29491,29 @@
             "status": "inForce"
           }
         ],
+        "sub_clauses": [],
+        "items": [],
+        "provisos": [],
+        "explanations": []
+      },
+      "provenance": [],
+      "own_footnotes": []
+    },
+    {
+      "id": "art/300A",
+      "article": "300A",
+      "part": "part/XII",
+      "chapter": "part/XII/ch/IV",
+      "title": "Persons not to be deprived of property save by authority of law.",
+      "status": "inForce",
+      "partially_struck_down": false,
+      "page_start": 201,
+      "page_end": 201,
+      "operative_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
+      "raw_clean_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
+      "annotated_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
+      "subdivisions": {
+        "clauses": [],
         "sub_clauses": [],
         "items": [],
         "provisos": [],
@@ -28722,30 +29531,18 @@
           "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
         }
       ],
-      "own_footnotes": []
-    },
-    {
-      "id": "art/300A",
-      "article": "300A",
-      "part": "part/XII",
-      "chapter": "part/XII/ch/III",
-      "title": "Persons not to be deprived of property save by authority of law.",
-      "status": "inForce",
-      "partially_struck_down": false,
-      "page_start": 201,
-      "page_end": 201,
-      "operative_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
-      "raw_clean_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
-      "annotated_text": "300A. Persons not to be deprived of property save by authority of law.— No person shall be deprived of his property save by authority of law.]",
-      "subdivisions": {
-        "clauses": [],
-        "sub_clauses": [],
-        "items": [],
-        "provisos": [],
-        "explanations": []
-      },
-      "provenance": [],
-      "own_footnotes": []
+      "own_footnotes": [
+        {
+          "page": 201,
+          "marker": "3",
+          "amendment_number": 44,
+          "amendment_year": 1978,
+          "amending_section": "s. 34",
+          "action_type": "inserted",
+          "effective_date": "20-6-1979",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 34 (w.e.f. 20-6-1979)."
+        }
+      ]
     },
     {
       "id": "art/301",
@@ -30688,8 +31485,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/323B",
@@ -31005,9 +31824,30 @@
           "action_type": "substituted",
           "effective_date": "15-5-1994",
           "raw_footnote_text": "Subs. by s. 2, ibid., for “(h)” (w.e.f. 15-5-1994)."
+        },
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
         }
       ],
-      "own_footnotes": []
+      "own_footnotes": [
+        {
+          "page": 214,
+          "marker": "1",
+          "amendment_number": 42,
+          "amendment_year": 1976,
+          "amending_section": "s. 46",
+          "action_type": "inserted",
+          "effective_date": "3-1-1977",
+          "raw_footnote_text": "Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 46 (w.e.f. 3-1-1977)."
+        }
+      ]
     },
     {
       "id": "art/324",
@@ -34950,8 +35790,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 237,
+          "marker": "2",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "inserted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Arts. 350A and 350B ins. by s. 21, ibid. (w.e.f. 1-11-1956)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 237,
+          "marker": "2",
+          "amendment_number": null,
+          "amendment_year": 1956,
+          "amending_section": "",
+          "action_type": "inserted",
+          "effective_date": "1-11-1956",
+          "raw_footnote_text": "Arts. 350A and 350B ins. by s. 21, ibid. (w.e.f. 1-11-1956)."
+        }
+      ]
     },
     {
       "id": "art/351",
@@ -39632,8 +40494,30 @@
         "provisos": [],
         "explanations": []
       },
-      "provenance": [],
-      "own_footnotes": []
+      "provenance": [
+        {
+          "page": 268,
+          "marker": "3",
+          "amendment_number": 32,
+          "amendment_year": 1973,
+          "amending_section": "s. 3",
+          "action_type": "inserted",
+          "effective_date": "1-7-1974",
+          "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
+        }
+      ],
+      "own_footnotes": [
+        {
+          "page": 268,
+          "marker": "3",
+          "amendment_number": 32,
+          "amendment_year": 1973,
+          "amending_section": "s. 3",
+          "action_type": "inserted",
+          "effective_date": "1-7-1974",
+          "raw_footnote_text": "Art. 371D and Art. 371E ins. by the Constitution (Thirty-second Amendment) Act, 1973, s. 3 (w.e.f. 1-7-1974)."
+        }
+      ]
     },
     {
       "id": "art/371F",
@@ -45424,16 +46308,6 @@
               "action_type": "renumbered",
               "effective_date": "31-10-2019",
               "raw_footnote_text": "Entries 22 to 31 renumbered as entries 21 to 30 respectively by the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), s. 8 (w.e.f. 31-10-2019)."
-            },
-            {
-              "page": 306,
-              "marker": "10",
-              "amendment_number": null,
-              "amendment_year": 1987,
-              "amending_section": "s. 6",
-              "action_type": "substituted",
-              "effective_date": "30-5-1987",
-              "raw_footnote_text": "Subs. by the Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 6, for “232” (w.e.f. 30-5-1987)."
             }
           ],
           "title": "Jammu and Kashmir ............................................ 4]",
@@ -45450,6 +46324,16 @@
           "action_type": "substituted",
           "effective_date": "1-11-1956",
           "raw_footnote_text": "Fourth Schedule Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 3(2), for ‘Fourth Schedule’ (w.e.f. 1-11-1956)."
+        },
+        {
+          "page": 306,
+          "marker": "10",
+          "amendment_number": null,
+          "amendment_year": 1987,
+          "amending_section": "s. 6",
+          "action_type": "substituted",
+          "effective_date": "30-5-1987",
+          "raw_footnote_text": "Subs. by the Goa, Daman and Diu Reorganisation Act, 1987 (18 of 1987), s. 6, for “232” (w.e.f. 30-5-1987)."
         }
       ],
       "operative_text": "FOURTH SCHEDULE [Articles 4(1) and 80(2)] Allocation of seats in the Council of States To each State or Union territory specified in the first column of the following table, there shall be allotted the number of seats specified in the second column thereof opposite to that State or that Union territory, as the case may be: TABLE 1. Andhra Pradesh ........................................................... 11 2. Telangana .......................................................... 7 3. Assam ................................................................ 7 4. Bihar ............................................................................ 16 5. Jharkhand ........................................................... 6 6. Goa .................................................................... 1 7. Gujarat ............................................................... 11 8. Haryana ............................................................. 5 9. Keralam ................................................................ 9 10. Madhya Pradesh ................................................. 11 11. Chhattisgarh ....................................................... 5 12. Tamil Nadu ........................................................ 18 13. Maharashtra ....................................................... 19 14. Karnataka ........................................................... 12 15. Odisha ............................................................ 10 16. Punjab ................................................................ 7 17. Rajasthan ........................................................... 10 18. Uttar Pradesh ...................................................... 31 19. Uttarakhand ................................................... 3 20. West Bengal ....................................................... 16 ** * * *..................................................... * 21. Nagaland ............................................................ 1 22. Himachal Pradesh ............................................... 3 23. Manipur ............................................................. 1 24. Tripura ............................................................... 1 25. Meghalaya ......................................................... 1 26. Sikkim ............................................................... 1 27. Mizoram ............................................................ 1 28. Arunachal Pradesh .............................................. 1 29. Delhi .................................................................. 3 30. Puducherry ..................................................... 1 31. Jammu and Kashmir ............................................ 4 Total 233",

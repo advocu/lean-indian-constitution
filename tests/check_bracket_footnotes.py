@@ -42,44 +42,7 @@ MIN_LOCATE_ALNUM = 5
 
 # Known real data errors in constitution_ast.json (each with page and reason).
 # The test exits 0 only when all remaining violations are in this allowlist.
-KNOWN_DATA_ERRORS: dict[tuple[str, str, int, str], dict[str, object]] = {
-    ("MISSING", "art/124B", 89, "2"): {
-        "page": 89,
-        "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
-    },
-    ("MISSING", "art/124C", 89, "2"): {
-        "page": 89,
-        "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
-    },
-    ("MISSING", "art/231", 138, "3"): {
-        "page": 138,
-        "reason": "Multi-article bracket p138 fn3 (Subs. for arts. 230, 231 and 232) only attached to art/230 in AST.",
-    },
-    ("MISSING", "art/239AB", 144, "1"): {
-        "page": 144,
-        "reason": "Multi-article bracket p144 fn1 (Arts. 239AA and 239AB ins.) only attached to art/239AA in AST.",
-    },
-    ("MISSING", "art/300A", 201, "3"): {
-        "page": 201,
-        "reason": "p201 fn3 (Ch. IV / Art. 300A ins.) misattached to art/300/cl/2/scl/b instead of art/300A in AST.",
-    },
-    ("MISSING", "art/350B", 237, "2"): {
-        "page": 237,
-        "reason": "Multi-article bracket p237 fn2 (Arts. 350A and 350B ins.) only attached to art/350A in AST.",
-    },
-    ("MISSING", "art/371E", 268, "3"): {
-        "page": 268,
-        "reason": "Multi-article bracket p268 fn3 (Art. 371D and Art. 371E ins.) only attached to art/371D in AST.",
-    },
-    ("EXTRA", "art/300/cl/2/scl/b", 201, "3"): {
-        "page": 201,
-        "reason": "art/300/cl/2/scl/b swallowed 'CHAPTER IV.—RIGHT TO PROPERTY' and captured p201 fn3 from art/300A.",
-    },
-    ("EXTRA", "sch/4/entry/31", 306, "10"): {
-        "page": 306,
-        "reason": "sch/4/entry/31 carries p306 fn10 ('Total 10[233]') from the Total row outside entry 31.",
-    },
-}
+KNOWN_DATA_ERRORS: dict[tuple[str, str, int, str], dict[str, object]] = {}
 
 
 def _squash_alnum(s: str) -> str:

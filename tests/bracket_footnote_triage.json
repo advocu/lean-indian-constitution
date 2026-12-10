@@ -9,85 +9,12 @@
       "text not in PDF body": 3,
       "too short": 35
     },
-    "missing_violations": 7,
-    "extra_violations": 2,
-    "real_data_errors": 9,
+    "missing_violations": 0,
+    "extra_violations": 0,
+    "real_data_errors": 0,
     "unexpected_violations": 0
   },
-  "real_data_errors": [
-    {
-      "kind": "MISSING",
-      "node_id": "art/124B",
-      "page": 89,
-      "marker": "2",
-      "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
-      "pdf_context": "f India. [124A. National Judicial Appointments Commission.—(1) There shall be a "
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/124C",
-      "page": 89,
-      "marker": "2",
-      "reason": "Multi-article bracket p89 fn2 (Arts. 124A-124C ins.) only attached to art/124A in AST.",
-      "pdf_context": "f India. [124A. National Judicial Appointments Commission.—(1) There shall be a "
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/231",
-      "page": 138,
-      "marker": "3",
-      "reason": "Multi-article bracket p138 fn3 (Subs. for arts. 230, 231 and 232) only attached to art/230 in AST.",
-      "pdf_context": "at Fund. [230. Extension of jurisdiction of High Courts to Union territories.—(1"
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/239AB",
-      "page": 144,
-      "marker": "1",
-      "reason": "Multi-article bracket p144 fn1 (Arts. 239AA and 239AB ins.) only attached to art/239AA in AST.",
-      "pdf_context": "tution.] [239AA. Special provisions with respect to Delhi.—(1) As from the date "
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/300A",
-      "page": 201,
-      "marker": "3",
-      "reason": "p201 fn3 (Ch. IV / Art. 300A ins.) misattached to art/300/cl/2/scl/b instead of art/300A in AST.",
-      "pdf_context": "eedings. [CHAPTER IV.—RIGHT TO PROPERTY 300A. Persons not to be deprived of prop"
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/350B",
-      "page": 237,
-      "marker": "2",
-      "reason": "Multi-article bracket p237 fn2 (Arts. 350A and 350B ins.) only attached to art/350A in AST.",
-      "pdf_context": "may be. [350A. Facilities for instruction in mother-tongue at primary stage.—It "
-    },
-    {
-      "kind": "MISSING",
-      "node_id": "art/371E",
-      "page": 268,
-      "marker": "3",
-      "reason": "Multi-article bracket p268 fn3 (Art. 371D and Art. 371E ins.) only attached to art/371D in AST.",
-      "pdf_context": "areas.] [371D. Special provisions with respect to [the State of Andhra Pradesh o"
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "art/300/cl/2/scl/b",
-      "page": 201,
-      "marker": "3",
-      "reason": "art/300/cl/2/scl/b swallowed 'CHAPTER IV.—RIGHT TO PROPERTY' and captured p201 fn3 from art/300A.",
-      "pdf_context": "eedings. [CHAPTER IV.—RIGHT TO PROPERTY 300A. Persons not to be deprived of prop"
-    },
-    {
-      "kind": "EXTRA",
-      "node_id": "sch/4/entry/31",
-      "page": 306,
-      "marker": "10",
-      "reason": "sch/4/entry/31 carries p306 fn10 ('Total 10[233]') from the Total row outside entry 31.",
-      "pdf_context": "] Total [233] FIFTH SCHEDULE [Article 244(1)] Provisions as to the Administratio"
-    }
-  ],
+  "real_data_errors": [],
   "unexpected_violations": [],
   "unlocated": {
     "counts": {

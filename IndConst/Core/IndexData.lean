@@ -2055,7 +2055,7 @@ def constitutionIndex : IndexTree :=
                     (.node "art/332A/cl/1" .inForce .clause
                       (.node "art/332A" .inForce .article .leaf .leaf)
                       (.leaf)))))))))))
-  (.node "art/94/scl/c" .inForce .subClause
+  (.node "art/95" .inForce .article
     (.node "art/371A/cl/2/scl/i/item/ii" .inForce .item
       (.node "art/356/cl/5/proviso/1" .inForce .proviso
         (.node "art/341/cl/1" .inForce .clause
@@ -2568,7 +2568,7 @@ def constitutionIndex : IndexTree :=
                     (.node "art/371A/cl/2/scl/i/item/i" .inForce .item
                       (.node "art/371A/cl/2/scl/i" .inForce .subClause .leaf .leaf)
                       (.leaf)))))))))
-      (.node "art/53/cl/2" .inForce .clause
+      (.node "art/53/cl/3" .inForce .clause
         (.node "art/373" .inForce .article
           (.node "art/371F/scl/c" .inForce .subClause
             (.node "art/371D/cl/3/scl/c" .inForce .subClause
@@ -2761,387 +2761,387 @@ def constitutionIndex : IndexTree :=
                     (.node "art/394A/cl/1" .inForce .clause
                       (.node "art/394A" .inForce .article .leaf .leaf)
                       (.leaf))))))
-            (.node "art/5/scl/b" .inForce .subClause
-              (.node "art/43" .inForce .article
-                (.node "art/4" .inForce .article
-                  (.node "art/394A/cl/3" .inForce .clause
+            (.node "art/5/scl/c" .inForce .subClause
+              (.node "art/43A" .inForce .article
+                (.node "art/4/cl/1" .inForce .clause
+                  (.node "art/395" .inForce .article
                     (.node "art/394A/cl/2" .inForce .clause
                       (.node "art/394A/cl/1/scl/b" .inForce .subClause .leaf .leaf)
-                      (.leaf))
-                    (.node "art/39A" .inForce .article
-                      (.node "art/395" .inForce .article .leaf .leaf)
+                      (.node "art/394A/cl/3" .inForce .clause .leaf .leaf))
+                    (.node "art/4" .inForce .article
+                      (.node "art/39A" .inForce .article .leaf .leaf)
                       (.leaf)))
-                  (.node "art/40" .inForce .article
-                    (.node "art/4/cl/2" .inForce .clause
-                      (.node "art/4/cl/1" .inForce .clause .leaf .leaf)
+                  (.node "art/41" .inForce .article
+                    (.node "art/40" .inForce .article
+                      (.node "art/4/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/42" .inForce .article
-                      (.node "art/41" .inForce .article .leaf .leaf)
+                    (.node "art/43" .inForce .article
+                      (.node "art/42" .inForce .article .leaf .leaf)
                       (.leaf))))
-                (.node "art/47" .inForce .article
-                  (.node "art/44" .inForce .article
-                    (.node "art/43B" .inForce .article
-                      (.node "art/43A" .inForce .article .leaf .leaf)
+                (.node "art/48" .inForce .article
+                  (.node "art/45" .inForce .article
+                    (.node "art/44" .inForce .article
+                      (.node "art/43B" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/46" .inForce .article
-                      (.node "art/45" .inForce .article .leaf .leaf)
+                    (.node "art/47" .inForce .article
+                      (.node "art/46" .inForce .article .leaf .leaf)
                       (.leaf)))
-                  (.node "art/49" .inForce .article
-                    (.node "art/48A" .inForce .article
-                      (.node "art/48" .inForce .article .leaf .leaf)
+                  (.node "art/5" .inForce .article
+                    (.node "art/49" .inForce .article
+                      (.node "art/48A" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/5/scl/a" .inForce .subClause
-                      (.node "art/5" .inForce .article .leaf .leaf)
+                    (.node "art/5/scl/b" .inForce .subClause
+                      (.node "art/5/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf)))))
-              (.node "art/51A/scl/d" .inForce .subClause
-                (.node "art/51/scl/c" .inForce .subClause
-                  (.node "art/51" .inForce .article
-                    (.node "art/50" .inForce .article
-                      (.node "art/5/scl/c" .inForce .subClause .leaf .leaf)
+              (.node "art/51A/scl/e" .inForce .subClause
+                (.node "art/51/scl/d" .inForce .subClause
+                  (.node "art/51/scl/a" .inForce .subClause
+                    (.node "art/51" .inForce .article
+                      (.node "art/50" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/51/scl/b" .inForce .subClause
-                      (.node "art/51/scl/a" .inForce .subClause .leaf .leaf)
+                    (.node "art/51/scl/c" .inForce .subClause
+                      (.node "art/51/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/51A/scl/a" .inForce .subClause
-                    (.node "art/51A" .inForce .article
-                      (.node "art/51/scl/d" .inForce .subClause .leaf .leaf)
+                  (.node "art/51A/scl/b" .inForce .subClause
+                    (.node "art/51A/scl/a" .inForce .subClause
+                      (.node "art/51A" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/51A/scl/c" .inForce .subClause
-                      (.node "art/51A/scl/b" .inForce .subClause .leaf .leaf)
+                    (.node "art/51A/scl/d" .inForce .subClause
+                      (.node "art/51A/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))))
-                (.node "art/51A/scl/i/item/i" .inForce .item
-                  (.node "art/51A/scl/g" .inForce .subClause
-                    (.node "art/51A/scl/f" .inForce .subClause
-                      (.node "art/51A/scl/e" .inForce .subClause .leaf .leaf)
+                (.node "art/51A/scl/j" .inForce .subClause
+                  (.node "art/51A/scl/h" .inForce .subClause
+                    (.node "art/51A/scl/g" .inForce .subClause
+                      (.node "art/51A/scl/f" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/51A/scl/i" .inForce .subClause
-                      (.node "art/51A/scl/h" .inForce .subClause .leaf .leaf)
+                    (.node "art/51A/scl/i/item/i" .inForce .item
+                      (.node "art/51A/scl/i" .inForce .subClause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/52" .inForce .article
-                    (.node "art/51A/scl/k" .inForce .subClause
-                      (.node "art/51A/scl/j" .inForce .subClause .leaf .leaf)
+                  (.node "art/53" .inForce .article
+                    (.node "art/52" .inForce .article
+                      (.node "art/51A/scl/k" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/53/cl/1" .inForce .clause
-                      (.node "art/53" .inForce .article .leaf .leaf)
+                    (.node "art/53/cl/2" .inForce .clause
+                      (.node "art/53/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))))))))
-        (.node "art/73/cl/2" .inForce .clause
-          (.node "art/61/cl/4" .inForce .clause
-            (.node "art/58" .inForce .article
-              (.node "art/55/cl/2/scl/c" .inForce .subClause
-                (.node "art/54/scl/b" .inForce .subClause
-                  (.node "art/54" .inForce .article
-                    (.node "art/53/cl/3/scl/a" .inForce .subClause
-                      (.node "art/53/cl/3" .inForce .clause .leaf .leaf)
-                      (.node "art/53/cl/3/scl/b" .inForce .subClause .leaf .leaf))
-                    (.node "art/54/scl/a" .inForce .subClause
-                      (.node "art/54/expl/1" .inForce .explanation .leaf .leaf)
+        (.node "art/74" .inForce .article
+          (.node "art/62" .inForce .article
+            (.node "art/58/cl/1" .inForce .clause
+              (.node "art/55/cl/3" .inForce .clause
+                (.node "art/55" .inForce .article
+                  (.node "art/54/expl/1" .inForce .explanation
+                    (.node "art/53/cl/3/scl/b" .inForce .subClause
+                      (.node "art/53/cl/3/scl/a" .inForce .subClause .leaf .leaf)
+                      (.node "art/54" .inForce .article .leaf .leaf))
+                    (.node "art/54/scl/b" .inForce .subClause
+                      (.node "art/54/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/55/cl/2" .inForce .clause
-                    (.node "art/55/cl/1" .inForce .clause
-                      (.node "art/55" .inForce .article .leaf .leaf)
+                  (.node "art/55/cl/2/scl/a" .inForce .subClause
+                    (.node "art/55/cl/2" .inForce .clause
+                      (.node "art/55/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/55/cl/2/scl/b" .inForce .subClause
-                      (.node "art/55/cl/2/scl/a" .inForce .subClause .leaf .leaf)
+                    (.node "art/55/cl/2/scl/c" .inForce .subClause
+                      (.node "art/55/cl/2/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf))))
-                (.node "art/56/cl/1/proviso/1" .inForce .proviso
-                  (.node "art/55/cl/3/proviso/1" .inForce .proviso
-                    (.node "art/55/cl/3/expl/1" .inForce .explanation
-                      (.node "art/55/cl/3" .inForce .clause .leaf .leaf)
+                (.node "art/56/cl/1/scl/a" .inForce .subClause
+                  (.node "art/56" .inForce .article
+                    (.node "art/55/cl/3/proviso/1" .inForce .proviso
+                      (.node "art/55/cl/3/expl/1" .inForce .explanation .leaf .leaf)
                       (.leaf))
-                    (.node "art/56/cl/1" .inForce .clause
-                      (.node "art/56" .inForce .article .leaf .leaf)
+                    (.node "art/56/cl/1/proviso/1" .inForce .proviso
+                      (.node "art/56/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/56/cl/1/scl/c" .inForce .subClause
-                    (.node "art/56/cl/1/scl/b" .inForce .subClause
-                      (.node "art/56/cl/1/scl/a" .inForce .subClause .leaf .leaf)
+                  (.node "art/56/cl/2" .inForce .clause
+                    (.node "art/56/cl/1/scl/c" .inForce .subClause
+                      (.node "art/56/cl/1/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/57" .inForce .article
-                      (.node "art/56/cl/2" .inForce .clause .leaf .leaf)
+                    (.node "art/58" .inForce .article
+                      (.node "art/57" .inForce .article .leaf .leaf)
                       (.leaf)))))
-              (.node "art/6" .inForce .article
-                (.node "art/58/cl/2/expl/1" .inForce .explanation
-                  (.node "art/58/cl/1/scl/b" .inForce .subClause
-                    (.node "art/58/cl/1/scl/a" .inForce .subClause
-                      (.node "art/58/cl/1" .inForce .clause .leaf .leaf)
+              (.node "art/6/proviso/1" .inForce .proviso
+                (.node "art/59" .inForce .article
+                  (.node "art/58/cl/1/scl/c" .inForce .subClause
+                    (.node "art/58/cl/1/scl/b" .inForce .subClause
+                      (.node "art/58/cl/1/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/58/cl/2" .inForce .clause
-                      (.node "art/58/cl/1/scl/c" .inForce .subClause .leaf .leaf)
+                    (.node "art/58/cl/2/expl/1" .inForce .explanation
+                      (.node "art/58/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/59/cl/2" .inForce .clause
-                    (.node "art/59/cl/1" .inForce .clause
-                      (.node "art/59" .inForce .article .leaf .leaf)
+                  (.node "art/59/cl/3" .inForce .clause
+                    (.node "art/59/cl/2" .inForce .clause
+                      (.node "art/59/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/59/cl/4" .inForce .clause
-                      (.node "art/59/cl/3" .inForce .clause .leaf .leaf)
+                    (.node "art/6" .inForce .article
+                      (.node "art/59/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/61" .inForce .article
-                  (.node "art/6/scl/b" .inForce .subClause
-                    (.node "art/6/scl/a" .inForce .subClause
-                      (.node "art/6/proviso/1" .inForce .proviso .leaf .leaf)
+                (.node "art/61/cl/1" .inForce .clause
+                  (.node "art/6/scl/b/item/ii" .inForce .item
+                    (.node "art/6/scl/b" .inForce .subClause
+                      (.node "art/6/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/60" .inForce .article
-                      (.node "art/6/scl/b/item/ii" .inForce .item .leaf .leaf)
+                    (.node "art/61" .inForce .article
+                      (.node "art/60" .inForce .article .leaf .leaf)
                       (.leaf)))
-                  (.node "art/61/cl/2/scl/a" .inForce .subClause
-                    (.node "art/61/cl/2" .inForce .clause
-                      (.node "art/61/cl/1" .inForce .clause .leaf .leaf)
+                  (.node "art/61/cl/2/scl/b" .inForce .subClause
+                    (.node "art/61/cl/2/scl/a" .inForce .subClause
+                      (.node "art/61/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/61/cl/3" .inForce .clause
-                      (.node "art/61/cl/2/scl/b" .inForce .subClause .leaf .leaf)
+                    (.node "art/61/cl/4" .inForce .clause
+                      (.node "art/61/cl/3" .inForce .clause .leaf .leaf)
                       (.leaf))))))
-            (.node "art/68" .inForce .article
-              (.node "art/66/cl/2" .inForce .clause
-                (.node "art/65" .inForce .article
-                  (.node "art/63" .inForce .article
-                    (.node "art/62/cl/1" .inForce .clause
-                      (.node "art/62" .inForce .article .leaf .leaf)
-                      (.node "art/62/cl/2" .inForce .clause .leaf .leaf))
-                    (.node "art/64/proviso/1" .inForce .proviso
-                      (.node "art/64" .inForce .article .leaf .leaf)
+            (.node "art/68/cl/1" .inForce .clause
+              (.node "art/66/cl/3" .inForce .clause
+                (.node "art/65/cl/1" .inForce .clause
+                  (.node "art/64" .inForce .article
+                    (.node "art/62/cl/2" .inForce .clause
+                      (.node "art/62/cl/1" .inForce .clause .leaf .leaf)
+                      (.node "art/63" .inForce .article .leaf .leaf))
+                    (.node "art/65" .inForce .article
+                      (.node "art/64/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf)))
-                  (.node "art/65/cl/3" .inForce .clause
-                    (.node "art/65/cl/2" .inForce .clause
-                      (.node "art/65/cl/1" .inForce .clause .leaf .leaf)
+                  (.node "art/66" .inForce .article
+                    (.node "art/65/cl/3" .inForce .clause
+                      (.node "art/65/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/66/cl/1" .inForce .clause
-                      (.node "art/66" .inForce .article .leaf .leaf)
+                    (.node "art/66/cl/2" .inForce .clause
+                      (.node "art/66/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/66/cl/4/expl/1" .inForce .explanation
-                  (.node "art/66/cl/3/scl/b" .inForce .subClause
-                    (.node "art/66/cl/3/scl/a" .inForce .subClause
-                      (.node "art/66/cl/3" .inForce .clause .leaf .leaf)
+                (.node "art/67" .inForce .article
+                  (.node "art/66/cl/3/scl/c" .inForce .subClause
+                    (.node "art/66/cl/3/scl/b" .inForce .subClause
+                      (.node "art/66/cl/3/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/66/cl/4" .inForce .clause
-                      (.node "art/66/cl/3/scl/c" .inForce .subClause .leaf .leaf)
+                    (.node "art/66/cl/4/expl/1" .inForce .explanation
+                      (.node "art/66/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/67/scl/a" .inForce .subClause
-                    (.node "art/67/proviso/1" .inForce .proviso
-                      (.node "art/67" .inForce .article .leaf .leaf)
+                  (.node "art/67/scl/b" .inForce .subClause
+                    (.node "art/67/scl/a" .inForce .subClause
+                      (.node "art/67/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf))
-                    (.node "art/67/scl/c" .inForce .subClause
-                      (.node "art/67/scl/b" .inForce .subClause .leaf .leaf)
+                    (.node "art/68" .inForce .article
+                      (.node "art/67/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf)))))
-              (.node "art/72" .inForce .article
-                (.node "art/70" .inForce .article
-                  (.node "art/69" .inForce .article
-                    (.node "art/68/cl/2" .inForce .clause
-                      (.node "art/68/cl/1" .inForce .clause .leaf .leaf)
+              (.node "art/72/cl/1" .inForce .clause
+                (.node "art/71" .inForce .article
+                  (.node "art/7" .inForce .article
+                    (.node "art/69" .inForce .article
+                      (.node "art/68/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/7/proviso/1" .inForce .proviso
-                      (.node "art/7" .inForce .article .leaf .leaf)
+                    (.node "art/70" .inForce .article
+                      (.node "art/7/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf)))
-                  (.node "art/71/cl/2" .inForce .clause
-                    (.node "art/71/cl/1" .inForce .clause
-                      (.node "art/71" .inForce .article .leaf .leaf)
+                  (.node "art/71/cl/3" .inForce .clause
+                    (.node "art/71/cl/2" .inForce .clause
+                      (.node "art/71/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/71/cl/4" .inForce .clause
-                      (.node "art/71/cl/3" .inForce .clause .leaf .leaf)
+                    (.node "art/72" .inForce .article
+                      (.node "art/71/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/72/cl/3" .inForce .clause
-                  (.node "art/72/cl/1/scl/b" .inForce .subClause
-                    (.node "art/72/cl/1/scl/a" .inForce .subClause
-                      (.node "art/72/cl/1" .inForce .clause .leaf .leaf)
+                (.node "art/73" .inForce .article
+                  (.node "art/72/cl/1/scl/c" .inForce .subClause
+                    (.node "art/72/cl/1/scl/b" .inForce .subClause
+                      (.node "art/72/cl/1/scl/a" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/72/cl/2" .inForce .clause
-                      (.node "art/72/cl/1/scl/c" .inForce .subClause .leaf .leaf)
+                    (.node "art/72/cl/3" .inForce .clause
+                      (.node "art/72/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/73/cl/1/proviso/1" .inForce .proviso
-                    (.node "art/73/cl/1" .inForce .clause
-                      (.node "art/73" .inForce .article .leaf .leaf)
+                  (.node "art/73/cl/1/scl/a" .inForce .subClause
+                    (.node "art/73/cl/1/proviso/1" .inForce .proviso
+                      (.node "art/73/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/73/cl/1/scl/b" .inForce .subClause
-                      (.node "art/73/cl/1/scl/a" .inForce .subClause .leaf .leaf)
+                    (.node "art/73/cl/2" .inForce .clause
+                      (.node "art/73/cl/1/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf)))))))
-          (.node "art/81/cl/3/proviso/1" .inForce .proviso
-            (.node "art/78/scl/a" .inForce .subClause
-              (.node "art/75/cl/6" .inForce .clause
-                (.node "art/75/cl/1A" .inForce .clause
-                  (.node "art/74/cl/2" .inForce .clause
-                    (.node "art/74/cl/1" .inForce .clause
-                      (.node "art/74" .inForce .article .leaf .leaf)
-                      (.node "art/74/cl/1/proviso/1" .inForce .proviso .leaf .leaf))
-                    (.node "art/75/cl/1" .inForce .clause
-                      (.node "art/75" .inForce .article .leaf .leaf)
+          (.node "art/82" .inForce .article
+            (.node "art/78/scl/b" .inForce .subClause
+              (.node "art/76" .inForce .article
+                (.node "art/75/cl/1B" .inForce .clause
+                  (.node "art/75" .inForce .article
+                    (.node "art/74/cl/1/proviso/1" .inForce .proviso
+                      (.node "art/74/cl/1" .inForce .clause .leaf .leaf)
+                      (.node "art/74/cl/2" .inForce .clause .leaf .leaf))
+                    (.node "art/75/cl/1A" .inForce .clause
+                      (.node "art/75/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/75/cl/3" .inForce .clause
-                    (.node "art/75/cl/2" .inForce .clause
-                      (.node "art/75/cl/1B" .inForce .clause .leaf .leaf)
+                  (.node "art/75/cl/4" .inForce .clause
+                    (.node "art/75/cl/3" .inForce .clause
+                      (.node "art/75/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/75/cl/5" .inForce .clause
-                      (.node "art/75/cl/4" .inForce .clause .leaf .leaf)
+                    (.node "art/75/cl/6" .inForce .clause
+                      (.node "art/75/cl/5" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/77" .inForce .article
-                  (.node "art/76/cl/2" .inForce .clause
-                    (.node "art/76/cl/1" .inForce .clause
-                      (.node "art/76" .inForce .article .leaf .leaf)
+                (.node "art/77/cl/1" .inForce .clause
+                  (.node "art/76/cl/3" .inForce .clause
+                    (.node "art/76/cl/2" .inForce .clause
+                      (.node "art/76/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/76/cl/4" .inForce .clause
-                      (.node "art/76/cl/3" .inForce .clause .leaf .leaf)
+                    (.node "art/77" .inForce .article
+                      (.node "art/76/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/77/cl/3" .inForce .clause
-                    (.node "art/77/cl/2" .inForce .clause
-                      (.node "art/77/cl/1" .inForce .clause .leaf .leaf)
+                  (.node "art/77/cl/4" .omitted .clause
+                    (.node "art/77/cl/3" .inForce .clause
+                      (.node "art/77/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/78" .inForce .article
-                      (.node "art/77/cl/4" .omitted .clause .leaf .leaf)
+                    (.node "art/78/scl/a" .inForce .subClause
+                      (.node "art/78" .inForce .article .leaf .leaf)
                       (.leaf)))))
-              (.node "art/80/cl/5" .inForce .clause
-                (.node "art/80/cl/1" .inForce .clause
-                  (.node "art/79" .inForce .article
-                    (.node "art/78/scl/c" .inForce .subClause
-                      (.node "art/78/scl/b" .inForce .subClause .leaf .leaf)
+              (.node "art/81" .inForce .article
+                (.node "art/80/cl/1/scl/a" .inForce .subClause
+                  (.node "art/8" .inForce .article
+                    (.node "art/79" .inForce .article
+                      (.node "art/78/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/80" .inForce .article
-                      (.node "art/8" .inForce .article .leaf .leaf)
+                    (.node "art/80/cl/1" .inForce .clause
+                      (.node "art/80" .inForce .article .leaf .leaf)
                       (.leaf)))
-                  (.node "art/80/cl/2" .inForce .clause
-                    (.node "art/80/cl/1/scl/b" .inForce .subClause
-                      (.node "art/80/cl/1/scl/a" .inForce .subClause .leaf .leaf)
+                  (.node "art/80/cl/3" .inForce .clause
+                    (.node "art/80/cl/2" .inForce .clause
+                      (.node "art/80/cl/1/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/80/cl/4" .inForce .clause
-                      (.node "art/80/cl/3" .inForce .clause .leaf .leaf)
+                    (.node "art/80/cl/5" .inForce .clause
+                      (.node "art/80/cl/4" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "art/81/cl/2/proviso/1" .inForce .proviso
-                  (.node "art/81/cl/1/scl/a" .inForce .subClause
-                    (.node "art/81/cl/1" .inForce .clause
-                      (.node "art/81" .inForce .article .leaf .leaf)
+                (.node "art/81/cl/2/scl/a" .inForce .subClause
+                  (.node "art/81/cl/1/scl/b" .inForce .subClause
+                    (.node "art/81/cl/1/scl/a" .inForce .subClause
+                      (.node "art/81/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/81/cl/2" .inForce .clause
-                      (.node "art/81/cl/1/scl/b" .inForce .subClause .leaf .leaf)
+                    (.node "art/81/cl/2/proviso/1" .inForce .proviso
+                      (.node "art/81/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/81/cl/3" .inForce .clause
-                    (.node "art/81/cl/2/scl/b" .inForce .subClause
-                      (.node "art/81/cl/2/scl/a" .inForce .subClause .leaf .leaf)
+                  (.node "art/81/cl/3/item/i" .inForce .item
+                    (.node "art/81/cl/3" .inForce .clause
+                      (.node "art/81/cl/2/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/81/cl/3/item/ii" .inForce .item
-                      (.node "art/81/cl/3/item/i" .inForce .item .leaf .leaf)
+                    (.node "art/81/cl/3/proviso/1" .inForce .proviso
+                      (.node "art/81/cl/3/item/ii" .inForce .item .leaf .leaf)
                       (.leaf))))))
-            (.node "art/87/cl/1" .inForce .clause
-              (.node "art/84/scl/a" .inForce .subClause
-                (.node "art/82/proviso/3" .inForce .proviso
-                  (.node "art/82/item/ii" .inForce .item
-                    (.node "art/82/item/i" .inForce .item
-                      (.node "art/82" .inForce .article .leaf .leaf)
+            (.node "art/87/cl/2" .inForce .clause
+              (.node "art/84/scl/b" .inForce .subClause
+                (.node "art/83" .inForce .article
+                  (.node "art/82/proviso/1" .inForce .proviso
+                    (.node "art/82/item/ii" .inForce .item
+                      (.node "art/82/item/i" .inForce .item .leaf .leaf)
                       (.leaf))
-                    (.node "art/82/proviso/2" .inForce .proviso
-                      (.node "art/82/proviso/1" .inForce .proviso .leaf .leaf)
+                    (.node "art/82/proviso/3" .inForce .proviso
+                      (.node "art/82/proviso/2" .inForce .proviso .leaf .leaf)
                       (.leaf)))
-                  (.node "art/83/cl/2" .inForce .clause
-                    (.node "art/83/cl/1" .inForce .clause
-                      (.node "art/83" .inForce .article .leaf .leaf)
+                  (.node "art/83/cl/2/proviso/1" .inForce .proviso
+                    (.node "art/83/cl/2" .inForce .clause
+                      (.node "art/83/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/84" .inForce .article
-                      (.node "art/83/cl/2/proviso/1" .inForce .proviso .leaf .leaf)
+                    (.node "art/84/scl/a" .inForce .subClause
+                      (.node "art/84" .inForce .article .leaf .leaf)
                       (.leaf))))
-                (.node "art/85/cl/2/scl/a" .inForce .subClause
-                  (.node "art/85" .inForce .article
-                    (.node "art/84/scl/c" .inForce .subClause
-                      (.node "art/84/scl/b" .inForce .subClause .leaf .leaf)
+                (.node "art/85/cl/2/scl/b" .inForce .subClause
+                  (.node "art/85/cl/1" .inForce .clause
+                    (.node "art/85" .inForce .article
+                      (.node "art/84/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))
-                    (.node "art/85/cl/2" .inForce .clause
-                      (.node "art/85/cl/1" .inForce .clause .leaf .leaf)
+                    (.node "art/85/cl/2/scl/a" .inForce .subClause
+                      (.node "art/85/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/86/cl/1" .inForce .clause
-                    (.node "art/86" .inForce .article
-                      (.node "art/85/cl/2/scl/b" .inForce .subClause .leaf .leaf)
+                  (.node "art/86/cl/2" .inForce .clause
+                    (.node "art/86/cl/1" .inForce .clause
+                      (.node "art/86" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/87" .inForce .article
-                      (.node "art/86/cl/2" .inForce .clause .leaf .leaf)
+                    (.node "art/87/cl/1" .inForce .clause
+                      (.node "art/87" .inForce .article .leaf .leaf)
                       (.leaf)))))
-              (.node "art/91" .inForce .article
-                (.node "art/9" .inForce .article
-                  (.node "art/89" .inForce .article
-                    (.node "art/88" .inForce .article
-                      (.node "art/87/cl/2" .inForce .clause .leaf .leaf)
+              (.node "art/91/cl/1" .inForce .clause
+                (.node "art/90" .inForce .article
+                  (.node "art/89/cl/1" .inForce .clause
+                    (.node "art/89" .inForce .article
+                      (.node "art/88" .inForce .article .leaf .leaf)
                       (.leaf))
-                    (.node "art/89/cl/2" .inForce .clause
-                      (.node "art/89/cl/1" .inForce .clause .leaf .leaf)
+                    (.node "art/9" .inForce .article
+                      (.node "art/89/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/90/scl/a" .inForce .subClause
-                    (.node "art/90/proviso/1" .inForce .proviso
-                      (.node "art/90" .inForce .article .leaf .leaf)
+                  (.node "art/90/scl/b" .inForce .subClause
+                    (.node "art/90/scl/a" .inForce .subClause
+                      (.node "art/90/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf))
-                    (.node "art/90/scl/c" .inForce .subClause
-                      (.node "art/90/scl/b" .inForce .subClause .leaf .leaf)
+                    (.node "art/91" .inForce .article
+                      (.node "art/90/scl/c" .inForce .subClause .leaf .leaf)
                       (.leaf))))
-                (.node "art/93" .inForce .article
-                  (.node "art/92" .inForce .article
-                    (.node "art/91/cl/2" .inForce .clause
-                      (.node "art/91/cl/1" .inForce .clause .leaf .leaf)
+                (.node "art/94" .inForce .article
+                  (.node "art/92/cl/1" .inForce .clause
+                    (.node "art/92" .inForce .article
+                      (.node "art/91/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/92/cl/2" .inForce .clause
-                      (.node "art/92/cl/1" .inForce .clause .leaf .leaf)
+                    (.node "art/93" .inForce .article
+                      (.node "art/92/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/94/proviso/2" .inForce .proviso
-                    (.node "art/94/proviso/1" .inForce .proviso
-                      (.node "art/94" .inForce .article .leaf .leaf)
+                  (.node "art/94/scl/a" .inForce .subClause
+                    (.node "art/94/proviso/2" .inForce .proviso
+                      (.node "art/94/proviso/1" .inForce .proviso .leaf .leaf)
                       (.leaf))
-                    (.node "art/94/scl/b" .inForce .subClause
-                      (.node "art/94/scl/a" .inForce .subClause .leaf .leaf)
+                    (.node "art/94/scl/c" .inForce .subClause
+                      (.node "art/94/scl/b" .inForce .subClause .leaf .leaf)
                       (.leaf))))))))))
     (.node "sch/7/list/II/entry/44" .inForce .scheduleEntry
       (.node "sch/4/entry/24" .inForce .scheduleEntry
         (.node "sch/1/uts/entry/8" .inForce .scheduleEntry
           (.node "part/XIVA" .inForce .part
-            (.node "part/V/ch/III" .inForce .chapter
-              (.node "art/99" .inForce .article
-                (.node "art/97" .inForce .article
-                  (.node "art/96" .inForce .article
-                    (.node "art/95/cl/1" .inForce .clause
-                      (.node "art/95" .inForce .article .leaf .leaf)
-                      (.node "art/95/cl/2" .inForce .clause .leaf .leaf))
-                    (.node "art/96/cl/2" .inForce .clause
-                      (.node "art/96/cl/1" .inForce .clause .leaf .leaf)
+            (.node "part/V/ch/IV" .inForce .chapter
+              (.node "part/I" .inForce .part
+                (.node "art/98" .inForce .article
+                  (.node "art/96/cl/1" .inForce .clause
+                    (.node "art/95/cl/2" .inForce .clause
+                      (.node "art/95/cl/1" .inForce .clause .leaf .leaf)
+                      (.node "art/96" .inForce .article .leaf .leaf))
+                    (.node "art/97" .inForce .article
+                      (.node "art/96/cl/2" .inForce .clause .leaf .leaf)
                       (.leaf)))
-                  (.node "art/98/cl/1/proviso/1" .inForce .proviso
-                    (.node "art/98/cl/1" .inForce .clause
-                      (.node "art/98" .inForce .article .leaf .leaf)
+                  (.node "art/98/cl/2" .inForce .clause
+                    (.node "art/98/cl/1/proviso/1" .inForce .proviso
+                      (.node "art/98/cl/1" .inForce .clause .leaf .leaf)
                       (.leaf))
-                    (.node "art/98/cl/3" .inForce .clause
-                      (.node "art/98/cl/2" .inForce .clause .leaf .leaf)
+                    (.node "art/99" .inForce .article
+                      (.node "art/98/cl/3" .inForce .clause .leaf .leaf)
                       (.leaf))))
-                (.node "part/IX" .inForce .part
-                  (.node "part/III" .inForce .part
-                    (.node "part/II" .inForce .part
-                      (.node "part/I" .inForce .part .leaf .leaf)
+                (.node "part/IXA" .inForce .part
+                  (.node "part/IV" .inForce .part
+                    (.node "part/III" .inForce .part
+                      (.node "part/II" .inForce .part .leaf .leaf)
                       (.leaf))
-                    (.node "part/IVA" .inForce .part
-                      (.node "part/IV" .inForce .part .leaf .leaf)
+                    (.node "part/IX" .inForce .part
+                      (.node "part/IVA" .inForce .part .leaf .leaf)
                       (.leaf)))
-                  (.node "part/V" .inForce .part
-                    (.node "part/IXB" .inForce .part
-                      (.node "part/IXA" .inForce .part .leaf .leaf)
+                  (.node "part/V/ch/I" .inForce .chapter
+                    (.node "part/V" .inForce .part
+                      (.node "part/IXB" .inForce .part .leaf .leaf)
                       (.leaf))
-                    (.node "part/V/ch/II" .inForce .chapter
-                      (.node "part/V/ch/I" .inForce .chapter .leaf .leaf)
+                    (.node "part/V/ch/III" .inForce .chapter
+                      (.node "part/V/ch/II" .inForce .chapter .leaf .leaf)
                       (.leaf)))))
-              (.node "part/X" .inForce .part
-                (.node "part/VI/ch/III" .inForce .chapter
-                  (.node "part/VI" .inForce .part
-                    (.node "part/V/ch/V" .inForce .chapter
-                      (.node "part/V/ch/IV" .inForce .chapter .leaf .leaf)
+              (.node "part/XI" .inForce .part
+                (.node "part/VI/ch/IV" .inForce .chapter
+                  (.node "part/VI/ch/I" .inForce .chapter
+                    (.node "part/VI" .inForce .part
+                      (.node "part/V/ch/V" .inForce .chapter .leaf .leaf)
                       (.leaf))
-                    (.node "part/VI/ch/II" .inForce .chapter
-                      (.node "part/VI/ch/I" .inForce .chapter .leaf .leaf)
+                    (.node "part/VI/ch/III" .inForce .chapter
+                      (.node "part/VI/ch/II" .inForce .chapter .leaf .leaf)
                       (.leaf)))
-                  (.node "part/VI/ch/VI" .inForce .chapter
-                    (.node "part/VI/ch/V" .inForce .chapter
-                      (.node "part/VI/ch/IV" .inForce .chapter .leaf .leaf)
+                  (.node "part/VII" .omitted .part
+                    (.node "part/VI/ch/VI" .inForce .chapter
+                      (.node "part/VI/ch/V" .inForce .chapter .leaf .leaf)
                       (.leaf))
-                    (.node "part/VIII" .inForce .part
-                      (.node "part/VII" .omitted .part .leaf .leaf)
+                    (.node "part/X" .inForce .part
+                      (.node "part/VIII" .inForce .part .leaf .leaf)
                       (.leaf))))
-                (.node "part/XII/ch/II" .inForce .chapter
-                  (.node "part/XI/ch/II" .inForce .chapter
-                    (.node "part/XI/ch/I" .inForce .chapter
-                      (.node "part/XI" .inForce .part .leaf .leaf)
+                (.node "part/XII/ch/III" .inForce .chapter
+                  (.node "part/XII" .inForce .part
+                    (.node "part/XI/ch/II" .inForce .chapter
+                      (.node "part/XI/ch/I" .inForce .chapter .leaf .leaf)
                       (.leaf))
-                    (.node "part/XII/ch/I" .inForce .chapter
-                      (.node "part/XII" .inForce .part .leaf .leaf)
+                    (.node "part/XII/ch/II" .inForce .chapter
+                      (.node "part/XII/ch/I" .inForce .chapter .leaf .leaf)
                       (.leaf)))
                   (.node "part/XIV" .inForce .part
                     (.node "part/XIII" .inForce .part
-                      (.node "part/XII/ch/III" .inForce .chapter .leaf .leaf)
+                      (.node "part/XII/ch/IV" .inForce .chapter .leaf .leaf)
                       (.leaf))
                     (.node "part/XIV/ch/II" .inForce .chapter
                       (.node "part/XIV/ch/I" .inForce .chapter .leaf .leaf)
@@ -4103,6 +4103,6 @@ def constitutionIndex : IndexTree :=
                       (.node "sch/9/entry/98" .inForce .scheduleEntry .leaf .leaf)
                       (.leaf)))))))))))
 
-theorem constitutionIndex_size : constitutionIndex.size = 3124 := by rfl
+theorem constitutionIndex_size : constitutionIndex.size = 3125 := by rfl
 
 end IndConst
