@@ -8,7 +8,7 @@
 
 Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**706 Schedule units**), and **3 Appendices**.
 
-We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,124 canonical typed nodes** and **1,753 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **219** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders**—no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 167 of 219 theorem declarations under IndConst/ (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
+We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,124 canonical typed nodes** and **1,753 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **223** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders**—no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 171 of 223 theorem declarations under IndConst/ (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
 
 ### Headline Verification Metrics
 
@@ -27,7 +27,7 @@ We converted the **official English text of the Constitution of India (as on 10t
 | Adversarial Pass 2 Refuted Candidates | **14** false alarms disproved and archived in `rejected_candidates_audit.json` |
 | Checker-Input Mutation Check | **182** distinct, non-vacuous checker-input mutants (of **240** runs) all rejected; these test that the checker functions reject altered inputs, not the corpus data or the generated Lean (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s); **32 / 32** controls passed; **32 / 32** neutral edits passed |
 | Clean-Room Fault Re-Check Agreement | **15 / 15** exact match with `IndConst/Proofs/ProvedFaults.lean` |
-| Lean `theorem` Declarations | **219** under `IndConst/` (`zero_sorry_no_custom_axioms`: true) |
+| Lean `theorem` Declarations | **223** under `IndConst/` (`zero_sorry_no_custom_axioms`: true) |
 
 ---
 
@@ -124,6 +124,6 @@ Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospe
 
 ## 6. Verification Rigor & Limitations
 
-Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **219** `theorem` declarations, zero `sorry`), **182 distinct, non-vacuous checker-input mutants (of 240 runs) all rejected** (testing that the checker functions reject altered inputs, not the corpus data or the generated Lean; run of 10 Dec 2026 05:08 IST, 2 workers, 78 s; `tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,428 of 1,753** strict verbatim `L0`, **317** words-in-order `L2`–`L4` [`L2`: 57, `L3`: 185, `L4`: 75], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,752** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
+Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **223** `theorem` declarations, zero `sorry`), **182 distinct, non-vacuous checker-input mutants (of 240 runs) all rejected** (testing that the checker functions reject altered inputs, not the corpus data or the generated Lean; run of 10 Dec 2026 05:08 IST, 2 workers, 78 s; `tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,428 of 1,753** strict verbatim `L0`, **317** words-in-order `L2`–`L4` [`L2`: 57, `L3`: 185, `L4`: 75], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,752** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
 
 **Limitations:** Formal verification proves consistency against the typed structural and state-machine model encoded in Lean 4—it does not adjudicate open questions of substantive constitutional interpretation (such as Basic Structure boundaries or the pending 7-judge reference on Art. 110 Money Bills), which remain the province of the Supreme Court of India and Parliament.

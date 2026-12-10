@@ -291,11 +291,11 @@ private def sch1Ut8Rule? : Option TypedRule :=
   IndConst.Rules.RulesBatch22.rules.find?
     (fun r => r.ruleId == "R-1109" && r.sourceProvision == "sch/1/uts/entry/8")
 
-private theorem sch1_ut_entry8_status :
+theorem sch1_ut_entry8_status :
     constitutionIndex.lookupStatus "sch/1/uts/entry/8" = some .inForce := by
   decide
 
-private theorem sch1_ut_entry8_node_ok :
+theorem sch1_ut_entry8_node_ok :
     (match sch1Ut8Node? with
      | some n =>
        n.designation == "8" &&
@@ -304,7 +304,7 @@ private theorem sch1_ut_entry8_node_ok :
      | none => false) = true := by
   decide
 
-private theorem sch1_ut_entry8_rule_ok :
+theorem sch1_ut_entry8_rule_ok :
     (match sch1Ut8Rule? with
      | some r =>
        art171StartsWith r.verbatimQuote "[8. Jammu and Kashmir" &&
