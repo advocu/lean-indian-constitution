@@ -1,33 +1,33 @@
 {
-  "total_rules": 1752,
+  "total_rules": 1753,
   "ast_check": {
-    "ast_exact_matches": 1751,
+    "ast_exact_matches": 1752,
     "ast_match_in_node_footnote": 1,
     "placeholders": 0,
     "ast_mismatches_count": 0,
     "ast_mismatches": []
   },
   "lean_check": {
-    "lean_quotes_checked": 1752,
+    "lean_quotes_checked": 1753,
     "lean_mismatches_count": 0,
     "lean_mismatches": []
   },
   "pdf_check": {
     "pdf_path": "sources/official/constitution_of_india_2026_en.pdf",
     "pdf_sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
-    "strict_verbatim_L0": 1437,
+    "strict_verbatim_L0": 1438,
     "words_in_order_L1_to_L5": 307,
     "short_whole_unit_count": 7,
     "flagged_unverifiable_count": 1,
-    "total_matched": 1751,
+    "total_matched": 1752,
     "unverifiable_short_count": 0,
     "not_found_count": 0,
     "level_counts": {
-      "L0": 1437,
+      "L0": 1438,
       "L1": 0,
       "L2": 55,
-      "L3": 179,
-      "L4": 73,
+      "L3": 178,
+      "L4": 74,
       "L5": 0,
       "short_whole_unit": 7,
       "flagged_unverifiable": 1,

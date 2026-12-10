@@ -61,13 +61,13 @@ def test_20_deliberate_single_number_edits_flagged() -> None:
         return f"{new_n:,}" if "," in n_str else str(new_n)
 
     edits: list[tuple[str, str, str]] = [
-        ("nodes (README)", "README.md", _replace_once(readme, r"\*\*3,123 Canonical Lean Nodes", lambda m: f"**{bump('3,123')} Canonical Lean Nodes")),
-        ("rules (README)", "README.md", _replace_once(readme, r"1,752 `TypedRule`s", lambda m: f"{bump('1,752')} `TypedRule`s")),
+        ("nodes (README)", "README.md", _replace_once(readme, r"\*\*3,124 Canonical Lean Nodes", lambda m: f"**{bump('3,124')} Canonical Lean Nodes")),
+        ("rules (README)", "README.md", _replace_once(readme, r"1,753 `TypedRule`s", lambda m: f"{bump('1,753')} `TypedRule`s")),
         ("theorems (README)", "README.md", _replace_once(readme, r"\*\*217\*\* `theorem` declarations", lambda m: f"**{bump('217')}** `theorem` declarations")),
         ("proved_faults (README)", "README.md", _replace_once(readme, r"\*\*15\*\* reference-graph faults", lambda m: f"**{bump('15')}** reference-graph faults")),
-        ("valid_internal_refs (README)", "README.md", _replace_once(readme, r"\*\*730\*\* valid internal references", lambda m: f"**{bump('730')}** valid internal references")),
-        ("quote_matched (README)", "README.md", _replace_once(readme, r"\*\*1,751\*\* total matched", lambda m: f"**{bump('1,751')}** total matched")),
-        ("L0 (README)", "README.md", _replace_once(readme, r"\*\*1,437 of 1,752\*\* strict verbatim", lambda m: f"**{bump('1,437')} of 1,752** strict verbatim")),
+        ("valid_internal_refs (README)", "README.md", _replace_once(readme, r"\*\*713\*\* valid internal references", lambda m: f"**{bump('713')}** valid internal references")),
+        ("quote_matched (README)", "README.md", _replace_once(readme, r"\*\*1,752\*\* total matched", lambda m: f"**{bump('1,752')}** total matched")),
+        ("L0 (README)", "README.md", _replace_once(readme, r"\*\*1,438 of 1,753\*\* strict verbatim", lambda m: f"**{bump('1,438')} of 1,753** strict verbatim")),
         ("level L2 (README)", "README.md", _replace_once(readme, r"`L2`: 55", lambda m: f"`L2`: {bump('55')}")),
         ("not_found (README)", "README.md", _replace_once(readme, r"\*\*0\*\* `not_found`", lambda m: f"**{bump('0')}** `not_found`")),
         ("short_whole_unit (README)", "README.md", _replace_once(readme, r"\*\*7\*\* short whole-unit", lambda m: f"**{bump('7')}** short whole-unit")),
@@ -77,7 +77,7 @@ def test_20_deliberate_single_number_edits_flagged() -> None:
         ("neutral_edits (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*32 / 32\*\* neutral edits", lambda m: f"**{bump('32')} / 32** neutral edits")),
         ("cleanroom (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"\*\*15 / 15\*\* exact match", lambda m: f"**{bump('15')} / 15** exact match")),
         ("tier counts (editorial)", "dist/grokbot_bundle/editorial_report.md", _replace_once(editorial, r"1 T1, 22 T2, 10 T3, 4 T4, 13 Withdrawn", lambda m: f"1 T1, {bump('22')} T2, 10 T3, 4 T4, 13 Withdrawn")),
-        ("nodes (manifest)", "dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json", _replace_once(manifest, r"3,123 provision nodes", lambda m: f"{bump('3,123')} provision nodes")),
+        ("nodes (manifest)", "dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json", _replace_once(manifest, r"3,124 provision nodes", lambda m: f"{bump('3,124')} provision nodes")),
         ("mutants (manifest)", "dist/grokbot_bundle/GROKBOT_PUBLISH_MANIFEST.json", _replace_once(manifest, r"240/240 proof mutants", lambda m: f"{bump('240')}/240 proof mutants")),
     ]
 

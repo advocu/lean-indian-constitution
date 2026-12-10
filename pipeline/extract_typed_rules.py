@@ -286,15 +286,16 @@ def main() -> None:
     # Every Schedule unit (or schedule body if no units)
     # Consume established rule ID slots for inactive or removed units without emitting rules.
     id_slot_inactive_units = {"sch/6/para/18", "sch/10/para/7"}
-    # Newly recovered sch/6 units (para 14, 15, 21) are deferred to the end after R-1766 so existing IDs stay stable.
-    deferred_sch_units = {"sch/6/para/14", "sch/6/para/15", "sch/6/para/21"}
-    deferred_units: list[dict] = []
+    # Newly recovered sch/6 units (para 14, 15, 21, and later para 12) are deferred to the end after R-1766 so existing IDs stay stable.
+    deferred_sch_order = ["sch/6/para/14", "sch/6/para/15", "sch/6/para/21", "sch/6/para/12"]
+    deferred_sch_units = set(deferred_sch_order)
+    deferred_units: dict[str, dict] = {}
     for s in ast["schedules"]:
         if s["units"]:
             for u in s["units"]:
                 if u["id"] in deferred_sch_units:
                     if u.get("status") not in inactive_statuses:
-                        deferred_units.append(u)
+                        deferred_units[u["id"]] = u
                     continue
                 if u.get("status") in inactive_statuses:
                     if u["id"] in id_slot_inactive_units:
@@ -338,8 +339,10 @@ def main() -> None:
         )
     )
 
-    for u in deferred_units:
-        rules.append(make_rule(next_id(), u["id"], u["text"], None))
+    for uid in deferred_sch_order:
+        u = deferred_units.get(uid)
+        if u is not None:
+            rules.append(make_rule(next_id(), u["id"], u["text"], None))
 
     by_mod: dict[str, int] = {}
     by_actor: dict[str, int] = {}

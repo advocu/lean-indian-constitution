@@ -764,6 +764,8 @@ def parse_schedule(
                 continue
             glued_fn = None
             pg_fns = page_fn_map.get(pg, {}) if page_fn_map else {}
+            if s.startswith("-") and any("*" in mk for mk in l_obj.get("markers", [])) and re.match(r"^-\s*\d+[A-Z]*\.\s*[^\d]", s):
+                s = s[1:].lstrip()
             m_br = re.match(r"^(\d+)(\[(?:\d+[A-Z]*)\.\s*[^\d].*)$", s)
             if m_br and (not page_fn_map or m_br.group(1) in pg_fns):
                 mk = m_br.group(1)

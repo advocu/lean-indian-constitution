@@ -56,7 +56,6 @@ def validRefs : List CrossRef := [
   { refId := "sch/1/states/entry/2::ref_1", sourceProvision := "sch/1/states/entry/2", targetProvision := "ext/state_of_nagaland_act_1962", rawText := "State of Nagaland Act, 1962", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/2::ref_2", sourceProvision := "sch/1/states/entry/2", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/2::ref_3", sourceProvision := "sch/1/states/entry/2", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
-  { refId := "sch/1/states/entry/2::ref_4", sourceProvision := "sch/1/states/entry/2", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/3::ref_1", sourceProvision := "sch/1/states/entry/3", targetProvision := "ext/bihar_reorganisation_act_2000", rawText := "Bihar Reorganisation Act, 2000", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/3::ref_2", sourceProvision := "sch/1/states/entry/3", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/3::ref_3", sourceProvision := "sch/1/states/entry/3", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
@@ -64,12 +63,10 @@ def validRefs : List CrossRef := [
   { refId := "sch/1/states/entry/5::ref_1", sourceProvision := "sch/1/states/entry/5", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/6::ref_1", sourceProvision := "sch/1/states/entry/6", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/6::ref_2", sourceProvision := "sch/1/states/entry/6", targetProvision := "ext/madhya_pradesh_reorganisation_act_2000", rawText := "Madhya Pradesh Reorganisation Act, 2000", refKind := .externalStatute, citedLevel := none },
-  { refId := "sch/1/states/entry/6::ref_3", sourceProvision := "sch/1/states/entry/6", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/7::ref_1", sourceProvision := "sch/1/states/entry/7", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/7::ref_2", sourceProvision := "sch/1/states/entry/7", targetProvision := "ext/andhra_state_act_1953", rawText := "Andhra State Act, 1953", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/7::ref_3", sourceProvision := "sch/1/states/entry/7", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/7::ref_4", sourceProvision := "sch/1/states/entry/7", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
-  { refId := "sch/1/states/entry/7::ref_5", sourceProvision := "sch/1/states/entry/7", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/8::ref_1", sourceProvision := "sch/1/states/entry/8", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/8::ref_2", sourceProvision := "sch/1/states/entry/8", targetProvision := "ext/bombay_reorganisation_act_1960", rawText := "Bombay Reorganisation Act, 1960", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/9::ref_1", sourceProvision := "sch/1/states/entry/9", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
@@ -77,16 +74,13 @@ def validRefs : List CrossRef := [
   { refId := "sch/1/states/entry/10::ref_2", sourceProvision := "sch/1/states/entry/10", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/11::ref_1", sourceProvision := "sch/1/states/entry/11", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/11::ref_2", sourceProvision := "sch/1/states/entry/11", targetProvision := "ext/punjab_reorganisation_act_1966", rawText := "Punjab Reorganisation Act, 1966", refKind := .externalStatute, citedLevel := none },
-  { refId := "sch/1/states/entry/11::ref_3", sourceProvision := "sch/1/states/entry/11", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/12::ref_1", sourceProvision := "sch/1/states/entry/12", targetProvision := "ext/states_reorganisation_act_1956", rawText := "States Reorganisation Act, 1956", refKind := .externalStatute, citedLevel := none },
-  { refId := "sch/1/states/entry/12::ref_2", sourceProvision := "sch/1/states/entry/12", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/13::ref_1", sourceProvision := "sch/1/states/entry/13", targetProvision := "ext/uttar_pradesh_reorganisation_act_2000", rawText := "Uttar Pradesh Reorganisation Act, 2000", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/13::ref_2", sourceProvision := "sch/1/states/entry/13", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/13::ref_3", sourceProvision := "sch/1/states/entry/13", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/14::ref_1", sourceProvision := "sch/1/states/entry/14", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/14::ref_2", sourceProvision := "sch/1/states/entry/14", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/14::ref_3", sourceProvision := "sch/1/states/entry/14", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
-  { refId := "sch/1/states/entry/14::ref_4", sourceProvision := "sch/1/states/entry/14", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/15::ref_1", sourceProvision := "sch/1/states/entry/15", targetProvision := "ext/state_of_nagaland_act_1962", rawText := "State of Nagaland Act, 1962", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/16::ref_1", sourceProvision := "sch/1/states/entry/16", targetProvision := "ext/punjab_reorganisation_act_1966", rawText := "Punjab Reorganisation Act, 1966", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/17::ref_1", sourceProvision := "sch/1/states/entry/17", targetProvision := "ext/punjab_reorganisation_act_1966", rawText := "Punjab Reorganisation Act, 1966", refKind := .externalStatute, citedLevel := none },
@@ -96,9 +90,7 @@ def validRefs : List CrossRef := [
   { refId := "sch/1/states/entry/18::ref_2", sourceProvision := "sch/1/states/entry/18", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/19::ref_1", sourceProvision := "sch/1/states/entry/19", targetProvision := "hist/immediately_before_the_commencement_of_this_cons", rawText := "immediately before the commencement of this Constitution", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/19::ref_2", sourceProvision := "sch/1/states/entry/19", targetProvision := "hist/before_the_commencement_of_this_constitution", rawText := "before the commencement of this Constitution", refKind := .historical, citedLevel := none },
-  { refId := "sch/1/states/entry/19::ref_3", sourceProvision := "sch/1/states/entry/19", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/20::ref_1", sourceProvision := "sch/1/states/entry/20", targetProvision := "sch/1", rawText := "First Schedule", refKind := .internal, citedLevel := some .schedule },
-  { refId := "sch/1/states/entry/20::ref_2", sourceProvision := "sch/1/states/entry/20", targetProvision := "sch/2", rawText := "Second Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "sch/1/states/entry/21::ref_1", sourceProvision := "sch/1/states/entry/21", targetProvision := "hist/commencement_of_the_constitution_thirty_sixth_am", rawText := "commencement of the Constitution (Thirty-sixth Amendment) Act, 1975", refKind := .historical, citedLevel := none },
   { refId := "sch/1/states/entry/24::ref_1", sourceProvision := "sch/1/states/entry/24", targetProvision := "ext/daman_and_diu_reorganisation_act_1987", rawText := "Daman and Diu Reorganisation Act, 1987", refKind := .externalStatute, citedLevel := none },
   { refId := "sch/1/states/entry/25::ref_1", sourceProvision := "sch/1/states/entry/25", targetProvision := "ext/madhya_pradesh_reorganisation_act_2000", rawText := "Madhya Pradesh Reorganisation Act, 2000", refKind := .externalStatute, citedLevel := none },
@@ -134,7 +126,7 @@ theorem refs_exceptions_exact :
 
 /-- Exact count of internal refs in `allRefs`. -/
 theorem internalRefs_count :
-    (allRefs.filter (fun r => r.refKind == .internal)).length = 12 := by
+    (allRefs.filter (fun r => r.refKind == .internal)).length = 4 := by
   decide
 
 end IndConst.Schedules.Sch01

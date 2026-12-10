@@ -1,10 +1,10 @@
 {
   "labels": "heuristic, unchecked: actor, modality, override_edges",
   "stats": {
-    "total_typed_rules": 1752,
+    "total_typed_rules": 1753,
     "by_modality": {
       "definition": 660,
-      "mandatoryDuty": 435,
+      "mandatoryDuty": 436,
       "discretionaryPower": 224,
       "prohibition": 203,
       "procedure": 90,
@@ -21,7 +21,7 @@
       "unionOfIndia": 37,
       "parliament": 156,
       "president": 182,
-      "state": 89,
+      "state": 90,
       "person": 20,
       "cooperativeSociety": 10,
       "highCourt": 51,
@@ -18742,29 +18742,16 @@
     {
       "rule_id": "R-1178",
       "source_provision": "sch/6/para/11",
-      "actor": "governor",
-      "modality": "prohibition",
+      "actor": "state",
+      "modality": "mandatoryDuty",
       "action_summary": "11. Publication of laws, rules and regulations made under the Schedule.—All laws, rules and regulations made under this Schedule by a Distri",
       "condition": null,
       "temporal_bound": null,
       "numeric_parameters": [],
-      "override_edges": [
-        {
-          "kind": "nonObstante",
-          "target": "this Constitution"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "such exceptions or modifications as it thinks fit"
-        },
-        {
-          "kind": "subjectTo",
-          "target": "such exceptions or modifications as he may specify in the notification"
-        }
-      ],
+      "override_edges": [],
       "definition_term": null,
       "definition_scope": null,
-      "verbatim_quote": "11. Publication of laws, rules and regulations made under the Schedule.—All laws, rules and regulations made under this Schedule by a District Council or a Regional Council shall be published forthwith in the Official Gazette of the State and shall on such publication have the force of law. -12. [Application of Acts of"
+      "verbatim_quote": "11. Publication of laws, rules and regulations made under the Schedule.—All laws, rules and regulations made under this Schedule by a District Council or a Regional Council shall be published forthwith in the Official Gazette of the State and shall on such publication have the force of law."
     },
     {
       "rule_id": "R-1179",
@@ -27239,6 +27226,33 @@
       "definition_term": null,
       "definition_scope": null,
       "verbatim_quote": "21. Amendment of the Schedule.—(1) Parliament may from time to time by law amend by way of addition, variation or repeal any of the provisions of this Schedule and, when the Schedule is so amended, any reference to this Schedule in this Constitution shall be construed as a reference to such Schedule as so amended. (2)"
+    },
+    {
+      "rule_id": "R-1770",
+      "source_provision": "sch/6/para/12",
+      "actor": "governor",
+      "modality": "prohibition",
+      "action_summary": "12. [Application of Acts of Parliament and of the Legislature of the State of Assam to autonomous districts and autonomous regions in the St",
+      "condition": null,
+      "temporal_bound": null,
+      "numeric_parameters": [],
+      "override_edges": [
+        {
+          "kind": "nonObstante",
+          "target": "this Constitution"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "such exceptions or modifications as it thinks fit"
+        },
+        {
+          "kind": "subjectTo",
+          "target": "such exceptions or modifications as he may specify in the notification"
+        }
+      ],
+      "definition_term": null,
+      "definition_scope": null,
+      "verbatim_quote": "12. [Application of Acts of Parliament and of the Legislature of the State of Assam to autonomous districts and autonomous regions in the State of Assam].— (1) Notwithstanding anything in this Constitution,— (a) no Act of the [Legislature of the State of Assam] in respect of any of the matters specified in paragraph 3"
     }
   ]
 }

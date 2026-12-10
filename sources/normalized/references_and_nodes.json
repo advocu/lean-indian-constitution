@@ -1,11 +1,11 @@
 {
   "stats": {
-    "total_nodes": 3123,
-    "total_refs": 1238,
+    "total_nodes": 3124,
+    "total_refs": 1235,
     "refs_by_kind": {
-      "internal": 749,
-      "selfOrRelative": 322,
-      "externalStatute": 53,
+      "internal": 732,
+      "selfOrRelative": 335,
+      "externalStatute": 54,
       "historical": 114
     },
     "candidate_faults_count": 15,
@@ -53854,6 +53854,25 @@
       "status": "inForce",
       "part_id": null,
       "provenance": {
+        "origin_kind": "noOwnFootnote",
+        "amendment_number": null,
+        "amendment_year": 0,
+        "amending_section": "",
+        "action_type": "original",
+        "effective_date": "",
+        "raw_footnote_text": ""
+      },
+      "footnotes": []
+    },
+    {
+      "id": "sch/6/para/12",
+      "level": "schedulePara",
+      "parent_id": "sch/6",
+      "designation": "12",
+      "title": "sch/6/para/12",
+      "status": "inForce",
+      "part_id": null,
+      "provenance": {
         "page": 326,
         "marker": "1",
         "amendment_number": null,
@@ -74841,10 +74860,10 @@
     {
       "ref_id": "art/244A/cl/1::ref_1",
       "source_provision": "art/244A/cl/1",
-      "target_provision": "part/I",
-      "raw_text": "Part I",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_i",
+      "raw_text": "Part I of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "art/244A/cl/1::ref_2",
@@ -75489,10 +75508,10 @@
     {
       "ref_id": "art/275/cl/1::ref_1",
       "source_provision": "art/275/cl/1",
-      "target_provision": "part/I",
-      "raw_text": "Part I",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_i",
+      "raw_text": "Part I of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "art/275/cl/1::ref_2",
@@ -77889,10 +77908,10 @@
     {
       "ref_id": "art/371B::ref_1",
       "source_provision": "art/371B",
-      "target_provision": "part/I",
-      "raw_text": "Part I",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_i",
+      "raw_text": "Part I of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "art/371B::ref_2",
@@ -78743,14 +78762,6 @@
       "cited_level": null
     },
     {
-      "ref_id": "sch/1/states/entry/2::ref_4",
-      "source_provision": "sch/1/states/entry/2",
-      "target_provision": "sch/2",
-      "raw_text": "Second Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
       "ref_id": "sch/1/states/entry/3::ref_1",
       "source_provision": "sch/1/states/entry/3",
       "target_provision": "ext/bihar_reorganisation_act_2000",
@@ -78807,14 +78818,6 @@
       "cited_level": null
     },
     {
-      "ref_id": "sch/1/states/entry/6::ref_3",
-      "source_provision": "sch/1/states/entry/6",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
       "ref_id": "sch/1/states/entry/7::ref_1",
       "source_provision": "sch/1/states/entry/7",
       "target_provision": "ext/states_reorganisation_act_1956",
@@ -78845,14 +78848,6 @@
       "raw_text": "before the commencement of this Constitution",
       "ref_kind": "historical",
       "cited_level": null
-    },
-    {
-      "ref_id": "sch/1/states/entry/7::ref_5",
-      "source_provision": "sch/1/states/entry/7",
-      "target_provision": "sch/2",
-      "raw_text": "Second Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
     },
     {
       "ref_id": "sch/1/states/entry/8::ref_1",
@@ -78911,28 +78906,12 @@
       "cited_level": null
     },
     {
-      "ref_id": "sch/1/states/entry/11::ref_3",
-      "source_provision": "sch/1/states/entry/11",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
       "ref_id": "sch/1/states/entry/12::ref_1",
       "source_provision": "sch/1/states/entry/12",
       "target_provision": "ext/states_reorganisation_act_1956",
       "raw_text": "States Reorganisation Act, 1956",
       "ref_kind": "externalStatute",
       "cited_level": null
-    },
-    {
-      "ref_id": "sch/1/states/entry/12::ref_2",
-      "source_provision": "sch/1/states/entry/12",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
     },
     {
       "ref_id": "sch/1/states/entry/13::ref_1",
@@ -78979,14 +78958,6 @@
       "source_provision": "sch/1/states/entry/14",
       "target_provision": "sch/1",
       "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "sch/1/states/entry/14::ref_4",
-      "source_provision": "sch/1/states/entry/14",
-      "target_provision": "sch/2",
-      "raw_text": "Second Schedule",
       "ref_kind": "internal",
       "cited_level": "schedule"
     },
@@ -79063,26 +79034,10 @@
       "cited_level": null
     },
     {
-      "ref_id": "sch/1/states/entry/19::ref_3",
-      "source_provision": "sch/1/states/entry/19",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
       "ref_id": "sch/1/states/entry/20::ref_1",
       "source_provision": "sch/1/states/entry/20",
       "target_provision": "sch/1",
       "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
-    },
-    {
-      "ref_id": "sch/1/states/entry/20::ref_2",
-      "source_provision": "sch/1/states/entry/20",
-      "target_provision": "sch/2",
-      "raw_text": "Second Schedule",
       "ref_kind": "internal",
       "cited_level": "schedule"
     },
@@ -79473,10 +79428,34 @@
     {
       "ref_id": "sch/6/para/1::ref_3",
       "source_provision": "sch/6/para/1",
-      "target_provision": "part/III",
-      "raw_text": "Part III",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_i",
+      "raw_text": "Parts I, II and IIA] and in Part III] of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/1::ref_4",
+      "source_provision": "sch/6/para/1",
+      "target_provision": "rel/table_part_ii",
+      "raw_text": "Parts I, II and IIA] and in Part III] of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/1::ref_5",
+      "source_provision": "sch/6/para/1",
+      "target_provision": "rel/table_part_iia",
+      "raw_text": "Parts I, II and IIA] and in Part III] of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/1::ref_6",
+      "source_provision": "sch/6/para/1",
+      "target_provision": "rel/table_part_iii",
+      "raw_text": "Parts I, II and IIA] and in Part III] of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "sch/6/para/2::ref_1",
@@ -79583,8 +79562,16 @@
       "cited_level": null
     },
     {
-      "ref_id": "sch/6/para/11::ref_2",
-      "source_provision": "sch/6/para/11",
+      "ref_id": "sch/6/para/12::ref_1",
+      "source_provision": "sch/6/para/12",
+      "target_provision": "rel/this_schedule",
+      "raw_text": "this Schedule",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/12::ref_2",
+      "source_provision": "sch/6/para/12",
       "target_provision": "rel/this_paragraph",
       "raw_text": "this paragraph",
       "ref_kind": "selfOrRelative",
@@ -79681,42 +79668,50 @@
     {
       "ref_id": "sch/6/para/20::ref_1",
       "source_provision": "sch/6/para/20",
+      "target_provision": "ext/tripura_tribal_areas_autonomous_district_council",
+      "raw_text": "Tripura Tribal Areas Autonomous District Council Act, 1979",
+      "ref_kind": "externalStatute",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/20::ref_2",
+      "source_provision": "sch/6/para/20",
       "target_provision": "rel/this_schedule",
       "raw_text": "this Schedule",
       "ref_kind": "selfOrRelative",
       "cited_level": null
     },
     {
-      "ref_id": "sch/6/para/20::ref_2",
-      "source_provision": "sch/6/para/20",
-      "target_provision": "part/I",
-      "raw_text": "Part I",
-      "ref_kind": "internal",
-      "cited_level": "part"
-    },
-    {
       "ref_id": "sch/6/para/20::ref_3",
       "source_provision": "sch/6/para/20",
-      "target_provision": "part/II",
-      "raw_text": "Part II",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_i",
+      "raw_text": "Part I, Part II or Part III of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20::ref_4",
       "source_provision": "sch/6/para/20",
-      "target_provision": "part/III",
-      "raw_text": "Part III",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_ii",
+      "raw_text": "Part I, Part II or Part III of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20::ref_5",
       "source_provision": "sch/6/para/20",
-      "target_provision": "sch/1",
-      "raw_text": "First Schedule",
-      "ref_kind": "internal",
-      "cited_level": "schedule"
+      "target_provision": "rel/table_part_iii",
+      "raw_text": "Part I, Part II or Part III of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
+    },
+    {
+      "ref_id": "sch/6/para/20::ref_6",
+      "source_provision": "sch/6/para/20",
+      "target_provision": "rel/table_part_iia",
+      "raw_text": "Part IIA in the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20A::ref_1",
@@ -79761,10 +79756,10 @@
     {
       "ref_id": "sch/6/para/20B::ref_4",
       "source_provision": "sch/6/para/20B",
-      "target_provision": "part/III",
-      "raw_text": "Part III",
-      "ref_kind": "internal",
-      "cited_level": "part"
+      "target_provision": "rel/table_part_iii",
+      "raw_text": "Part III of the table",
+      "ref_kind": "selfOrRelative",
+      "cited_level": null
     },
     {
       "ref_id": "sch/6/para/20BA::ref_1",

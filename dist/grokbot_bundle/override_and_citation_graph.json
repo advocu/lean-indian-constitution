@@ -1,6 +1,6 @@
 {
   "nodes_count": 547,
-  "citation_edges_count": 417,
+  "citation_edges_count": 409,
   "override_edges_count": 310,
   "nodes": [
     {
@@ -5006,12 +5006,6 @@
     },
     {
       "source": "art/244A",
-      "target": "part/I",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "art/244A",
       "target": "sch/6",
       "kind": "citation",
       "target_status": "inForce"
@@ -5187,12 +5181,6 @@
     {
       "source": "art/273",
       "target": "art/270",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "art/275",
-      "target": "part/I",
       "kind": "citation",
       "target_status": "inForce"
     },
@@ -5774,12 +5762,6 @@
     },
     {
       "source": "art/371B",
-      "target": "part/I",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "art/371B",
       "target": "sch/6",
       "kind": "citation",
       "target_status": "inForce"
@@ -5989,12 +5971,6 @@
       "target_status": "inForce"
     },
     {
-      "source": "sch/1",
-      "target": "sch/2",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
       "source": "sch/2",
       "target": "art/59",
       "kind": "citation",
@@ -6134,31 +6110,7 @@
     },
     {
       "source": "sch/6",
-      "target": "part/III",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "sch/6",
       "target": "art/202",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "sch/6",
-      "target": "part/I",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "sch/6",
-      "target": "part/II",
-      "kind": "citation",
-      "target_status": "inForce"
-    },
-    {
-      "source": "sch/6",
-      "target": "sch/1",
       "kind": "citation",
       "target_status": "inForce"
     },
@@ -7888,24 +7840,6 @@
     },
     {
       "source": "sch/6",
-      "source_rule": "R-1178",
-      "kind": "nonObstante",
-      "target_scope": "this Constitution"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1178",
-      "kind": "subjectTo",
-      "target_scope": "such exceptions or modifications as it thinks fit"
-    },
-    {
-      "source": "sch/6",
-      "source_rule": "R-1178",
-      "kind": "subjectTo",
-      "target_scope": "such exceptions or modifications as he may specify in the notification"
-    },
-    {
-      "source": "sch/6",
       "source_rule": "R-1179",
       "kind": "nonObstante",
       "target_scope": "this Constitution"
@@ -8197,6 +8131,24 @@
       "source_rule": "R-1764",
       "kind": "subjectTo",
       "target_scope": "which they shall so apply shall be as follows"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1770",
+      "kind": "nonObstante",
+      "target_scope": "this Constitution"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1770",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as it thinks fit"
+    },
+    {
+      "source": "sch/6",
+      "source_rule": "R-1770",
+      "kind": "subjectTo",
+      "target_scope": "such exceptions or modifications as he may specify in the notification"
     }
   ]
 }

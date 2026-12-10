@@ -19,9 +19,9 @@
 
 ## 2. Lean 4 Engineering Extensions Implemented
 
-- **Pre-Balanced `IndexTree` (`IndConst/Core/Structure.lean` & `IndexData.lean`):** Encoding all **3,123** `ProvisionNode`s as a balanced binary search tree reduced kernel check times across all 40 sharded modules and 36 `RulesBatch` files to seconds.
+- **Pre-Balanced `IndexTree` (`IndConst/Core/Structure.lean` & `IndexData.lean`):** Encoding all **3,124** `ProvisionNode`s as a balanced binary search tree reduced kernel check times across all 40 sharded modules and 36 `RulesBatch` files to seconds.
 - **Direct Kernel Proofs for Semantic & Temporal Contradictions (`IndConst/Proofs/SemanticContradictions.lean`):** Encodes kernel-checked theorems covering the Art. 152/308 vs. First Schedule UT Entry 8 Jammu & Kashmir contradiction (`T2`), the Art. 171(1) numeric threshold (`T1`, `COI-025`), and the 8 spent transitional provisions (`T2`). Independent audit grading of the 50 cataloged entries: **1 `T1`**, **22 `T2`**, **10 `T3`**, **4 `T4`**, and **13 `Withdrawn`**.
-- **`O(log N)` Tree Mutation Operators (`IndConst/Core/MutationHelpers.lean`):** `setStatus` and `treeWithout` allowed our 304-run mutation harness (`tests/mutation_harness.py`) to test status flips and subdivision drops directly inside Lean's kernel in 19.39 seconds across 16 cores (240/240 rejected).
+- **`O(log N)` Tree Mutation Operators (`IndConst/Core/MutationHelpers.lean`):** `setStatus` and `treeWithout` allowed our 304-run mutation harness (`tests/mutation_harness.py`) to test status flips and subdivision drops directly inside Lean's kernel (run of 10 Dec 2026, 2 workers, about 79 s) (240/240 rejected).
 - **String/Comment-Aware `sorry` Guard (`tools/build-all.sh`):** Because Article 2 literally uses the English word `"admit"` (`"Parliament may by law admit into the Union..."`), naive `grep` flagged Article 2's `verbatimQuote`! A Lean lexer-aware comment/string stripper enforces zero `sorry`/`admit`/`axiom` cleanly without false positives.
 
 ## 3. Phase 2 Roadmap: Formalizing Indian Statutory Codes

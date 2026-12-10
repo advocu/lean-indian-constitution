@@ -231,7 +231,7 @@ def validRefs : List CrossRef := [
   { refId := "art/273/cl/3::ref_2", sourceProvision := "art/273/cl/3", targetProvision := "art/270", rawText := "article 270", refKind := .internal, citedLevel := some .article },
   { refId := "art/274/cl/1::ref_1", sourceProvision := "art/274/cl/1", targetProvision := "rel/this_chapter", rawText := "this Chapter", refKind := .selfOrRelative, citedLevel := none },
   { refId := "art/274/cl/2::ref_1", sourceProvision := "art/274/cl/2", targetProvision := "rel/this_article", rawText := "this article", refKind := .selfOrRelative, citedLevel := none },
-  { refId := "art/275/cl/1::ref_1", sourceProvision := "art/275/cl/1", targetProvision := "part/I", rawText := "Part I", refKind := .internal, citedLevel := some .part },
+  { refId := "art/275/cl/1::ref_1", sourceProvision := "art/275/cl/1", targetProvision := "rel/table_part_i", rawText := "Part I of the table", refKind := .selfOrRelative, citedLevel := none },
   { refId := "art/275/cl/1::ref_2", sourceProvision := "art/275/cl/1", targetProvision := "sch/6", rawText := "Sixth Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "art/275/cl/1::ref_3", sourceProvision := "art/275/cl/1", targetProvision := "sch/6/para/20", rawText := "paragraph 20 of the Sixth Schedule", refKind := .internal, citedLevel := some .schedulePara },
   { refId := "art/275/cl/1A::ref_1", sourceProvision := "art/275/cl/1A", targetProvision := "art/244A", rawText := "article 244A,", refKind := .internal, citedLevel := some .article },
@@ -290,7 +290,7 @@ theorem refs_exceptions_exact :
 
 /-- Exact count of internal refs in `allRefs`. -/
 theorem internalRefs_count :
-    (allRefs.filter (fun r => r.refKind == .internal)).length = 53 := by
+    (allRefs.filter (fun r => r.refKind == .internal)).length = 52 := by
   decide
 
 end IndConst.Parts.Part12

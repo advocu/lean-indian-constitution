@@ -29,7 +29,7 @@ def nodes : List ProvisionNode := [
 def validRefs : List CrossRef := [
   { refId := "art/244/cl/1::ref_1", sourceProvision := "art/244/cl/1", targetProvision := "sch/5", rawText := "Fifth Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "art/244/cl/2::ref_1", sourceProvision := "art/244/cl/2", targetProvision := "sch/6", rawText := "Sixth Schedule", refKind := .internal, citedLevel := some .schedule },
-  { refId := "art/244A/cl/1::ref_1", sourceProvision := "art/244A/cl/1", targetProvision := "part/I", rawText := "Part I", refKind := .internal, citedLevel := some .part },
+  { refId := "art/244A/cl/1::ref_1", sourceProvision := "art/244A/cl/1", targetProvision := "rel/table_part_i", rawText := "Part I of the table", refKind := .selfOrRelative, citedLevel := none },
   { refId := "art/244A/cl/1::ref_2", sourceProvision := "art/244A/cl/1", targetProvision := "sch/6", rawText := "Sixth Schedule", refKind := .internal, citedLevel := some .schedule },
   { refId := "art/244A/cl/1::ref_3", sourceProvision := "art/244A/cl/1", targetProvision := "sch/6/para/20", rawText := "paragraph 20 of the Sixth Schedule", refKind := .internal, citedLevel := some .schedulePara },
   { refId := "art/244A/cl/2::ref_1", sourceProvision := "art/244A/cl/2", targetProvision := "art/244A/cl/1", rawText := "clause (1)", refKind := .internal, citedLevel := some .clause },
@@ -57,7 +57,7 @@ theorem refs_exceptions_exact :
 
 /-- Exact count of internal refs in `allRefs`. -/
 theorem internalRefs_count :
-    (allRefs.filter (fun r => r.refKind == .internal)).length = 9 := by
+    (allRefs.filter (fun r => r.refKind == .internal)).length = 8 := by
   decide
 
 end IndConst.Parts.Part10

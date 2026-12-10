@@ -6,21 +6,21 @@
 
 ## Executive Summary
 
-Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**705 Schedule units**), and **3 Appendices**.
+Constitutional drafting is software engineering in natural language—except when an amendment leaves behind a dangling pointer, an uncommenced clause, or a silent contradiction, no compiler refuses to build. Over seventy-six years and **106 Constitutional Amendments**, the **Constitution of India** has grown from 395 Articles and 8 Schedules into **506 Article entries** (including alphanumeric insertions and omitted/repealed tombstones), **26 Parts**, **22 Chapters**, **12 Schedules** (**706 Schedule units**), and **3 Appendices**.
 
-We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,123 canonical typed nodes** and **1,752 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **217** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders**—no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 160 of 217 theorems (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
+We converted the **official English text of the Constitution of India (as on 10th September, 2026, Legislative Department, Ministry of Law and Justice)** into **3,124 canonical typed nodes** and **1,753 `TypedRule`s** inside **Lean 4 (`v4.33.0`)**, with **217** `theorem` declarations under `IndConst/` and **zero `sorry` placeholders**—no custom axioms; only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`); Classical.choice is used by 160 of 217 theorems (computed by tools/compute_metrics.py --axioms, 10 Dec 2026).
 
 ### Headline Verification Metrics
 
 | Metric | Verified Result |
 | :--- | :--- |
-| Corpus Structure (`references_and_nodes.json`) | Preamble, 26 Parts, 22 Chapters, 506 Articles, 868 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 705 schedule units (`scheduleEntry` 640, `schedulePara` 53, `scheduleForm` 8, `scheduleSection` 4), 3 Appendices |
-| Canonical Lean 4 `ProvisionNode`s | **3,123** (indexed in `IndConst.constitutionIndex`, balanced BST) |
+| Corpus Structure (`references_and_nodes.json`) | Preamble, 26 Parts, 22 Chapters, 506 Articles, 868 Clauses, 670 Sub-clauses, 177 Provisos, 38 Explanations, 12 Schedules / 706 schedule units (`scheduleEntry` 640, `schedulePara` 54, `scheduleForm` 8, `scheduleSection` 4), 3 Appendices |
+| Canonical Lean 4 `ProvisionNode`s | **3,124** (indexed in `IndConst.constitutionIndex`, balanced BST) |
 | Official Footnotes Parsed | **782** bottom-of-page provenance notes |
-| Extracted Cross-References | **1,238** (**749** internal, **322** self/relative, **114** historical baselines, **53** typed `ExternalStatuteRef`) |
-| Lean Valid Refs & Proved Ref-Graph Faults | **730** valid internal refs in `AllValidRefs` (**1,219** total valid refs); **15** proved reference-graph faults in `ProvedFaults.lean` (12 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) |
-| Typed Semantic Rules (`TypedRule`) | **1,752** across 36 sharded Lean modules (**310** override edges) |
-| PDF Quote Check (`quote_audit_report.json`) | **1,437 of 1,752** strict verbatim (`L0`); **307** words-in-order (`L2`: 55, `L3`: 179, `L4`: 73); **7** short whole-unit entries; **1** quote flagged unverifiable (`R-1013`, art 367(4), stars only); **1,751** total matched; **0** `not_found` (restricted to source node's page span; seeded controls—100 one-word deletions, 55 adjacent splices—all fail to match) |
+| Extracted Cross-References | **1,235** (**732** internal, **335** self/relative, **114** historical baselines, **54** typed `ExternalStatuteRef`) |
+| Lean Valid Refs & Proved Ref-Graph Faults | **713** valid internal refs in `AllValidRefs` (**1,216** total valid refs); **15** proved reference-graph faults in `ProvedFaults.lean` (12 `inactiveRef`, 2 `levelSlip`, 1 `missingSubdivision`) |
+| Typed Semantic Rules (`TypedRule`) | **1,753** across 36 sharded Lean modules (**310** override edges) |
+| PDF Quote Check (`quote_audit_report.json`) | **1,438 of 1,753** strict verbatim (`L0`); **307** words-in-order (`L2`: 55, `L3`: 178, `L4`: 74); **7** short whole-unit entries; **1** quote flagged unverifiable (`R-1013`, art 367(4), stars only); **1,752** total matched; **0** `not_found` (restricted to source node's page span; seeded controls—100 one-word deletions, 55 adjacent splices—all fail to match) |
 | Cataloged Entries (Independent Audit) | **50** total (**37** active T1–T4: **1** T1, **22** T2, **10** T3, **4** T4; **13** Withdrawn) |
 | Audit Tier Breakdown | **1** `T1 — statement proved in Lean matches the claim` (`COI-025`), **22** `T2 — proved over the encoded data; claim rests on a reading`, **10** `T3 — official note or judicial record`, **4** `T4 — model-based reading`, **13** `Withdrawn` |
 | Severity Breakdown | **16** Substantive / Loophole, **22** Structural, **12** Slip |
@@ -124,6 +124,6 @@ Our Lean 4 amendment simulator (`IndConst/BillLint/`) demonstrates both retrospe
 
 ## 6. Verification Rigor & Limitations
 
-Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **217** `theorem` declarations, zero `sorry`), **240/240 proof mutants rejected** (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s; `tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,437 of 1,752** strict verbatim `L0`, **307** words-in-order `L2`–`L4` [`L2`: 55, `L3`: 179, `L4`: 73], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,751** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
+Every structural claim above is backed by `tools/build-all.sh` (Lean 4.33.0, **217** `theorem` declarations, zero `sorry`), **240/240 proof mutants rejected** (run of 10 Dec 2026 05:08 IST, 2 workers, 78 s; `tests/mutation_harness.py`), PDF quote audit in `tests/audit_quotes.py` (**1,438 of 1,753** strict verbatim `L0`, **307** words-in-order `L2`–`L4` [`L2`: 55, `L3`: 178, `L4`: 74], **7** short whole-unit entries, **1** quote flagged unverifiable [`R-1013`, art 367(4), stars only], **1,752** matched, **0** `not_found`, restricted to the source node's page span with all seeded controls—100 one-word deletions and 55 adjacent splices—failing to match), **15/15 clean-room fault agreement** (`tests/recheck_faults.py`), and `tests/validate_bundle.py`.
 
 **Limitations:** Formal verification proves consistency against the typed structural and state-machine model encoded in Lean 4—it does not adjudicate open questions of substantive constitutional interpretation (such as Basic Structure boundaries or the pending 7-judge reference on Art. 110 Money Bills), which remain the province of the Supreme Court of India and Parliament.

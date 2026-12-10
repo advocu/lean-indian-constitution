@@ -50,6 +50,7 @@ EXTERNAL_STATUTE_PATTERNS = [
     r"Supreme Court \(Number of Judges\)[^,;\.\)]*",
     r"Constitution \(Application to Jammu and Kashmir\) Order,\s*1954",
     r"Prohibition of Simultaneous Membership Rules,\s*1950",
+    r"Tripura Tribal Areas Autonomous District Council Act,\s*\d{4}",
 ]
 
 HISTORICAL_PATTERNS = [
@@ -338,6 +339,25 @@ def extract_refs_from_text(source_id: str, text: str, all_art_ids: set[str], nod
     masked = text
     masked = re.sub(r"\bArticles?\s+[^.;:]+?(?:\s+of\s+the\s+(?:agreement|protocol)|:\s*ENCLAVES)\b", "EXT_AGREEMENT_ART", masked, flags=re.IGNORECASE)
     masked = re.sub(r"\b(?:sub-)?sections?\s+[\d\(\)a-zA-Z,\s]+of\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}", "EXT_STATUTE_SEC", masked)
+    masked = re.sub(
+        r"\b(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:(?:and|or)\s+)?(?:Part\s+)?[IVX]+[A-Z]*|\s+(?:and|or)\s+(?:Part\s+)?[IVX]+[A-Z]*)*\s+of\s+the\s+)?(?:First|Second|Third|Fourth|Fifth|Sixth|Seventh|Eighth|Ninth|Tenth|Eleventh|Twelfth)\s+Schedule\s+(?:to|of)\s+(?:the\s+)?[A-Z][A-Za-z\s\(\),\-]+Act,\s*\d{4}",
+        "EXT_STATUTE_SCH",
+        masked,
+    )
+
+    table_part_pat = r"\b(?:Parts?\s+[IVX]+[A-Z]*(?:\s*,\s*(?:\[\s*)?(?:Part\s+)?[IVX]+[A-Z]*|[\]\s]+(?:and|or)\s+(?:in\s+)?(?:Part\s+)?[IVX]+[A-Z]*)*)[\]\s]*(?:of|in)\s+the\s+table\b"
+    has_table_part = False
+    for m in re.finditer(table_part_pat, masked, re.IGNORECASE):
+        has_table_part = True
+        for pm in re.finditer(r"\b([IVX]+[A-Z]*)\b", m.group(0)):
+            add_ref(f"rel/table_part_{pm.group(1).lower()}", m.group(0), "selfOrRelative", None)
+    masked = re.sub(table_part_pat, "REL_TABLE_PART", masked, flags=re.IGNORECASE)
+    if has_table_part:
+        said_part_pat = r"\bthe\s+said\s+Part\s+([IVX]+[A-Z]*)\b"
+        for m in re.finditer(said_part_pat, masked):
+            add_ref(f"rel/table_part_{m.group(1).lower()}", m.group(0), "selfOrRelative", None)
+        masked = re.sub(said_part_pat, "REL_TABLE_PART", masked)
+    masked = re.sub(r"\bPart\s+[IVX]+[A-Z]*(?=\s*\*)", "REL_TABLE_PART", masked)
 
     if not skip_art_refs:
         # 4a. Specific subdivision chains: "sub-clause (a) of clause (1) of article 19"
