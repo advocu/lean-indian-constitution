@@ -7,3 +7,4 @@ __pycache__/
 *.tmp
 sources/official/*.pdf
 !sources/MANIFEST.sha256
+sources/official/**/*.pdf
